@@ -21,11 +21,30 @@
           "items": [
             { "type": "page", "page_id": "quickstart" },
             { "type": "page", "page_id": "providers" },
+            { "type": "page", "page_id": "network-proxy" },
             {
               "type": "page",
               "page_id": "python-sdk",
               "labels": { "zh-CN": "Python SDK", "en-US": "Python SDK" }
             }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "start-automation",
+          "labels": { "zh-CN": "自动化", "en-US": "Automation" },
+          "collapsed": true,
+          "items": [
+            { "type": "page", "page_id": "github-review" }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "start-integrations",
+          "labels": { "zh-CN": "集成", "en-US": "Integrations" },
+          "collapsed": true,
+          "items": [
+            { "type": "page", "page_id": "mcp-memory" }
           ]
         }
       ]
@@ -47,6 +66,7 @@
           "page_id": "reference",
           "labels": { "zh-CN": "Harness 架构", "en-US": "Harness architecture" }
         },
+        { "type": "page", "page_id": "api-gateway" },
         {
           "type": "group",
           "id": "concepts-plugin-foundations",
@@ -116,7 +136,8 @@
               "page_id": "practice",
               "labels": { "zh-CN": "能力分层", "en-US": "Capability layering" }
             },
-            { "type": "page", "page_id": "practice.llm-adapter" }
+            { "type": "page", "page_id": "practice.llm-adapter" },
+            { "type": "page", "page_id": "practice.dynamic-cordis" }
           ]
         }
       ]
@@ -231,12 +252,15 @@
           "collapsed": true,
           "items": [
             { "type": "page", "page_id": "subsystems.web-server" },
-            { "type": "page", "page_id": "subsystems.typert" },
+            { "type": "page", "page_id": "subsystems.web-client" },
             {
               "type": "page",
               "page_id": "subsystems.client-modules",
               "labels": { "zh-CN": "客户端模块", "en-US": "Client modules" }
-            }
+            },
+            { "type": "page", "page_id": "subsystems.slots" },
+            { "type": "page", "page_id": "subsystems.conversation" },
+            { "type": "page", "page_id": "subsystems.typert" }
           ]
         },
         {
@@ -339,13 +363,13 @@
           "items": [
             {
               "type": "page",
-              "page_id": "cookbook.extension-cookbook",
-              "labels": { "zh-CN": "扩展插件形态", "en-US": "Extension plugin shapes" }
+              "page_id": "cookbook.adding-a-settings-card",
+              "labels": { "zh-CN": "添加设置卡片", "en-US": "Add a settings card" }
             },
             {
               "type": "page",
-              "page_id": "cookbook.adding-a-conversation-node",
-              "labels": { "zh-CN": "添加会话节点", "en-US": "Add a conversation node" }
+              "page_id": "cookbook.extension-cookbook",
+              "labels": { "zh-CN": "扩展插件形态", "en-US": "Extension plugin shapes" }
             }
           ]
         }

@@ -169,6 +169,14 @@ for (const sourcePage of manifest.pages) {
   }
 }
 
+for (const source of [
+  '/reference/cookbook/adding-a-conversation-node',
+  '/examples/adding-a-conversation-node',
+]) {
+  redirects.push({ source, destination: '/runtime/conversation', permanent: true })
+  redirects.push({ source: `/en${source}`, destination: '/en/runtime/conversation', permanent: true })
+}
+
 function write(relativePath: string, value: unknown): void {
   const path = resolve(repoRoot, relativePath)
   mkdirSync(dirname(path), { recursive: true })

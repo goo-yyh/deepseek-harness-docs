@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "status": "passed",
-  "indexable": 167,
+  "indexable": 183,
   "noindex": 2,
-  "sitemap_urls": 167,
+  "sitemap_urls": 183,
   "locales": [
     "zh-CN",
     "en-US"

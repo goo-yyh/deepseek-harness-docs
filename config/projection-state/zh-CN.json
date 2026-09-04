@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "locale": "zh-CN",
-  "upstream_commit": "47f943859bef60e4160492346772ded9b24f765a",
+  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
   "pages": [
     {
       "page_id": "menu.start",
@@ -10,10 +10,15 @@
         "home#title",
         "guide.quickstart#intro",
         "guide.providers#intro",
+        "guide.network-proxy#intro",
         "guide.python-sdk#intro",
+        "guide.github-review#intro",
+        "guide.schedule#title",
+        "guide.schedule#intro",
+        "guide.mcp-memory#intro",
         "reference#intro"
       ],
-      "projection_sha256": "86c9def78723295cdb1ac5e2578b5a1da35e527b7a097752aa7fb156d8adfcda"
+      "projection_sha256": "2dcc8eb0a1c88db796686ccbb700e8ae0931b83bbf412e5f3b2eabdaddeb20a2"
     },
     {
       "page_id": "menu.concepts",
@@ -38,9 +43,10 @@
         "reference.agent-lifecycle#title",
         "reference.agent-lifecycle#intro",
         "reference.tool-execution-pipeline#title",
-        "reference.tool-execution-pipeline#intro"
+        "reference.tool-execution-pipeline#intro",
+        "reference.api-gateway#intro"
       ],
-      "projection_sha256": "f7e2f407715f3f1b2d6265fe9ee11f4ab1a03022922fa9cff1cb75cee1acad8e"
+      "projection_sha256": "566d57a8bc9821ccd09562259c8b6c865ed6e82dde270fe2396cce983b6f21d5"
     },
     {
       "page_id": "menu.build",
@@ -51,9 +57,10 @@
         "develop.basic.config#intro",
         "develop.basic.publish#intro",
         "develop.practice#intro",
-        "develop.practice.llm-adapter#intro"
+        "develop.practice.llm-adapter#intro",
+        "develop.practice.dynamic-cordis#intro"
       ],
-      "projection_sha256": "8c4beeb3acb1b73a67035badc7e01e886f53eca3dec511db2e5f1b5284fb5eb4"
+      "projection_sha256": "d4d0091206e119bc2c9d374e4a5a63da332d08edb04ed72f03f0871ca7cae9ab"
     },
     {
       "page_id": "menu.runtime",
@@ -95,14 +102,17 @@
         "reference.subsystems.goal#intro",
         "reference.subsystems.schedule#intro",
         "reference.subsystems.web-server#intro",
-        "reference.subsystems.typert#intro",
+        "reference.subsystems.web-client#intro",
         "reference.subsystems.client-modules#intro",
+        "reference.subsystems.slots#intro",
+        "reference.subsystems.conversation#intro",
+        "reference.subsystems.typert#intro",
         "reference.subsystems.storage#intro",
         "reference.subsystems.workspace#intro",
         "reference.subsystems.settings#intro",
         "reference.subsystems.credentials#intro"
       ],
-      "projection_sha256": "c66118ba156916b452bd2667101602176ce2d0ddd1e2bc061ec927a85b384a75"
+      "projection_sha256": "9ec5de1739614f77d6cad8754763af3f8c95e1a6932345acdb5414dfe5b31c34"
     },
     {
       "page_id": "menu.api",
@@ -127,10 +137,10 @@
         "reference.cookbook.adding-a-package#intro",
         "reference.cookbook.adding-a-tool#intro",
         "reference.cookbook.adding-an-llm-adapter#intro",
-        "reference.cookbook.extension-cookbook#intro",
-        "reference.cookbook.adding-a-conversation-node#intro"
+        "reference.cookbook.adding-a-settings-card#intro",
+        "reference.cookbook.extension-cookbook#intro"
       ],
-      "projection_sha256": "c6d63df5865311548e574f8adf4685d4c7352c5388941fc51fce362c26fd5d6e"
+      "projection_sha256": "79b986231780a8e3ccad498e7f34b133a8e63ad0648ebfd210b922fff9d906c0"
     },
     {
       "page_id": "menu.versions",
@@ -148,7 +158,7 @@
         "guide.quickstart#section-003",
         "guide.quickstart#section-004"
       ],
-      "projection_sha256": "1e6774d4f9feb0f2d46b7ec1c489d472cc92f0500067227955ff8b26fc627f5c"
+      "projection_sha256": "4f0c687c9a4120765aa9b3bafe538f8fa85a06335c8e8382febc7b83476a9d07"
     },
     {
       "page_id": "providers",
@@ -165,6 +175,20 @@
       "projection_sha256": "8eca7d5ca6c9e697e652886038a59b6c6782885ca9e585642fd735413625282d"
     },
     {
+      "page_id": "network-proxy",
+      "route": "/start/network-proxy",
+      "segment_ids": [
+        "guide.network-proxy#title",
+        "guide.network-proxy#section-001",
+        "guide.network-proxy#section-002",
+        "guide.network-proxy#section-003",
+        "guide.network-proxy#section-004",
+        "guide.network-proxy#section-005",
+        "guide.network-proxy#section-006"
+      ],
+      "projection_sha256": "ee644e0f84078941cb0e48eac3a8f3145ffc7b495feecc8664c2e79981357ca4"
+    },
+    {
       "page_id": "python-sdk",
       "route": "/start/python-sdk",
       "segment_ids": [
@@ -176,7 +200,36 @@
         "guide.python-sdk#section-005",
         "guide.python-sdk#section-006"
       ],
-      "projection_sha256": "b3af77faa0303977ad3668d7f5a8175c430fc4013d595e2b57133f5b572b863d"
+      "projection_sha256": "b24a83b8d88ef95e23700c42324b99b9e5112194b77662313cc075d3112fefa5"
+    },
+    {
+      "page_id": "github-review",
+      "route": "/start/github-review",
+      "segment_ids": [
+        "guide.github-review#title",
+        "guide.github-review#section-001",
+        "guide.github-review#section-002",
+        "guide.github-review#section-003",
+        "guide.github-review#section-004",
+        "guide.github-review#section-005",
+        "guide.github-review#section-006"
+      ],
+      "projection_sha256": "ae4c81c89b6b4cb2c8b0ae9f18c505e2b6f532cea9759f1c55b64de439715b36"
+    },
+    {
+      "page_id": "mcp-memory",
+      "route": "/start/mcp-memory",
+      "segment_ids": [
+        "guide.mcp-memory#title",
+        "guide.mcp-memory#section-001",
+        "guide.mcp-memory#section-002",
+        "guide.mcp-memory#section-003",
+        "guide.mcp-memory#section-004",
+        "guide.mcp-memory#section-005",
+        "guide.mcp-memory#section-006",
+        "guide.mcp-memory#section-007"
+      ],
+      "projection_sha256": "6ac57aed01c726e120985b5c01e0b83a41a195a8283de50716754e7bb31ad93c"
     },
     {
       "page_id": "basic",
@@ -309,6 +362,15 @@
       "projection_sha256": "b24517f9bb038d408dd0c65e885075f887afd231e5812b668c0371aa57c90992"
     },
     {
+      "page_id": "practice.dynamic-cordis",
+      "route": "/build/dynamic-cordis",
+      "segment_ids": [
+        "develop.practice.dynamic-cordis#title",
+        "develop.practice.dynamic-cordis#section-001"
+      ],
+      "projection_sha256": "f3ca956f122b4077f042881d895dcab4c6c7a50ad5584662895379af68418702"
+    },
+    {
       "page_id": "cordis-tutorial",
       "route": "/concepts/cordis/tutorial",
       "segment_ids": [
@@ -399,7 +461,7 @@
         "develop.cordis-tutorial.07-into-the-harness#section-003",
         "develop.cordis-tutorial.07-into-the-harness#section-004"
       ],
-      "projection_sha256": "50d941a5582c58895a2dba4b48b3266d41d16207d35f50140b700d947de3fcc1"
+      "projection_sha256": "06a40f9d70c95cf5763d69c22dbb89b4109829250d09b27bf8a2be0e8b8115f2"
     },
     {
       "page_id": "cordis-primer",
@@ -471,9 +533,10 @@
         "reference.subsystems.session#section-009",
         "reference.subsystems.session#section-010",
         "reference.subsystems.session#section-011",
-        "reference.subsystems.session#section-012"
+        "reference.subsystems.session#section-012",
+        "reference.subsystems.session#section-013"
       ],
-      "projection_sha256": "7513852588bfa8836eebd1808dd42a933ea49fc88aab382e4b2924bac84dafe4"
+      "projection_sha256": "506e602294e06e3eac11c8e5ad918153be2075931dafdac219445525e6800a19"
     },
     {
       "page_id": "subsystems.session-query",
@@ -499,9 +562,10 @@
         "reference.subsystems.session-reference#section-001",
         "reference.subsystems.session-reference#section-002",
         "reference.subsystems.session-reference#section-003",
-        "reference.subsystems.session-reference#section-004"
+        "reference.subsystems.session-reference#section-004",
+        "reference.subsystems.session-reference#section-005"
       ],
-      "projection_sha256": "e5af8df307c3608fd61294e39bd7ff69e183d5a806e50a026ce1948ab1f0efd0"
+      "projection_sha256": "b6931d9ced6967dc4f6643b276b6a0b17b8c1918ca00665ea9db5cd1a548b38d"
     },
     {
       "page_id": "subsystems.session-title",
@@ -513,7 +577,7 @@
         "reference.subsystems.session-title#section-003",
         "reference.subsystems.session-title#section-004"
       ],
-      "projection_sha256": "99bfb685cbe8553f9245bece8bcc528cdd47717ed130c9db3fd8f4269dfd99cb"
+      "projection_sha256": "cbc9f7487abb8c39e75f09c4a2ad16213463b6236bc8681d51a5dc162a7ecdfe"
     },
     {
       "page_id": "subsystems.session-projection",
@@ -525,7 +589,7 @@
         "reference.subsystems.session-projection#section-003",
         "reference.subsystems.session-projection#section-004"
       ],
-      "projection_sha256": "ff599a1b8f6ab187d46bb446c289e74f3421517bdf61160170485f5012ae7c23"
+      "projection_sha256": "3673a5dab2dca238e0c38aaaf1b865c466d18818b96d7754be3302c74af8c9fb"
     },
     {
       "page_id": "subsystems.persistence",
@@ -544,7 +608,7 @@
         "reference.subsystems.persistence#section-010",
         "reference.subsystems.persistence#section-011"
       ],
-      "projection_sha256": "59c43baa31ef1a6c7dfd3c90a6098dd91bbc44e0a67ba02a1d29849eb7080342"
+      "projection_sha256": "49a62309ffececf5b50027090d9c748710ec2360caaa9ce21d98aa710332c391"
     },
     {
       "page_id": "subsystems.spill",
@@ -586,9 +650,11 @@
         "reference.subsystems.llm-streaming#section-008",
         "reference.subsystems.llm-streaming#section-009",
         "reference.subsystems.llm-streaming#section-010",
-        "reference.subsystems.llm-streaming#section-011"
+        "reference.subsystems.llm-streaming#section-011",
+        "reference.subsystems.llm-streaming#section-012",
+        "reference.subsystems.llm-streaming#section-013"
       ],
-      "projection_sha256": "884240091c5c903e59c27ea0b5949ec300313678404f86fe68a0b59a2c92325a"
+      "projection_sha256": "6c17d4a56d48a4b9dba1999676a882a385e328e4d727ea80014b04a18d1045ee"
     },
     {
       "page_id": "subsystems.token-meter",
@@ -755,9 +821,10 @@
         "reference.subsystems.web#section-004",
         "reference.subsystems.web#section-005",
         "reference.subsystems.web#section-006",
-        "reference.subsystems.web#section-007"
+        "reference.subsystems.web#section-007",
+        "reference.subsystems.web#section-008"
       ],
-      "projection_sha256": "5ae786e700ac7e3192e547a3e865661e0220240fb4aed057e5b54e7e603ecb8c"
+      "projection_sha256": "634886fe8b2ff3a3b2b692fb8cdc6b8d59f63deabd9bae6a35fddee6406c7abf"
     },
     {
       "page_id": "subsystems.skills",
@@ -770,9 +837,10 @@
         "reference.subsystems.skills#section-004",
         "reference.subsystems.skills#section-005",
         "reference.subsystems.skills#section-006",
-        "reference.subsystems.skills#section-007"
+        "reference.subsystems.skills#section-007",
+        "reference.subsystems.skills#section-008"
       ],
-      "projection_sha256": "59224785a8ba1b9c9d9545cae13aee833af0adacf9096a46e6d19139f9bcf2ea"
+      "projection_sha256": "222d2cdd9ffcf6aaac61cb67a0ad433b15b2e4e1069a9da61d5db5ae74835816"
     },
     {
       "page_id": "subsystems.workflow",
@@ -857,7 +925,7 @@
         "reference.subsystems.plan#section-005",
         "reference.subsystems.plan#section-006"
       ],
-      "projection_sha256": "0dec5d01c60f7f119e04c872853a461cefdcd8ebaae83c7d6dfebeeea733d3b9"
+      "projection_sha256": "e42a17771ed917e7dab33f1be1c4e4a462817b193b82a95f341fe7dcd7a5ea85"
     },
     {
       "page_id": "subsystems.user-questions",
@@ -870,10 +938,9 @@
         "reference.subsystems.user-questions#section-004",
         "reference.subsystems.user-questions#section-005",
         "reference.subsystems.user-questions#section-006",
-        "reference.subsystems.user-questions#section-007",
-        "reference.subsystems.user-questions#section-008"
+        "reference.subsystems.user-questions#section-007"
       ],
-      "projection_sha256": "8973acc098cb533624c2880c358fe2f0a89680398e41ec422a877f55d098af15"
+      "projection_sha256": "24aa45ad885df6d25a4f3d13330e679b398a9dc8ed2d4c1d17f09d60cc4a3f3f"
     },
     {
       "page_id": "subsystems.commands",
@@ -886,7 +953,7 @@
         "reference.subsystems.commands#section-004",
         "reference.subsystems.commands#section-005"
       ],
-      "projection_sha256": "a3f976fc2d770fdbde76b1b6999ffc76818450061611658a9ecd812d157f2701"
+      "projection_sha256": "0181c51e4dbfb211470c788ae0fa036b6f4d00dea6f67c8274d1cb1ae487a00c"
     },
     {
       "page_id": "subsystems.goal",
@@ -911,9 +978,10 @@
         "reference.subsystems.schedule#section-003",
         "reference.subsystems.schedule#section-004",
         "reference.subsystems.schedule#section-005",
-        "reference.subsystems.schedule#section-006"
+        "reference.subsystems.schedule#section-006",
+        "reference.subsystems.schedule#section-007"
       ],
-      "projection_sha256": "536d7d76c85960e08d203270d56af7d52f0e70342cda1d164ff5ac85d28af9f7"
+      "projection_sha256": "da7b57c0f24957bfd528fd09d8963a603cd715eca36fc6bd097b1f1160580432"
     },
     {
       "page_id": "subsystems.web-server",
@@ -928,18 +996,20 @@
       "projection_sha256": "b47ffb513d6200651292e8bcc3d8e86ac39b1a1e7a9c22e994f08ed2b536d725"
     },
     {
-      "page_id": "subsystems.typert",
-      "route": "/runtime/typert",
+      "page_id": "subsystems.web-client",
+      "route": "/runtime/web-client",
       "segment_ids": [
-        "reference.subsystems.typert#title",
-        "reference.subsystems.typert#section-001",
-        "reference.subsystems.typert#section-002",
-        "reference.subsystems.typert#section-003",
-        "reference.subsystems.typert#section-004",
-        "reference.subsystems.typert#section-005",
-        "reference.subsystems.typert#section-006"
+        "reference.subsystems.web-client#title",
+        "reference.subsystems.web-client#section-001",
+        "reference.subsystems.web-client#section-002",
+        "reference.subsystems.web-client#section-003",
+        "reference.subsystems.web-client#section-004",
+        "reference.subsystems.web-client#section-005",
+        "reference.subsystems.web-client#section-006",
+        "reference.subsystems.web-client#section-007",
+        "reference.subsystems.web-client#section-008"
       ],
-      "projection_sha256": "a393abb2dcc2f123f7d9a1265b3974c2c6b20048374e39466bfc2b4520d3046e"
+      "projection_sha256": "5ba5d746253582669700287bdca7e0373136afc7bf0fb5d8d40e3d867fae1310"
     },
     {
       "page_id": "subsystems.client-modules",
@@ -952,7 +1022,51 @@
         "reference.subsystems.client-modules#section-004",
         "reference.subsystems.client-modules#section-005"
       ],
-      "projection_sha256": "0d13ab4e929b170868f865a119dc1ce137f75d506ba9dc587aa3cfc7f62a6b4c"
+      "projection_sha256": "38256ec402b6a05172333dafff0d090bae118d7c036a6501e5989aa8acbc166d"
+    },
+    {
+      "page_id": "subsystems.slots",
+      "route": "/runtime/slots",
+      "segment_ids": [
+        "reference.subsystems.slots#title",
+        "reference.subsystems.slots#section-001",
+        "reference.subsystems.slots#section-002",
+        "reference.subsystems.slots#section-003",
+        "reference.subsystems.slots#section-004",
+        "reference.subsystems.slots#section-005",
+        "reference.subsystems.slots#section-006",
+        "reference.subsystems.slots#section-007"
+      ],
+      "projection_sha256": "10f1edb1050ba835f1187b71c2fbc9dd2f276730b2e08d866eeba4ac921491b4"
+    },
+    {
+      "page_id": "subsystems.conversation",
+      "route": "/runtime/conversation",
+      "segment_ids": [
+        "reference.subsystems.conversation#title",
+        "reference.subsystems.conversation#section-001",
+        "reference.subsystems.conversation#section-002",
+        "reference.subsystems.conversation#section-003",
+        "reference.subsystems.conversation#section-004",
+        "reference.subsystems.conversation#section-005",
+        "reference.subsystems.conversation#section-006",
+        "reference.subsystems.conversation#section-007"
+      ],
+      "projection_sha256": "839fe6f4bb5ea3cefbf4e787e358c781dc6b1f022543bf2388bd9d1c472a188e"
+    },
+    {
+      "page_id": "subsystems.typert",
+      "route": "/runtime/typert",
+      "segment_ids": [
+        "reference.subsystems.typert#title",
+        "reference.subsystems.typert#section-001",
+        "reference.subsystems.typert#section-002",
+        "reference.subsystems.typert#section-003",
+        "reference.subsystems.typert#section-004",
+        "reference.subsystems.typert#section-005",
+        "reference.subsystems.typert#section-006"
+      ],
+      "projection_sha256": "5a6303a1a5ff59e8ac80bfe807abbbde98f1851f4142f0c3dfbea910b3788b0d"
     },
     {
       "page_id": "subsystems.storage",
@@ -967,7 +1081,7 @@
         "reference.subsystems.storage#section-006",
         "reference.subsystems.storage#section-007"
       ],
-      "projection_sha256": "0ecd098903a406141807c95d120c1bc8ef1a71c264ca27821aadb8da33abdcd9"
+      "projection_sha256": "520088fede2e9f69abbdfba8b5674a12a60ebddeb4f8fd09b2195705d8aba9f5"
     },
     {
       "page_id": "subsystems.workspace",
@@ -980,7 +1094,7 @@
         "reference.subsystems.workspace#section-004",
         "reference.subsystems.workspace#section-005"
       ],
-      "projection_sha256": "00b89b3fbca99fac1980e845fcec0346c2eb02e0f85b3ff0ff9643835643f255"
+      "projection_sha256": "a7d3787485e66e04fa0221bfc200f1926f478ad73241be9d2e90d3213784afc5"
     },
     {
       "page_id": "subsystems.settings",
@@ -992,9 +1106,10 @@
         "reference.subsystems.settings#section-003",
         "reference.subsystems.settings#section-004",
         "reference.subsystems.settings#section-005",
-        "reference.subsystems.settings#section-006"
+        "reference.subsystems.settings#section-006",
+        "reference.subsystems.settings#section-007"
       ],
-      "projection_sha256": "cf47c3bc8d321652e5e70417ebbe0baaa30b4b07c65e2f39376d003626cdc0bf"
+      "projection_sha256": "851d61ba3f2c5659455ada3ae57763a43a77fcfc1203014ff081d1e100b1aaf6"
     },
     {
       "page_id": "subsystems.credentials",
@@ -1007,7 +1122,7 @@
         "reference.subsystems.credentials#section-004",
         "reference.subsystems.credentials#section-005"
       ],
-      "projection_sha256": "6b93bfb8565f017bcb874aa6338ecd18dba5d235050f93c13059838fc7550601"
+      "projection_sha256": "42ce3e2685a73e1e2e6119b07677e88897d61d5674c0e1ccf7c943bf245494d9"
     },
     {
       "page_id": "reference",
@@ -1021,9 +1136,25 @@
         "reference#section-005",
         "reference#section-006",
         "reference#section-007",
-        "reference#section-008"
+        "reference#section-008",
+        "reference#section-009"
       ],
-      "projection_sha256": "47a61d1cc11757de3ca95d50c4d69c413ac02d485625e0da4d73458a790eaa6b"
+      "projection_sha256": "d17cdbb32fcb452239f3929b7758fa6f7cc781d7c2f3ac23b15ce430a5676aad"
+    },
+    {
+      "page_id": "api-gateway",
+      "route": "/concepts/api-gateway",
+      "segment_ids": [
+        "reference.api-gateway#title",
+        "reference.api-gateway#section-001",
+        "reference.api-gateway#section-002",
+        "reference.api-gateway#section-003",
+        "reference.api-gateway#section-004",
+        "reference.api-gateway#section-005",
+        "reference.api-gateway#section-006",
+        "reference.api-gateway#section-007"
+      ],
+      "projection_sha256": "a316747cad4ce586be5d1b474f877595f6679697eee290f19ee43d8190b68c73"
     },
     {
       "page_id": "config-catalog",
@@ -1137,9 +1268,18 @@
         "reference.config-catalog#section-105",
         "reference.config-catalog#section-106",
         "reference.config-catalog#section-107",
-        "reference.config-catalog#section-108"
+        "reference.config-catalog#section-108",
+        "reference.config-catalog#section-109",
+        "reference.config-catalog#section-110",
+        "reference.config-catalog#section-111",
+        "reference.config-catalog#section-112",
+        "reference.config-catalog#section-113",
+        "reference.config-catalog#section-114",
+        "reference.config-catalog#section-115",
+        "reference.config-catalog#section-116",
+        "reference.config-catalog#section-117"
       ],
-      "projection_sha256": "3a625cc306bd3fdafa2ded68caad69add590574b85e03ecc08ddbf4d6931a5dd"
+      "projection_sha256": "faad979b3a10f63cc1f3643c51a7366325afd1d30787b073f9a7e16c5e944137"
     },
     {
       "page_id": "tool-catalog",
@@ -1170,9 +1310,10 @@
         "reference.tool-catalog#section-022",
         "reference.tool-catalog#section-023",
         "reference.tool-catalog#section-024",
-        "reference.tool-catalog#section-025"
+        "reference.tool-catalog#section-025",
+        "reference.tool-catalog#section-026"
       ],
-      "projection_sha256": "974708cdb156d23e2cd5aac2eb66da1fd97d2ad111879f0598e059354288c802"
+      "projection_sha256": "d8a20bc9625f06ceaf9cdd5285062ae249be258c344263100d7cceabc84505e9"
     },
     {
       "page_id": "persistence-catalog",
@@ -1261,9 +1402,10 @@
         "reference.cookbook.adding-a-tool#section-004",
         "reference.cookbook.adding-a-tool#section-005",
         "reference.cookbook.adding-a-tool#section-006",
-        "reference.cookbook.adding-a-tool#section-007"
+        "reference.cookbook.adding-a-tool#section-007",
+        "reference.cookbook.adding-a-tool#section-008"
       ],
-      "projection_sha256": "0b5bee043653c2d8671869d77c07d4ce6c07da6d36320f1b2ca1e4cab24bc9f7"
+      "projection_sha256": "5871fa03fe98c767fe7fcebeff5db23f664d32db11e4498fd016c692eefea515"
     },
     {
       "page_id": "cookbook.adding-an-llm-adapter",
@@ -1278,6 +1420,18 @@
       "projection_sha256": "58d10a2d7dbfb77f22dea7035d9274cb334592e0f36da8fcb1f432dfec492699"
     },
     {
+      "page_id": "cookbook.adding-a-settings-card",
+      "route": "/examples/adding-a-settings-card",
+      "segment_ids": [
+        "reference.cookbook.adding-a-settings-card#title",
+        "reference.cookbook.adding-a-settings-card#section-001",
+        "reference.cookbook.adding-a-settings-card#section-002",
+        "reference.cookbook.adding-a-settings-card#section-003",
+        "reference.cookbook.adding-a-settings-card#section-004"
+      ],
+      "projection_sha256": "afdd620086fd50afbcefe8ae053bfe314d3d1850969833b779c75bf0283ea857"
+    },
+    {
       "page_id": "cookbook.extension-cookbook",
       "route": "/examples/extension-cookbook",
       "segment_ids": [
@@ -1289,20 +1443,7 @@
         "reference.cookbook.extension-cookbook#section-005",
         "reference.cookbook.extension-cookbook#section-006"
       ],
-      "projection_sha256": "77b9abc2c7660fea3000c0f7bf80cc24d89fc5788e514243b9abdb29d048c6e1"
-    },
-    {
-      "page_id": "cookbook.adding-a-conversation-node",
-      "route": "/examples/adding-a-conversation-node",
-      "segment_ids": [
-        "reference.cookbook.adding-a-conversation-node#title",
-        "reference.cookbook.adding-a-conversation-node#section-001",
-        "reference.cookbook.adding-a-conversation-node#section-002",
-        "reference.cookbook.adding-a-conversation-node#section-003",
-        "reference.cookbook.adding-a-conversation-node#section-004",
-        "reference.cookbook.adding-a-conversation-node#section-005"
-      ],
-      "projection_sha256": "dc4d077c36ab327636c515bd71e5b0fc812a6607eb3e17c2dac2c3460c1e7edf"
+      "projection_sha256": "64a9b4d35da63d9c93ad5ce93da02d6a302791a8bfb779493cea6156cb6470bd"
     }
   ]
 }

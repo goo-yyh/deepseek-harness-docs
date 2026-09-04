@@ -128,6 +128,11 @@ class ImmutableRunTests(unittest.TestCase):
             )
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(module.command_prepare(first), 0)
+            write(
+                mirror / ".docs-source/runs/2026-08-16-source/evidence/browser.json",
+                json.dumps({"run_id": "2026-08-16-source", "status": "passed"}),
+            )
+            write(mirror / "config/upstream-lock.json", json.dumps({"commit": "1" * 40}))
             second = argparse.Namespace(
                 repo_root=str(mirror),
                 run_id="2026-08-16-recovery",
@@ -143,6 +148,29 @@ class ImmutableRunTests(unittest.TestCase):
                 (mirror / ".docs-source/runs/2026-08-16-recovery/run.json").read_text()
             )
             self.assertEqual(metadata["recovery"]["source_run_id"], "2026-08-16-source")
+            self.assertEqual(metadata["baseline_commit"], "0" * 40)
+            evidence = json.loads(
+                (mirror / ".docs-source/runs/2026-08-16-recovery/evidence/browser.json").read_text()
+            )
+            self.assertEqual(evidence["run_id"], "2026-08-16-recovery")
+            self.assertEqual(evidence["recovered_from"], "2026-08-16-source")
+
+    def test_catalog_review_requires_recovery(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            run = root / "run"
+            (run / "checkout").mkdir(parents=True)
+            write(root / "config/docs-manifest.json", json.dumps({"pages": []}))
+            write(root / "review.json", json.dumps({"status": "accepted"}))
+            with self.assertRaises(module.SyncError):
+                module.accept_catalog_review(
+                    root,
+                    run,
+                    {"recovery": None},
+                    {"published_sources": []},
+                    {"control_changes": [], "source_changes": []},
+                    root / "review.json",
+                )
 
     def test_result_requires_passed_verification(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

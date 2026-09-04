@@ -1,20 +1,20 @@
 {
   "schema_version": 3,
-  "upstream_commit": "47f943859bef60e4160492346772ded9b24f765a",
+  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
   "upstream_bindings": [
     {
       "path": "website/docs.ts",
-      "sha256": "55d2b315e080e5112443923f5cf22e3efc85b6076ef8091a4b2104278a510d28",
+      "sha256": "56afaaa80931dd596ffb659aa96d2da9a76c1597ae04c110032268ac02cdf8ce",
       "role": "catalog discovery only"
     },
     {
       "path": "website/.vitepress/config.ts",
-      "sha256": "51e246d500db89ac1d8f2d8305be02d66c9dd0f38b9935a3ea153d2f286b6a6b",
+      "sha256": "6f89a305b5560c86158b6e39347c095083d540ac1e425dc2a076f00358517865",
       "role": "upstream behavior evidence only"
     },
     {
       "path": "scripts/project-doc-site.ts",
-      "sha256": "2081fbf35974a00ac74294caa313eae4f2fd7d522d1689ffd0bc37f8fe79b6a8",
+      "sha256": "194055dc509b1340506b3af09d1b195b6df520e8fcb32357e2e523e27e6f38b8",
       "role": "upstream link and asset behavior evidence only"
     }
   ],
@@ -36,12 +36,12 @@
     },
     {
       "path": "scripts/bootstrap-content-map.ts",
-      "sha256": "e2184c483c3aa4d582f4f4ca645f768f0e922d527245af3b959603c4044f88ef",
+      "sha256": "c3a7be3bd02ebbcb82222b8415d63e5ac44cbf52a7753c2655fde599ba8956ce",
       "reason": "Regenerates content ownership while requiring a complete human-reviewed navigation taxonomy."
     },
     {
       "path": "scripts/projection-model.ts",
-      "sha256": "7405a339eba5487b0fbdf000038984900979803c524a405f21a71a754bf0b440",
+      "sha256": "345b77c5fa447a028f27049f1ca9ebc0ad9c81c6298d008f5689b872fab64ef9",
       "reason": "Defines locked AST segments, neutral routes, locale boundaries, and source provenance."
     },
     {

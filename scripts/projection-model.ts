@@ -284,6 +284,7 @@ export function targetRoute(page: ManifestPage): string {
   if (page.id === 'guide.quickstart') return '/start/web-ui'
   if (page.id === 'guide.providers') return '/start/models'
   if (page.id === 'guide.python-sdk') return '/start/python-sdk'
+  if (page.id.startsWith('guide.')) return `/start/${leaf(page.id)}`
   if (page.id === 'develop.basic') return '/build/first-plugin'
   if (page.id.startsWith('develop.basic.')) return `/build/${leaf(page.id)}`
   if (page.id === 'develop.practice') return '/build/capability-layering'

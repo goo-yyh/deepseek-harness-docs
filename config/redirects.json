@@ -32,6 +32,16 @@
       "permanent": true
     },
     {
+      "source": "/guide/network-proxy",
+      "destination": "/start/network-proxy",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/network-proxy",
+      "destination": "/en/start/network-proxy",
+      "permanent": true
+    },
+    {
       "source": "/guide/python-sdk",
       "destination": "/start/python-sdk",
       "permanent": true
@@ -39,6 +49,36 @@
     {
       "source": "/en/guide/python-sdk",
       "destination": "/en/start/python-sdk",
+      "permanent": true
+    },
+    {
+      "source": "/guide/github-review",
+      "destination": "/start/github-review",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/github-review",
+      "destination": "/en/start/github-review",
+      "permanent": true
+    },
+    {
+      "source": "/guide/schedule",
+      "destination": "/start",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/schedule",
+      "destination": "/en/start",
+      "permanent": true
+    },
+    {
+      "source": "/guide/mcp-memory",
+      "destination": "/start/mcp-memory",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/mcp-memory",
+      "destination": "/en/start/mcp-memory",
       "permanent": true
     },
     {
@@ -129,6 +169,16 @@
     {
       "source": "/en/develop/practice/llm-adapter",
       "destination": "/en/build/llm-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/develop/practice/dynamic-cordis",
+      "destination": "/build/dynamic-cordis",
+      "permanent": true
+    },
+    {
+      "source": "/en/develop/practice/dynamic-cordis",
+      "destination": "/en/build/dynamic-cordis",
       "permanent": true
     },
     {
@@ -592,13 +642,13 @@
       "permanent": true
     },
     {
-      "source": "/reference/subsystems/typert",
-      "destination": "/runtime/typert",
+      "source": "/reference/subsystems/web-client",
+      "destination": "/runtime/web-client",
       "permanent": true
     },
     {
-      "source": "/en/reference/subsystems/typert",
-      "destination": "/en/runtime/typert",
+      "source": "/en/reference/subsystems/web-client",
+      "destination": "/en/runtime/web-client",
       "permanent": true
     },
     {
@@ -609,6 +659,36 @@
     {
       "source": "/en/reference/subsystems/client-modules",
       "destination": "/en/runtime/client-modules",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/slots",
+      "destination": "/runtime/slots",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/slots",
+      "destination": "/en/runtime/slots",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/conversation",
+      "destination": "/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/conversation",
+      "destination": "/en/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/typert",
+      "destination": "/runtime/typert",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/typert",
+      "destination": "/en/runtime/typert",
       "permanent": true
     },
     {
@@ -689,6 +769,16 @@
     {
       "source": "/en/reference/tool-execution-pipeline",
       "destination": "/en/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/reference/api-gateway",
+      "destination": "/concepts/api-gateway",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/api-gateway",
+      "destination": "/en/concepts/api-gateway",
       "permanent": true
     },
     {
@@ -812,6 +902,16 @@
       "permanent": true
     },
     {
+      "source": "/reference/cookbook/adding-a-settings-card",
+      "destination": "/examples/adding-a-settings-card",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/cookbook/adding-a-settings-card",
+      "destination": "/en/examples/adding-a-settings-card",
+      "permanent": true
+    },
+    {
       "source": "/reference/cookbook/extension-cookbook",
       "destination": "/examples/extension-cookbook",
       "permanent": true
@@ -823,12 +923,22 @@
     },
     {
       "source": "/reference/cookbook/adding-a-conversation-node",
-      "destination": "/examples/adding-a-conversation-node",
+      "destination": "/runtime/conversation",
       "permanent": true
     },
     {
       "source": "/en/reference/cookbook/adding-a-conversation-node",
-      "destination": "/en/examples/adding-a-conversation-node",
+      "destination": "/en/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/examples/adding-a-conversation-node",
+      "destination": "/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/en/examples/adding-a-conversation-node",
+      "destination": "/en/runtime/conversation",
       "permanent": true
     }
   ]

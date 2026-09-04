@@ -31,6 +31,7 @@ EXCLUDED_FINGERPRINT_PARTS = {
     ".generated",
     ".design-evidence",
     ".chat",
+    "__pycache__",
 }
 
 
@@ -230,8 +231,12 @@ def command_prepare(args: argparse.Namespace) -> int:
             recovery = None
 
         commit = validate_official_checkout(checkout, args.allow_test_upstream)
-        lock = read_json(root / "config/upstream-lock.json")
-        manifest = read_json(root / "config/docs-manifest.json")
+        if args.recovery_run_id:
+            lock = read_json(source_run / "baseline/upstream-lock.json")
+            manifest = read_json(source_run / "baseline/docs-manifest.json")
+        else:
+            lock = read_json(root / "config/upstream-lock.json")
+            manifest = read_json(root / "config/docs-manifest.json")
         metadata = {
             "schema_version": 1,
             "run_id": args.run_id,
@@ -241,13 +246,29 @@ def command_prepare(args: argparse.Namespace) -> int:
             "upstream_commit": commit,
             "upstream_tree": git(checkout, "rev-parse", "HEAD^{tree}"),
             "baseline_commit": lock.get("commit"),
-            "baseline_lock_sha256": sha256_file(root / "config/upstream-lock.json"),
-            "baseline_manifest_sha256": sha256_file(root / "config/docs-manifest.json"),
+            "baseline_lock_sha256": sha256_file(
+                source_run / "baseline/upstream-lock.json"
+                if args.recovery_run_id
+                else root / "config/upstream-lock.json"
+            ),
+            "baseline_manifest_sha256": sha256_file(
+                source_run / "baseline/docs-manifest.json"
+                if args.recovery_run_id
+                else root / "config/docs-manifest.json"
+            ),
             "recovery": recovery,
         }
         write_json_atomic(run / "baseline/upstream-lock.json", lock)
         write_json_atomic(run / "baseline/docs-manifest.json", manifest)
         write_json_atomic(run / "run.json", metadata)
+        if args.recovery_run_id and (source_run / "evidence").is_dir():
+            shutil.copytree(source_run / "evidence", run / "evidence")
+            browser_evidence = run / "evidence/browser.json"
+            if browser_evidence.is_file():
+                evidence = read_json(browser_evidence)
+                evidence["run_id"] = args.run_id
+                evidence["recovered_from"] = args.recovery_run_id
+                write_json_atomic(browser_evidence, evidence)
         write_json_atomic(
             root / ".docs-source/current.json",
             {"schema_version": 1, "run_id": args.run_id, "updated_at": utc_now()},
@@ -333,6 +354,117 @@ def classify_checkout(checkout: Path, lock: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def manifest_source_paths(manifest: dict[str, Any]) -> set[str]:
+    pages = manifest.get("pages")
+    if not isinstance(pages, list):
+        raise SyncError("reviewed manifest has no pages list")
+    sources: set[str] = set()
+    for page in pages:
+        if not isinstance(page, dict) or not isinstance(page.get("locales"), dict):
+            raise SyncError("reviewed manifest has an invalid page entry")
+        for locale in ("zh-CN", "en-US"):
+            entry = page["locales"].get(locale)
+            source = entry.get("source") if isinstance(entry, dict) else None
+            if not isinstance(source, str) or not source.startswith("docs/"):
+                raise SyncError(f"reviewed manifest has an invalid {locale} source")
+            sources.add(source)
+    return sources
+
+
+def current_pair_records(source_paths: set[str]) -> list[dict[str, str]]:
+    english = {
+        path for path in source_paths
+        if path.endswith(".md") and not path.endswith(".zh.md")
+    }
+    return [
+        {"path": path.removesuffix(".md") + ".i18n.yaml"}
+        for path in sorted(english)
+        if path.removesuffix(".md") + ".zh.md" in source_paths
+    ]
+
+
+def accept_catalog_review(
+    root: Path,
+    run: Path,
+    metadata: dict[str, Any],
+    lock: dict[str, Any],
+    classification: dict[str, Any],
+    review_path: Path,
+) -> dict[str, Any]:
+    recovery = metadata.get("recovery")
+    if not isinstance(recovery, dict) or not isinstance(recovery.get("source_run_id"), str):
+        raise SyncError("catalog review is accepted only on a recovery run")
+    source_run = runs_root(root) / recovery["source_run_id"]
+    source_discovery = read_json(source_run / "reports/discovery.json")
+    if source_discovery.get("status") not in {"blocked", "ready"}:
+        raise SyncError("catalog review recovery source must have blocked or reviewed discovery")
+    if source_discovery.get("status") == "ready" and not source_discovery.get("catalog_review"):
+        raise SyncError("ready catalog recovery source has no reviewed catalog evidence")
+
+    review = read_json(review_path)
+    manifest_path = root / "config/docs-manifest.json"
+    manifest = read_json(manifest_path)
+    errors: list[str] = []
+    if review.get("status") != "accepted":
+        errors.append("review status is not accepted")
+    if review.get("baseline_commit") != metadata.get("baseline_commit"):
+        errors.append("review baseline commit differs")
+    if review.get("upstream_commit") != metadata.get("upstream_commit"):
+        errors.append("review upstream commit differs")
+    if manifest.get("upstream_commit") != metadata.get("upstream_commit"):
+        errors.append("reviewed manifest is not bound to the frozen upstream commit")
+    if review.get("manifest_sha256") != sha256_file(manifest_path):
+        errors.append("review manifest SHA-256 differs")
+
+    actual_controls = sorted(
+        change.get("path") for change in classification["control_changes"]
+        if isinstance(change.get("path"), str)
+    )
+    reviewed_controls = review.get("control_changes")
+    if not isinstance(reviewed_controls, list) or sorted(reviewed_controls) != actual_controls:
+        errors.append("reviewed control changes differ from frozen discovery")
+
+    baseline_sources = {
+        record.get("path") for record in lock.get("published_sources", [])
+        if isinstance(record, dict) and isinstance(record.get("path"), str)
+    }
+    current_sources = manifest_source_paths(manifest)
+    added_sources = sorted(current_sources - baseline_sources)
+    removed_sources = sorted(baseline_sources - current_sources)
+    if review.get("added_sources") != added_sources:
+        errors.append("reviewed added sources differ from manifest")
+    if review.get("removed_sources") != removed_sources:
+        errors.append("reviewed removed sources differ from manifest")
+    missing_current = sorted(
+        path for path in current_sources if not (run / "checkout" / path).is_file()
+    )
+    if missing_current:
+        errors.append(f"reviewed sources missing from frozen checkout: {', '.join(missing_current)}")
+    pair_errors = validate_pair_records(run / "checkout", current_pair_records(current_sources))
+    if pair_errors:
+        errors.extend(pair_errors)
+    if errors:
+        raise SyncError("catalog review failed:\n- " + "\n- ".join(errors))
+
+    removed = set(removed_sources)
+    source_changes = [
+        change for change in classification["source_changes"]
+        if not (change.get("state") == "missing" and change.get("path") in removed)
+    ]
+    source_changes.extend({"path": path, "state": "added"} for path in added_sources)
+    destination = run / "reports/catalog-review.json"
+    if destination.exists():
+        raise SyncError("immutable catalog review already exists")
+    write_json_atomic(destination, review)
+    return {
+        "control_changes": classification["control_changes"],
+        "source_changes": sorted(source_changes, key=lambda item: str(item.get("path"))),
+        "pair_errors": [],
+        "blockers": [],
+        "catalog_review": str(destination.relative_to(run)),
+    }
+
+
 def command_discover(args: argparse.Namespace) -> int:
     root = repository_root(args.repo_root)
     run_id, run = resolve_run(root, args.run_id)
@@ -342,6 +474,10 @@ def command_discover(args: argparse.Namespace) -> int:
     metadata = read_json(run / "run.json")
     lock = read_json(run / "baseline/upstream-lock.json")
     classification = classify_checkout(run / "checkout", lock)
+    if args.catalog_review:
+        classification = accept_catalog_review(
+            root, run, metadata, lock, classification, Path(args.catalog_review).resolve()
+        )
     upstream_commit = metadata.get("upstream_commit")
     baseline_commit = metadata.get("baseline_commit")
     if classification["blockers"]:
@@ -513,7 +649,7 @@ def validate_browser_evidence(run: Path, discovery: dict[str, Any]) -> None:
     source_paths = {
         change.get("path")
         for change in discovery.get("source_changes", [])
-        if isinstance(change, dict) and change.get("state") == "changed"
+        if isinstance(change, dict) and change.get("state") in {"changed", "added"}
     }
     checked = set(evidence.get("checked_source_paths", []))
     missing = sorted(path for path in source_paths if isinstance(path, str) and path not in checked)
@@ -541,6 +677,7 @@ def command_verify(args: argparse.Namespace) -> int:
             {"schema_version": 1, "sha256": fingerprint, "files": records},
         )
         commands = [
+            ["pnpm", "test"],
             ["pnpm", "exec", "tsc", "--noEmit"],
             ["pnpm", "run", "docs:check"],
             ["pnpm", "run", "content:segments"],
@@ -548,6 +685,7 @@ def command_verify(args: argparse.Namespace) -> int:
             ["pnpm", "run", "content:audit"],
             ["pnpm", "run", "check"],
             ["pnpm", "run", "build"],
+            ["pnpm", "run", "seo:audit"],
             ["pnpm", "run", "docs:routes"],
         ]
         receipts = [run_gate(root, run, command, fingerprint, index) for index, command in enumerate(commands, 1)]
@@ -590,7 +728,8 @@ def render_result(run_id: str, discovery: dict[str, Any], verification: dict[str
             continue
         path = change.get("path", "unknown")
         state = change.get("state", "unknown")
-        rows.append(f"| `{path}` | {state} | 中 | 官方双语内容变更，建议抽查语义与渲染 |")
+        level = "高" if state in {"added", "removed"} else "中"
+        rows.append(f"| `{path}` | {state} | {level} | 官方双语内容变更，建议抽查语义与渲染 |")
     table = "\n".join(rows) if rows else "| — | 无正文变化 | — | 无需翻译 |"
     return f"""# DeepSeek Harness 文档同步结果
 
@@ -611,7 +750,7 @@ def render_result(run_id: str, discovery: dict[str, Any], verification: dict[str
 
 ## 菜单变化
 
-{('无。' if not discovery.get('control_changes') else '存在阻断性的 publication control 变化；本结果不应发布。')}
+{('无。' if not discovery.get('control_changes') else ('publication control 变化已通过精确目录审阅并绑定到本次冻结输入。' if discovery.get('catalog_review') else '存在阻断性的 publication control 变化；本结果不应发布。'))}
 
 ## 修改程度说明
 
@@ -668,8 +807,13 @@ def parser() -> argparse.ArgumentParser:
     prepare.add_argument("--allow-test-upstream", action="store_true", help=argparse.SUPPRESS)
     prepare.set_defaults(handler=command_prepare)
 
+    discover = subparsers.add_parser("discover")
+    discover.add_argument("--repo-root", default=".")
+    discover.add_argument("--run-id")
+    discover.add_argument("--catalog-review")
+    discover.set_defaults(handler=command_discover)
+
     for name, handler in [
-        ("discover", command_discover),
         ("apply", command_apply),
         ("verify", command_verify),
         ("result", command_result),

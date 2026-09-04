@@ -50,7 +50,7 @@ test('keeps explicit pre-heading anchors with the owned section', () => {
   for (const segmentId of [
     'develop.cordis-tutorial#section-003',
     'reference.subsystems.llm-streaming#section-001',
-    'reference.subsystems.session#section-012',
+    'reference.subsystems.session#section-013',
   ]) {
     const segment = inventory.segments.find(candidate => candidate.locale === 'en-US' && candidate.segment_id === segmentId)
     assert.ok(segment, segmentId)

@@ -31,7 +31,10 @@ function args(argv: string[]): Args {
 }
 
 function git(cwd: string, values: string[]): string {
-  return execFileSync('git', ['-C', cwd, ...values], { encoding: 'utf8' }).trim()
+  return execFileSync('git', ['-C', cwd, ...values], {
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+  }).trim()
 }
 
 function normalizeRemote(value: string): string {

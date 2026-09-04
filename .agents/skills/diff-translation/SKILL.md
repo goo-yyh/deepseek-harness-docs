@@ -31,7 +31,8 @@ is limited to locked official Simplified Chinese and English sources.
   content audit, Astro build, SEO/routes, and changed-route browser evidence
   pass against the same input fingerprint.
 - Recovery uses `prepare --recovery-run-id`; it reuses the frozen checkout and
-  baseline, never refetches different bytes.
+  baseline, never refetches different bytes. Chained recovery after apply or
+  verification also retains the original pre-sync baseline and browser evidence.
 - Publication, Git, deployment, IndexNow, and search-engine requests remain
   separate actions and require their normal authorization.
 
@@ -67,6 +68,20 @@ python3 .agents/skills/diff-translation/scripts/snapshot_manager.py prepare \
   --repo-root . --run-id <recovery-run-id> \
   --recovery-run-id <source-run-id>
 ```
+
+When discovery blocks on a reviewed publication-catalog change, update
+`config/docs-manifest.json` against the frozen `website/docs.ts`, record the
+exact commits, manifest hash, control paths, and added/removed source paths in
+a deterministic review JSON, then discover only on a recovery run:
+
+```bash
+python3 .agents/skills/diff-translation/scripts/snapshot_manager.py discover \
+  --repo-root . --run-id <recovery-run-id> \
+  --catalog-review <review.json>
+```
+
+The review must match the frozen checkout exactly; it cannot waive pairing or
+missing-current-source failures.
 
 ### 2. Discover
 

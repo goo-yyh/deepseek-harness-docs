@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "upstream_commit": "47f943859bef60e4160492346772ded9b24f765a",
-  "canonical_page_count": 83,
-  "published_route_count": 166,
+  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
+  "canonical_page_count": 92,
+  "published_route_count": 184,
   "official_locales": [
     "zh-CN",
     "en-US"
   ],
   "module_counts": {
-    "guide": 3,
-    "develop": 17,
-    "reference": 62
+    "guide": 7,
+    "develop": 18,
+    "reference": 66
   },
   "pages": [
     {
@@ -89,6 +89,31 @@
       }
     },
     {
+      "id": "guide.network-proxy",
+      "route": "/guide/network-proxy",
+      "module": "guide",
+      "section": {
+        "zh-CN": "入门",
+        "en-US": "Guide"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/network-proxy.zh.md",
+          "label": "网络代理",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/network-proxy.md",
+          "label": "Network proxy",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "guide.python-sdk",
       "route": "/guide/python-sdk",
       "module": "guide",
@@ -108,6 +133,81 @@
         "en-US": {
           "source": "docs/user/guide/python-sdk.md",
           "label": "Python",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.github-review",
+      "route": "/guide/github-review",
+      "module": "guide",
+      "section": {
+        "zh-CN": "自动化",
+        "en-US": "Automation"
+      },
+      "order": 1,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/github-review.zh.md",
+          "label": "GitHub 评审会话",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/github-review.md",
+          "label": "GitHub review sessions",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.schedule",
+      "route": "/guide/schedule",
+      "module": "guide",
+      "section": {
+        "zh-CN": "自动化",
+        "en-US": "Automation"
+      },
+      "order": 2,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/schedule.zh.md",
+          "label": "会话内提醒",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/schedule.md",
+          "label": "Session reminders",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.mcp-memory",
+      "route": "/guide/mcp-memory",
+      "module": "guide",
+      "section": {
+        "zh-CN": "集成",
+        "en-US": "Integrations"
+      },
+      "order": 1,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/mcp-memory.zh.md",
+          "label": "记忆 MCP",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/mcp-memory.md",
+          "label": "Memory MCP",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -333,6 +433,31 @@
         "en-US": {
           "source": "docs/user/develop/practice/llm-adapter.md",
           "label": "LLM adapter",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "develop.practice.dynamic-cordis",
+      "route": "/develop/practice/dynamic-cordis",
+      "module": "develop",
+      "section": {
+        "zh-CN": "实战",
+        "en-US": "Practice"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/develop/practice/dynamic-cordis.zh.md",
+          "label": "运行时 Cordis 工具",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/develop/practice/dynamic-cordis.md",
+          "label": "Runtime Cordis tools",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -1600,8 +1725,8 @@
       }
     },
     {
-      "id": "reference.subsystems.typert",
-      "route": "/reference/subsystems/typert",
+      "id": "reference.subsystems.web-client",
+      "route": "/reference/subsystems/web-client",
       "module": "reference",
       "section": {
         "zh-CN": "平台与接入",
@@ -1614,14 +1739,14 @@
       ],
       "locales": {
         "zh-CN": {
-          "source": "docs/subsystems/typert.zh.md",
-          "label": "Typert",
+          "source": "docs/subsystems/web-client.zh.md",
+          "label": "Web Client 架构",
           "content_locale": "zh-CN",
           "source_kind": "official"
         },
         "en-US": {
-          "source": "docs/subsystems/typert.md",
-          "label": "Typert",
+          "source": "docs/subsystems/web-client.md",
+          "label": "Web Client architecture",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -1656,6 +1781,90 @@
       }
     },
     {
+      "id": "reference.subsystems.slots",
+      "route": "/reference/subsystems/slots",
+      "module": "reference",
+      "section": {
+        "zh-CN": "平台与接入",
+        "en-US": "Platform and access"
+      },
+      "order": 3,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/slots.zh.md",
+          "label": "客户端 Slots",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/slots.md",
+          "label": "Client slots",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "reference.subsystems.conversation",
+      "route": "/reference/subsystems/conversation",
+      "module": "reference",
+      "section": {
+        "zh-CN": "平台与接入",
+        "en-US": "Platform and access"
+      },
+      "order": 4,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/conversation.zh.md",
+          "label": "Conversation 组装",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/conversation.md",
+          "label": "Conversation assembly",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "reference.subsystems.typert",
+      "route": "/reference/subsystems/typert",
+      "module": "reference",
+      "section": {
+        "zh-CN": "平台与接入",
+        "en-US": "Platform and access"
+      },
+      "order": 5,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/typert.zh.md",
+          "label": "Typert",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/typert.md",
+          "label": "Typert",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.subsystems.storage",
       "route": "/reference/subsystems/storage",
       "module": "reference",
@@ -1663,7 +1872,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 3,
+      "order": 6,
       "outline": [
         2,
         3
@@ -1691,7 +1900,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 4,
+      "order": 7,
       "outline": [
         2,
         3
@@ -1719,7 +1928,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 5,
+      "order": 8,
       "outline": [
         2,
         3
@@ -1747,7 +1956,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 6,
+      "order": 9,
       "outline": [
         2,
         3
@@ -1862,6 +2071,31 @@
         "en-US": {
           "source": "docs/tool-execution-pipeline.md",
           "label": "Tool execution",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "reference.api-gateway",
+      "route": "/reference/api-gateway",
+      "module": "reference",
+      "section": {
+        "zh-CN": "概念",
+        "en-US": "Concepts"
+      },
+      "order": 5,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/api-gateway.zh.md",
+          "label": "API Gateway",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/api-gateway.md",
+          "label": "API Gateway",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -2168,6 +2402,31 @@
       }
     },
     {
+      "id": "reference.cookbook.adding-a-settings-card",
+      "route": "/reference/cookbook/adding-a-settings-card",
+      "module": "reference",
+      "section": {
+        "zh-CN": "开发手册",
+        "en-US": "Cookbook"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/cookbook/adding-a-settings-card.zh.md",
+          "label": "新增设置卡片",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/cookbook/adding-a-settings-card.md",
+          "label": "Adding a settings card",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.cookbook.extension-cookbook",
       "route": "/reference/cookbook/extension-cookbook",
       "module": "reference",
@@ -2175,7 +2434,7 @@
         "zh-CN": "开发手册",
         "en-US": "Cookbook"
       },
-      "order": 3,
+      "order": 4,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -2187,31 +2446,6 @@
         "en-US": {
           "source": "docs/cookbook/extension-cookbook.md",
           "label": "Extension patterns",
-          "content_locale": "en-US",
-          "source_kind": "official"
-        }
-      }
-    },
-    {
-      "id": "reference.cookbook.adding-a-conversation-node",
-      "route": "/reference/cookbook/adding-a-conversation-node",
-      "module": "reference",
-      "section": {
-        "zh-CN": "开发手册",
-        "en-US": "Cookbook"
-      },
-      "order": 4,
-      "outline": null,
-      "locales": {
-        "zh-CN": {
-          "source": "docs/cookbook/adding-a-conversation-node.zh.md",
-          "label": "新增 Conversation Node",
-          "content_locale": "zh-CN",
-          "source_kind": "official"
-        },
-        "en-US": {
-          "source": "docs/cookbook/adding-a-conversation-node.md",
-          "label": "Adding a Conversation Node",
           "content_locale": "en-US",
           "source_kind": "official"
         }
