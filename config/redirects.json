@@ -303,12 +303,12 @@
     },
     {
       "source": "/reference/subsystems/invariants",
-      "destination": "/runtime/invariants",
+      "destination": "/runtime/core",
       "permanent": true
     },
     {
       "source": "/en/reference/subsystems/invariants",
-      "destination": "/en/runtime/invariants",
+      "destination": "/en/runtime/core",
       "permanent": true
     },
     {
@@ -503,12 +503,12 @@
     },
     {
       "source": "/reference/subsystems/code-runtime",
-      "destination": "/runtime/code-runtime",
+      "destination": "/runtime/ptc-runtime",
       "permanent": true
     },
     {
       "source": "/en/reference/subsystems/code-runtime",
-      "destination": "/en/runtime/code-runtime",
+      "destination": "/en/runtime/ptc-runtime",
       "permanent": true
     },
     {
@@ -939,6 +939,116 @@
     {
       "source": "/en/examples/adding-a-conversation-node",
       "destination": "/en/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/runtime/invariants",
+      "destination": "/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/runtime/code-runtime",
+      "destination": "/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/en/runtime/invariants",
+      "destination": "/en/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/en/runtime/code-runtime",
+      "destination": "/en/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/guide/public-deployments",
+      "destination": "/start/public-deployments",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/public-deployments",
+      "destination": "/en/start/public-deployments",
+      "permanent": true
+    },
+    {
+      "source": "/guide/desktop-uninstall-cleanup",
+      "destination": "/start/desktop-uninstall-cleanup",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/desktop-uninstall-cleanup",
+      "destination": "/en/start/desktop-uninstall-cleanup",
+      "permanent": true
+    },
+    {
+      "source": "/guide/session-control",
+      "destination": "/start/session-control",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/session-control",
+      "destination": "/en/start/session-control",
+      "permanent": true
+    },
+    {
+      "source": "/guide/plugin-market",
+      "destination": "/start/plugin-market",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/plugin-market",
+      "destination": "/en/start/plugin-market",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/ptc-runtime",
+      "destination": "/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/ptc-runtime",
+      "destination": "/en/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/client-resources",
+      "destination": "/runtime/client-resources",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/client-resources",
+      "destination": "/en/runtime/client-resources",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/sidebar-right",
+      "destination": "/runtime/sidebar-right",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/sidebar-right",
+      "destination": "/en/runtime/sidebar-right",
+      "permanent": true
+    },
+    {
+      "source": "/reference/experimental-persistence-catalog",
+      "destination": "/api/catalogs/experimental-persistence-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/experimental-persistence-catalog",
+      "destination": "/en/api/catalogs/experimental-persistence-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/reference/cookbook/contributing-system-messages",
+      "destination": "/examples/contributing-system-messages",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/cookbook/contributing-system-messages",
+      "destination": "/en/examples/contributing-system-messages",
       "permanent": true
     }
   ]

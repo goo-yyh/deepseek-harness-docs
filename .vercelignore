@@ -1,0 +1,11 @@
+.docs-source/
+.superdesign/
+.playwright-cli/
+.chat/
+.astro/
+dist/
+src/content/docs/
+public/assets/docs/
+output/playwright/
+*.log
+.env*

@@ -14,6 +14,15 @@ const CONTROL_FILES = [
   'website/public/favicon.svg',
   'LICENSE',
 ] as const
+const SECTION_PAIRING_CONTROLS = [
+  'scripts/verify-translation-pairing.ts',
+  'scripts/translation-pairing.ts',
+  'scripts/translation-pairing-record.ts',
+  'scripts/translation-pairing-git.ts',
+  'scripts/translation-pairing.manifest.json',
+  'scripts/translation-links.ts',
+  'scripts/markdown.ts',
+] as const
 
 interface Args { source: string; bootstrap: boolean }
 interface TreeEntry { mode: string; type: 'blob' | 'tree' | 'commit'; object_id: string; bytes: number | null; path: string }
@@ -82,12 +91,18 @@ function main(): void {
     const bytes = readFileSync(join(options.source, path))
     return { path, git_blob: entry.object_id, sha256: sha256(bytes), bytes: bytes.byteLength }
   }
-  const controls = CONTROL_FILES.map(lockFile)
   const publishedSources = sourcePaths.map(lockFile)
   const pairingRecords = [...new Set(sourcePaths
     .map(path => path.replace(/\.zh\.md$/, '.md'))
     .filter(path => byPath.has(path.replace(/\.md$/, '.zh.md')))
     .map(path => path.replace(/\.md$/, '.i18n.yaml')))].sort().map(lockFile)
+  const pairingFormats = [...new Set(pairingRecords.map((record) => {
+    const text = readFileSync(join(options.source, record.path), 'utf8')
+    if (/^\/[^\s:#]*:$/m.test(text) || text.startsWith('# Bilingual-pair consistency record for ')) return 'section'
+    if (/^.+\.md: [0-9a-f]{40}$/m.test(text)) return 'blob'
+    throw new Error(`capture-upstream: unknown pairing record format ${record.path}`)
+  }))].sort()
+  const controls = [...CONTROL_FILES, ...(pairingFormats.includes('section') ? SECTION_PAIRING_CONTROLS : [])].map(lockFile)
   const fingerprint = sha256(JSON.stringify({
     commit,
     controls: controls.map(file => [file.path, file.git_blob]),
@@ -106,6 +121,7 @@ function main(): void {
     controls,
     published_sources: publishedSources,
     pairing_records: pairingRecords,
+    pairing_formats: pairingFormats,
   }
 
   if (options.bootstrap) {

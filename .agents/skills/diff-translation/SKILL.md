@@ -19,12 +19,14 @@ is limited to locked official Simplified Chinese and English sources.
 - `config/docs-manifest.json` owns official source identities and pairings.
   Upstream `website/docs.ts` and VitePress controls are frozen discovery inputs,
   not local runtime code.
-- `config/content-map.json` owns local Astro page identity. An upstream refresh
-  may never assign a new segment or route automatically.
+- `config/content-map.json` owns local Astro page identity. Reconcile new or
+  changed segments using source evidence and the existing navigation; record
+  every ownership and route decision and fail closed on ambiguity.
 - Every run under `.docs-source/runs/<run-id>/` is immutable. Do not overwrite
   discovery, apply, evidence, verification, or result records.
-- Catalog/control, license, brand asset, pairing, fallback, schema, projector,
-  navigation, SEO, or redirect drift requires human review.
+- Analyze and document catalog/control, license, brand asset, pairing, fallback,
+  schema, projector, navigation, SEO, and redirect drift; resolve it autonomously
+  where the evidence supports a clear decision.
 - Promotion copies only the frozen official `docs/`, license, and brand assets,
   then captures their lock. It never copies upstream VitePress runtime files.
 - A source-changing run is incomplete until segment extraction, projection,
@@ -69,19 +71,21 @@ python3 .agents/skills/diff-translation/scripts/snapshot_manager.py prepare \
   --recovery-run-id <source-run-id>
 ```
 
-When discovery blocks on a reviewed publication-catalog change, update
-`config/docs-manifest.json` against the frozen `website/docs.ts`, record the
-exact commits, manifest hash, control paths, and added/removed source paths in
-a deterministic review JSON, then discover only on a recovery run:
+When discovery blocks on a reviewed publication-catalog change, prepare a
+candidate `config/docs-manifest.json` against the frozen `website/docs.ts`
+outside the active config, record the exact commits, candidate hash, control
+paths, pairing-format transition, and added/removed source paths in a
+deterministic review JSON, then discover only on a recovery run:
 
 ```bash
 python3 .agents/skills/diff-translation/scripts/snapshot_manager.py discover \
   --repo-root . --run-id <recovery-run-id> \
-  --catalog-review <review.json>
+  --catalog-review <review.json> --catalog-manifest <candidate-manifest.json>
 ```
 
 The review must match the frozen checkout exactly; it cannot waive pairing or
-missing-current-source failures.
+missing-current-source failures. Discovery snapshots the reviewed candidate;
+apply installs it inside the same rollback transaction as the source files.
 
 ### 2. Discover
 
@@ -96,10 +100,14 @@ into the local Astro runtime.
 
 ### 3. Pair review and triage
 
-Review every changed English/Chinese pair together. Confirm each `.i18n.yaml`
-record binds both current Git blobs. Record source risk and every affected local
-target page obtained from `content-map.json`. Do not translate or rewrite either
-locale.
+Review every changed English/Chinese pair together. For older blob-keyed
+records, verify both recorded blob hashes. For section-keyed records, run the
+read-only verifier from the clean frozen official checkout on every current
+published pair; it checks the official section hashes and structure, while the
+upstream lock independently binds the complete source and record Git blobs,
+SHA-256 hashes, and lengths. A format transition is blocking review evidence,
+not a waiver of either check. Record source risk and every affected local target
+page obtained from `content-map.json`. Do not translate or rewrite either locale.
 
 ### 4. Transactional source promotion
 
@@ -118,15 +126,24 @@ Run:
 
 ```bash
 pnpm run content:segments
+pnpm exec tsx scripts/report-projection-drift.ts \
+  .docs-source/runs/<run-id>/baseline/source-segments.json \
+  config/source-segments.json \
+  .docs-source/runs/<run-id>/baseline/content-map.json \
+  .docs-source/runs/<run-id>/reports/projection-drift.json
 pnpm run content:project
 pnpm run content:audit
 ```
 
-Compare the regenerated segment inventory to `content-map.json`. Zero/multiple
+Review the drift report before changing ownership: ordinal IDs can refer to a
+different section after an insertion, even if the ID still exists. Exact-hash
+move candidates are evidence, not proof of semantic identity. Compare
+the regenerated segment inventory to `content-map.json`. Zero/multiple
 selector matches, new/deleted segments, source hash changes, lost one-owner
 coverage, exact full-page reproduction, or empty indexable targets block the
-run. Update the map only through explicit human review and continue under a
-recovery run; never mutate frozen evidence.
+run. Reconcile the map with explicit evidence and continue under a recovery run;
+never mutate frozen evidence. Ask only when a consequential ambiguity cannot be
+resolved from the available sources or the user's instructions.
 
 ### 6. Build and browser evidence
 

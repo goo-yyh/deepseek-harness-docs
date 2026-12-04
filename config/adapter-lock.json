@@ -1,20 +1,20 @@
 {
   "schema_version": 3,
-  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
+  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
   "upstream_bindings": [
     {
       "path": "website/docs.ts",
-      "sha256": "56afaaa80931dd596ffb659aa96d2da9a76c1597ae04c110032268ac02cdf8ce",
+      "sha256": "b44b2b4e85c2bd45c26c6ee1e628841e8a246c0c1a1dc405faa425cf98242295",
       "role": "catalog discovery only"
     },
     {
       "path": "website/.vitepress/config.ts",
-      "sha256": "6f89a305b5560c86158b6e39347c095083d540ac1e425dc2a076f00358517865",
+      "sha256": "e40017eef4be8105b77b46435e5de10b0da7bbe4e827e08aaac958b931b3e8c9",
       "role": "upstream behavior evidence only"
     },
     {
       "path": "scripts/project-doc-site.ts",
-      "sha256": "194055dc509b1340506b3af09d1b195b6df520e8fcb32357e2e523e27e6f38b8",
+      "sha256": "1397ed291c065aef7893772a539b847938e340b6cea2f58e37df6fbc75ceaeea",
       "role": "upstream link and asset behavior evidence only"
     }
   ],
@@ -56,7 +56,7 @@
     },
     {
       "path": "scripts/audit-content-projection.ts",
-      "sha256": "61221ddfabdef8fd9c82392c048d58a6f2da8474c357b1023f892a052554ecfb",
+      "sha256": "7d90d2b27587226ccf58e2f3b11b210a78cb2e818c61fedf95a04db9a0f6733d",
       "reason": "Fails closed on missing or duplicate ownership, exact source-page reproduction, public source attribution, or receipt drift."
     },
     {
@@ -68,6 +68,11 @@
       "path": "src/components/Head.astro",
       "sha256": "b349546a8d3b605a8e307a7cb243ea498522af95774f03658d5dcdf9e310f7aa",
       "reason": "Owns the single Vercel Analytics injection and production sitemap discovery link."
+    },
+    {
+      "path": "scripts/public-attribution.ts",
+      "sha256": "98d6f566565017d6a07a605854b609da0bdeb38508aaad1c96ec039aa0bc416b",
+      "reason": "Distinguishes actual public attribution markup and metadata from legitimate official source terminology."
     }
   ]
 }

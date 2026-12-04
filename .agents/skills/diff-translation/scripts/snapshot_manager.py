@@ -12,6 +12,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -31,8 +32,13 @@ EXCLUDED_FINGERPRINT_PARTS = {
     ".generated",
     ".design-evidence",
     ".chat",
+    ".superdesign",
+    ".playwright-cli",
+    ".astro",
+    "dist",
     "__pycache__",
 }
+EXCLUDED_FINGERPRINT_PATHS = ("src/content/docs/", "public/assets/docs/", "output/playwright/")
 
 
 class SyncError(RuntimeError):
@@ -180,7 +186,16 @@ def validate_official_checkout(checkout: Path, allow_test_upstream: bool = False
     commit = git(checkout, "rev-parse", "HEAD")
     if re.fullmatch(r"[0-9a-f]{40}", commit) is None:
         raise SyncError("upstream checkout did not resolve to a full commit")
+    if git(checkout, "status", "--porcelain", "--untracked-files=all"):
+        raise SyncError("frozen upstream checkout contains modified or untracked files")
     return commit
+
+
+def validate_frozen_checkout(run: Path, metadata: dict[str, Any]) -> None:
+    checkout = run / "checkout"
+    commit = validate_official_checkout(checkout)
+    if commit != metadata.get("upstream_commit") or git(checkout, "rev-parse", "HEAD^{tree}") != metadata.get("upstream_tree"):
+        raise SyncError("frozen checkout commit or tree differs from run metadata")
 
 
 def clone_upstream(destination: Path, root: Path) -> None:
@@ -216,6 +231,10 @@ def command_prepare(args: argparse.Namespace) -> int:
             source_checkout = source_run / "checkout"
             if not source_checkout.is_dir():
                 raise SyncError("recovery source run has no frozen checkout")
+            source_metadata = read_json(source_run / "run.json")
+            source_commit = validate_official_checkout(source_checkout, args.allow_test_upstream)
+            if source_commit != source_metadata.get("upstream_commit") or git(source_checkout, "rev-parse", "HEAD^{tree}") != source_metadata.get("upstream_tree"):
+                raise SyncError("recovery checkout differs from its frozen run metadata")
             shutil.copytree(source_checkout, checkout, symlinks=True)
             recovery = {
                 "source_run_id": args.recovery_run_id,
@@ -260,6 +279,28 @@ def command_prepare(args: argparse.Namespace) -> int:
         }
         write_json_atomic(run / "baseline/upstream-lock.json", lock)
         write_json_atomic(run / "baseline/docs-manifest.json", manifest)
+        projection_hashes: dict[str, str] = {}
+        for name in ("source-segments.json", "content-map.json"):
+            source_file = root / "config" / name
+            if args.recovery_run_id:
+                preserved = source_run / "baseline" / name
+                if preserved.is_file():
+                    source_file = preserved
+                elif source_file.is_file() and sha256_file(root / "config/upstream-lock.json") != metadata["baseline_lock_sha256"]:
+                    raise SyncError(f"cannot recover original {name} after source promotion")
+                elif source_file.is_file():
+                    projection_lock = read_json(root / "config/projection-lock.json")
+                    key = {"source-segments.json": "source_segments", "content-map.json": "content_map"}[name]
+                    if projection_lock.get("upstream_commit") != metadata["baseline_commit"] or projection_lock.get("hashes", {}).get(key) != sha256_file(source_file):
+                        raise SyncError(f"cannot prove the legacy recovery baseline for {name}")
+            if source_file.is_file():
+                shutil.copy2(source_file, run / "baseline" / name)
+                projection_hashes[name] = sha256_file(source_file)
+                if args.recovery_run_id:
+                    expected = source_metadata.get("baseline_projection_sha256", {}).get(name)
+                    if expected is not None and expected != projection_hashes[name]:
+                        raise SyncError(f"recovery baseline {name} differs from source run metadata")
+        metadata["baseline_projection_sha256"] = projection_hashes
         write_json_atomic(run / "run.json", metadata)
         if args.recovery_run_id and (source_run / "evidence").is_dir():
             shutil.copytree(source_run / "evidence", run / "evidence")
@@ -291,8 +332,17 @@ def compare_locked_file(checkout: Path, record: dict[str, Any]) -> str:
     return "unchanged" if sha256_file(path) == expected else "changed"
 
 
+def pairing_format(text: str) -> str:
+    if re.search(r"^/[^\s:#]*:$", text, re.MULTILINE) or text.startswith("# Bilingual-pair consistency record for "):
+        return "section"
+    if re.search(r"^.+\.md: [0-9a-f]{40}$", text, re.MULTILINE):
+        return "blob"
+    return "unknown"
+
+
 def validate_pair_records(checkout: Path, records: list[dict[str, Any]]) -> list[str]:
     errors: list[str] = []
+    section_pairs: list[str] = []
     for record in records:
         relative_path = record.get("path")
         if not isinstance(relative_path, str) or not relative_path.endswith(".i18n.yaml"):
@@ -305,6 +355,12 @@ def validate_pair_records(checkout: Path, records: list[dict[str, Any]]) -> list
         base = relative_path.removesuffix(".i18n.yaml")
         owners = [f"{base}.md", f"{base}.zh.md"]
         text = meta.read_text()
+        if pairing_format(text) == "section":
+            missing = [owner for owner in owners if not (checkout / owner).is_file()]
+            errors.extend(f"missing pair owner {owner}" for owner in missing)
+            if not missing:
+                section_pairs.append(owners[0])
+            continue
         for owner in owners:
             owner_path = checkout / owner
             if not owner_path.is_file():
@@ -316,6 +372,15 @@ def validate_pair_records(checkout: Path, records: list[dict[str, Any]]) -> list
                 errors.append(f"invalid pair hash row for {owner}")
             elif git_blob_hash(owner_path) != match.group(1):
                 errors.append(f"pair hash mismatch for {owner}")
+    if section_pairs:
+        verifier = checkout / "scripts/verify-translation-pairing.ts"
+        if not verifier.is_file():
+            errors.append("section-keyed pairing requires the frozen official verifier")
+        else:
+            root = Path(__file__).resolve().parents[4]
+            result = run_command(["pnpm", "exec", "tsx", str(verifier), *sorted(section_pairs)], root, check=False)
+            if result.returncode != 0:
+                errors.append(f"official section pairing verification failed: {(result.stderr or result.stdout).strip()}")
     return errors
 
 
@@ -336,11 +401,18 @@ def classify_checkout(checkout: Path, lock: dict[str, Any]) -> dict[str, Any]:
         if compare_locked_file(checkout, record) != "unchanged"
     ]
     pair_errors = validate_pair_records(checkout, pairs)
+    formats = sorted({pairing_format((checkout / record["path"]).read_text()) for record in pairs
+                      if isinstance(record, dict) and isinstance(record.get("path"), str)
+                      and (checkout / record["path"]).is_file()})
+    baseline_formats = lock.get("pairing_formats", ["blob"])
+    format_transition = {"before": baseline_formats, "after": formats} if formats != baseline_formats else None
     blockers = [
         {"kind": "control_changed", **change}
         for change in control_changes
     ]
     blockers.extend({"kind": "pair_invalid", "message": error} for error in pair_errors)
+    if format_transition is not None:
+        blockers.append({"kind": "pairing_format_changed", **format_transition})
     blockers.extend(
         {"kind": "source_missing", **change}
         for change in source_changes
@@ -350,6 +422,7 @@ def classify_checkout(checkout: Path, lock: dict[str, Any]) -> dict[str, Any]:
         "control_changes": control_changes,
         "source_changes": source_changes,
         "pair_errors": pair_errors,
+        "pairing_format_transition": format_transition,
         "blockers": blockers,
     }
 
@@ -383,6 +456,32 @@ def current_pair_records(source_paths: set[str]) -> list[dict[str, str]]:
     ]
 
 
+def compare_official_catalog(root: Path, checkout: Path, manifest: dict[str, Any]) -> list[str]:
+    # Discovery executes the frozen control only in this separate inspection process;
+    # it is never imported by the Astro runtime or copied into the site.
+    expression = (
+        "import(process.argv[1]).then(m => process.stdout.write(JSON.stringify("
+        "m.docsPages.map(p => ({locale:p.locale,source:p.source,contentLocale:p.contentLocale})))))"
+    )
+    result = run_command(["pnpm", "exec", "tsx", "-e", expression, str(checkout / "website/docs.ts")], root, check=False)
+    if result.returncode != 0:
+        return [f"cannot inspect frozen official catalog: {(result.stderr or result.stdout).strip()}"]
+    try:
+        published = json.loads(result.stdout)
+        if not isinstance(published, list):
+            raise ValueError("catalog is not an array")
+        official = Counter(({"root": "zh-CN", "en": "en-US"}[p["locale"]], p["source"], p["contentLocale"]) for p in published)
+        local = Counter((locale, entry["source"], entry["content_locale"])
+                        for page in manifest["pages"] for locale, entry in page["locales"].items())
+    except (ValueError, TypeError, KeyError) as error:
+        return [f"invalid official or reviewed catalog: {error}"]
+    if local != official:
+        missing = sorted((official - local).elements())
+        extra = sorted((local - official).elements())
+        return [f"reviewed catalog differs from frozen official publication; missing={missing}; extra={extra}"]
+    return []
+
+
 def accept_catalog_review(
     root: Path,
     run: Path,
@@ -390,6 +489,7 @@ def accept_catalog_review(
     lock: dict[str, Any],
     classification: dict[str, Any],
     review_path: Path,
+    candidate_path: Path | None = None,
 ) -> dict[str, Any]:
     recovery = metadata.get("recovery")
     if not isinstance(recovery, dict) or not isinstance(recovery.get("source_run_id"), str):
@@ -402,7 +502,7 @@ def accept_catalog_review(
         raise SyncError("ready catalog recovery source has no reviewed catalog evidence")
 
     review = read_json(review_path)
-    manifest_path = root / "config/docs-manifest.json"
+    manifest_path = candidate_path if candidate_path is not None else root / "config/docs-manifest.json"
     manifest = read_json(manifest_path)
     errors: list[str] = []
     if review.get("status") != "accepted":
@@ -435,6 +535,9 @@ def accept_catalog_review(
         errors.append("reviewed added sources differ from manifest")
     if review.get("removed_sources") != removed_sources:
         errors.append("reviewed removed sources differ from manifest")
+    if review.get("pairing_format_transition") != classification.get("pairing_format_transition"):
+        errors.append("reviewed pairing format transition differs from frozen discovery")
+    errors.extend(compare_official_catalog(root, run / "checkout", manifest))
     missing_current = sorted(
         path for path in current_sources if not (run / "checkout" / path).is_file()
     )
@@ -452,16 +555,25 @@ def accept_catalog_review(
         if not (change.get("state") == "missing" and change.get("path") in removed)
     ]
     source_changes.extend({"path": path, "state": "added"} for path in added_sources)
+    source_changes.extend({"path": path, "state": "removed"} for path in removed_sources)
     destination = run / "reports/catalog-review.json"
-    if destination.exists():
+    reviewed_manifest = run / "reports/reviewed-manifest.json"
+    if destination.exists() or reviewed_manifest.exists():
         raise SyncError("immutable catalog review already exists")
+    reviewed_manifest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(manifest_path, reviewed_manifest)
+    if sha256_file(reviewed_manifest) != review.get("manifest_sha256"):
+        reviewed_manifest.unlink()
+        raise SyncError("catalog manifest changed while it was being reviewed")
     write_json_atomic(destination, review)
     return {
         "control_changes": classification["control_changes"],
         "source_changes": sorted(source_changes, key=lambda item: str(item.get("path"))),
         "pair_errors": [],
+        "pairing_format_transition": classification.get("pairing_format_transition"),
         "blockers": [],
         "catalog_review": str(destination.relative_to(run)),
+        "reviewed_manifest": str(reviewed_manifest.relative_to(run)),
     }
 
 
@@ -472,12 +584,16 @@ def command_discover(args: argparse.Namespace) -> int:
     if output.exists():
         raise SyncError("immutable discovery report already exists")
     metadata = read_json(run / "run.json")
+    validate_frozen_checkout(run, metadata)
     lock = read_json(run / "baseline/upstream-lock.json")
     classification = classify_checkout(run / "checkout", lock)
     if args.catalog_review:
         classification = accept_catalog_review(
-            root, run, metadata, lock, classification, Path(args.catalog_review).resolve()
+            root, run, metadata, lock, classification, Path(args.catalog_review).resolve(),
+            Path(args.catalog_manifest).resolve() if args.catalog_manifest else None,
         )
+    elif args.catalog_manifest:
+        raise SyncError("--catalog-manifest requires --catalog-review")
     upstream_commit = metadata.get("upstream_commit")
     baseline_commit = metadata.get("baseline_commit")
     if classification["blockers"]:
@@ -525,6 +641,7 @@ def command_apply(args: argparse.Namespace) -> int:
     if discovery.get("status") != "ready":
         raise SyncError(f"apply requires discovery status ready, got {discovery.get('status')}")
     checkout = run / "checkout"
+    validate_frozen_checkout(run, read_json(run / "run.json"))
     backup = run / "backup"
     backup.mkdir()
     controlled = [
@@ -543,6 +660,12 @@ def command_apply(args: argparse.Namespace) -> int:
     before_lock = sha256_file(root / "config/upstream-lock.json")
     started_at = utc_now()
     try:
+        if discovery.get("catalog_review"):
+            review = read_json(run / "reports/catalog-review.json")
+            reviewed_manifest = run / "reports/reviewed-manifest.json"
+            if not reviewed_manifest.is_file() or sha256_file(reviewed_manifest) != review.get("manifest_sha256"):
+                raise SyncError("reviewed catalog manifest is missing or differs from its review")
+            copy_path(reviewed_manifest, root / "config/docs-manifest.json")
         for relative_path in [
             "docs",
             "LICENSE",
@@ -590,11 +713,8 @@ def command_evidence(args: argparse.Namespace) -> int:
         raise SyncError("first-version evidence type must be browser")
     source = Path(args.from_file).resolve()
     evidence = read_json(source)
-    if evidence.get("status") != "passed":
-        raise SyncError("browser evidence status must be passed")
-    checks = evidence.get("checks")
-    if not isinstance(checks, list) or not checks:
-        raise SyncError("browser evidence must contain concrete checks")
+    discovery = read_json(run / "reports/discovery.json")
+    validate_browser_evidence(root, run, discovery, evidence)
     destination = run / "evidence/browser.json"
     if destination.exists():
         raise SyncError("browser evidence is append-only and already exists")
@@ -609,11 +729,21 @@ def input_fingerprint(root: Path) -> tuple[str, list[dict[str, str]]]:
         if not path.is_file() or path.is_symlink():
             continue
         relative = path.relative_to(root)
+        if path.name.startswith(".env") or path.suffix == ".log":
+            continue
         if any(part in EXCLUDED_FINGERPRINT_PARTS for part in relative.parts):
+            continue
+        if any(relative.as_posix().startswith(prefix) for prefix in EXCLUDED_FINGERPRINT_PATHS):
             continue
         records.append({"path": relative.as_posix(), "sha256": sha256_file(path)})
     digest = sha256_bytes(json.dumps(records, separators=(",", ":")).encode())
     return digest, records
+
+
+def command_fingerprint(args: argparse.Namespace) -> int:
+    fingerprint, records = input_fingerprint(repository_root(args.repo_root))
+    print(json.dumps({"input_fingerprint": fingerprint, "file_count": len(records)}, ensure_ascii=False, indent=2))
+    return 0
 
 
 def run_gate(root: Path, run: Path, command: list[str], fingerprint: str, index: int) -> dict[str, Any]:
@@ -639,20 +769,56 @@ def run_gate(root: Path, run: Path, command: list[str], fingerprint: str, index:
     return receipt
 
 
-def validate_browser_evidence(run: Path, discovery: dict[str, Any]) -> None:
+def validate_browser_evidence(
+    root: Path, run: Path, discovery: dict[str, Any], evidence: dict[str, Any] | None = None
+) -> None:
     if discovery.get("status") != "ready":
         return
     evidence_path = run / "evidence/browser.json"
-    if not evidence_path.is_file():
-        raise SyncError("material synchronization requires imported browser evidence")
-    evidence = read_json(evidence_path)
+    if evidence is None:
+        if not evidence_path.is_file():
+            raise SyncError("material synchronization requires imported browser evidence")
+        evidence = read_json(evidence_path)
+    if evidence.get("status") != "passed" or evidence.get("run_id") != run.name:
+        raise SyncError("browser evidence status or run ID is invalid")
+    fingerprint, _ = input_fingerprint(root)
+    if evidence.get("input_fingerprint") != fingerprint:
+        raise SyncError("browser evidence does not match current inputs")
+    checks = evidence.get("checks")
+    if not isinstance(checks, list) or not checks:
+        raise SyncError("browser evidence must contain concrete checks")
+    screenshots = (run / "evidence/screenshots").resolve()
+    if not screenshots.is_relative_to(run.resolve()):
+        raise SyncError("browser evidence directory must be inside the immutable run")
+    covered_sources: set[str] = set()
+    viewports: set[str] = set()
+    themes: set[str] = set()
+    for check in checks:
+        if not isinstance(check, dict) or not isinstance(check.get("route"), str) or not check["route"].startswith("/"):
+            raise SyncError("browser check must name a local route")
+        if check.get("viewport") not in {"desktop", "mobile"} or check.get("theme") not in {"light", "dark"}:
+            raise SyncError("browser check must specify a supported viewport and theme")
+        paths = check.get("source_paths")
+        relative = check.get("screenshot")
+        digest = check.get("screenshot_sha256")
+        if not isinstance(paths, list) or not paths or not all(isinstance(path, str) for path in paths):
+            raise SyncError("browser check must name its source paths")
+        if not isinstance(relative, str) or Path(relative).is_absolute() or not isinstance(digest, str):
+            raise SyncError("browser check must bind a screenshot and SHA-256")
+        screenshot = (run / relative).resolve()
+        if not screenshot.is_relative_to(screenshots) or not screenshot.is_file() or sha256_file(screenshot) != digest:
+            raise SyncError("browser screenshot is missing, outside the evidence directory, or changed")
+        covered_sources.update(paths)
+        viewports.add(check["viewport"])
+        themes.add(check["theme"])
+    if viewports != {"desktop", "mobile"} or themes != {"light", "dark"}:
+        raise SyncError("browser evidence must cover desktop, mobile, light, and dark")
     source_paths = {
         change.get("path")
         for change in discovery.get("source_changes", [])
         if isinstance(change, dict) and change.get("state") in {"changed", "added"}
     }
-    checked = set(evidence.get("checked_source_paths", []))
-    missing = sorted(path for path in source_paths if isinstance(path, str) and path not in checked)
+    missing = sorted(path for path in source_paths if isinstance(path, str) and path not in covered_sources)
     if missing:
         raise SyncError(f"browser evidence does not cover changed sources: {', '.join(missing)}")
 
@@ -670,7 +836,7 @@ def command_verify(args: argparse.Namespace) -> int:
         raise SyncError("material discovery must be applied before verification")
     started_at = utc_now()
     try:
-        validate_browser_evidence(run, discovery)
+        validate_browser_evidence(root, run, discovery)
         fingerprint, records = input_fingerprint(root)
         write_json_atomic(
             run / "metadata/input-fingerprint.json",
@@ -807,10 +973,15 @@ def parser() -> argparse.ArgumentParser:
     prepare.add_argument("--allow-test-upstream", action="store_true", help=argparse.SUPPRESS)
     prepare.set_defaults(handler=command_prepare)
 
+    fingerprint = subparsers.add_parser("fingerprint")
+    fingerprint.add_argument("--repo-root", default=".")
+    fingerprint.set_defaults(handler=command_fingerprint)
+
     discover = subparsers.add_parser("discover")
     discover.add_argument("--repo-root", default=".")
     discover.add_argument("--run-id")
     discover.add_argument("--catalog-review")
+    discover.add_argument("--catalog-manifest", help="reviewed candidate manifest staged until apply")
     discover.set_defaults(handler=command_discover)
 
     for name, handler in [

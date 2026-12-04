@@ -52,3 +52,13 @@ where an official counterpart exists. Cover both locales where native,
 desktop/mobile, light/dark, navigation, search, outline, content, diagrams,
 links, source attribution, and accessibility. Formal verification writes once;
 failed or stale evidence continues only through recovery.
+
+Import browser evidence with `status: "passed"`, the exact `run_id`, and the
+current repository `input_fingerprint` from `snapshot_manager.py fingerprint
+--repo-root .`. Each
+item in `checks` names a local `route`, `viewport` (`desktop` or `mobile`),
+`theme` (`light` or `dark`), nonempty `source_paths`, a `screenshot` path
+relative to the run under `evidence/screenshots/`, and its `screenshot_sha256`.
+All changed/added sources, both viewports and both themes must be covered.
+Capture separate official comparison evidence where an official page exists;
+the screenshot hash checks establish artifact integrity, not visual correctness.

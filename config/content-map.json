@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
+  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
   "target_pages": [
     {
       "page_id": "menu.start",
@@ -16,9 +16,20 @@
         "guide.python-sdk#intro",
         "guide.github-review#intro",
         "guide.schedule#title",
-        "guide.schedule#intro",
+        "guide.schedule#section-001",
+        "guide.schedule#section-002",
+        "guide.schedule#section-003",
+        "guide.schedule#section-004",
+        "guide.schedule#section-005",
+        "guide.schedule#section-006",
+        "guide.schedule#section-007",
+        "guide.schedule#section-008",
         "guide.mcp-memory#intro",
-        "reference#intro"
+        "reference#intro",
+        "guide.public-deployments#intro",
+        "guide.desktop-uninstall-cleanup#intro",
+        "guide.session-control#title",
+        "guide.plugin-market#title"
       ],
       "source_page_ids": [
         "home",
@@ -29,7 +40,11 @@
         "guide.github-review",
         "guide.schedule",
         "guide.mcp-memory",
-        "reference"
+        "reference",
+        "guide.public-deployments",
+        "guide.desktop-uninstall-cleanup",
+        "guide.session-control",
+        "guide.plugin-market"
       ],
       "legacy_routes": [],
       "indexing": "index"
@@ -121,7 +136,6 @@
       "segments": [
         "reference.subsystems.core#intro",
         "reference.subsystems.scope#intro",
-        "reference.subsystems.invariants#intro",
         "reference.subsystems.session#intro",
         "reference.subsystems.session-query#intro",
         "reference.subsystems.session-reference#intro",
@@ -141,7 +155,6 @@
         "reference.subsystems.jobs#intro",
         "reference.subsystems.filesystem#intro",
         "reference.subsystems.lsp#intro",
-        "reference.subsystems.code-runtime#intro",
         "reference.subsystems.web#intro",
         "reference.subsystems.skills#intro",
         "reference.subsystems.workflow#intro",
@@ -163,12 +176,14 @@
         "reference.subsystems.storage#intro",
         "reference.subsystems.workspace#intro",
         "reference.subsystems.settings#intro",
-        "reference.subsystems.credentials#intro"
+        "reference.subsystems.credentials#intro",
+        "reference.subsystems.ptc-runtime#intro",
+        "reference.subsystems.client-resources#intro",
+        "reference.subsystems.sidebar-right#intro"
       ],
       "source_page_ids": [
         "reference.subsystems.core",
         "reference.subsystems.scope",
-        "reference.subsystems.invariants",
         "reference.subsystems.session",
         "reference.subsystems.session-query",
         "reference.subsystems.session-reference",
@@ -188,7 +203,6 @@
         "reference.subsystems.jobs",
         "reference.subsystems.filesystem",
         "reference.subsystems.lsp",
-        "reference.subsystems.code-runtime",
         "reference.subsystems.web",
         "reference.subsystems.skills",
         "reference.subsystems.workflow",
@@ -210,7 +224,10 @@
         "reference.subsystems.storage",
         "reference.subsystems.workspace",
         "reference.subsystems.settings",
-        "reference.subsystems.credentials"
+        "reference.subsystems.credentials",
+        "reference.subsystems.ptc-runtime",
+        "reference.subsystems.client-resources",
+        "reference.subsystems.sidebar-right"
       ],
       "legacy_routes": [],
       "indexing": "index"
@@ -230,7 +247,8 @@
         "reference.cordis-api.fiber#intro",
         "reference.cordis-api.registry#intro",
         "reference.cordis-api.service#intro",
-        "reference.cordis-api.inherited#intro"
+        "reference.cordis-api.inherited#intro",
+        "reference.experimental-persistence-catalog#title"
       ],
       "source_page_ids": [
         "reference.config-catalog",
@@ -241,7 +259,8 @@
         "reference.cordis-api.fiber",
         "reference.cordis-api.registry",
         "reference.cordis-api.service",
-        "reference.cordis-api.inherited"
+        "reference.cordis-api.inherited",
+        "reference.experimental-persistence-catalog"
       ],
       "legacy_routes": [],
       "indexing": "index"
@@ -257,14 +276,16 @@
         "reference.cookbook.adding-a-tool#intro",
         "reference.cookbook.adding-an-llm-adapter#intro",
         "reference.cookbook.adding-a-settings-card#intro",
-        "reference.cookbook.extension-cookbook#intro"
+        "reference.cookbook.extension-cookbook#intro",
+        "reference.cookbook.contributing-system-messages#title"
       ],
       "source_page_ids": [
         "reference.cookbook.adding-a-package",
         "reference.cookbook.adding-a-tool",
         "reference.cookbook.adding-an-llm-adapter",
         "reference.cookbook.adding-a-settings-card",
-        "reference.cookbook.extension-cookbook"
+        "reference.cookbook.extension-cookbook",
+        "reference.cookbook.contributing-system-messages"
       ],
       "legacy_routes": [],
       "indexing": "index"
@@ -760,7 +781,8 @@
         "develop.cordis-tutorial.05-config#title",
         "develop.cordis-tutorial.05-config#section-001",
         "develop.cordis-tutorial.05-config#section-002",
-        "develop.cordis-tutorial.05-config#section-003"
+        "develop.cordis-tutorial.05-config#section-003",
+        "develop.cordis-tutorial.05-config#section-004"
       ],
       "source_page_ids": [
         "develop.cordis-tutorial.05-config"
@@ -849,7 +871,8 @@
         "reference.subsystems.core#section-006",
         "reference.subsystems.core#section-007",
         "reference.subsystems.core#section-008",
-        "reference.subsystems.core#section-009"
+        "reference.subsystems.core#section-009",
+        "reference.subsystems.core#section-010"
       ],
       "source_page_ids": [
         "reference.subsystems.core"
@@ -880,28 +903,6 @@
       "indexing": "index"
     },
     {
-      "page_id": "subsystems.invariants",
-      "neutral_route": "/runtime/invariants",
-      "kind": "entity",
-      "menu_id": "runtime",
-      "order": 2,
-      "segments": [
-        "reference.subsystems.invariants#title",
-        "reference.subsystems.invariants#section-001",
-        "reference.subsystems.invariants#section-002",
-        "reference.subsystems.invariants#section-003",
-        "reference.subsystems.invariants#section-004",
-        "reference.subsystems.invariants#section-005"
-      ],
-      "source_page_ids": [
-        "reference.subsystems.invariants"
-      ],
-      "legacy_routes": [
-        "/reference/subsystems/invariants"
-      ],
-      "indexing": "index"
-    },
-    {
       "page_id": "subsystems.session",
       "neutral_route": "/runtime/session",
       "kind": "entity",
@@ -921,7 +922,8 @@
         "reference.subsystems.session#section-010",
         "reference.subsystems.session#section-011",
         "reference.subsystems.session#section-012",
-        "reference.subsystems.session#section-013"
+        "reference.subsystems.session#section-013",
+        "reference.subsystems.session#section-014"
       ],
       "source_page_ids": [
         "reference.subsystems.session"
@@ -1010,7 +1012,8 @@
         "reference.subsystems.session-projection#section-001",
         "reference.subsystems.session-projection#section-002",
         "reference.subsystems.session-projection#section-003",
-        "reference.subsystems.session-projection#section-004"
+        "reference.subsystems.session-projection#section-004",
+        "reference.subsystems.session-projection#section-005"
       ],
       "source_page_ids": [
         "reference.subsystems.session-projection"
@@ -1081,7 +1084,8 @@
         "reference.subsystems.session-telemetry#section-002",
         "reference.subsystems.session-telemetry#section-003",
         "reference.subsystems.session-telemetry#section-004",
-        "reference.subsystems.session-telemetry#section-005"
+        "reference.subsystems.session-telemetry#section-005",
+        "reference.subsystems.session-telemetry#section-006"
       ],
       "source_page_ids": [
         "reference.subsystems.session-telemetry"
@@ -1111,7 +1115,10 @@
         "reference.subsystems.llm-streaming#section-010",
         "reference.subsystems.llm-streaming#section-011",
         "reference.subsystems.llm-streaming#section-012",
-        "reference.subsystems.llm-streaming#section-013"
+        "reference.subsystems.llm-streaming#section-013",
+        "reference.subsystems.llm-streaming#section-014",
+        "reference.subsystems.llm-streaming#section-015",
+        "reference.subsystems.llm-streaming#section-016"
       ],
       "source_page_ids": [
         "reference.subsystems.llm-streaming"
@@ -1131,7 +1138,8 @@
         "reference.subsystems.token-meter#title",
         "reference.subsystems.token-meter#section-001",
         "reference.subsystems.token-meter#section-002",
-        "reference.subsystems.token-meter#section-003"
+        "reference.subsystems.token-meter#section-003",
+        "reference.subsystems.token-meter#section-004"
       ],
       "source_page_ids": [
         "reference.subsystems.token-meter"
@@ -1175,7 +1183,8 @@
         "reference.subsystems.compaction#section-002",
         "reference.subsystems.compaction#section-003",
         "reference.subsystems.compaction#section-004",
-        "reference.subsystems.compaction#section-005"
+        "reference.subsystems.compaction#section-005",
+        "reference.subsystems.compaction#section-006"
       ],
       "source_page_ids": [
         "reference.subsystems.compaction"
@@ -1199,7 +1208,8 @@
         "reference.subsystems.tools#section-004",
         "reference.subsystems.tools#section-005",
         "reference.subsystems.tools#section-006",
-        "reference.subsystems.tools#section-007"
+        "reference.subsystems.tools#section-007",
+        "reference.subsystems.tools#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.tools"
@@ -1293,7 +1303,10 @@
         "reference.subsystems.jobs#section-002",
         "reference.subsystems.jobs#section-003",
         "reference.subsystems.jobs#section-004",
-        "reference.subsystems.jobs#section-005"
+        "reference.subsystems.jobs#section-005",
+        "reference.subsystems.jobs#section-006",
+        "reference.subsystems.jobs#section-007",
+        "reference.subsystems.jobs#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.jobs"
@@ -1320,7 +1333,9 @@
         "reference.subsystems.filesystem#section-007",
         "reference.subsystems.filesystem#section-008",
         "reference.subsystems.filesystem#section-009",
-        "reference.subsystems.filesystem#section-010"
+        "reference.subsystems.filesystem#section-010",
+        "reference.subsystems.filesystem#section-011",
+        "reference.subsystems.filesystem#section-012"
       ],
       "source_page_ids": [
         "reference.subsystems.filesystem"
@@ -1342,35 +1357,14 @@
         "reference.subsystems.lsp#section-002",
         "reference.subsystems.lsp#section-003",
         "reference.subsystems.lsp#section-004",
-        "reference.subsystems.lsp#section-005"
+        "reference.subsystems.lsp#section-005",
+        "reference.subsystems.lsp#section-006"
       ],
       "source_page_ids": [
         "reference.subsystems.lsp"
       ],
       "legacy_routes": [
         "/reference/subsystems/lsp"
-      ],
-      "indexing": "index"
-    },
-    {
-      "page_id": "subsystems.code-runtime",
-      "neutral_route": "/runtime/code-runtime",
-      "kind": "entity",
-      "menu_id": "runtime",
-      "order": 7,
-      "segments": [
-        "reference.subsystems.code-runtime#title",
-        "reference.subsystems.code-runtime#section-001",
-        "reference.subsystems.code-runtime#section-002",
-        "reference.subsystems.code-runtime#section-003",
-        "reference.subsystems.code-runtime#section-004",
-        "reference.subsystems.code-runtime#section-005"
-      ],
-      "source_page_ids": [
-        "reference.subsystems.code-runtime"
-      ],
-      "legacy_routes": [
-        "/reference/subsystems/code-runtime"
       ],
       "indexing": "index"
     },
@@ -1508,7 +1502,8 @@
         "reference.subsystems.permission-presets#section-001",
         "reference.subsystems.permission-presets#section-002",
         "reference.subsystems.permission-presets#section-003",
-        "reference.subsystems.permission-presets#section-004"
+        "reference.subsystems.permission-presets#section-004",
+        "reference.subsystems.permission-presets#section-005"
       ],
       "source_page_ids": [
         "reference.subsystems.permission-presets"
@@ -1577,7 +1572,8 @@
         "reference.subsystems.user-questions#section-004",
         "reference.subsystems.user-questions#section-005",
         "reference.subsystems.user-questions#section-006",
-        "reference.subsystems.user-questions#section-007"
+        "reference.subsystems.user-questions#section-007",
+        "reference.subsystems.user-questions#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.user-questions"
@@ -1645,7 +1641,16 @@
         "reference.subsystems.schedule#section-004",
         "reference.subsystems.schedule#section-005",
         "reference.subsystems.schedule#section-006",
-        "reference.subsystems.schedule#section-007"
+        "reference.subsystems.schedule#section-007",
+        "reference.subsystems.schedule#section-008",
+        "reference.subsystems.schedule#section-009",
+        "reference.subsystems.schedule#section-010",
+        "reference.subsystems.schedule#section-011",
+        "reference.subsystems.schedule#section-012",
+        "reference.subsystems.schedule#section-013",
+        "reference.subsystems.schedule#section-014",
+        "reference.subsystems.schedule#section-015",
+        "reference.subsystems.schedule#section-016"
       ],
       "source_page_ids": [
         "reference.subsystems.schedule"
@@ -1691,7 +1696,9 @@
         "reference.subsystems.web-client#section-005",
         "reference.subsystems.web-client#section-006",
         "reference.subsystems.web-client#section-007",
-        "reference.subsystems.web-client#section-008"
+        "reference.subsystems.web-client#section-008",
+        "reference.subsystems.web-client#section-009",
+        "reference.subsystems.web-client#section-010"
       ],
       "source_page_ids": [
         "reference.subsystems.web-client"
@@ -1761,7 +1768,8 @@
         "reference.subsystems.conversation#section-004",
         "reference.subsystems.conversation#section-005",
         "reference.subsystems.conversation#section-006",
-        "reference.subsystems.conversation#section-007"
+        "reference.subsystems.conversation#section-007",
+        "reference.subsystems.conversation#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.conversation"
@@ -1784,7 +1792,8 @@
         "reference.subsystems.typert#section-003",
         "reference.subsystems.typert#section-004",
         "reference.subsystems.typert#section-005",
-        "reference.subsystems.typert#section-006"
+        "reference.subsystems.typert#section-006",
+        "reference.subsystems.typert#section-007"
       ],
       "source_page_ids": [
         "reference.subsystems.typert"
@@ -1808,7 +1817,8 @@
         "reference.subsystems.storage#section-004",
         "reference.subsystems.storage#section-005",
         "reference.subsystems.storage#section-006",
-        "reference.subsystems.storage#section-007"
+        "reference.subsystems.storage#section-007",
+        "reference.subsystems.storage#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.storage"
@@ -1830,7 +1840,10 @@
         "reference.subsystems.workspace#section-002",
         "reference.subsystems.workspace#section-003",
         "reference.subsystems.workspace#section-004",
-        "reference.subsystems.workspace#section-005"
+        "reference.subsystems.workspace#section-005",
+        "reference.subsystems.workspace#section-006",
+        "reference.subsystems.workspace#section-007",
+        "reference.subsystems.workspace#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.workspace"
@@ -1850,11 +1863,7 @@
         "reference.subsystems.settings#title",
         "reference.subsystems.settings#section-001",
         "reference.subsystems.settings#section-002",
-        "reference.subsystems.settings#section-003",
-        "reference.subsystems.settings#section-004",
-        "reference.subsystems.settings#section-005",
-        "reference.subsystems.settings#section-006",
-        "reference.subsystems.settings#section-007"
+        "reference.subsystems.settings#section-003"
       ],
       "source_page_ids": [
         "reference.subsystems.settings"
@@ -1902,7 +1911,8 @@
         "reference#section-006",
         "reference#section-007",
         "reference#section-008",
-        "reference#section-009"
+        "reference#section-009",
+        "reference#section-010"
       ],
       "source_page_ids": [
         "reference"
@@ -2060,7 +2070,87 @@
         "reference.config-catalog#section-114",
         "reference.config-catalog#section-115",
         "reference.config-catalog#section-116",
-        "reference.config-catalog#section-117"
+        "reference.config-catalog#section-117",
+        "reference.config-catalog#section-118",
+        "reference.config-catalog#section-119",
+        "reference.config-catalog#section-120",
+        "reference.config-catalog#section-121",
+        "reference.config-catalog#section-122",
+        "reference.config-catalog#section-123",
+        "reference.config-catalog#section-124",
+        "reference.config-catalog#section-125",
+        "reference.config-catalog#section-126",
+        "reference.config-catalog#section-127",
+        "reference.config-catalog#section-128",
+        "reference.config-catalog#section-129",
+        "reference.config-catalog#section-130",
+        "reference.config-catalog#section-131",
+        "reference.config-catalog#section-132",
+        "reference.config-catalog#section-133",
+        "reference.config-catalog#section-134",
+        "reference.config-catalog#section-135",
+        "reference.config-catalog#section-136",
+        "reference.config-catalog#section-137",
+        "reference.config-catalog#section-138",
+        "reference.config-catalog#section-139",
+        "reference.config-catalog#section-140",
+        "reference.config-catalog#section-141",
+        "reference.config-catalog#section-142",
+        "reference.config-catalog#section-143",
+        "reference.config-catalog#section-144",
+        "reference.config-catalog#section-145",
+        "reference.config-catalog#section-146",
+        "reference.config-catalog#section-147",
+        "reference.config-catalog#section-148",
+        "reference.config-catalog#section-149",
+        "reference.config-catalog#section-150",
+        "reference.config-catalog#section-151",
+        "reference.config-catalog#section-152",
+        "reference.config-catalog#section-153",
+        "reference.config-catalog#section-154",
+        "reference.config-catalog#section-155",
+        "reference.config-catalog#section-156",
+        "reference.config-catalog#section-157",
+        "reference.config-catalog#section-158",
+        "reference.config-catalog#section-159",
+        "reference.config-catalog#section-160",
+        "reference.config-catalog#section-161",
+        "reference.config-catalog#section-162",
+        "reference.config-catalog#section-163",
+        "reference.config-catalog#section-164",
+        "reference.config-catalog#section-165",
+        "reference.config-catalog#section-166",
+        "reference.config-catalog#section-167",
+        "reference.config-catalog#section-168",
+        "reference.config-catalog#section-169",
+        "reference.config-catalog#section-170",
+        "reference.config-catalog#section-171",
+        "reference.config-catalog#section-172",
+        "reference.config-catalog#section-173",
+        "reference.config-catalog#section-174",
+        "reference.config-catalog#section-175",
+        "reference.config-catalog#section-176",
+        "reference.config-catalog#section-177",
+        "reference.config-catalog#section-178",
+        "reference.config-catalog#section-179",
+        "reference.config-catalog#section-180",
+        "reference.config-catalog#section-181",
+        "reference.config-catalog#section-182",
+        "reference.config-catalog#section-183",
+        "reference.config-catalog#section-184",
+        "reference.config-catalog#section-185",
+        "reference.config-catalog#section-186",
+        "reference.config-catalog#section-187",
+        "reference.config-catalog#section-188",
+        "reference.config-catalog#section-189",
+        "reference.config-catalog#section-190",
+        "reference.config-catalog#section-191",
+        "reference.config-catalog#section-192",
+        "reference.config-catalog#section-193",
+        "reference.config-catalog#section-194",
+        "reference.config-catalog#section-195",
+        "reference.config-catalog#section-196",
+        "reference.config-catalog#section-197"
       ],
       "source_page_ids": [
         "reference.config-catalog"
@@ -2103,7 +2193,20 @@
         "reference.tool-catalog#section-023",
         "reference.tool-catalog#section-024",
         "reference.tool-catalog#section-025",
-        "reference.tool-catalog#section-026"
+        "reference.tool-catalog#section-026",
+        "reference.tool-catalog#section-027",
+        "reference.tool-catalog#section-028",
+        "reference.tool-catalog#section-029",
+        "reference.tool-catalog#section-030",
+        "reference.tool-catalog#section-031",
+        "reference.tool-catalog#section-032",
+        "reference.tool-catalog#section-033",
+        "reference.tool-catalog#section-034",
+        "reference.tool-catalog#section-035",
+        "reference.tool-catalog#section-036",
+        "reference.tool-catalog#section-037",
+        "reference.tool-catalog#section-038",
+        "reference.tool-catalog#section-039"
       ],
       "source_page_ids": [
         "reference.tool-catalog"
@@ -2122,7 +2225,9 @@
       "segments": [
         "reference.persistence-catalog#title",
         "reference.persistence-catalog#section-001",
-        "reference.persistence-catalog#section-002"
+        "reference.persistence-catalog#section-002",
+        "reference.persistence-catalog#section-003",
+        "reference.persistence-catalog#section-004"
       ],
       "source_page_ids": [
         "reference.persistence-catalog"
@@ -2261,7 +2366,8 @@
         "reference.cookbook.adding-a-package#section-002",
         "reference.cookbook.adding-a-package#section-003",
         "reference.cookbook.adding-a-package#section-004",
-        "reference.cookbook.adding-a-package#section-005"
+        "reference.cookbook.adding-a-package#section-005",
+        "reference.cookbook.adding-a-package#section-006"
       ],
       "source_page_ids": [
         "reference.cookbook.adding-a-package"
@@ -2328,7 +2434,8 @@
         "reference.cookbook.adding-a-settings-card#section-001",
         "reference.cookbook.adding-a-settings-card#section-002",
         "reference.cookbook.adding-a-settings-card#section-003",
-        "reference.cookbook.adding-a-settings-card#section-004"
+        "reference.cookbook.adding-a-settings-card#section-004",
+        "reference.cookbook.adding-a-settings-card#section-005"
       ],
       "source_page_ids": [
         "reference.cookbook.adding-a-settings-card"
@@ -2351,13 +2458,216 @@
         "reference.cookbook.extension-cookbook#section-003",
         "reference.cookbook.extension-cookbook#section-004",
         "reference.cookbook.extension-cookbook#section-005",
-        "reference.cookbook.extension-cookbook#section-006"
+        "reference.cookbook.extension-cookbook#section-006",
+        "reference.cookbook.extension-cookbook#section-007"
       ],
       "source_page_ids": [
         "reference.cookbook.extension-cookbook"
       ],
       "legacy_routes": [
         "/reference/cookbook/extension-cookbook"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "public-deployments",
+      "neutral_route": "/start/public-deployments",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 4,
+      "segments": [
+        "guide.public-deployments#title",
+        "guide.public-deployments#section-001",
+        "guide.public-deployments#section-002",
+        "guide.public-deployments#section-003",
+        "guide.public-deployments#section-004"
+      ],
+      "source_page_ids": [
+        "guide.public-deployments"
+      ],
+      "legacy_routes": [
+        "/guide/public-deployments"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "desktop-uninstall-cleanup",
+      "neutral_route": "/start/desktop-uninstall-cleanup",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 5,
+      "segments": [
+        "guide.desktop-uninstall-cleanup#title",
+        "guide.desktop-uninstall-cleanup#section-001",
+        "guide.desktop-uninstall-cleanup#section-002",
+        "guide.desktop-uninstall-cleanup#section-003"
+      ],
+      "source_page_ids": [
+        "guide.desktop-uninstall-cleanup"
+      ],
+      "legacy_routes": [
+        "/guide/desktop-uninstall-cleanup"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "session-control",
+      "neutral_route": "/start/session-control",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 3,
+      "segments": [
+        "guide.session-control#section-001",
+        "guide.session-control#section-002",
+        "guide.session-control#section-003",
+        "guide.session-control#section-004",
+        "guide.session-control#section-005",
+        "guide.session-control#section-006",
+        "guide.session-control#section-007"
+      ],
+      "source_page_ids": [
+        "guide.session-control"
+      ],
+      "legacy_routes": [
+        "/guide/session-control"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "plugin-market",
+      "neutral_route": "/start/plugin-market",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 2,
+      "segments": [
+        "guide.plugin-market#section-001",
+        "guide.plugin-market#section-002",
+        "guide.plugin-market#section-003",
+        "guide.plugin-market#section-004",
+        "guide.plugin-market#section-005",
+        "guide.plugin-market#section-006",
+        "guide.plugin-market#section-007",
+        "guide.plugin-market#section-008",
+        "guide.plugin-market#section-009"
+      ],
+      "source_page_ids": [
+        "guide.plugin-market"
+      ],
+      "legacy_routes": [
+        "/guide/plugin-market"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "subsystems.ptc-runtime",
+      "neutral_route": "/runtime/ptc-runtime",
+      "kind": "entity",
+      "menu_id": "runtime",
+      "order": 7,
+      "segments": [
+        "reference.subsystems.ptc-runtime#title",
+        "reference.subsystems.ptc-runtime#section-001",
+        "reference.subsystems.ptc-runtime#section-002",
+        "reference.subsystems.ptc-runtime#section-003",
+        "reference.subsystems.ptc-runtime#section-004",
+        "reference.subsystems.ptc-runtime#section-005"
+      ],
+      "source_page_ids": [
+        "reference.subsystems.ptc-runtime"
+      ],
+      "legacy_routes": [
+        "/reference/subsystems/ptc-runtime"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "subsystems.client-resources",
+      "neutral_route": "/runtime/client-resources",
+      "kind": "entity",
+      "menu_id": "runtime",
+      "order": 4,
+      "segments": [
+        "reference.subsystems.client-resources#title",
+        "reference.subsystems.client-resources#section-001",
+        "reference.subsystems.client-resources#section-002",
+        "reference.subsystems.client-resources#section-003",
+        "reference.subsystems.client-resources#section-004",
+        "reference.subsystems.client-resources#section-005"
+      ],
+      "source_page_ids": [
+        "reference.subsystems.client-resources"
+      ],
+      "legacy_routes": [
+        "/reference/subsystems/client-resources"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "subsystems.sidebar-right",
+      "neutral_route": "/runtime/sidebar-right",
+      "kind": "entity",
+      "menu_id": "runtime",
+      "order": 5,
+      "segments": [
+        "reference.subsystems.sidebar-right#title",
+        "reference.subsystems.sidebar-right#section-001",
+        "reference.subsystems.sidebar-right#section-002",
+        "reference.subsystems.sidebar-right#section-003",
+        "reference.subsystems.sidebar-right#section-004",
+        "reference.subsystems.sidebar-right#section-005",
+        "reference.subsystems.sidebar-right#section-006",
+        "reference.subsystems.sidebar-right#section-007",
+        "reference.subsystems.sidebar-right#section-008",
+        "reference.subsystems.sidebar-right#section-009",
+        "reference.subsystems.sidebar-right#section-010"
+      ],
+      "source_page_ids": [
+        "reference.subsystems.sidebar-right"
+      ],
+      "legacy_routes": [
+        "/reference/subsystems/sidebar-right"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "experimental-persistence-catalog",
+      "neutral_route": "/api/catalogs/experimental-persistence-catalog",
+      "kind": "api",
+      "menu_id": "api",
+      "order": 3,
+      "segments": [
+        "reference.experimental-persistence-catalog#intro"
+      ],
+      "source_page_ids": [
+        "reference.experimental-persistence-catalog"
+      ],
+      "legacy_routes": [
+        "/reference/experimental-persistence-catalog"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "cookbook.contributing-system-messages",
+      "neutral_route": "/examples/contributing-system-messages",
+      "kind": "example-index",
+      "menu_id": "examples",
+      "order": 2,
+      "segments": [
+        "reference.cookbook.contributing-system-messages#section-001",
+        "reference.cookbook.contributing-system-messages#section-002",
+        "reference.cookbook.contributing-system-messages#section-003",
+        "reference.cookbook.contributing-system-messages#section-004",
+        "reference.cookbook.contributing-system-messages#section-005",
+        "reference.cookbook.contributing-system-messages#section-006",
+        "reference.cookbook.contributing-system-messages#section-007",
+        "reference.cookbook.contributing-system-messages#section-008",
+        "reference.cookbook.contributing-system-messages#section-009"
+      ],
+      "source_page_ids": [
+        "reference.cookbook.contributing-system-messages"
+      ],
+      "legacy_routes": [
+        "/reference/cookbook/contributing-system-messages"
       ],
       "indexing": "index"
     }

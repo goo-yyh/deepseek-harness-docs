@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "upstream_commit": "76fda729799fe9b3848dbe2c211d4b231032b81e",
-  "canonical_page_count": 92,
-  "published_route_count": 184,
+  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "canonical_page_count": 99,
+  "published_route_count": 198,
   "official_locales": [
     "zh-CN",
     "en-US"
   ],
   "module_counts": {
-    "guide": 7,
+    "guide": 11,
     "develop": 18,
-    "reference": 66
+    "reference": 69
   },
   "pages": [
     {
@@ -114,6 +114,56 @@
       }
     },
     {
+      "id": "guide.public-deployments",
+      "route": "/guide/public-deployments",
+      "module": "guide",
+      "section": {
+        "zh-CN": "入门",
+        "en-US": "Guide"
+      },
+      "order": 4,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/public-deployments.zh.md",
+          "label": "公开部署",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/public-deployments.md",
+          "label": "Public deployments",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.desktop-uninstall-cleanup",
+      "route": "/guide/desktop-uninstall-cleanup",
+      "module": "guide",
+      "section": {
+        "zh-CN": "入门",
+        "en-US": "Guide"
+      },
+      "order": 5,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/desktop-uninstall-cleanup.zh.md",
+          "label": "卸载 DSH 桌面端",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/desktop-uninstall-cleanup.md",
+          "label": "Uninstall DSH Desktop",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "guide.python-sdk",
       "route": "/guide/python-sdk",
       "module": "guide",
@@ -183,6 +233,56 @@
         "en-US": {
           "source": "docs/user/guide/schedule.md",
           "label": "Session reminders",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.session-control",
+      "route": "/guide/session-control",
+      "module": "guide",
+      "section": {
+        "zh-CN": "自动化",
+        "en-US": "Automation"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/session-control.zh.md",
+          "label": "跨会话消息",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/session-control.md",
+          "label": "Cross-Session messages",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.plugin-market",
+      "route": "/guide/plugin-market",
+      "module": "guide",
+      "section": {
+        "zh-CN": "集成",
+        "en-US": "Integrations"
+      },
+      "order": 2,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/plugin-market.zh.md",
+          "label": "插件索引",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/plugin-market.md",
+          "label": "Plugin indexes",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -451,13 +551,13 @@
       "locales": {
         "zh-CN": {
           "source": "docs/user/develop/practice/dynamic-cordis.zh.md",
-          "label": "运行时 Cordis 工具",
+          "label": "持久化 Harness 插件",
           "content_locale": "zh-CN",
           "source_kind": "official"
         },
         "en-US": {
           "source": "docs/user/develop/practice/dynamic-cordis.md",
-          "label": "Runtime Cordis tools",
+          "label": "Persistent Harness plugins",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -767,34 +867,6 @@
         "en-US": {
           "source": "docs/subsystems/scope.md",
           "label": "Scopes",
-          "content_locale": "en-US",
-          "source_kind": "official"
-        }
-      }
-    },
-    {
-      "id": "reference.subsystems.invariants",
-      "route": "/reference/subsystems/invariants",
-      "module": "reference",
-      "section": {
-        "zh-CN": "内核与作用域",
-        "en-US": "Core and scopes"
-      },
-      "order": 2,
-      "outline": [
-        2,
-        3
-      ],
-      "locales": {
-        "zh-CN": {
-          "source": "docs/subsystems/invariants.zh.md",
-          "label": "运行时不变式",
-          "content_locale": "zh-CN",
-          "source_kind": "official"
-        },
-        "en-US": {
-          "source": "docs/subsystems/invariants.md",
-          "label": "Runtime invariants",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -1333,8 +1405,8 @@
       }
     },
     {
-      "id": "reference.subsystems.code-runtime",
-      "route": "/reference/subsystems/code-runtime",
+      "id": "reference.subsystems.ptc-runtime",
+      "route": "/reference/subsystems/ptc-runtime",
       "module": "reference",
       "section": {
         "zh-CN": "执行与工具",
@@ -1347,14 +1419,14 @@
       ],
       "locales": {
         "zh-CN": {
-          "source": "docs/subsystems/code-runtime.zh.md",
-          "label": "代码运行时",
+          "source": "docs/subsystems/ptc-runtime.zh.md",
+          "label": "PTC 运行时",
           "content_locale": "zh-CN",
           "source_kind": "official"
         },
         "en-US": {
-          "source": "docs/subsystems/code-runtime.md",
-          "label": "Code runtime",
+          "source": "docs/subsystems/ptc-runtime.md",
+          "label": "PTC runtime",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -1460,7 +1532,7 @@
       "locales": {
         "zh-CN": {
           "source": "docs/subsystems/subagent.zh.md",
-          "label": "子代理",
+          "label": "子智能体",
           "content_locale": "zh-CN",
           "source_kind": "official"
         },
@@ -1809,6 +1881,62 @@
       }
     },
     {
+      "id": "reference.subsystems.client-resources",
+      "route": "/reference/subsystems/client-resources",
+      "module": "reference",
+      "section": {
+        "zh-CN": "平台与接入",
+        "en-US": "Platform and access"
+      },
+      "order": 4,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/client-resources.zh.md",
+          "label": "客户端资源",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/client-resources.md",
+          "label": "Client resources",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "reference.subsystems.sidebar-right",
+      "route": "/reference/subsystems/sidebar-right",
+      "module": "reference",
+      "section": {
+        "zh-CN": "平台与接入",
+        "en-US": "Platform and access"
+      },
+      "order": 5,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/sidebar-right.zh.md",
+          "label": "右侧 Sidebar",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/sidebar-right.md",
+          "label": "Right Sidebar",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.subsystems.conversation",
       "route": "/reference/subsystems/conversation",
       "module": "reference",
@@ -1816,7 +1944,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 4,
+      "order": 6,
       "outline": [
         2,
         3
@@ -1844,7 +1972,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 5,
+      "order": 7,
       "outline": [
         2,
         3
@@ -1872,7 +2000,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 6,
+      "order": 8,
       "outline": [
         2,
         3
@@ -1900,7 +2028,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 7,
+      "order": 9,
       "outline": [
         2,
         3
@@ -1928,7 +2056,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 8,
+      "order": 10,
       "outline": [
         2,
         3
@@ -1956,7 +2084,7 @@
         "zh-CN": "平台与接入",
         "en-US": "Platform and access"
       },
-      "order": 9,
+      "order": 11,
       "outline": [
         2,
         3
@@ -2177,6 +2305,31 @@
       }
     },
     {
+      "id": "reference.experimental-persistence-catalog",
+      "route": "/reference/experimental-persistence-catalog",
+      "module": "reference",
+      "section": {
+        "zh-CN": "生成参考",
+        "en-US": "Generated reference"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/experimental-persistence-catalog.zh.md",
+          "label": "实验性持久化记录",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/experimental-persistence-catalog.md",
+          "label": "Experimental persistence",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.cordis-api.context",
       "route": "/reference/cordis-api/context",
       "module": "reference",
@@ -2377,6 +2530,31 @@
       }
     },
     {
+      "id": "reference.cookbook.contributing-system-messages",
+      "route": "/reference/cookbook/contributing-system-messages",
+      "module": "reference",
+      "section": {
+        "zh-CN": "开发手册",
+        "en-US": "Cookbook"
+      },
+      "order": 2,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/cookbook/contributing-system-messages.zh.md",
+          "label": "贡献系统消息",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/cookbook/contributing-system-messages.md",
+          "label": "Contributing system messages",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.cookbook.adding-an-llm-adapter",
       "route": "/reference/cookbook/adding-an-llm-adapter",
       "module": "reference",
@@ -2384,7 +2562,7 @@
         "zh-CN": "开发手册",
         "en-US": "Cookbook"
       },
-      "order": 2,
+      "order": 3,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -2409,18 +2587,18 @@
         "zh-CN": "开发手册",
         "en-US": "Cookbook"
       },
-      "order": 3,
+      "order": 4,
       "outline": null,
       "locales": {
         "zh-CN": {
           "source": "docs/cookbook/adding-a-settings-card.zh.md",
-          "label": "新增设置卡片",
+          "label": "新增设置页",
           "content_locale": "zh-CN",
           "source_kind": "official"
         },
         "en-US": {
           "source": "docs/cookbook/adding-a-settings-card.md",
-          "label": "Adding a settings card",
+          "label": "Adding a settings page",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -2434,7 +2612,7 @@
         "zh-CN": "开发手册",
         "en-US": "Cookbook"
       },
-      "order": 4,
+      "order": 5,
       "outline": null,
       "locales": {
         "zh-CN": {

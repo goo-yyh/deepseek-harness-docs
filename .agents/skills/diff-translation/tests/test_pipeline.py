@@ -10,6 +10,7 @@ import json
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 
@@ -96,12 +97,94 @@ class ClassificationTests(unittest.TestCase):
         result = module.classify_checkout(root, lock)
         self.assertEqual(result["blockers"][0]["kind"], "control_changed")
 
+    def test_catalog_review_compares_frozen_publication_not_only_manifest(self) -> None:
+        root, _, temporary = self.fixture()
+        self.addCleanup(temporary.cleanup)
+        official = [
+            {"locale": "root", "source": "docs/guide.zh.md", "contentLocale": "zh-CN"},
+            {"locale": "en", "source": "docs/guide.md", "contentLocale": "en-US"},
+        ]
+        manifest = {"pages": [{"locales": {
+            "zh-CN": {"source": "docs/guide.zh.md", "content_locale": "zh-CN"},
+            "en-US": {"source": "docs/guide.md", "content_locale": "en-US"},
+        }}]}
+        result = subprocess.CompletedProcess([], 0, stdout=json.dumps(official), stderr="")
+        with mock.patch.object(module, "run_command", return_value=result):
+            self.assertEqual(module.compare_official_catalog(root, root, manifest), [])
+            manifest["pages"][0]["locales"]["zh-CN"]["source"] = "docs/other.zh.md"
+            self.assertIn("differs from frozen official publication", module.compare_official_catalog(root, root, manifest)[0])
+
+    def test_catalog_inspection_runs_with_real_typescript_control(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            checkout = Path(temporary)
+            write(checkout / "package.json", '{"type":"module"}\n')
+            write(checkout / "website/docs.ts", 'export const docsPages = [{ locale: "en", source: "docs/a.md", contentLocale: "en-US" }]\n')
+            manifest = {"pages": [{"locales": {"en-US": {"source": "docs/a.md", "content_locale": "en-US"}}}]}
+            self.assertEqual(module.compare_official_catalog(SCRIPT.resolve().parents[4], checkout, manifest), [])
+
     def test_pair_mismatch_blocks(self) -> None:
         root, lock, temporary = self.fixture()
         self.addCleanup(temporary.cleanup)
         write(root / "docs/guide.zh.md", "# 未确认的改动\n")
         result = module.classify_checkout(root, lock)
         self.assertTrue(any(item["kind"] == "pair_invalid" for item in result["blockers"]))
+
+    def test_section_record_uses_official_verifier_and_fails_closed(self) -> None:
+        root, lock, temporary = self.fixture()
+        self.addCleanup(temporary.cleanup)
+        write(root / "docs/guide.i18n.yaml", "/:\n  en: 0123456789abcdef\n  zh: fedcba9876543210\n")
+        write(root / "scripts/verify-translation-pairing.ts", "// verifier fixture\n")
+        passed = subprocess.CompletedProcess([], 0, stdout="ok", stderr="")
+        failed = subprocess.CompletedProcess([], 1, stdout="", stderr="unconfirmed section")
+        with mock.patch.object(module, "run_command", return_value=passed) as command:
+            self.assertEqual(module.validate_pair_records(root, lock["pairing_records"]), [])
+            self.assertIn("docs/guide.md", command.call_args.args[0])
+        with mock.patch.object(module, "run_command", return_value=failed):
+            self.assertIn("unconfirmed section", module.validate_pair_records(root, lock["pairing_records"])[0])
+        (root / "scripts/verify-translation-pairing.ts").unlink()
+        self.assertIn("requires the frozen official verifier", module.validate_pair_records(root, lock["pairing_records"])[0])
+
+    def test_section_format_transition_requires_review(self) -> None:
+        root, lock, temporary = self.fixture()
+        self.addCleanup(temporary.cleanup)
+        write(root / "docs/guide.i18n.yaml", "/:\n  en: 0123456789abcdef\n  zh: fedcba9876543210\n")
+        write(root / "scripts/verify-translation-pairing.ts", "// verifier fixture\n")
+        with mock.patch.object(module, "run_command", return_value=subprocess.CompletedProcess([], 0, stdout="ok", stderr="")):
+            result = module.classify_checkout(root, lock)
+        self.assertEqual(result["pairing_format_transition"], {"before": ["blob"], "after": ["section"]})
+        self.assertIn("pairing_format_changed", [item["kind"] for item in result["blockers"]])
+
+    def test_fingerprint_ignores_generated_output_but_tracks_inputs(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            write(root / "config/input.json", "first")
+            initial, _ = module.input_fingerprint(root)
+            for name in ("dist/index.html", ".astro/cache", "src/content/docs/a.md", "public/assets/docs/a.png", ".superdesign/resume.json", ".env.local", ".playwright-cli/session", "output/playwright/image.png", "debug.log"):
+                write(root / name, "generated")
+            self.assertEqual(module.input_fingerprint(root)[0], initial)
+            write(root / "config/input.json", "second")
+            self.assertNotEqual(module.input_fingerprint(root)[0], initial)
+
+    def test_browser_evidence_binds_inputs_and_screenshot_bytes(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            run = root / ".docs-source/runs/browser-test"
+            write(root / "config/upstream-lock.json", '{"commit":"abc"}\n')
+            screenshot = run / "evidence/screenshots/page.png"
+            write(screenshot, "image fixture")
+            digest = module.sha256_file(screenshot)
+            fingerprint, _ = module.input_fingerprint(root)
+            discovery = {"status": "ready", "source_changes": [{"path": "docs/a.md", "state": "changed"}]}
+            evidence = {"status": "passed", "run_id": "browser-test", "input_fingerprint": fingerprint,
+                        "checks": [{"route": "/start", "viewport": viewport, "theme": theme, "source_paths": ["docs/a.md"], "screenshot": "evidence/screenshots/page.png", "screenshot_sha256": digest} for viewport, theme in [("desktop", "light"), ("mobile", "dark")]]}
+            module.validate_browser_evidence(root, run, discovery, evidence)
+            screenshot.write_text("tampered")
+            with self.assertRaisesRegex(module.SyncError, "screenshot"):
+                module.validate_browser_evidence(root, run, discovery, evidence)
+            screenshot.write_text("image fixture")
+            write(root / "config/upstream-lock.json", '{"commit":"changed"}\n')
+            with self.assertRaisesRegex(module.SyncError, "does not match current inputs"):
+                module.validate_browser_evidence(root, run, discovery, evidence)
 
 
 class ImmutableRunTests(unittest.TestCase):
@@ -112,6 +195,8 @@ class ImmutableRunTests(unittest.TestCase):
             upstream = base / "upstream"
             write(mirror / "config/upstream-lock.json", json.dumps({"commit": "0" * 40}))
             write(mirror / "config/docs-manifest.json", json.dumps({"pages": []}))
+            write(mirror / "config/source-segments.json", '{"segments":[]}\n')
+            write(mirror / "config/content-map.json", '{"target_pages":[]}\n')
             upstream.mkdir()
             subprocess.run(["git", "init", "-q", upstream], check=True)
             subprocess.run(["git", "-C", upstream, "config", "user.name", "Test"], check=True)
@@ -128,6 +213,11 @@ class ImmutableRunTests(unittest.TestCase):
             )
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(module.command_prepare(first), 0)
+            frozen = mirror / ".docs-source/runs/2026-08-16-source/checkout/docs/a.md"
+            frozen.write_text("modified\n")
+            with self.assertRaisesRegex(module.SyncError, "modified or untracked"):
+                module.validate_official_checkout(frozen.parents[1], allow_test_upstream=True)
+            frozen.write_text("frozen\n")
             write(
                 mirror / ".docs-source/runs/2026-08-16-source/evidence/browser.json",
                 json.dumps({"run_id": "2026-08-16-source", "status": "passed"}),
@@ -154,6 +244,11 @@ class ImmutableRunTests(unittest.TestCase):
             )
             self.assertEqual(evidence["run_id"], "2026-08-16-recovery")
             self.assertEqual(evidence["recovered_from"], "2026-08-16-source")
+            snapshot = mirror / ".docs-source/runs/2026-08-16-source/baseline/source-segments.json"
+            snapshot.write_text('{"segments":["tampered"]}\n')
+            third = argparse.Namespace(repo_root=str(mirror), run_id="2026-08-16-invalid", recovery_run_id="2026-08-16-source", upstream_path=None, allow_test_upstream=True)
+            with self.assertRaisesRegex(module.SyncError, "recovery baseline source-segments.json differs"):
+                module.command_prepare(third)
 
     def test_catalog_review_requires_recovery(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -171,6 +266,50 @@ class ImmutableRunTests(unittest.TestCase):
                     {"control_changes": [], "source_changes": []},
                     root / "review.json",
                 )
+
+    def test_reviewed_catalog_is_staged_without_changing_active_manifest(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            run = root / ".docs-source/runs/recovery"
+            (run / "checkout").mkdir(parents=True)
+            write(root / ".docs-source/runs/source/reports/discovery.json", json.dumps({"status": "blocked"}))
+            active = root / "config/docs-manifest.json"
+            write(active, json.dumps({"upstream_commit": "old", "pages": []}))
+            candidate = root / "candidate.json"
+            write(candidate, json.dumps({"upstream_commit": "new", "pages": []}))
+            review = root / "review.json"
+            write(review, json.dumps({"status": "accepted", "baseline_commit": "old", "upstream_commit": "new", "manifest_sha256": module.sha256_file(candidate), "control_changes": [], "added_sources": [], "removed_sources": [], "pairing_format_transition": None}))
+            with mock.patch.object(module, "compare_official_catalog", return_value=[]):
+                result = module.accept_catalog_review(root, run, {"recovery": {"source_run_id": "source"}, "baseline_commit": "old", "upstream_commit": "new"}, {"published_sources": []}, {"control_changes": [], "source_changes": [], "pairing_format_transition": None}, review, candidate)
+            self.assertEqual(json.loads(active.read_text())["upstream_commit"], "old")
+            self.assertEqual(json.loads((run / result["reviewed_manifest"]).read_text())["upstream_commit"], "new")
+
+    def test_failed_promotion_restores_catalog_and_source(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            run = root / ".docs-source/runs/rollback-test"
+            write(root / "config/upstream-lock.json", '{"commit":"old"}\n')
+            write(root / "config/docs-manifest.json", '{"upstream_commit":"old"}\n')
+            write(root / "docs/a.md", "old\n")
+            write(root / "LICENSE", "old license\n")
+            write(root / "public/wordmark.svg", "old wordmark\n")
+            write(root / "public/favicon.svg", "old favicon\n")
+            write(run / "run.json", '{}')
+            write(run / "reports/discovery.json", json.dumps({"status": "ready", "catalog_review": "reports/catalog-review.json"}))
+            reviewed = run / "reports/reviewed-manifest.json"
+            write(reviewed, '{"upstream_commit":"new"}\n')
+            write(run / "reports/catalog-review.json", json.dumps({"manifest_sha256": module.sha256_file(reviewed)}))
+            write(run / "checkout/docs/a.md", "new\n")
+            write(run / "checkout/LICENSE", "new license\n")
+            write(run / "checkout/website/public/wordmark.svg", "new wordmark\n")
+            write(run / "checkout/website/public/favicon.svg", "new favicon\n")
+            args = argparse.Namespace(repo_root=str(root), run_id="rollback-test")
+            with mock.patch.object(module, "validate_frozen_checkout"), mock.patch.object(module, "run_command", side_effect=module.SyncError("capture failed")):
+                with self.assertRaisesRegex(module.SyncError, "capture failed"):
+                    module.command_apply(args)
+            self.assertEqual((root / "docs/a.md").read_text(), "old\n")
+            self.assertEqual(json.loads((root / "config/docs-manifest.json").read_text())["upstream_commit"], "old")
+            self.assertEqual(json.loads((root / "config/upstream-lock.json").read_text())["commit"], "old")
 
     def test_result_requires_passed_verification(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

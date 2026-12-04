@@ -12,6 +12,7 @@ import {
   type SeoMetadata,
 } from './projection-model.ts'
 import { validateNavigation, type NavigationConfig } from './navigation-model.ts'
+import { hasForbiddenPublicAttribution } from './public-attribution.ts'
 
 interface ProjectionOutput {
   upstream_commit: string
@@ -90,13 +91,7 @@ for (const page of output.pages) {
   const bytes = readFileSync(resolve(repoRoot, page.output))
   if (sha256(bytes) !== page.output_sha256) errors.push(`${page.output} differs from its projection receipt.`)
   const markdown = bytes.toString('utf8')
-  const forbiddenPublicTokens = [
-    ['source', 'attribution'].join('-'),
-    ['data', 'source', 'commit'].join('-'),
-    'isBasedOn',
-    '"citation"',
-  ]
-  if (forbiddenPublicTokens.some(token => markdown.includes(token))) {
+  if (hasForbiddenPublicAttribution(markdown)) {
     errors.push(`${page.output} exposes upstream attribution or source metadata.`)
   }
 }

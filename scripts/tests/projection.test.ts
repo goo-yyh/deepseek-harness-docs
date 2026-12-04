@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { resolve } from 'node:path'
 import test from 'node:test'
 import { rewriteMarkdown } from '../markdown-projector.ts'
@@ -9,7 +10,7 @@ import {
   validateNavigation,
   type NavigationConfig,
 } from '../navigation-model.ts'
-import { readJson, stableJson, type ContentMap, type SegmentInventory } from '../projection-model.ts'
+import { extractPageSegments, readJson, sha256, stableJson, type ContentMap, type SegmentInventory } from '../projection-model.ts'
 
 const root = resolve(import.meta.dirname, '../..')
 const inventory = readJson<SegmentInventory>(resolve(root, 'config/source-segments.json'))
@@ -47,15 +48,18 @@ test('keeps the audited second-level menu taxonomy stable', () => {
 })
 
 test('keeps explicit pre-heading anchors with the owned section', () => {
-  for (const segmentId of [
-    'develop.cordis-tutorial#section-003',
-    'reference.subsystems.llm-streaming#section-001',
-    'reference.subsystems.session#section-013',
-  ]) {
-    const segment = inventory.segments.find(candidate => candidate.locale === 'en-US' && candidate.segment_id === segmentId)
-    assert.ok(segment, segmentId)
-    const raw = readFileSync(resolve(root, segment.source_path), 'utf8').slice(segment.start_offset, segment.end_offset).trim()
-    assert.match(raw, /^<a id="[^"]+"><\/a>\s+## /)
+  const directory = mkdtempSync(resolve(tmpdir(), 'dsh-segment-test-'))
+  try {
+    const raw = '# Example\n\nIntroduction.\n\n<a id="stable"></a>\n\n## Section\n\nContent.\n'
+    writeFileSync(resolve(directory, 'page.md'), raw)
+    const source = { path: 'page.md', git_blob: 'fixture', sha256: sha256(raw), bytes: Buffer.byteLength(raw) }
+    const page: any = { id: 'example', locales: { 'en-US': { source: 'page.md', content_locale: 'en-US' } } }
+    const segments = extractPageSegments(directory, page, 'en-US', new Map([['page.md', source]]))
+    const section = segments.find(segment => segment.kind === 'section')
+    assert.ok(section)
+    assert.match(raw.slice(section.start_offset, section.end_offset).trim(), /^<a id="stable"><\/a>\s+## Section/)
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
   }
 })
 

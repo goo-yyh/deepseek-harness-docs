@@ -101,12 +101,12 @@
     "providers": {
       "zh-CN": {
         "title": "配置模型",
-        "description": "打开 设置 → 模型 。DeepSeek 卡片提供一个 API 密钥字段；输入密钥并保存。 模型页：DeepSeek 卡片，以及添加提供方与添加自定义提供方两个入口 密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。密钥存储在 $DSH_HOME/.credentials.yaml…",
+        "description": "打开 设置 → 模型 。DeepSeek API 卡片提供一个 API 密钥字段；输入密钥并保存。 模型页：DeepSeek 卡片，及其下方的添加模型提供商入口 密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。密钥存储在 $DSH_HOME/.credentials.yaml…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Configure models",
-        "description": "Open Settings → Models . The DeepSeek card exposes one API-key field; enter the key and save it. The Models page: the DeepSeek card, with Add provider…",
+        "description": "Open Settings → Models . The DeepSeek API card exposes one API-key field; enter the key and save it. The Models page: the DeepSeek card, with Add model…",
         "indexability": "index"
       }
     },
@@ -269,12 +269,12 @@
     "practice.dynamic-cordis": {
       "zh-CN": {
         "title": "用 Cordis 工具扩展运行中的智能体",
-        "description": "使用仓库内 overlay 启动浏览器界面： pnpm dsh web --patch apps/cli/config/examples/cordis/cordis.yml 该命令需要模型凭据。 Cordis 工具参考 定义了四类约定：工具参数、存续时间、清理行为和安全性。",
+        "description": "启动 Web profile 并选择创造模式。准备一个可访问且提供 ping 的 Streamable HTTP MCP 服务器，将其实际端点填入以下提示词： 将 <endpoint> 处的 MCP 服务器配置到当前 profile，命名为 demo 。立即启用它的工具，然后调用它的 ping…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Extend a running agent with Cordis tools",
-        "description": "Start the browser interface with the checked-in overlay: pnpm dsh web --patch apps/cli/config/examples/cordis/cordis.yml The command requires a model…",
+        "description": "Start the Web profile and select Creator mode. With a reachable Streamable HTTP MCP server that exposes ping , send this prompt using its actual…",
         "indexability": "index"
       }
     },
@@ -401,24 +401,12 @@
     "subsystems.scope": {
       "zh-CN": {
         "title": "作用域注册",
-        "description": "ScopeKey 是一个不透明的对象身份标识。已交付的 agent loop（智能体循环）使用活跃的 Agent 对象作为自身的 key，但该原语从不检视该对象。 /** An opaque, identity-compared scope key. */ type ScopeKey = object…",
+        "description": "<a id=\"identity-and-dispatch-carrier\"> </a> ScopeKey 是一个不透明的对象身份标识。已交付的 agent loop（智能体循环）使用活跃的 Agent 对象作为自身的 key，但该原语从不检视该对象。 /** An opaque…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Scoped Registration",
         "description": "ScopeKey is an opaque object identity. The shipped loop uses the live Agent object as its own key, but the primitive never inspects the object. /** An…",
-        "indexability": "index"
-      }
-    },
-    "subsystems.invariants": {
-      "zh-CN": {
-        "title": "运行时不变式",
-        "description": "/** Runtime invariant selection configured on the service plugin. */ interface Config { /** Global switch; defaults to `true`. */ readonly enabled?…",
-        "indexability": "index"
-      },
-      "en-US": {
-        "title": "Runtime Invariants",
-        "description": "/** Runtime invariant selection configured on the service plugin. */ interface Config { /** Global switch; defaults to `true`. */ readonly enabled?…",
         "indexability": "index"
       }
     },
@@ -473,31 +461,31 @@
     "subsystems.session-projection": {
       "zh-CN": {
         "title": "会话投影",
-        "description": "SessionProjectionStateMap 是 host 侧折叠状态的 merge-extensible 类型表， SessionProjectionMap 则继续表示客户端可见的全量值。领域为每个状态 key 贡献一个 ProjectionDefinition ； wire 块使该 key…",
+        "description": "ProjectionDefinition<K, S> 在各单元内部携带宿主状态类型；注册从 stateSchema 推导 S ，并返回 ProjectionHandle<S> 。只有客户端可见的 key 合并到 SessionProjectionMap ，由它约束对应的全量值。 wire…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Session Projections",
-        "description": "SessionProjectionStateMap is the merge-extensible table of host fold states, while SessionProjectionMap retains the client-visible whole values. A domain…",
+        "description": "ProjectionDefinition<K, S> carries each unit's host state type locally; registration infers S from stateSchema and returns ProjectionHandle<S> . Only…",
         "indexability": "index"
       }
     },
     "subsystems.persistence": {
       "zh-CN": {
         "title": "会话持久化",
-        "description": "每一次日志读写都经由句柄流动，绝不经由按 id 寻址的服务方法：句柄是未来跨进程写租约将要把守的那扇唯一的门。一种句柄类型同时服务两种访问——在 read 句柄上执行修改是运行时的 SessionReadOnlyError ，而非类型层面的拆分——而进程内单写者所有权使得在已有活跃持有者时第二次…",
+        "description": "每一次日志读写都经由句柄流动，绝不经由按 id 寻址的服务方法：句柄是跨进程写租约把守的唯一入口。读取会返回调用方独占的外层 slice，以及由生产者建立的 event value 别名状态。一种句柄类型同时服务两种访问——在 read 句柄上执行修改是运行时的 SessionReadOnlyError…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Session Persistence",
-        "description": "Every log read and write flows through a handle, never through id-addressed service methods: the handle is the single door a future cross-process write…",
+        "description": "Every log read and write flows through a handle, never through id-addressed service methods: the handle is the single door the cross-process write lease…",
         "indexability": "index"
       }
     },
     "subsystems.spill": {
       "zh-CN": {
         "title": "spill 存储",
-        "description": "saveText 是唯一的服务操作：原样持久保存 content ，并返回不透明的定位符、后端提供的检索提示和准确字节数。请求携带保存时的存储命名空间（ owner ）、生成内容的工具和调用（ source ，用于命名和检查，而非访问控制）以及后端可用作命名提示的 suggestedName…",
+        "description": "saveText 是唯一的服务操作：原样持久保存 content ，并返回不透明的定位符、后端提供的检索提示和精确字节数。请求携带保存时的存储命名空间（ owner ）、描述性的生产者来源信息（ source ，绝非访问控制）以及后端可用作命名提示而非路径的 suggestedName…",
         "indexability": "index"
       },
       "en-US": {
@@ -545,12 +533,12 @@
     "subsystems.system-prompt": {
       "zh-CN": {
         "title": "系统提示词组装",
-        "description": "AssembleContext 标识一次组装所解析的作用域层，并可携带该请求的显式控制信号。它可合并扩展： dsh-agent 添加可选字段 agent ，用于携带当前的 agent（智能体）实例； assembleContextFor(agent, signal)…",
+        "description": "AssembleContext 标识一次组装的作用域及可选接收 Session。传入 Session 时，组装结果的 systemUpdates() 在调用时将捕获的段与该 Session 的已提交状态比较；未传入时，它不返回写入。该上下文可合并扩展： dsh-agent 添加可选字段 agent 和…",
         "indexability": "index"
       },
       "en-US": {
         "title": "System Prompt Assembly",
-        "description": "AssembleContext identifies the scope layer one assembly resolves and may carry the explicit control signal for that request. It is merge-extensible…",
+        "description": "AssembleContext identifies the scope and optional Session receiving one assembly. With a Session, the assembly’s systemUpdates() compares the captured…",
         "indexability": "index"
       }
     },
@@ -569,7 +557,7 @@
     "subsystems.tools": {
       "zh-CN": {
         "title": "工具",
-        "description": "由一个 ToolSchema （面向模型的字段）、必需的规范输出声明、 execute 函数、仅供宿主使用的调度器元数据、可选的最终内容回调和可选 UI 展示函数组成。注册表持有这些定义，循环通过它们分派调用。注册表的 schemas() 通过显式允许列表构建面向模型的 ToolSchema[]…",
+        "description": "由一个 ToolSchema （面向模型的字段）、必需的规范输出声明、 execute 函数、仅供宿主使用的调度器元数据、可选的最终内容回调和可选 UI 展示函数组成。注册表持有这些定义，循环通过它们分派调用。 projectToolSchema() 通过显式允许列表构建每个面向模型的…",
         "indexability": "index"
       },
       "en-US": {
@@ -617,12 +605,12 @@
     "subsystems.jobs": {
       "zh-CN": {
         "title": "后台任务运行时",
-        "description": "JobId 是按 <kind>-N 生成的 品牌化 id 。访问控制依赖拥有者授权，而非 id 的保密性。 JobKind 派生自可合并扩展的 map；注册表将各个 kind 视为不透明的 id 命名空间。 /** * Producer-defined job kinds. Plugins extend…",
+        "description": "JobId 是按 <kind>-<short-uuid> 生成的 品牌化 id ，kind 后是 UUID 的 16 位小写十六进制字符。访问控制依赖拥有者授权，而非 id 的保密性。 JobKind 派生自可合并扩展的 map；注册表将各个 kind 视为不透明的 id 命名空间。 /** *…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Background Task Runtime",
-        "description": "JobId is a branded id generated as <kind>-N . Access control relies on owner authorization, not id secrecy. JobKind derives from a merge-extensible map…",
+        "description": "JobId is a branded id generated as <kind>-<short-uuid> with 16 lowercase UUID hex characters after the kind. Access control relies on owner…",
         "indexability": "index"
       }
     },
@@ -647,18 +635,6 @@
       "en-US": {
         "title": "LSP navigation",
         "description": "The seam and model expose exactly four semantic queries; the union is closed, so adding one is a compile-enforced change across the seam, providers, and…",
-        "indexability": "index"
-      }
-    },
-    "subsystems.code-runtime": {
-      "zh-CN": {
-        "title": "代码运行时",
-        "description": "CodeRunRequest 携带 运行时要处理的一切内容 。按照「包边界处显式优于隐式」的规则，默认值（时间预算、输出上限）来自实现的已校验配置，绝不是 run() 内部隐藏的 ?? ： /** * One run: the program source plus everything the…",
-        "indexability": "index"
-      },
-      "en-US": {
-        "title": "Code Runtime",
-        "description": "A CodeRunRequest carries everything the runtime acts on — per the \"explicit > implicit at package boundaries\" rule, defaulting (time budgets, output…",
         "indexability": "index"
       }
     },
@@ -701,12 +677,12 @@
     "subsystems.subagent": {
       "zh-CN": {
         "title": "Subagent",
-        "description": "提供方通过一个静态描述符公布其 启动时 功能，服务会在单次 run 存在之前即行检查；如果请求依赖提供方不具备的功能，会被明确拒绝（ SubagentError('UNSUPPORTED_CAPABILITY') ），绝不会被接受后静默忽略。这些 flag 仅描述单次 start()…",
+        "description": "所有后端都使用 startActivation。能力标记校验请求选项；prepareContinuable 选择本地 Agent 创建，start 选择一次外部执行。面向模型的工具采用 parent 回传。Workflow 与 code mode 消费者可以等待 caller…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Subagent",
-        "description": "A provider advertises its start-time features on a static descriptor the service checks BEFORE a one-shot run exists; a request that needs one the…",
+        "description": "Every backend uses startActivation. Capability flags validate request options; prepareContinuable selects local Agent creation, while start selects one…",
         "indexability": "index"
       }
     },
@@ -725,12 +701,12 @@
     "subsystems.permission-presets": {
       "zh-CN": {
         "title": "权限预设",
-        "description": "预设是一个表键，映射到一个沙箱／审批组合，外加可选的客户端展示信息；默认预设表自带 workspace-write （ workspace-write + ask ）和 danger-full-access （ danger-full-access + never ）。 /** One preset's…",
+        "description": "预设把一个稳定 key 映射到一组沙箱／审批组合，外加可选的客户端展示信息。默认配置表自带 workspace-write （ workspace-write + ask ）和 danger-full-access （ danger-full-access + never ）； custom 与 auto…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Permission Presets",
-        "description": "A preset is a table key mapping to one sandbox/approval bundle plus optional client presentation; the default table ships workspace-write (…",
+        "description": "A preset maps one stable key to a sandbox/approval bundle plus optional client presentation. The default configured table ships workspace-write (…",
         "indexability": "index"
       }
     },
@@ -749,12 +725,12 @@
     "subsystems.plan": {
       "zh-CN": {
         "title": "计划模式",
-        "description": "plan/mode （ { active: boolean } ）是仅记日志、整值替换的 会话事件 ：持久且可回放，绝不进入模型 transcript（文本记录）。可选注册的 plan 单元折叠已提交模式、命令结算结果和最近一次请求头记录的模式。 ctx.planMode 通过 stateOf()…",
+        "description": "plan/mode （ { active: boolean } ）是仅记日志、整值替换的 会话事件 ：持久且可回放，绝不进入模型 transcript（文本记录）。 plan 单元折叠已提交模式、命令结算结果和最近一次请求头记录的模式。 ctx.planMode 要求注册表存在，并在激活期间等待 plan…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Plan Mode",
-        "description": "plan/mode ( { active: boolean } ) is a log-only, whole-value-replace session event : durable and replayable, never in the model transcript. The…",
+        "description": "plan/mode ( { active: boolean } ) is a log-only, whole-value-replace session event : durable and replayable, never in the model transcript. The plan unit…",
         "indexability": "index"
       }
     },
@@ -773,12 +749,12 @@
     "subsystems.commands": {
       "zh-CN": {
         "title": "用户命令",
-        "description": "该服务公开一个可选的非结构化输入描述符：提示文本加图片接受标志。命令的可用性由插件组合决定：每个消费注册表的适配器都会看到全部生效定义。 /** Immutable metadata for a command's optional unstructured input. */ interface…",
+        "description": "该服务公开一个可选的非结构化输入描述符：提示文本加附件接受标志。命令的可用性由插件组合决定：每个消费注册表的适配器都会看到全部生效定义。 /** Immutable metadata for a command's optional unstructured input. */ interface…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Human Commands",
-        "description": "The service exposes one optional unstructured-input descriptor: a hint plus an image-acceptance flag. Command availability follows plugin composition…",
+        "description": "The service exposes one optional unstructured-input descriptor: a hint plus an attachment-acceptance flag. Command availability follows plugin…",
         "indexability": "index"
       }
     },
@@ -797,12 +773,12 @@
     "subsystems.schedule": {
       "zh-CN": {
         "title": "仅限 Session 内的 Schedule",
-        "description": "ScheduleId 是 品牌化 id ，在单个 Session 内唯一且绝不复用。版本 1 支持正的安全整数 after_seconds 延时、显式的绝对 at 目标，或至少五分钟的安全整数 every_seconds 间隔。创建操作会将每个初始目标规范化为使用四位年份的 RFC 3339 UTC…",
+        "description": "<a id=\"source-instances\"> </a> Source 是拥有观测和条件状态、接收提交回调的普通 class。多个独立实例通过 ctx.schedule.submit(id, candidate): Promise<void> 提交最终的 AutomationCandidate…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Session-local Schedule",
-        "description": "ScheduleId is a branded id , unique and never reused within one Session. Version 1 supports a positive safe-integer after_seconds delay, an explicit…",
+        "description": "<a id=\"source-instances\"> </a> A Source is an ordinary class that owns observation and condition state and receives a submission callback. Multiple…",
         "indexability": "index"
       }
     },
@@ -857,12 +833,12 @@
     "subsystems.conversation": {
       "zh-CN": {
         "title": "Conversation 组装",
-        "description": "Session Controller 拥有连续的已加载逻辑 event window。每个 SessionEventLikeEntry 都是 { type: 'event', event: SessionEvent } 或 { type: 'chunks', event: ChunkRowEvent }…",
+        "description": "Session Controller 拥有连续的已加载逻辑 event window。每个 SessionEventLikeEntry 要么是表示一个持久事件的 { type: 'event', event: SessionEvent } ，要么是表示一个 Client-only…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Conversation assembly",
-        "description": "The Session Controller owns the contiguous loaded logical-event window. Each SessionEventLikeEntry is either { type: 'event', event: SessionEvent } or {…",
+        "description": "The Session Controller owns the contiguous loaded logical-event window. Each SessionEventLikeEntry is either { type: 'event', event: SessionEvent } for…",
         "indexability": "index"
       }
     },
@@ -905,12 +881,12 @@
     "subsystems.settings": {
       "zh-CN": {
         "title": "用户设置",
-        "description": "namespace 命名用户文档中一个归插件所有的分节。brand 防止调用方将设置 namespace 与在包或进程之间传递的其他 id 混用；构造时校验小写 kebab-case 语法。 /** Nominal id of one registered settings namespace. */…",
+        "description": "表单命名空间是当前 profile 中可唯一定位条目的本地 id。多个插件实例在条目 id 不同时拥有独立表单。普通字段被排除。描述符包含实际值、继承值、显式 profile 覆盖值和乐观修订号。",
         "indexability": "index"
       },
       "en-US": {
         "title": "User Settings",
-        "description": "A namespace names one plugin-owned section of the user document. The brand prevents callers from mixing settings namespaces with other ids passed between…",
+        "description": "A form namespace is the local id of a uniquely addressed entry in the active profile. Multiple plugin instances have separate forms when their entry ids…",
         "indexability": "index"
       }
     },
@@ -941,7 +917,7 @@
     "api-gateway": {
       "zh-CN": {
         "title": "API Gateway",
-        "description": "业务服务通过 @Remote 或 @RemoteScope 选择对 Client 开放的方法。未标记的方法不会进入生成的 Client 类型或运行时贡献，也不能通过 ctx.remote 调用。 @Remote 表示调用根 Host Context 中注册的 Cordis 服务。复杂的 Host…",
+        "description": "<a id=\"programming-model\"> </a> 业务服务通过 @Remote 或 @RemoteScope 选择对 Client 开放的方法。未标记的方法不会进入生成的 Client 类型或运行时贡献，也不能通过 ctx.remote 调用。 @Remote 表示调用根 Host…",
         "indexability": "index"
       },
       "en-US": {
@@ -953,19 +929,19 @@
     "config-catalog": {
       "zh-CN": {
         "title": "插件配置目录",
-        "description": "<a id=\"deepseek-aidsh-acp\"> </a> 需要： agents · llm · sessionPersistence · sessions /** Plugin config: the provider/model selection used for each…",
+        "description": "<a id=\"deepseek-aidsh-acp\"> </a> inject : agents · llm · sessionPersistence · sessions refs : Stream ( @agentclientprotocol/sdk ) source…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Plugin Config Catalog",
-        "description": "<a id=\"deepseek-aidsh-acp\"> </a> Requires: agents · llm · sessionPersistence · sessions /** Plugin config: the provider/model selection used for each…",
+        "description": "<a id=\"deepseek-aidsh-acp\"> </a> inject : agents · llm · sessionPersistence · sessions refs : Stream ( @agentclientprotocol/sdk ) source…",
         "indexability": "index"
       }
     },
     "tool-catalog": {
       "zh-CN": {
         "title": "工具 Schema 目录",
-        "description": "<a id=\"tool-package-map\"> </a> 下表将模型可见的工具名称与其背后的插件包和服务 seam 对应起来。各包章节随后给出确切的 JSON Schema。 工具包 模型可见名称 依赖 写入／影响 随产品发布的别名 部署说明…",
+        "description": "<a id=\"tool-package-map\"> </a> 下表将模型可见的工具名称与其背后的插件包和服务 seam 对应起来。各包章节随后给出确切的 JSON Schema。 工具包 模型可见名称 依赖 写入／影响 随产品发布的别名 部署说明 @deepseek-ai/dsh-im…",
         "indexability": "index"
       },
       "en-US": {
@@ -977,24 +953,24 @@
     "persistence-catalog": {
       "zh-CN": {
         "title": "会话持久化事件目录",
-        "description": "/** The appendable event-type keys of {@link SessionEventMap}, plugin-merged extensions included. */ export type SessionEventType = keyof SessionEventMap…",
+        "description": "机器可读目录 包含所有可达的规范化类型及其 SHA-256 摘要。根类型的摘要涵盖引用类型。注释、源码位置、别名、擦除的品牌标记、readonly 标记以及无语义变化的字段、联合类型或交叉类型重排不影响摘要；元组顺序、属性名称、值类型和可选性会影响摘要。摘要不变时，目录文本和源码位置仍可能产生 diff。…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Session Persistence Event Catalog",
-        "description": "/** The appendable event-type keys of {@link SessionEventMap}, plugin-merged extensions included. */ export type SessionEventType = keyof SessionEventMap…",
+        "description": "The machine inventory contains every reachable normalized type and its SHA-256 digest. Root digests include referenced types. Comments, source locations…",
         "indexability": "index"
       }
     },
     "cordis-api.context": {
       "zh-CN": {
         "title": "上下文",
-        "description": "Context.effect /** Symbol key under which a disposer exposes its {@link EffectMeta} diagnostics tree. */ static readonly effect: unique symbol…",
+        "description": "Context.root /** Symbol key of the root context: `ctx[Context.root]` is the application's root context, shared by every child context. */ static readonly…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Context",
-        "description": "Context.effect /** Symbol key under which a disposer exposes its {@link EffectMeta} diagnostics tree. */ static readonly effect: unique symbol Symbol key…",
+        "description": "Context.root /** Symbol key of the root context: `ctx[Context.root]` is the application's root context, shared by every child context. */ static readonly…",
         "indexability": "index"
       }
     },
@@ -1013,12 +989,12 @@
     "cordis-api.fiber": {
       "zh-CN": {
         "title": "Fiber",
-        "description": "单次插件应用的运行时实例。 fiber 会跟踪 ctx.plugin() 返回的插件上下文所对应的依赖状态、经过校验的配置、生命周期作用和清理操作。 源码 fiber.uid /** Unique id within the registry; 0 for the root fiber, `null`…",
+        "description": "单次插件应用的运行时实例。 fiber 会跟踪 ctx.plugin() 返回的插件上下文所对应的依赖状态、原始配置与有效配置、生命周期作用和清理操作。 源码 fiber.uid /** Unique id within the registry; 0 for the root fiber, `null`…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Fiber",
-        "description": "Runtime instance of one plugin application. A fiber tracks dependency state, validated config, lifecycle effects, and cleanup for the plugin context…",
+        "description": "Runtime instance of one plugin application. A fiber tracks dependency state, raw and effective config, lifecycle effects, and cleanup for the plugin…",
         "indexability": "index"
       }
     },
@@ -1093,12 +1069,12 @@
     "cookbook.adding-a-settings-card": {
       "zh-CN": {
         "title": "Cookbook: 新增设置卡片",
-        "description": "命名空间就是配对用的键，所以只挑一次，并在两个半侧都写出它。已经有 cordis.yml entry 的消费方应通过 ctx.settings.installSection() 注册——它把 entry 层叠在用户文档之下，并在没有挂载 settings provider 时照常工作： import…",
+        "description": "import type { Context, Volatile } from '@deepseek-ai/cordis' import z from '@deepseek-ai/schemastery' export interface Config { endpoint: Volatile<string…",
         "indexability": "index"
       },
       "en-US": {
         "title": "Cookbook: adding a settings card",
-        "description": "The namespace is the join key, so pick it once and spell it in both halves. A consumer that already has a cordis.yml entry should register through…",
+        "description": "import type { Context, Volatile } from '@deepseek-ai/cordis' import z from '@deepseek-ai/schemastery' export interface Config { endpoint: Volatile<string…",
         "indexability": "index"
       }
     },
@@ -1111,6 +1087,114 @@
       "en-US": {
         "title": "Cookbook: extension plugin shapes",
         "description": "A tool registers on ctx.tools . The annotated defineTool example (typed execute arguments, result construction, the run_in_background pattern) lives in…",
+        "indexability": "index"
+      }
+    },
+    "public-deployments": {
+      "zh-CN": {
+        "title": "公开部署",
+        "description": "--public-url 接受可带挂载前缀的 http:// 或 https:// 根，并把它归一化为以 / 结尾。它提供打印与打开的启动 URL、 DSH_WEB_URL ，以及 agent 运行时上下文中的 Web GUI URL。webserver 继续提供 origin-root…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Public deployments",
+        "description": "--public-url accepts an http:// or https:// root with an optional mount prefix and normalizes it to end in / . It supplies the printed and opened startup…",
+        "indexability": "index"
+      }
+    },
+    "desktop-uninstall-cleanup": {
+      "zh-CN": {
+        "title": "卸载 DSH 桌面端",
+        "description": "先结束使用桌面端内置 CLI（命令行界面）的命令。如果曾通过 Desktop 安装 dsh 命令，请先在应用菜单中选择 管理 dsh 命令… → 移除 。此操作移除桌面端的命令注册，不卸载独立安装的 CLI 程序。 退出 DeepSeek Harness，然后按所在平台的方式卸载： macOS： 在…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Uninstall DSH Desktop",
+        "description": "Finish any commands using Desktop's bundled CLI. If you installed the dsh command through Desktop, first select Manage dsh Command… → Remove in the…",
+        "indexability": "index"
+      }
+    },
+    "session-control": {
+      "zh-CN": {
+        "title": "跨会话消息",
+        "description": "当 Agent 需要向另一个普通 Session 发送指令或发现时，在 Web profile 中启用 session_send_message 。接收方可以属于其他 Workspace 或目录。你需要一个包含 @deepseek-ai/dsh-web-app bundle 的 profile（例如…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Cross-Session messages",
+        "description": "Enable session_send_message in a Web profile when an Agent needs to send instructions or findings to another ordinary Session. The recipient can belong…",
+        "indexability": "index"
+      }
+    },
+    "plugin-market": {
+      "zh-CN": {
+        "title": "插件索引",
+        "description": "插件索引是一个 JSON 文件，列出可安装的 DSH 组合包（bundle）及其标题、图标、作者和版本。打开实验性的 自定义插件索引 组合包后，可以在插件页的 发现 标签页中浏览索引，并在确认后安装列出的版本。要发布索引，编写或生成一个索引文件，并把它和图标文件一起放到任意静态主机上。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Plugin indexes",
+        "description": "A plugin index is one JSON file that lists installable DSH bundles with their titles, icons, authors, and versions. Turn on the experimental Custom…",
+        "indexability": "index"
+      }
+    },
+    "subsystems.ptc-runtime": {
+      "zh-CN": {
+        "title": "PTC 运行时",
+        "description": "PtcRunRequest 包含程序、绑定、取消和可选执行选择。提供方的 resolve 验证支持的选择并应用部署默认值； run 接收目录与截止选择明确的 PtcRunSpec 。省略 timeout 使用提供方默认值，数值请求封顶的经过时间预算， null…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "PTC runtime",
+        "description": "PtcRunRequest contains the program, bindings, cancellation and optional execution choices. The provider's resolve validates supported choices and applies…",
+        "indexability": "index"
+      }
+    },
+    "subsystems.client-resources": {
+      "zh-CN": {
+        "title": "客户端资源",
+        "description": "资源地址是 dsh-resource://<type>/… 形式的 URL。host 命名协议，必须是 ResourceProtocolMap 的键；路径归协议自己，由其拥有者逐段做百分号编码。需要作用域的协议把作用域放进路径： file 协议的地址形如…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Client resources",
+        "description": "A resource address is a dsh-resource://<type>/… URL. The host names the protocol and must be a key of ResourceProtocolMap ; the path is the protocol's…",
+        "indexability": "index"
+      }
+    },
+    "subsystems.sidebar-right": {
+      "zh-CN": {
+        "title": "右侧 Sidebar",
+        "description": "每个会话恰有一个停靠面，保存在会话作用域的 slot store 里、由 rightbar.session 绘制。root 作用域的 rightbar 控制器为选中 Session 和拥有已初始化 keepMounted 正文的后台 Session 保留独立席位；只有前台 Conversation…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Right Sidebar",
+        "description": "One docking surface exists per Session, held in a session-scoped slot store and drawn by rightbar.session . The root-scoped rightbar controller retains…",
+        "indexability": "index"
+      }
+    },
+    "experimental-persistence-catalog": {
+      "zh-CN": {
+        "title": "实验性持久化记录",
+        "description": "这些当前源码中的 PluginRecordMap 声明描述实验性包拥有的 ignorable、仅日志记录。载荷类型注解链接到所属源码，不展开引用类型。记录不进入已知事件集合、持久化 schema 指纹或兼容性历史；格式迁移以尽力而为的方式保留它们。 运行 pnpm run…",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Experimental persistence",
+        "description": "These current-source PluginRecordMap declarations describe ignorable, log-only records owned by experimental packages. Payload annotations link to their…",
+        "indexability": "index"
+      }
+    },
+    "cookbook.contributing-system-messages": {
+      "zh-CN": {
+        "title": "贡献系统消息",
+        "description": "通过 ctx.systemPrompt.section() 注册具名指令，已接受的 agent（智能体）步骤会首次引入指令、发送变化后的文本，并在其拥有者卸载后撤回指令。本教程假定你已有一个挂载在 dsh 配置中的 Cordis 插件，且配置提供 systemPrompt ；创建插件的步骤见 包检查清单 。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Contributing system messages",
+        "description": "Register named instructions with ctx.systemPrompt.section() so accepted agent steps introduce them, send changed text, and retire them after their owner…",
         "indexability": "index"
       }
     }
