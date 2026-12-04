@@ -25,6 +25,7 @@ ADAPTED_CONTROLS = {"scripts/project-doc-site.ts"}
 EXCLUDED_FINGERPRINT_PARTS = {
     ".git",
     ".docs-source",
+    "diff",
     ".vercel",
     "node_modules",
     ".dist",
@@ -306,10 +307,7 @@ def command_prepare(args: argparse.Namespace) -> int:
             shutil.copytree(source_run / "evidence", run / "evidence")
             browser_evidence = run / "evidence/browser.json"
             if browser_evidence.is_file():
-                evidence = read_json(browser_evidence)
-                evidence["run_id"] = args.run_id
-                evidence["recovered_from"] = args.recovery_run_id
-                write_json_atomic(browser_evidence, evidence)
+                browser_evidence.rename(run / f"evidence/inherited-browser-{args.recovery_run_id}.json")
         write_json_atomic(
             root / ".docs-source/current.json",
             {"schema_version": 1, "run_id": args.run_id, "updated_at": utc_now()},

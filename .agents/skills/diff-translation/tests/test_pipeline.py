@@ -159,7 +159,7 @@ class ClassificationTests(unittest.TestCase):
             root = Path(temporary)
             write(root / "config/input.json", "first")
             initial, _ = module.input_fingerprint(root)
-            for name in ("dist/index.html", ".astro/cache", "src/content/docs/a.md", "public/assets/docs/a.png", ".superdesign/resume.json", ".env.local", ".playwright-cli/session", "output/playwright/image.png", "debug.log"):
+            for name in ("dist/index.html", ".astro/cache", "src/content/docs/a.md", "public/assets/docs/a.png", ".superdesign/resume.json", ".env.local", ".playwright-cli/session", "output/playwright/image.png", "debug.log", "diff/result.md"):
                 write(root / name, "generated")
             self.assertEqual(module.input_fingerprint(root)[0], initial)
             write(root / "config/input.json", "second")
@@ -240,10 +240,10 @@ class ImmutableRunTests(unittest.TestCase):
             self.assertEqual(metadata["recovery"]["source_run_id"], "2026-08-16-source")
             self.assertEqual(metadata["baseline_commit"], "0" * 40)
             evidence = json.loads(
-                (mirror / ".docs-source/runs/2026-08-16-recovery/evidence/browser.json").read_text()
+                (mirror / ".docs-source/runs/2026-08-16-recovery/evidence/inherited-browser-2026-08-16-source.json").read_text()
             )
-            self.assertEqual(evidence["run_id"], "2026-08-16-recovery")
-            self.assertEqual(evidence["recovered_from"], "2026-08-16-source")
+            self.assertEqual(evidence["run_id"], "2026-08-16-source")
+            self.assertFalse((mirror / ".docs-source/runs/2026-08-16-recovery/evidence/browser.json").exists())
             snapshot = mirror / ".docs-source/runs/2026-08-16-source/baseline/source-segments.json"
             snapshot.write_text('{"segments":["tampered"]}\n')
             third = argparse.Namespace(repo_root=str(mirror), run_id="2026-08-16-invalid", recovery_run_id="2026-08-16-source", upstream_path=None, allow_test_upstream=True)

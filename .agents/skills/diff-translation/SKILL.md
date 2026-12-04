@@ -34,7 +34,10 @@ is limited to locked official Simplified Chinese and English sources.
   pass against the same input fingerprint.
 - Recovery uses `prepare --recovery-run-id`; it reuses the frozen checkout and
   baseline, never refetches different bytes. Chained recovery after apply or
-  verification also retains the original pre-sync baseline and browser evidence.
+  verification retains the original pre-sync baseline and browser evidence.
+  Imported evidence is preserved as inherited evidence; import a new receipt
+  bound to the current fingerprint after confirming that the screenshots still
+  cover the current rendered inputs, or capture fresh evidence if they do not.
 - Publication, Git, deployment, IndexNow, and search-engine requests remain
   separate actions and require their normal authorization.
 
