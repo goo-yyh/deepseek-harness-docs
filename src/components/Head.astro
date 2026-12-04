@@ -17,6 +17,7 @@ starlightRoute.head = starlightRoute.head.filter(({ tag, attrs }) => !(tag === '
 
 <script>
   import mermaid from 'mermaid'
+  import { initTableScroll } from '../integrations/table-scroll'
 
   const renderMermaid = async () => {
     const diagrams = document.querySelectorAll<HTMLElement>('[data-mermaid-source]:not([data-processed])')
@@ -29,5 +30,8 @@ starlightRoute.head = starlightRoute.head.filter(({ tag, attrs }) => !(tag === '
     await mermaid.run({ nodes: Array.from(diagrams) })
   }
 
-  document.addEventListener('DOMContentLoaded', () => void renderMermaid(), { once: true })
+  document.addEventListener('DOMContentLoaded', () => {
+    initTableScroll()
+    void renderMermaid()
+  }, { once: true })
 </script>

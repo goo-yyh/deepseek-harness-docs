@@ -21,12 +21,12 @@
   "local_controls": [
     {
       "path": "astro.config.mjs",
-      "sha256": "9aa0e8aa816c25c738f8d4c9f790324ba9fa9a6b6a86af8863c19f2ef926a823",
+      "sha256": "12be59d40ead8656c1140e9070eff220757ca058488f4bf370369d010a680041",
       "reason": "Pinned Astro/Starlight static runtime with Chinese and English task-oriented navigation."
     },
     {
       "path": "src/styles/docs.css",
-      "sha256": "f3319ca62bd1ffa23aa751891a92be90bdc28e5891c85a200bbfe8fffda3adb0",
+      "sha256": "2b306bac1ac3a71866566a5700258944b652fc16a62d7760187d420c936db3cf",
       "reason": "Owns the codex_doc_cn-inspired documentation shell, responsive typography, navigation hierarchy, and light/dark visual tokens."
     },
     {
@@ -66,13 +66,23 @@
     },
     {
       "path": "src/components/Head.astro",
-      "sha256": "b349546a8d3b605a8e307a7cb243ea498522af95774f03658d5dcdf9e310f7aa",
+      "sha256": "b7b800f6e8141abce469ba8faf19fce4966b685bf991ff646ed057d2e041d5c8",
       "reason": "Owns the single Vercel Analytics injection and production sitemap discovery link."
     },
     {
       "path": "scripts/public-attribution.ts",
       "sha256": "98d6f566565017d6a07a605854b609da0bdeb38508aaad1c96ec039aa0bc416b",
       "reason": "Distinguishes actual public attribution markup and metadata from legitimate official source terminology."
+    },
+    {
+      "path": "src/integrations/rehype-table-scroll.mjs",
+      "sha256": "4acf486cc18165a0bbed2659bfdf5c2174b87c3ccfa07c14b036cd59ae2246e3",
+      "reason": "Preserves semantic Markdown tables in accessible responsive scroll regions."
+    },
+    {
+      "path": "src/integrations/table-scroll.ts",
+      "sha256": "74f07660baae9bf907e571fa5b34d4182c60d44cef6d2552c00a69cdd149edbc",
+      "reason": "Makes only overflowing table regions keyboard-focusable while preserving a no-script fallback."
     }
   ]
 }

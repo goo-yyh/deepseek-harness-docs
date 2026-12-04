@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "pnpm run content:project && astro dev --host 127.0.0.1 --port 5173",
-    "build": "pnpm run docs:check && pnpm run content:segments && pnpm run content:project && pnpm run content:audit && pnpm run check && astro build && pnpm run sitemap:build && pnpm run seo:audit && pnpm run indexnow:check && pnpm run docs:routes",
+    "build": "pnpm run docs:check && pnpm run content:segments && pnpm run content:project && astro sync --force && pnpm run content:audit && pnpm run check && astro build && pnpm run sitemap:build && pnpm run seo:audit && pnpm run indexnow:check && pnpm run docs:routes",
     "preview": "astro preview --host 127.0.0.1 --port 4173",
     "docs:check": "tsx scripts/validate-docs.ts",
     "docs:manifest": "tsx scripts/capture-upstream.ts",

@@ -4,6 +4,7 @@ import { defineConfig } from 'astro/config'
 import starlight from '@astrojs/starlight'
 import { unified } from '@astrojs/markdown-remark'
 import remarkMermaid from './src/integrations/remark-mermaid.mjs'
+import rehypeTableScroll from './src/integrations/rehype-table-scroll.mjs'
 import { buildStarlightSidebar } from './scripts/navigation-model.ts'
 
 const root = new URL('.', import.meta.url).pathname
@@ -22,7 +23,7 @@ export default defineConfig({
     '/api/cordis/inherited': '/en/api/cordis/inherited',
   },
   build: { format: 'directory' },
-  markdown: { processor: unified({ remarkPlugins: [remarkMermaid] }) },
+  markdown: { processor: unified({ remarkPlugins: [remarkMermaid], rehypePlugins: [rehypeTableScroll] }) },
   integrations: [
     starlight({
       title: 'DeepSeek Harness Docs',
