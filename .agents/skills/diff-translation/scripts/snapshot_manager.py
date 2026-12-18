@@ -76,6 +76,23 @@ def read_json(path: Path) -> dict[str, Any]:
     return value
 
 
+def locale_inventory(path: Path) -> dict[str, dict[str, Any]]:
+    try:
+        rows = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError) as error:
+        raise SyncError(f"cannot read locale inventory {path}: {error}") from error
+    if not isinstance(rows, list):
+        raise SyncError(f"expected a locale array in {path}")
+    locales = {}
+    for row in rows:
+        code = row.get("locale") if isinstance(row, dict) else None
+        if (not isinstance(code, str) or not code or code in locales
+                or row.get("source") not in ("zh-CN", "en-US") or not row.get("route_prefix")):
+            raise SyncError(f"invalid or duplicate derived locale in {path}: {code}")
+        locales[code] = row
+    return locales
+
+
 def write_json_atomic(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(f".{path.name}.tmp-{os.getpid()}")
@@ -302,6 +319,11 @@ def command_prepare(args: argparse.Namespace) -> int:
                     if expected is not None and expected != projection_hashes[name]:
                         raise SyncError(f"recovery baseline {name} differs from source run metadata")
         metadata["baseline_projection_sha256"] = projection_hashes
+        locale_config = root / "config/docs-locales.json"
+        if args.recovery_run_id and "baseline_derived_locales" in source_metadata:
+            metadata["baseline_derived_locales"] = source_metadata["baseline_derived_locales"]
+        elif locale_config.is_file():
+            metadata["baseline_derived_locales"] = sorted(locale_inventory(locale_config))
         write_json_atomic(run / "run.json", metadata)
         if args.recovery_run_id and (source_run / "evidence").is_dir():
             shutil.copytree(source_run / "evidence", run / "evidence")
@@ -821,6 +843,49 @@ def validate_browser_evidence(
         raise SyncError(f"browser evidence does not cover changed sources: {', '.join(missing)}")
 
 
+def translation_coverage(root: Path, baseline: list[str]) -> list[dict[str, Any]]:
+    configured = locale_inventory(root / "config/docs-locales.json")
+    projected = locale_inventory(root / ".cache/projected-locales.json")
+    dropped = sorted(set(baseline) - configured.keys())
+    if dropped:
+        raise SyncError(f"removed baseline locales: {', '.join(dropped)}")
+    if not configured or configured.keys() != projected.keys():
+        missing = sorted(configured.keys() - projected.keys())
+        extra = sorted(projected.keys() - configured.keys())
+        raise SyncError(f"incomplete translation coverage: pending={missing}, unexpected={extra}")
+
+    official = read_json(root / "reports/projection-output.json")["pages"]
+    summary = []
+    for code, config in configured.items():
+        actual = projected[code]
+        source = config["source"]
+        if actual["source"] != source or actual["route_prefix"] != config["route_prefix"]:
+            raise SyncError(f"{code}: projected source or route prefix differs from configuration")
+        expected = {p["page_id"] for p in official if p["locale"] == source}
+        pages = actual.get("pages")
+        if not expected or not isinstance(pages, dict) or expected != pages.keys():
+            raise SyncError(f"{code}: translated page IDs differ from {source}")
+        summary.append({"locale": code, "source": source, "pages": len(pages)})
+    return summary
+
+
+def command_translate(args: argparse.Namespace) -> int:
+    root = repository_root(args.repo_root)
+    # Only this explicit pre-verification step may invoke Codex. A failed batch
+    # leaves its saved dictionary entries available to the next invocation.
+    if not args.check_only:
+        run_command(["pnpm", "run", "content:project", "--sources-only"], root, capture=False)
+        run_command(["pnpm", "run", "translate"], root, capture=False)
+    run_command(["pnpm", "run", "content:project"], root, capture=False)
+    if args.check_only:
+        run_command(["pnpm", "run", "translate", "--check-only"], root, capture=False)
+    summary = translation_coverage(root, [])
+    for gate in ("translate:audit", "content:audit"):
+        run_command(["pnpm", "run", gate], root, capture=False)
+    print(json.dumps({"translations": summary}, ensure_ascii=False, indent=2))
+    return 0
+
+
 def command_verify(args: argparse.Namespace) -> int:
     root = repository_root(args.repo_root)
     run_id, run = resolve_run(root, args.run_id)
@@ -846,13 +911,21 @@ def command_verify(args: argparse.Namespace) -> int:
             ["pnpm", "run", "docs:check"],
             ["pnpm", "run", "content:segments"],
             ["pnpm", "run", "content:project"],
+            ["pnpm", "run", "translate", "--check-only"],
+            ["pnpm", "run", "translate:audit"],
             ["pnpm", "run", "content:audit"],
             ["pnpm", "run", "check"],
             ["pnpm", "run", "build"],
             ["pnpm", "run", "seo:audit"],
             ["pnpm", "run", "docs:routes"],
         ]
-        receipts = [run_gate(root, run, command, fingerprint, index) for index, command in enumerate(commands, 1)]
+        receipts = []
+        baseline = read_json(run / "run.json").get("baseline_derived_locales", [])
+        for index, command in enumerate(commands, 1):
+            receipts.append(run_gate(root, run, command, fingerprint, index))
+            if command == ["pnpm", "run", "content:project"]:
+                translation_coverage(root, baseline)
+        translations = translation_coverage(root, baseline)
         current_fingerprint, _ = input_fingerprint(root)
         if current_fingerprint != fingerprint:
             raise SyncError("repository input changed during formal verification")
@@ -864,6 +937,8 @@ def command_verify(args: argparse.Namespace) -> int:
             "completed_at": utc_now(),
             "input_fingerprint": fingerprint,
             "receipts": receipts,
+            "translations": translations,
+            "sitemap_sha256": sha256_file(root / "dist/sitemap.xml"),
             "browser_evidence": "evidence/browser.json" if discovery.get("status") == "ready" else None,
         }
         write_json_atomic(verification, result)
@@ -894,7 +969,11 @@ def render_result(run_id: str, discovery: dict[str, Any], verification: dict[str
         state = change.get("state", "unknown")
         level = "高" if state in {"added", "removed"} else "中"
         rows.append(f"| `{path}` | {state} | {level} | 官方双语内容变更，建议抽查语义与渲染 |")
-    table = "\n".join(rows) if rows else "| — | 无正文变化 | — | 无需翻译 |"
+    table = "\n".join(rows) if rows else "| — | 无正文变化 | — | 译本覆盖见上表 |"
+    translations = "\n".join(
+        f"| {item['locale']} | {item['source']} | {item['pages']} |"
+        for item in verification.get("translations", [])
+    ) or "| — | 旧验证记录未提供译本覆盖信息 | — |"
     return f"""# DeepSeek Harness 文档同步结果
 
 ## 同步结果
@@ -903,8 +982,13 @@ def render_result(run_id: str, discovery: dict[str, Any], verification: dict[str
 - 状态：`{verification.get('status')}`
 - Discovery：`{discovery.get('status')}`
 - 上游：`{discovery.get('baseline_commit')}` → `{discovery.get('upstream_commit')}`
-- 发布 locale：简体中文、English
-- 其他语言：不在产品、同步、构建或发布范围内
+- 官方原文语言为 zh-CN 和 en-US。
+
+## 已验证的派生译本
+
+| 语言 | 来源 | 页面数 |
+| --- | --- | --- |
+{translations}
 
 ## 更新页面总览
 
@@ -962,6 +1046,11 @@ def parser() -> argparse.ArgumentParser:
     check.add_argument("--repo-root", default=".")
     check.add_argument("--require-update", action="store_true")
     check.set_defaults(handler=command_check)
+
+    translate = subparsers.add_parser("translate", help="Refresh and audit all derived translations before evidence capture")
+    translate.add_argument("--repo-root", default=".")
+    translate.add_argument("--check-only", action="store_true", help="Reproject and validate without invoking Codex or writing dictionaries")
+    translate.set_defaults(handler=command_translate)
 
     prepare = subparsers.add_parser("prepare")
     prepare.add_argument("--repo-root", default=".")

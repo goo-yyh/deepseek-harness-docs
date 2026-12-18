@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
   "target_pages": [
     {
       "page_id": "menu.start",
@@ -12,6 +12,7 @@
         "home#title",
         "guide.quickstart#intro",
         "guide.providers#intro",
+        "guide.deepseek-chat-import#intro",
         "guide.network-proxy#intro",
         "guide.python-sdk#intro",
         "guide.github-review#intro",
@@ -25,25 +26,30 @@
         "guide.schedule#section-007",
         "guide.schedule#section-008",
         "guide.mcp-memory#intro",
+        "guide.computer-use-mcp#intro",
         "reference#intro",
         "guide.public-deployments#intro",
         "guide.desktop-uninstall-cleanup#intro",
         "guide.session-control#title",
+        "guide.computer-use#intro",
         "guide.plugin-market#title"
       ],
       "source_page_ids": [
         "home",
         "guide.quickstart",
         "guide.providers",
+        "guide.deepseek-chat-import",
         "guide.network-proxy",
         "guide.python-sdk",
         "guide.github-review",
         "guide.schedule",
         "guide.mcp-memory",
+        "guide.computer-use-mcp",
         "reference",
         "guide.public-deployments",
         "guide.desktop-uninstall-cleanup",
         "guide.session-control",
+        "guide.computer-use",
         "guide.plugin-market"
       ],
       "legacy_routes": [],
@@ -156,8 +162,8 @@
         "reference.subsystems.filesystem#intro",
         "reference.subsystems.lsp#intro",
         "reference.subsystems.web#intro",
+        "reference.subsystems.computer-use#intro",
         "reference.subsystems.skills#intro",
-        "reference.subsystems.workflow#intro",
         "reference.subsystems.subagent#intro",
         "reference.subsystems.approval#intro",
         "reference.subsystems.permission-presets#intro",
@@ -204,8 +210,8 @@
         "reference.subsystems.filesystem",
         "reference.subsystems.lsp",
         "reference.subsystems.web",
+        "reference.subsystems.computer-use",
         "reference.subsystems.skills",
-        "reference.subsystems.workflow",
         "reference.subsystems.subagent",
         "reference.subsystems.approval",
         "reference.subsystems.permission-presets",
@@ -346,6 +352,30 @@
       "indexing": "index"
     },
     {
+      "page_id": "deepseek-chat-import",
+      "neutral_route": "/start/deepseek-chat-import",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 3,
+      "segments": [
+        "guide.deepseek-chat-import#title",
+        "guide.deepseek-chat-import#section-001",
+        "guide.deepseek-chat-import#section-002",
+        "guide.deepseek-chat-import#section-003",
+        "guide.deepseek-chat-import#section-004",
+        "guide.deepseek-chat-import#section-005",
+        "guide.deepseek-chat-import#section-006",
+        "guide.deepseek-chat-import#section-007"
+      ],
+      "source_page_ids": [
+        "guide.deepseek-chat-import"
+      ],
+      "legacy_routes": [
+        "/guide/deepseek-chat-import"
+      ],
+      "indexing": "index"
+    },
+    {
       "page_id": "network-proxy",
       "neutral_route": "/start/network-proxy",
       "kind": "topic",
@@ -435,6 +465,30 @@
       ],
       "legacy_routes": [
         "/guide/mcp-memory"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "computer-use-mcp",
+      "neutral_route": "/start/computer-use-mcp",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 2,
+      "segments": [
+        "guide.computer-use-mcp#title",
+        "guide.computer-use-mcp#section-001",
+        "guide.computer-use-mcp#section-002",
+        "guide.computer-use-mcp#section-003",
+        "guide.computer-use-mcp#section-004",
+        "guide.computer-use-mcp#section-005",
+        "guide.computer-use-mcp#section-006",
+        "guide.computer-use-mcp#section-007"
+      ],
+      "source_page_ids": [
+        "guide.computer-use-mcp"
+      ],
+      "legacy_routes": [
+        "/guide/computer-use-mcp"
       ],
       "indexing": "index"
     },
@@ -923,7 +977,8 @@
         "reference.subsystems.session#section-011",
         "reference.subsystems.session#section-012",
         "reference.subsystems.session#section-013",
-        "reference.subsystems.session#section-014"
+        "reference.subsystems.session#section-014",
+        "reference.subsystems.session#section-015"
       ],
       "source_page_ids": [
         "reference.subsystems.session"
@@ -1233,7 +1288,8 @@
         "reference.subsystems.shell#section-004",
         "reference.subsystems.shell#section-005",
         "reference.subsystems.shell#section-006",
-        "reference.subsystems.shell#section-007"
+        "reference.subsystems.shell#section-007",
+        "reference.subsystems.shell#section-008"
       ],
       "source_page_ids": [
         "reference.subsystems.shell"
@@ -1394,6 +1450,28 @@
       "indexing": "index"
     },
     {
+      "page_id": "subsystems.computer-use",
+      "neutral_route": "/runtime/computer-use",
+      "kind": "entity",
+      "menu_id": "runtime",
+      "order": 9,
+      "segments": [
+        "reference.subsystems.computer-use#title",
+        "reference.subsystems.computer-use#section-001",
+        "reference.subsystems.computer-use#section-002",
+        "reference.subsystems.computer-use#section-003",
+        "reference.subsystems.computer-use#section-004",
+        "reference.subsystems.computer-use#section-005"
+      ],
+      "source_page_ids": [
+        "reference.subsystems.computer-use"
+      ],
+      "legacy_routes": [
+        "/reference/subsystems/computer-use"
+      ],
+      "indexing": "index"
+    },
+    {
       "page_id": "subsystems.skills",
       "neutral_route": "/runtime/skills",
       "kind": "entity",
@@ -1415,31 +1493,6 @@
       ],
       "legacy_routes": [
         "/reference/subsystems/skills"
-      ],
-      "indexing": "index"
-    },
-    {
-      "page_id": "subsystems.workflow",
-      "neutral_route": "/runtime/workflow",
-      "kind": "entity",
-      "menu_id": "runtime",
-      "order": 10,
-      "segments": [
-        "reference.subsystems.workflow#title",
-        "reference.subsystems.workflow#section-001",
-        "reference.subsystems.workflow#section-002",
-        "reference.subsystems.workflow#section-003",
-        "reference.subsystems.workflow#section-004",
-        "reference.subsystems.workflow#section-005",
-        "reference.subsystems.workflow#section-006",
-        "reference.subsystems.workflow#section-007",
-        "reference.subsystems.workflow#section-008"
-      ],
-      "source_page_ids": [
-        "reference.subsystems.workflow"
-      ],
-      "legacy_routes": [
-        "/reference/subsystems/workflow"
       ],
       "indexing": "index"
     },
@@ -1525,7 +1578,8 @@
         "reference.subsystems.sandbox#section-002",
         "reference.subsystems.sandbox#section-003",
         "reference.subsystems.sandbox#section-004",
-        "reference.subsystems.sandbox#section-005"
+        "reference.subsystems.sandbox#section-005",
+        "reference.subsystems.sandbox#section-006"
       ],
       "source_page_ids": [
         "reference.subsystems.sandbox"
@@ -1843,7 +1897,8 @@
         "reference.subsystems.workspace#section-005",
         "reference.subsystems.workspace#section-006",
         "reference.subsystems.workspace#section-007",
-        "reference.subsystems.workspace#section-008"
+        "reference.subsystems.workspace#section-008",
+        "reference.subsystems.workspace#section-009"
       ],
       "source_page_ids": [
         "reference.subsystems.workspace"
@@ -1863,7 +1918,8 @@
         "reference.subsystems.settings#title",
         "reference.subsystems.settings#section-001",
         "reference.subsystems.settings#section-002",
-        "reference.subsystems.settings#section-003"
+        "reference.subsystems.settings#section-003",
+        "reference.subsystems.settings#section-004"
       ],
       "source_page_ids": [
         "reference.subsystems.settings"
@@ -2150,7 +2206,17 @@
         "reference.config-catalog#section-194",
         "reference.config-catalog#section-195",
         "reference.config-catalog#section-196",
-        "reference.config-catalog#section-197"
+        "reference.config-catalog#section-197",
+        "reference.config-catalog#section-198",
+        "reference.config-catalog#section-199",
+        "reference.config-catalog#section-200",
+        "reference.config-catalog#section-201",
+        "reference.config-catalog#section-202",
+        "reference.config-catalog#section-203",
+        "reference.config-catalog#section-204",
+        "reference.config-catalog#section-205",
+        "reference.config-catalog#section-206",
+        "reference.config-catalog#section-207"
       ],
       "source_page_ids": [
         "reference.config-catalog"
@@ -2205,8 +2271,7 @@
         "reference.tool-catalog#section-035",
         "reference.tool-catalog#section-036",
         "reference.tool-catalog#section-037",
-        "reference.tool-catalog#section-038",
-        "reference.tool-catalog#section-039"
+        "reference.tool-catalog#section-038"
       ],
       "source_page_ids": [
         "reference.tool-catalog"
@@ -2530,6 +2595,30 @@
       ],
       "legacy_routes": [
         "/guide/session-control"
+      ],
+      "indexing": "index"
+    },
+    {
+      "page_id": "computer-use",
+      "neutral_route": "/start/computer-use",
+      "kind": "topic",
+      "menu_id": "start",
+      "order": 4,
+      "segments": [
+        "guide.computer-use#title",
+        "guide.computer-use#section-001",
+        "guide.computer-use#section-002",
+        "guide.computer-use#section-003",
+        "guide.computer-use#section-004",
+        "guide.computer-use#section-005",
+        "guide.computer-use#section-006",
+        "guide.computer-use#section-007"
+      ],
+      "source_page_ids": [
+        "guide.computer-use"
+      ],
+      "legacy_routes": [
+        "/guide/computer-use"
       ],
       "indexing": "index"
     },

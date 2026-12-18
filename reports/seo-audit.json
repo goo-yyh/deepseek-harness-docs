@@ -1,12 +1,23 @@
 {
   "schema_version": 2,
   "status": "passed",
-  "indexable": 197,
-  "noindex": 2,
-  "sitemap_urls": 197,
+  "indexable": 1324,
+  "noindex": 13,
+  "sitemap_urls": 1324,
   "locales": [
     "zh-CN",
-    "en-US"
+    "en-US",
+    "zh-TW",
+    "ja",
+    "ko",
+    "ru",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "id",
+    "vi",
+    "tr"
   ],
   "errors": []
 }

@@ -537,12 +537,12 @@
     },
     {
       "source": "/reference/subsystems/workflow",
-      "destination": "/runtime/workflow",
+      "destination": "/runtime/subagent",
       "permanent": true
     },
     {
       "source": "/en/reference/subsystems/workflow",
-      "destination": "/en/runtime/workflow",
+      "destination": "/en/runtime/subagent",
       "permanent": true
     },
     {
@@ -1053,6 +1053,56 @@
     {
       "source": "/en/reference/cookbook/contributing-system-messages",
       "destination": "/en/examples/contributing-system-messages",
+      "permanent": true
+    },
+    {
+      "source": "/guide/deepseek-chat-import",
+      "destination": "/start/deepseek-chat-import",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/deepseek-chat-import",
+      "destination": "/en/start/deepseek-chat-import",
+      "permanent": true
+    },
+    {
+      "source": "/guide/computer-use",
+      "destination": "/start/computer-use",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/computer-use",
+      "destination": "/en/start/computer-use",
+      "permanent": true
+    },
+    {
+      "source": "/guide/computer-use-mcp",
+      "destination": "/start/computer-use-mcp",
+      "permanent": true
+    },
+    {
+      "source": "/en/guide/computer-use-mcp",
+      "destination": "/en/start/computer-use-mcp",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems/computer-use",
+      "destination": "/runtime/computer-use",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems/computer-use",
+      "destination": "/en/runtime/computer-use",
+      "permanent": true
+    },
+    {
+      "source": "/runtime/workflow",
+      "destination": "/runtime/subagent",
+      "permanent": true
+    },
+    {
+      "source": "/en/runtime/workflow",
+      "destination": "/en/runtime/subagent",
       "permanent": true
     }
   ],

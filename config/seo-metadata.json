@@ -389,12 +389,12 @@
     "subsystems.core": {
       "zh-CN": {
         "title": "核心",
-        "description": "一个轮次按同一条循环流经六个包： agent-loop 中的 driver 认领一条排队的提示词，在 会话日志 （ ctx.sessions ）上开启轮次，通过 system-prompt （ ctx.systemPrompt ）组装请求前缀并从日志派生历史，经 LLM（大语言模型） seam…",
+        "description": "了解核心包、智能体的创建与所有权、句柄和拦截决策，以及会话、ToolDefinition 和 Cordis API。",
         "indexability": "index"
       },
       "en-US": {
         "title": "Core",
-        "description": "A turn flows through the six packages in one loop: the driver in agent-loop claims a queued prompt, opens a turn on the session log ( ctx.sessions )…",
+        "description": "Explore core packages, agent creation and ownership, agent handles, interception decisions, sessions, ToolDefinition, and the Cordis API.",
         "indexability": "index"
       }
     },
@@ -662,27 +662,15 @@
         "indexability": "index"
       }
     },
-    "subsystems.workflow": {
-      "zh-CN": {
-        "title": "工作流",
-        "description": "本节定义调用方启动一次运行时提交的请求。普通工作流工具会根据模型的 { script, meta, args } 调用和发起调用的 agent 构建该请求；专用消费方还可以为本次运行选择引擎级 subagentProvider ，并将 maxTotalAgents 调低，但脚本无法观察或替换这两项策略。…",
-        "indexability": "index"
-      },
-      "en-US": {
-        "title": "Workflow",
-        "description": "What a caller asks for when starting a run. The ordinary workflow tool builds this from the model's { script, meta, args } call plus the calling agent…",
-        "indexability": "index"
-      }
-    },
     "subsystems.subagent": {
       "zh-CN": {
-        "title": "Subagent",
-        "description": "所有后端都使用 startActivation。能力标记校验请求选项；prepareContinuable 选择本地 Agent 创建，start 选择一次外部执行。面向模型的工具采用 parent 回传。Workflow 与 code mode 消费者可以等待 caller…",
+        "title": "子智能体",
+        "description": "查看子智能体的激活请求、消息、中断和模型选择，了解结果、后端句柄、SubagentProvider 约定和持久化枚举。",
         "indexability": "index"
       },
       "en-US": {
         "title": "Subagent",
-        "description": "Every backend uses startActivation. Capability flags validate request options; prepareContinuable selects local Agent creation, while start selects one…",
+        "description": "Review subagent activation requests, messages, interruption, model selection, results, backend handles, and the SubagentProvider contract.",
         "indexability": "index"
       }
     },
@@ -929,24 +917,24 @@
     "config-catalog": {
       "zh-CN": {
         "title": "插件配置目录",
-        "description": "<a id=\"deepseek-aidsh-acp\"> </a> inject : agents · llm · sessionPersistence · sessions refs : Stream ( @agentclientprotocol/sdk ) source…",
+        "description": "按插件包查阅配置及服务依赖，涵盖计算机操作、设备中心、执行主机、工具注册表和工作区。",
         "indexability": "index"
       },
       "en-US": {
         "title": "Plugin Config Catalog",
-        "description": "<a id=\"deepseek-aidsh-acp\"> </a> inject : agents · llm · sessionPersistence · sessions refs : Stream ( @agentclientprotocol/sdk ) source…",
+        "description": "Look up plugin configuration and service dependencies by package for computer use, the device hub, execution hosts, the tool registry, and workspaces.",
         "indexability": "index"
       }
     },
     "tool-catalog": {
       "zh-CN": {
         "title": "工具 Schema 目录",
-        "description": "<a id=\"tool-package-map\"> </a> 下表将模型可见的工具名称与其背后的插件包和服务 seam 对应起来。各包章节随后给出确切的 JSON Schema。 工具包 模型可见名称 依赖 写入／影响 随产品发布的别名 部署说明 @deepseek-ai/dsh-im…",
+        "description": "查看模型可见工具名称与插件包的映射，核对工具依赖、写入影响、别名和各包的 JSON Schema。",
         "indexability": "index"
       },
       "en-US": {
         "title": "Tool Schema Catalog",
-        "description": "This table connects model-visible tool names to the plugin package and service seams behind them. Exact JSON Schemas follow in the package sections…",
+        "description": "Match model-visible tool names to plugin packages and review dependencies, write effects, aliases, and the JSON Schemas for each package.",
         "indexability": "index"
       }
     },
@@ -1026,7 +1014,7 @@
       "zh-CN": null,
       "en-US": {
         "title": "Inherited Cordis API",
-        "description": "ctx.on / ctx.once — Register an event listener (disposable). ( vendor/cordis/src/events.ts:34 ) ctx.emit / ctx.parallel / ctx.serial / ctx.bail /…",
+        "description": "Look up the context members and events inherited from Cordis core, the loader, hot module replacement, and the timer.",
         "indexability": "index"
       }
     },
@@ -1195,6 +1183,54 @@
       "en-US": {
         "title": "Contributing system messages",
         "description": "Register named instructions with ctx.systemPrompt.section() so accepted agent steps introduce them, send changed text, and retire them after their owner…",
+        "indexability": "index"
+      }
+    },
+    "deepseek-chat-import": {
+      "zh-CN": {
+        "title": "导入 DeepSeek 对话",
+        "description": "从 DeepSeek 账号或 ZIP 文件导入对话，查看导入范围、聊天模式和常见提示，并继续已导入的对话。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Import DeepSeek chats",
+        "description": "Import DeepSeek chats from your account or a ZIP file, check what gets imported, and continue a conversation in chat mode.",
+        "indexability": "index"
+      }
+    },
+    "computer-use": {
+      "zh-CN": {
+        "title": "自动电脑操作",
+        "description": "开启或关闭自动电脑操作，让智能体执行任务，并查看偏好设置、从源码构建时的权限要求和使用限制。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Computer use",
+        "description": "Turn computer use on or off, give the agent a task, and review preferences, permissions for source builds, and usage limits.",
+        "indexability": "index"
+      }
+    },
+    "computer-use-mcp": {
+      "zh-CN": {
+        "title": "自动电脑操作 MCP",
+        "description": "安装 dsh 命令、授予系统权限并接入 MCP 客户端，查看自动电脑操作提供的工具和环境变量。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Computer use MCP",
+        "description": "Install the dsh command, grant system permissions, and connect an MCP client. Check the available computer use tools and environment variables.",
+        "indexability": "index"
+      }
+    },
+    "subsystems.computer-use": {
+      "zh-CN": {
+        "title": "计算机操作子系统",
+        "description": "为其他 harness 提供计算机操作服务，了解提供方选择、生命周期、桌面共享、结果、平台要求和 Cordis API。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Computer use subsystem",
+        "description": "Serve computer use to another harness and choose a provider. Review desktop sharing, provider lifetime, results, platform requirements, and the Cordis API.",
         "indexability": "index"
       }
     }

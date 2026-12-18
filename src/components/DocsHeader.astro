@@ -1,0 +1,17 @@
+---
+import Header from '@astrojs/starlight/components/Header.astro'
+import ArkAnnouncement from './ArkAnnouncement.astro'
+import { getArkAnnouncementContent } from '../integrations/ark-announcement'
+import announcementStyles from '../styles/docs-ark-announcement.css?url'
+
+const { lang, id } = Astro.locals.starlightRoute
+const content = id === '404' ? null : getArkAnnouncementContent(lang)
+---
+
+{content ? (
+  <div class="promo-header">
+    <link rel="stylesheet" href={announcementStyles} />
+    <Header />
+    <ArkAnnouncement locale={lang} content={content} />
+  </div>
+) : <Header />}

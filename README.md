@@ -10,11 +10,16 @@ Astro + Starlight，将锁定的官方 Markdown 按完整语义段落投影到�
 ## 产品范围
 
 - 简体中文使用根路由，English 使用 `/en/`。
-- 不支持日文、韩文，也不存在 `/ja/`、`/ko/`、翻译状态或英文回退译文。
-- 83 个官方 source page 被提取为 717 个中性 segment。
-- 当前投影为 85 个 target page identity、169 个中英静态页面。
-- 167 个页面可索引，2 个空版本入口为 `noindex`。
-- 166 个旧中英 URL 通过永久、单跳 redirect 迁移。
+- 繁體中文位于 `/zh-TW/`。其他译本使用 `/ja/`、`/ko/`、`/ru/`、`/es/`、`/fr/`、`/de/`、`/pt/`、`/id/`、`/vi/`、`/tr/`，保留同一页面的路径。
+- 每次构建根据实际译文覆盖情况生成语言菜单。仅完整语言进入构建，当前页数和索引范围见 `reports/seo-audit.json`。
+
+## 维护译本
+
+运行 `pnpm run docs:sync translate`，刷新中英文投影、增量翻译、重新生成各语言页面并审核覆盖范围。仅缺失或无效的词条会调用已登录的 Codex CLI 并消耗额度。单个进程默认使用 4 个并行任务，可通过 `TRANSLATION_WORKERS` 调整。中断后用同一命令续跑，避免同时启动两个写词典的进程。
+
+仅检查时运行 `pnpm run docs:sync translate --check-only`。此命令重新生成投影，不调用模型，也不写词典。完整同步要求所有配置语言都通过检查。再运行 `pnpm run build`，复核正文、页面切换与搜索。
+
+繁中使用 OpenCC 1.4.1 的 s2twp 从简中生成。其他语言的导航、元数据和正文取自英文投影，按原文键保存到 `translations/<locale>.json`。技术词汇和各语种用法见 `scripts/translation-units.ts` 和 `config/translation-style.json`。代码、链接目标和结构由投影程序维护。译文是本站派生内容，不修改 `docs/`。英文独有的 Cordis inherited 页面没有简繁中文译本。
 
 站点提供七组自己的信息架构：开始使用、核心机制、构建与扩展、运行与编排、
 API 与类型、示例索引、版本变化。重新组织页面只能提高独立用途与可发现性，不能
@@ -97,16 +102,16 @@ exact commit 部署成功后进行线上验证。
 
 ## 上游同步
 
-使用 `.agents/skills/diff-translation/SKILL.md`（名称为历史兼容，当前不执行目标语言
-翻译）：
+使用 `.agents/skills/diff-translation/SKILL.md` 检查上游更新。
 
 ```bash
 python3 .agents/skills/diff-translation/scripts/snapshot_manager.py check \
   --repo-root . --require-update
 ```
 
-完整流程为 `prepare` → `discover` → `apply` → projection reconcile → browser evidence
-→ `verify` → `result`。官方中文和英文只复制冻结 Git blob；catalog/control/license 或
+完整流程为 `prepare` → `discover` → `apply` → 投影核对 → `translate` → 浏览器验证
+→ `verify` → `result` → 自动提交并推送到 `main` → 核对 Vercel 生产部署 → 提交 IndexNow。
+仅检查、本地任务、单独翻译或没有变更时不发布。官方中文和英文只复制冻结 Git blob；catalog/control/license 或
 segment ownership 漂移会 fail closed。新 segment 不会被自动分配到 target page。
 
 ## IndexNow
@@ -121,8 +126,8 @@ segment ownership 漂移会 fail closed。新 segment 不会被自动分配到 t
 pnpm run build
 ```
 
-只有 exact commit 已在 Vercel Production 成功部署，并确认线上 key、sitemap 和代表
-页面与本地一致后，才运行：
+完整同步由技能的 `scripts/publish.py` 自动执行。它会等待生产域名指向本次提交，
+核对线上密钥、站点地图和各语言入口的 canonical，再调用以下命令。已有提交回执时请勿重复发送。
 
 ```bash
 pnpm run indexnow:submit
@@ -137,5 +142,5 @@ HTTP `200`/`202` 只表示接收或等待验证，不代表抓取、收录、can
 - `scripts/`：source capture、projector、审计、sitemap、路由与 IndexNow。
 - `src/`：Astro/Starlight content schema、组件、样式和 Markdown integration。
 - `public/`：robots、品牌资源和 IndexNow key。
-- `.agents/skills/diff-translation/`：不可变中英文同步与恢复流程。
+- `.agents/skills/diff-translation/`：官方中英文同步、多语言增量翻译、验证与恢复流程。
 - `specs/0002.md`：本次产品方向和迁移实施方案。

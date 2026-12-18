@@ -41,10 +41,6 @@ interface StarlightGroupItem {
 
 export type StarlightSidebarItem = StarlightPageItem | StarlightGroupItem
 
-function labels(value: NavigationLabels): { label: string; translations: Record<string, string> } {
-  return { label: value['zh-CN'], translations: { 'en-US': value['en-US'] } }
-}
-
 export function collectNavigationPageIds(navigation: NavigationConfig): string[] {
   const visit = (node: NavigationNode): string[] => node.type === 'page'
     ? [node.page_id]
@@ -125,10 +121,22 @@ export function buildStarlightSidebar(
   navigation: NavigationConfig,
   contentMap: ContentMap,
   seo: SeoMetadata,
+  derived: ReadonlyArray<{ locale: string; labels: Record<string, string> }> = [],
 ): StarlightSidebarItem[] {
   const errors = validateNavigation(navigation, contentMap)
   if (errors.length > 0) throw new Error(`navigation is invalid:\n- ${errors.join('\n- ')}`)
   const pageById = new Map(contentMap.target_pages.map(page => [page.page_id, page]))
+
+  function labels(value: NavigationLabels) {
+    const english = value['en-US']
+    const translations: Record<string, string> = { 'en-US': english }
+    for (const language of derived) {
+      const label = language.labels[english]
+      if (!label?.trim()) throw new Error(`Missing ${language.locale} navigation label for ${english}`)
+      translations[language.locale] = label
+    }
+    return { label: value['zh-CN'], translations }
+  }
 
   const visit = (node: NavigationNode): StarlightSidebarItem => {
     if (node.type === 'group') {

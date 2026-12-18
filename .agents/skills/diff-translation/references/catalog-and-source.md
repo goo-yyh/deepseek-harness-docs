@@ -30,8 +30,8 @@ high-risk reviewed controls.
   must not appear as native Chinese content.
 - Non-published repository links resolve to the pinned GitHub tree. Published
   targets resolve to the local segment owner; images are copied locally.
-- Japanese/Korean sources, translations, state, routes, and fallbacks are not
-  part of the catalog.
+- Keep derived translations outside the upstream catalog. Their source
+  languages and route prefixes come from `config/docs-locales.json`.
 
 ## Promotion boundary
 

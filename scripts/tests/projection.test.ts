@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { resolve } from 'node:path'
 import test from 'node:test'
@@ -17,7 +17,7 @@ const inventory = readJson<SegmentInventory>(resolve(root, 'config/source-segmen
 const contentMap = readJson<ContentMap>(resolve(root, 'config/content-map.json'))
 const navigation = readJson<NavigationConfig>(resolve(root, 'config/navigation.json'))
 
-test('publishes only official Chinese and English locales', () => {
+test('locks the official source inventory to Chinese and English', () => {
   const locales = readJson<{ locales: Array<{ id: string }> }>(resolve(root, 'config/locales.json'))
   assert.deepEqual(locales.locales.map(locale => locale.id), ['zh-CN', 'en-US'])
   assert.doesNotMatch(stableJson(locales), /ja-JP|ko-KR/)

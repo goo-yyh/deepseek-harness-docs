@@ -1,4 +1,9 @@
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import OpenCC from 'opencc'
+import { markdownDifference } from './audit-translations.ts'
+import locales from '../config/docs-locales.json'
+import { navigationLabels, transformBody, transformEnglishBody, units } from './translation-units.ts'
+import type { DerivedLocale } from './locales.ts'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { rewriteMarkdown } from './markdown-projector.ts'
 import {
@@ -28,8 +33,13 @@ if (new Set([manifest.upstream_commit, inventory.upstream_commit, contentMap.ups
   throw new Error('content:project: manifest, segments, and content map commits differ.')
 }
 const generatedRoot = resolve(repoRoot, 'src/content/docs')
-rmSync(generatedRoot, { recursive: true, force: true })
-rmSync(resolve(repoRoot, 'public/assets/docs'), { recursive: true, force: true })
+// Refresh translation inputs even when an old dictionary cannot render against
+// the new Markdown. Only a full projection replaces the derived locale tree.
+const sourcesOnly = process.argv.includes('--sources-only')
+if (!sourcesOnly) {
+  rmSync(generatedRoot, { recursive: true, force: true })
+  rmSync(resolve(repoRoot, 'public/assets/docs'), { recursive: true, force: true })
+}
 
 const sourcePageById = new Map(manifest.pages.map(page => [page.id, page]))
 const targetBySource = sourceTargetMap(manifest, contentMap)
@@ -80,19 +90,15 @@ function yamlString(value: string): string {
   return JSON.stringify(value)
 }
 
-function canonical(target: TargetPage, locale: LocaleId): string {
-  return `${SITE_ORIGIN}${localizedRoute(target.neutral_route, locale)}`
-}
-
-function pageHead(target: TargetPage, locale: LocaleId, title: string, description: string, indexable: boolean): string {
+function pageHead(url: string, locale: string, ogLocale: string, title: string, description: string, indexable: boolean): string {
   const entries: Array<{ tag: string; attrs?: Record<string, string>; content?: string }> = [
     { tag: 'meta', attrs: { name: 'robots', content: indexable ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' : 'noindex, follow' } },
     { tag: 'meta', attrs: { property: 'og:type', content: indexable ? 'article' : 'website' } },
     { tag: 'meta', attrs: { property: 'og:site_name', content: 'DeepSeek Harness Docs' } },
     { tag: 'meta', attrs: { property: 'og:title', content: `${title} | DeepSeek Harness Docs` } },
     { tag: 'meta', attrs: { property: 'og:description', content: description } },
-    { tag: 'meta', attrs: { property: 'og:url', content: canonical(target, locale) } },
-    { tag: 'meta', attrs: { property: 'og:locale', content: locale === 'zh-CN' ? 'zh_CN' : 'en_US' } },
+    { tag: 'meta', attrs: { property: 'og:url', content: url } },
+    { tag: 'meta', attrs: { property: 'og:locale', content: ogLocale } },
     { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
     { tag: 'meta', attrs: { name: 'twitter:title', content: `${title} | DeepSeek Harness Docs` } },
     { tag: 'meta', attrs: { name: 'twitter:description', content: description } },
@@ -104,7 +110,7 @@ function pageHead(target: TargetPage, locale: LocaleId, title: string, descripti
         '@type': indexable ? 'TechArticle' : 'WebPage',
         name: title,
         description,
-        url: canonical(target, locale),
+        url: url,
         inLanguage: locale,
         license: 'https://github.com/deepseek-ai/deepseek-harness/blob/master/LICENSE',
         isPartOf: { '@type': 'WebSite', name: 'DeepSeek Harness Docs', url: `${SITE_ORIGIN}/` },
@@ -160,7 +166,7 @@ for (const target of contentMap.target_pages) {
       `pagefind: ${indexable ? 'true' : 'false'}`,
       'lastUpdated: false',
       'head:',
-      pageHead(target, locale, metadata.title, metadata.description, indexable),
+      pageHead(SITE_ORIGIN + localizedRoute(target.neutral_route, locale), locale, locale.replace("-", "_"), metadata.title, metadata.description, indexable),
       '---',
       '',
     ].join('\n')
@@ -189,3 +195,85 @@ writeFileSync(resolve(repoRoot, 'reports/projection-output.json'), stableJson({
   pages: outputPages,
 }))
 console.log(`content:project: generated ${written} Astro/Starlight locale pages from ${contentMap.target_pages.length} target identities.`)
+if (sourcesOnly) process.exit(0)
+
+const converter = new OpenCC('s2twp.json')
+const taiwanTerms: Record<string,string> = {
+  '密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。':
+    '金鑰只能寫入，無法讀回。儲存後，頁面只會收到已遮蔽敏感資訊的描述資料，絕不會收到明文金鑰。',
+  '已保存凭据仍保持只写':'已儲存的認證資訊仍只能寫入，無法讀回',
+  '只写存储':'唯寫儲存空間', '只读取':'只讀取', '只读':'唯讀',
+  // Protect the adverb 只 from being interpreted as a classifier.
+  是只读:'是唯讀', 是只:'是只', 这只:'這只', 切换只:'切換只', 失败只:'失敗只', 最多只:'最多只',
+  和面向:'和面向', 和面板:'和面板', 用户:'使用者', 账:'帳',
+  配置文件系统:'設定檔案系統', 配置文件:'設定檔', 配置:'設定', 访问:'存取', 反馈:'回饋',
+  仓库:'儲存庫', 全局:'全域', 控件:'控制項', 文档:'文件', 默认:'預設', 代码:'程式碼',
+  权限:'權限', 视频:'影片', 链接:'連結', 文件夹:'資料夾', 软件:'軟體', 平台:'平台',
+  本地化:'在地化', 本地时间:'當地時間', 本地时钟:'本機時鐘', 本地:'本機',
+  工作流程:'工作流程', 工作流:'工作流程', 工作区:'工作區', 构建:'建置', 示例:'範例',
+  自定义:'自訂', 审查:'審查', 批准:'核准', 网络:'網路', 发送:'傳送', 教程:'教學',
+  实例:'實例', 适配器:'轉接器', 响应:'回應', 凭据:'認證資訊', 获取可用模型:'取得可用模型',
+  'settings 只保留它的凭据引用':'settings 中只保留指向該認證資訊的參照',
+}
+const termPattern = new RegExp(Object.keys(taiwanTerms).sort((a,b)=>b.length-a.length).join('|'),'g')
+function traditional(text:string) {
+  const terms:string[] = []
+  const masked=text.replace(termPattern,key=>'\uE000'+(terms.push(taiwanTerms[key])-1)+'\uE001')
+  return converter.convertSync(masked).replace(/\uE000(\d+)\uE001/g,(_,id)=>terms[Number(id)])
+}
+const active: DerivedLocale[] = []
+const labels = navigationLabels()
+const fragments = new Map<string, Set<string>>()
+const required = units(fragments)
+const routes = new Set(contentMap.target_pages.map(page=>page.neutral_route))
+for (const config of locales) {
+  const {locale,route_prefix,og_locale} = config
+  const source = config.source as LocaleId
+  const path = resolve(repoRoot,'translations',locale+'.json')
+  const dictionary:Record<string,string> = existsSync(path) ? readJson(path) : {}
+  if (source === 'en-US') {
+    const missing = required.filter(key=>!Object.hasOwn(dictionary,key) || !dictionary[key]?.trim())
+    if (missing.length) {
+      console.log(locale, 'pending', missing.length, 'of', required.length)
+      continue
+    }
+  }
+  const translate = (text:string) => source === 'zh-CN' ? traditional(text) : dictionary[text]
+  const item:DerivedLocale = {...config,source,pages:{},labels:Object.fromEntries(
+    [...labels].map(([en,zh])=>[en,translate(source === 'zh-CN'?zh:en)])
+  )}
+  function localLink(url:string) {
+    const neutral = source === 'en-US' ? url.replace(/^\/en\//,'/') : url
+    return routes.has(neutral.split(/[?#]/)[0]) ? route_prefix+neutral : url
+  }
+  for (const target of contentMap.target_pages) {
+    const meta = seo.pages[target.page_id]?.[source]
+    if (!meta) continue
+    const {indexability}=meta
+    const title=translate(meta.title)
+    // Some source excerpts begin with an empty Markdown heading anchor.
+    const description=translate(meta.description).replace(/^<a id="[^"]+">\s*<\/a>\s*/, '')
+    item.pages[target.page_id]={title,description,indexability}
+    const route=route_prefix+target.neutral_route
+    const original=readFileSync(outputMarkdownPath(repoRoot,target.neutral_route,source),'utf8')
+    const transform = source === 'en-US' ? transformEnglishBody : transformBody
+    const sourceBody = original.slice(original.indexOf('\n---\n') + 5)
+    const neutralBody = transform(sourceBody, translate, url => url)
+    const difference = markdownDifference(sourceBody, neutralBody)
+    if (difference) throw new Error(`content:project: ${route} altered the Markdown structure: ${difference}`)
+    const body = transform(sourceBody, translate, localLink,
+      source === 'en-US' ? new Set(fragments.get(target.neutral_route)) : undefined)
+    const projected=[
+      '---', 'title: '+yamlString(title), 'description: '+yamlString(description),
+      'editUrl: false','pagefind: '+(indexability==='index'),'lastUpdated: false','head:',
+      pageHead(SITE_ORIGIN+route,locale,og_locale,title,description,indexability==='index'),'---',body,
+    ].join('\n')
+    const output=resolve(generatedRoot,route.slice(1)+'.md')
+    mkdirSync(dirname(output),{recursive:true})
+    writeFileSync(output,projected)
+  }
+  active.push(item)
+  console.log(locale, Object.keys(item.pages).length, 'translated pages')
+}
+mkdirSync(resolve(repoRoot,'.cache'),{recursive:true})
+writeFileSync(resolve(repoRoot,'.cache/projected-locales.json'),stableJson(active))

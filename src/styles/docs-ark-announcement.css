@@ -1,0 +1,213 @@
+.promo-header {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 0.75rem;
+}
+
+.promo-header > .header {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (50rem <= width < 72rem) {
+  .promo-header > .header {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.75rem;
+  }
+
+  .promo-header .right-group,
+  .promo-header .social-icons { gap: 0.5rem; }
+}
+
+@media (width < 50rem) {
+  .promo-header,
+  .promo-header > .header { gap: 0.25rem; }
+  .promo-header .site-title { font-size: min(1rem, 4vw); }
+}
+
+.docs-ark-announcement button { font-family: inherit; }
+
+.docs-ark-announcement {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.promo-header .docs-ark-announcement__trigger {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.35rem;
+  gap: 0.5rem;
+  padding: 0.35rem 0.7rem 0.35rem 0.5rem;
+  border: 1px solid color-mix(in srgb, #1677ff 25%, var(--sl-color-hairline));
+  border-radius: 999px;
+  color: var(--sl-color-white);
+  background: color-mix(in srgb, #1677ff 6%, var(--sl-color-bg-nav));
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.docs-ark-announcement__trigger:hover {
+  border-color: #1677ff;
+  background: color-mix(in srgb, #1677ff 12%, var(--sl-color-bg-nav));
+}
+
+.docs-ark-announcement__trigger img {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex: 0 0 1.4rem;
+  object-fit: contain;
+}
+
+.docs-ark-announcement__text--compact {
+  display: none;
+}
+
+@media (60rem <= width < 72rem) {
+  .docs-ark-announcement__text--compact { display: inline; }
+  .docs-ark-announcement__text--wide { display: none; }
+}
+
+.docs-ark-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(49rem, calc(100vw - 2rem));
+  height: fit-content;
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 1.25rem;
+  color: var(--sl-color-white);
+  background: var(--sl-color-bg-nav);
+  box-shadow: 0 24px 80px rgb(0 0 0 / 24%);
+}
+
+.docs-ark-dialog::backdrop {
+  background: rgb(8 15 28 / 58%);
+  backdrop-filter: blur(4px);
+}
+
+.docs-ark-dialog__content {
+  padding: 1.75rem;
+  text-align: left;
+}
+
+.docs-ark-dialog__heading {
+  position: relative;
+  padding-right: 2.5rem;
+}
+
+.docs-ark-dialog h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+}
+
+.docs-ark-dialog__intro {
+  margin: 0.5rem 0 1.25rem;
+  color: var(--sl-color-gray-3);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.docs-ark-dialog__close {
+  position: absolute;
+  top: -0.5rem;
+  right: -0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 0.5rem;
+  color: var(--sl-color-gray-3);
+  background: transparent;
+  cursor: pointer;
+}
+
+.docs-ark-dialog__close:hover {
+  background: var(--docs-surface-soft);
+  color: var(--sl-color-white);
+}
+
+.docs-ark-dialog__close svg { width: 1.2rem; height: 1.2rem; }
+.docs-ark-dialog__campaigns { display: grid; gap: 1rem; }
+
+.docs-ark-campaign {
+  overflow: hidden;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.8rem;
+}
+
+.docs-ark-campaign__image {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  cursor: pointer;
+}
+
+.docs-ark-campaign__image img { display: block; width: 100%; height: auto; }
+.docs-ark-campaign__image:focus-visible { outline-offset: -3px; }
+.docs-ark-campaign__body { padding: 0.9rem 1.1rem 1rem; }
+.docs-ark-campaign h3 { margin: 0; font-size: 1rem; line-height: 1.4; }
+.docs-ark-campaign p { margin: 0.4rem 0 0.65rem; color: var(--sl-color-gray-3); font-size: 0.83rem; line-height: 1.7; }
+
+.docs-ark-campaign__visit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.2rem;
+  color: var(--sl-color-white);
+  background: transparent;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.docs-ark-campaign__visit:hover { text-decoration: underline; text-underline-offset: 4px; }
+.docs-ark-campaign__visit svg { width: 1rem; height: 1rem; }
+html.docs-ark-dialog-open { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-header .docs-ark-announcement__trigger { transition: none; }
+}
+
+@media (max-width: 639px) {
+  .docs-ark-dialog__content { padding: 1rem; }
+  .docs-ark-dialog h2 { font-size: 1.25rem; }
+  .docs-ark-campaign__body { padding: 0.8rem; }
+}
+
+@media (width < 60rem) {
+  .promo-header .docs-ark-announcement__trigger {
+    width: 2.5rem;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .docs-ark-announcement__trigger:hover {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .docs-ark-announcement__trigger span {
+    display: none;
+  }
+}

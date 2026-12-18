@@ -26,16 +26,24 @@ function publicPath(file: string): string {
   const path = relative(dist, file).split(sep).join('/')
   return path === 'index.html' ? '/' : `/${path.replace(/\/index\.html$/, '').replace(/\.html$/, '')}`
 }
+const failures: string[] = []
 const pages = htmlFiles(dist).map((file): HtmlPage => {
   const html = readFileSync(file, 'utf8')
-  return { file, pathname: publicPath(file), ids: new Set(attributes(html, 'id')), hrefs: attributes(html, 'href') }
+  const pathname = publicPath(file)
+  const ids = new Set<string>()
+  for (const id of attributes(html, 'id')) {
+    if (!id.trim()) failures.push(`${pathname}: empty id`)
+    else if (ids.has(id)) failures.push(`${pathname}: duplicate id=${id}`)
+    ids.add(id)
+  }
+  return { file, pathname, ids, hrefs: attributes(html, 'href') }
 })
 const byPath = new Map(pages.map(page => [page.pathname, page]))
-const failures: string[] = []
 let checked = 0
 for (const page of pages) {
   for (const href of page.hrefs) {
-    if (!href.includes('#') || href === '#') continue
+    if (href === '#') { failures.push(`${page.pathname}: empty fragment link`); continue }
+    if (!href.includes('#')) continue
     let target: URL
     try { target = new URL(href, `${auditOrigin}${page.pathname}`) } catch { failures.push(`${page.pathname} malformed ${href}`); continue }
     if (!target.hash || target.hash.startsWith('#:~:text=') || (target.origin !== auditOrigin && target.origin !== SITE_ORIGIN)) continue

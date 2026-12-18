@@ -8,6 +8,7 @@ import importlib.util
 import io
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -19,6 +20,9 @@ SPEC = importlib.util.spec_from_file_location("dsh_snapshot_manager", SCRIPT)
 assert SPEC is not None and SPEC.loader is not None
 module = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(module)
+sys.path.insert(0, str(SCRIPT.parent))
+import publish
+sys.path.pop(0)
 
 
 def write(path: Path, value: str) -> None:
@@ -187,6 +191,193 @@ class ClassificationTests(unittest.TestCase):
                 module.validate_browser_evidence(root, run, discovery, evidence)
 
 
+class TranslationSyncTests(unittest.TestCase):
+    def setUp(self) -> None:
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        write(self.root / "config/upstream-lock.json", '{"commit":"abc"}')
+        self.config = [
+            {"locale": "zh-TW", "source": "zh-CN", "route_prefix": "/zh-TW"},
+            {"locale": "ja", "source": "en-US", "route_prefix": "/ja"},
+        ]
+        write(self.root / "config/docs-locales.json", json.dumps(self.config))
+        self.projected = self.root / ".cache/projected-locales.json"
+        self.active = [
+            {**self.config[0], "pages": {"start": {}}},
+            {**self.config[1], "pages": {"start": {}, "inherited": {}}},
+        ]
+        write(self.projected, json.dumps(self.active))
+        write(self.root / "reports/projection-output.json", json.dumps({"pages": [
+            {"locale": "zh-CN", "page_id": "start"},
+            {"locale": "en-US", "page_id": "start"},
+            {"locale": "en-US", "page_id": "inherited"},
+        ]}))
+
+    def test_refresh_reprojects_after_translation_and_stops_on_failure(self) -> None:
+        args = argparse.Namespace(repo_root=str(self.root), check_only=False)
+        with mock.patch.object(module, "run_command") as command, contextlib.redirect_stdout(io.StringIO()):
+            module.command_translate(args)
+            self.assertEqual([call.args[0][2:] for call in command.call_args_list], [
+                ["content:project", "--sources-only"], ["translate"], ["content:project"],
+                ["translate:audit"], ["content:audit"],
+            ])
+        with mock.patch.object(module, "run_command", side_effect=[None, module.SyncError("quota")]) as command:
+            with self.assertRaisesRegex(module.SyncError, "quota"):
+                module.command_translate(args)
+            self.assertEqual(command.call_count, 2)
+
+    def test_audit_and_formal_verification_never_request_model_writes(self) -> None:
+        args = argparse.Namespace(repo_root=str(self.root), check_only=True, run_id="translation-test")
+        run = self.root / ".docs-source/runs" / args.run_id
+        write(run / "run.json", '{"baseline_derived_locales":["ja"]}')
+        write(run / "reports/discovery.json", '{"status":"no_update"}')
+        write(self.root / "dist/sitemap.xml", "<urlset/>")
+        with mock.patch.object(module, "run_command", return_value=subprocess.CompletedProcess([], 0)) as command, contextlib.redirect_stdout(io.StringIO()):
+            module.command_translate(args)
+            module.command_verify(args)
+            actions = [call.args[0] for call in command.call_args_list]
+            self.assertNotIn(["pnpm", "run", "translate"], actions)
+            self.assertEqual(actions.count(["pnpm", "run", "translate", "--check-only"]), 2)
+            self.assertEqual(actions.count(["pnpm", "run", "translate:audit"]), 2)
+            module.command_result(args)
+        result = (run / "reports/result.md").read_text()
+        self.assertIn("| zh-TW | zh-CN | 1 |", result)
+        self.assertIn("| ja | en-US | 2 |", result)
+
+    def test_missing_locale_blocks_even_when_build_would_skip_it(self) -> None:
+        write(self.projected, json.dumps(self.active[:1]))
+        with self.assertRaisesRegex(module.SyncError, "pending=.*ja"):
+            module.translation_coverage(self.root, [])
+        with self.assertRaisesRegex(module.SyncError, "removed baseline locales: fr"):
+            module.translation_coverage(self.root, ["fr"])
+
+    def test_coverage_requires_exact_source_page_ids(self) -> None:
+        self.active[1]["pages"] = {"start": {}, "wrong": {}}
+        write(self.projected, json.dumps(self.active))
+        with self.assertRaisesRegex(module.SyncError, "ja: translated page IDs"):
+            module.translation_coverage(self.root, [])
+
+
+class PublicationTests(unittest.TestCase):
+    def setUp(self) -> None:
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name) / "work"
+        self.remote = Path(temporary.name) / "remote"
+        self.run_id = "sync-release"
+        self.run = self.root / ".docs-source/runs" / self.run_id
+        write(self.root / ".gitignore", ".docs-source/\n.vercel/\ndist/\n")
+        write(self.root / ".vercel/project.json", '{"orgId":"team","projectId":"project"}')
+        write(self.root / "config/docs-locales.json", '[{"locale":"ja","route_prefix":"/ja","source":"en-US"}]')
+        write(self.root / "dist/sitemap.xml", "<urlset/>")
+        write(self.root / "dist" / publish.KEY, "key")
+        for path, code in [("start", "zh-CN"), ("en/start", "en-US"), ("ja/start", "ja")]:
+            write(self.root / "dist" / path / "index.html",
+                  f'<html lang="{code}"><link rel="canonical" href="https://{publish.HOST}/{path}"></html>')
+        write(self.run / "reports/result.md", "verified")
+        write(self.run / "reports/discovery.json", '{"status":"ready"}')
+        write(self.run / "apply.json", "{}")
+        module.git(self.root, "init", "-q", "-b", "main")
+        module.git(self.root, "config", "user.name", "Test")
+        module.git(self.root, "config", "user.email", "test@example.com")
+        module.git(self.root, "add", ".gitignore", "config")
+        module.git(self.root, "commit", "-qm", "base")
+        module.git(self.root, "init", "--bare", "-q", str(self.remote))
+        module.git(self.root, "remote", "add", "origin", str(self.remote))
+        module.git(self.root, "push", "-q", "origin", "main")
+        write(self.root / "translations/ja.json", '{"Hello":"こんにちは"}\n')
+        module.git(self.root, "add", "translations/ja.json")
+        write(self.run / "verification.json", json.dumps({
+            "status": "passed", "run_id": self.run_id, "translations": [{"locale": "ja"}],
+            "input_fingerprint": module.input_fingerprint(self.root)[0],
+            "sitemap_sha256": module.sha256_file(self.root / "dist/sitemap.xml"),
+        }))
+        def fake_fetch(path):
+            item = self.root / "dist" / path
+            return (item / "index.html" if item.is_dir() else item).read_bytes()
+
+        for patch in [
+            mock.patch.object(publish, "REPOSITORY", str(self.remote)),
+            mock.patch.object(publish, "fetch", side_effect=fake_fetch),
+            mock.patch.object(publish, "vercel", side_effect=self.fake_vercel),
+        ]:
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def fake_vercel(self, root, path):
+        deployment = {
+            "uid": "deployment", "id": "deployment", "projectId": "project", "target": "production",
+            "readyState": "READY", "alias": [publish.HOST],
+            "meta": {"githubCommitSha": publish.remote_head(root), "githubCommitRef": "main"},
+        }
+        return {"deployments": [deployment]} if path.startswith("/v6/") else deployment
+
+    def test_publish_to_local_remote_resume_and_submit_only_once(self):
+        first = publish.remote_head(self.root)
+        result = subprocess.CompletedProcess([], 0, stdout="IndexNow response (1/1): 202\nSubmitted 3 URL(s)")
+        with mock.patch.object(publish, "run_command", return_value=result) as command, contextlib.redirect_stdout(io.StringIO()):
+            with mock.patch.object(publish, "fetch", return_value=b"stale"):
+                with self.assertRaisesRegex(publish.SyncError, "differs from verified build"):
+                    publish.publish(self.root, self.run_id)
+            head = publish.remote_head(self.root)
+            self.assertNotEqual(head, first)
+            self.assertEqual(module.git(self.root, "rev-parse", "HEAD^"), first)
+            self.assertEqual(command.call_count, 1)
+            receipt = publish.publish(self.root, self.run_id)
+            self.assertEqual(publish.publish(self.root, self.run_id), receipt)
+            self.assertEqual(receipt["commit"], head)
+            self.assertEqual(receipt["languages"], ["zh-CN", "en-US", "ja"])
+            self.assertEqual(receipt["http_status"], 202)
+            self.assertEqual([c.args[0][-1] for c in command.call_args_list],
+                             ["indexnow:check", "indexnow:check", "indexnow:submit"])
+
+    def test_stale_fingerprint_blocks_push(self):
+        first = publish.remote_head(self.root)
+        write(self.root / "translations/ja.json", "{}")
+        with self.assertRaisesRegex(publish.SyncError, "stale verification"):
+            publish.publish(self.root, self.run_id)
+        self.assertEqual(publish.remote_head(self.root), first)
+
+    def test_no_update_never_publishes_staged_work(self):
+        write(self.run / "reports/discovery.json", '{"status":"no_update"}')
+        with self.assertRaisesRegex(publish.SyncError, "material sync"):
+            publish.publish(self.root, self.run_id)
+
+    def test_wrong_commit_or_alias_and_failed_build_block_production(self):
+        project = {"orgId": "team", "projectId": "project"}
+        head = publish.remote_head(self.root)
+        d = self.fake_vercel(self.root, "/v13/")
+        for sha, state, alias, error in [
+            ("f" * 40, "READY", d, "not ready"),
+            (head, "READY", {**d, "id": "old"}, "not ready"),
+            (head, "ERROR", d, "ERROR"),
+        ]:
+            with mock.patch.object(publish, "vercel", side_effect=[
+                {"deployments": [{**d, "readyState": state}]}, alias,
+            ]), self.assertRaisesRegex(publish.SyncError, error):
+                publish.production(self.root, project, sha, timeout=0)
+
+    def test_uncertain_submission_and_wrong_canonical_block_retry(self):
+        write(self.run / "publication/indexnow-attempt.json", "{}")
+        with self.assertRaisesRegex(publish.SyncError, "attempt already recorded"):
+            publish.publish(self.root, self.run_id)
+        write(self.root / "dist/ja/start/index.html", '<html lang="ja"></html>')
+        with self.assertRaisesRegex(publish.SyncError, "canonical for ja/start"):
+            publish.verify_live(self.root)
+
+    def test_forbidden_paths_and_tokens_are_rejected(self):
+        write(self.root / ".env.local", "private")
+        module.git(self.root, "add", ".env.local")
+        with self.assertRaisesRegex(publish.SyncError, "local-only"):
+            publish.checked_tree(self.root)
+        module.git(self.root, "rm", "-qf", ".env.local")
+        write(self.root / "secret.txt", "ghp_" + "a" * 36)
+        module.git(self.root, "add", "secret.txt")
+        with self.assertRaisesRegex(publish.SyncError, "credential"):
+            publish.checked_tree(self.root)
+
+
 class ImmutableRunTests(unittest.TestCase):
     def test_recovery_reuses_frozen_checkout(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -197,6 +388,7 @@ class ImmutableRunTests(unittest.TestCase):
             write(mirror / "config/docs-manifest.json", json.dumps({"pages": []}))
             write(mirror / "config/source-segments.json", '{"segments":[]}\n')
             write(mirror / "config/content-map.json", '{"target_pages":[]}\n')
+            write(mirror / "config/docs-locales.json", '[{"locale":"ja","source":"en-US","route_prefix":"/ja"}]')
             upstream.mkdir()
             subprocess.run(["git", "init", "-q", upstream], check=True)
             subprocess.run(["git", "-C", upstream, "config", "user.name", "Test"], check=True)
@@ -223,6 +415,7 @@ class ImmutableRunTests(unittest.TestCase):
                 json.dumps({"run_id": "2026-08-16-source", "status": "passed"}),
             )
             write(mirror / "config/upstream-lock.json", json.dumps({"commit": "1" * 40}))
+            write(mirror / "config/docs-locales.json", "[]")
             second = argparse.Namespace(
                 repo_root=str(mirror),
                 run_id="2026-08-16-recovery",
@@ -239,6 +432,7 @@ class ImmutableRunTests(unittest.TestCase):
             )
             self.assertEqual(metadata["recovery"]["source_run_id"], "2026-08-16-source")
             self.assertEqual(metadata["baseline_commit"], "0" * 40)
+            self.assertEqual(metadata["baseline_derived_locales"], ["ja"])
             evidence = json.loads(
                 (mirror / ".docs-source/runs/2026-08-16-recovery/evidence/inherited-browser-2026-08-16-source.json").read_text()
             )

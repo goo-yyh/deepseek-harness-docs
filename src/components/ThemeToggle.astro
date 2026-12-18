@@ -1,0 +1,106 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+
+const labelsByLanguage: Record<string, { dark: string; light: string }> = {
+  'en-US': { dark: 'Switch to dark mode', light: 'Switch to light mode' },
+  'zh-CN': { dark: '切换深色模式', light: '切换浅色模式' },
+  'zh-TW': { dark: '切換至深色模式', light: '切換至淺色模式' },
+  'ja': { dark: 'ダークモードに切り替える', light: 'ライトモードに切り替える' },
+  'ko': { dark: '다크 모드로 전환', light: '라이트 모드로 전환' },
+  'ru': { dark: 'Включить тёмную тему', light: 'Включить светлую тему' },
+  'es': { dark: 'Cambiar al modo oscuro', light: 'Cambiar al modo claro' },
+  'fr': { dark: 'Activer le mode sombre', light: 'Activer le mode clair' },
+  'de': { dark: 'Zum dunklen Modus wechseln', light: 'Zum hellen Modus wechseln' },
+  'pt': { dark: 'Mudar para o modo escuro', light: 'Mudar para o modo claro' },
+  'id': { dark: 'Beralih ke mode gelap', light: 'Beralih ke mode terang' },
+  'vi': { dark: 'Chuyển sang chế độ tối', light: 'Chuyển sang chế độ sáng' },
+  'tr': { dark: 'Koyu moda geç', light: 'Açık moda geç' },
+}
+const labels = labelsByLanguage[Astro.locals.starlightRoute.lang] ?? labelsByLanguage['en-US']
+---
+
+<button
+  type="button"
+  class="theme-toggle"
+  aria-label={labels.dark}
+  data-theme-toggle
+  data-dark-label={labels.dark}
+  data-light-label={labels.light}
+>
+  <Icon name="sun" class="sun" size="1.25rem" />
+  <Icon name="moon" class="moon" size="1.25rem" />
+</button>
+
+<script>
+  const root = document.documentElement
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]')
+  const system = matchMedia('(prefers-color-scheme: light)')
+  const storageKey = 'starlight-theme'
+
+  function readPreference() {
+    try {
+      const saved = localStorage.getItem(storageKey)
+      if (saved === 'light' || saved === 'dark') return saved
+    } catch {
+      // Storage may be disabled. The toggle still works for the current page.
+    }
+    return 'auto'
+  }
+
+  let preference = readPreference()
+  function syncTheme() {
+    const theme = preference === 'auto' ? (system.matches ? 'light' : 'dark') : preference
+    root.dataset.theme = theme
+    for (const button of buttons) {
+      const label = theme === 'dark' ? button.dataset.lightLabel : button.dataset.darkLabel
+      button.title = label!
+      button.setAttribute('aria-label', label!)
+    }
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      preference = root.dataset.theme === 'dark' ? 'light' : 'dark'
+      syncTheme()
+      try {
+        localStorage.setItem(storageKey, preference)
+      } catch {
+        // A session with blocked storage keeps its in-memory preference.
+      }
+    })
+  }
+  system.addEventListener('change', syncTheme)
+  window.addEventListener('storage', event => {
+    if (event.key !== null && event.key !== storageKey) return
+    preference = readPreference()
+    syncTheme()
+  })
+  syncTheme()
+</script>
+
+<style>
+  button.theme-toggle {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    color: var(--sl-color-gray-3);
+    background: transparent;
+    cursor: pointer;
+  }
+  button.theme-toggle:hover {
+    color: var(--sl-color-white);
+    background: var(--docs-surface-soft);
+  }
+  button.theme-toggle:focus-visible {
+    outline: 2px solid var(--sl-color-text-accent);
+  }
+  :global([data-theme='dark']) .theme-toggle :global(.sun),
+  :global([data-theme='light']) .theme-toggle :global(.moon) { display: none; }
+  @media (max-width: 49.999rem) {
+    button.theme-toggle { width: 2.75rem; height: 2.75rem; }
+  }
+</style>

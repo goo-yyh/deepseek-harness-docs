@@ -1,0 +1,88 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+import { ARK_PROMOTION_URL, SEEDANCE_PROMOTION_URL, type getArkAnnouncementContent } from '../integrations/ark-announcement'
+
+interface Props {
+  locale: string
+  content: NonNullable<ReturnType<typeof getArkAnnouncementContent>>
+}
+const { locale, content } = Astro.props
+const dialogId = `docs-ark-dialog-${locale.toLowerCase()}`;
+const campaigns = [
+  { ...content.agent, eventName: 'agent_plan_click', url: ARK_PROMOTION_URL, image: '/images/promotions/volcengine/agent-plan-720.webp', srcset: '/images/promotions/volcengine/agent-plan-720.webp 720w, /images/promotions/volcengine/agent-plan-1440.webp 1440w', height: 246 },
+  { ...content.seedance, eventName: 'seedance_click', url: SEEDANCE_PROMOTION_URL, image: '/images/promotions/volcengine/seedance-720.webp', srcset: '/images/promotions/volcengine/seedance-720.webp 720w, /images/promotions/volcengine/seedance-1440.webp 1440w', height: 246 },
+]
+---
+
+<div class="docs-ark-announcement" data-ark-announcement data-pagefind-ignore="all" lang={locale}>
+  <button type="button" class="docs-ark-announcement__trigger" aria-haspopup="dialog"
+    aria-controls={dialogId} aria-label={content.label} title={content.label} data-ark-open>
+    <img src="/images/promotions/volcengine/logo.png" alt="" width="22" height="22" loading="eager" decoding="async" aria-hidden="true" />
+    <span class="docs-ark-announcement__text--compact" aria-hidden="true">{content.announcement}</span>
+    <span class="docs-ark-announcement__text--wide" aria-hidden="true">{content.announcementWide}</span>
+  </button>
+  <dialog id={dialogId} class="docs-ark-dialog" aria-labelledby={`${dialogId}-title`} aria-describedby={`${dialogId}-intro`} data-ark-dialog>
+    <div class="docs-ark-dialog__content">
+      <div class="docs-ark-dialog__heading">
+        <button type="button" class="docs-ark-dialog__close" aria-label={content.close} title={content.close} data-ark-close><Icon name="close" size="1.2rem" /></button>
+        <h2 id={`${dialogId}-title`}>{content.title}</h2>
+        <p id={`${dialogId}-intro`} class="docs-ark-dialog__intro">{content.intro}</p>
+      </div>
+      <div class="docs-ark-dialog__campaigns">
+        {campaigns.map((campaign) => (
+          <section class="docs-ark-campaign">
+            <button type="button" class="docs-ark-campaign__image" data-ark-visit={campaign.url} data-ark-event={campaign.eventName} aria-label={`${campaign.title} · ${campaign.action}`}>
+              <template data-ark-image>
+                <img src={campaign.image} srcset={campaign.srcset} sizes="(max-width: 639px) calc(100vw - 4rem), 720px" alt={campaign.imageAlt} width="720" height={campaign.height} loading="eager" decoding="async" />
+              </template>
+            </button>
+            <div class="docs-ark-campaign__body">
+              <h3>{campaign.title}</h3>
+              <p>{campaign.description}</p>
+              <button type="button" class="docs-ark-campaign__visit" data-ark-visit={campaign.url} data-ark-event={campaign.eventName}>
+                {campaign.action}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+              </button>
+            </div>
+          </section>
+        ))}
+      </div>
+    </div>
+  </dialog>
+</div>
+
+<script>
+  import { track } from '@vercel/analytics';
+
+  document.querySelectorAll<HTMLElement>('[data-ark-announcement]').forEach((root) => {
+    const trigger = root.querySelector<HTMLButtonElement>('[data-ark-open]');
+    const dialog = root.querySelector<HTMLDialogElement>('[data-ark-dialog]');
+    if (!trigger || !dialog || root.dataset.arkReady) return;
+    root.dataset.arkReady = 'true';
+
+    trigger.addEventListener('click', () => {
+      if (dialog.open) return;
+      dialog.querySelectorAll<HTMLTemplateElement>('template[data-ark-image]').forEach((template) => {
+        template.replaceWith(template.content.cloneNode(true));
+      });
+      dialog.showModal();
+      document.documentElement.classList.add('docs-ark-dialog-open');
+    });
+    dialog.addEventListener('click', (event) => {
+      if (!(event.target instanceof Element)) return;
+      if (event.target === dialog || event.target.closest('[data-ark-close]')) dialog.close();
+      const visit = event.target.closest<HTMLButtonElement>('[data-ark-visit]');
+      const url = visit?.dataset.arkVisit;
+      if (url) {
+        const eventName = visit.dataset.arkEvent;
+        if (eventName && document.querySelector('vercel-analytics')) {
+          track(eventName, { placement: 'header', locale: root.lang });
+        }
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+    });
+    dialog.addEventListener('close', () => {
+      document.documentElement.classList.remove('docs-ark-dialog-open');
+      trigger.focus();
+    });
+  });
+</script>

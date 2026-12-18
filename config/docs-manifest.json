@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
-  "canonical_page_count": 99,
-  "published_route_count": 198,
+  "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
+  "canonical_page_count": 102,
+  "published_route_count": 204,
   "official_locales": [
     "zh-CN",
     "en-US"
   ],
   "module_counts": {
-    "guide": 11,
+    "guide": 14,
     "develop": 18,
     "reference": 69
   },
@@ -89,6 +89,31 @@
       }
     },
     {
+      "id": "guide.deepseek-chat-import",
+      "route": "/guide/deepseek-chat-import",
+      "module": "guide",
+      "section": {
+        "zh-CN": "入门",
+        "en-US": "Guide"
+      },
+      "order": 3,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/deepseek-chat-import.zh.md",
+          "label": "导入 DeepSeek 对话",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/deepseek-chat-import.md",
+          "label": "Import DeepSeek chats",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "guide.network-proxy",
       "route": "/guide/network-proxy",
       "module": "guide",
@@ -96,7 +121,7 @@
         "zh-CN": "入门",
         "en-US": "Guide"
       },
-      "order": 3,
+      "order": 4,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -121,7 +146,7 @@
         "zh-CN": "入门",
         "en-US": "Guide"
       },
-      "order": 4,
+      "order": 5,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -146,7 +171,7 @@
         "zh-CN": "入门",
         "en-US": "Guide"
       },
-      "order": 5,
+      "order": 6,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -264,6 +289,31 @@
       }
     },
     {
+      "id": "guide.computer-use",
+      "route": "/guide/computer-use",
+      "module": "guide",
+      "section": {
+        "zh-CN": "自动化",
+        "en-US": "Automation"
+      },
+      "order": 4,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/computer-use.zh.md",
+          "label": "自动电脑操作",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/computer-use.md",
+          "label": "Computer use",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "guide.plugin-market",
       "route": "/guide/plugin-market",
       "module": "guide",
@@ -271,7 +321,7 @@
         "zh-CN": "集成",
         "en-US": "Integrations"
       },
-      "order": 2,
+      "order": 3,
       "outline": null,
       "locales": {
         "zh-CN": {
@@ -308,6 +358,31 @@
         "en-US": {
           "source": "docs/user/guide/mcp-memory.md",
           "label": "Memory MCP",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
+      "id": "guide.computer-use-mcp",
+      "route": "/guide/computer-use-mcp",
+      "module": "guide",
+      "section": {
+        "zh-CN": "集成",
+        "en-US": "Integrations"
+      },
+      "order": 2,
+      "outline": null,
+      "locales": {
+        "zh-CN": {
+          "source": "docs/user/guide/computer-use-mcp.zh.md",
+          "label": "自动电脑操作 MCP",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/user/guide/computer-use-mcp.md",
+          "label": "Computer use MCP",
           "content_locale": "en-US",
           "source_kind": "official"
         }
@@ -1461,6 +1536,34 @@
       }
     },
     {
+      "id": "reference.subsystems.computer-use",
+      "route": "/reference/subsystems/computer-use",
+      "module": "reference",
+      "section": {
+        "zh-CN": "执行与工具",
+        "en-US": "Execution and tools"
+      },
+      "order": 9,
+      "outline": [
+        2,
+        3
+      ],
+      "locales": {
+        "zh-CN": {
+          "source": "docs/subsystems/computer-use.zh.md",
+          "label": "自动电脑操作",
+          "content_locale": "zh-CN",
+          "source_kind": "official"
+        },
+        "en-US": {
+          "source": "docs/subsystems/computer-use.md",
+          "label": "Computer use",
+          "content_locale": "en-US",
+          "source_kind": "official"
+        }
+      }
+    },
+    {
       "id": "reference.subsystems.skills",
       "route": "/reference/subsystems/skills",
       "module": "reference",
@@ -1468,7 +1571,7 @@
         "zh-CN": "执行与工具",
         "en-US": "Execution and tools"
       },
-      "order": 9,
+      "order": 10,
       "outline": [
         2,
         3
@@ -1483,34 +1586,6 @@
         "en-US": {
           "source": "docs/subsystems/skills.md",
           "label": "Skills",
-          "content_locale": "en-US",
-          "source_kind": "official"
-        }
-      }
-    },
-    {
-      "id": "reference.subsystems.workflow",
-      "route": "/reference/subsystems/workflow",
-      "module": "reference",
-      "section": {
-        "zh-CN": "执行与工具",
-        "en-US": "Execution and tools"
-      },
-      "order": 10,
-      "outline": [
-        2,
-        3
-      ],
-      "locales": {
-        "zh-CN": {
-          "source": "docs/subsystems/workflow.zh.md",
-          "label": "工作流",
-          "content_locale": "zh-CN",
-          "source_kind": "official"
-        },
-        "en-US": {
-          "source": "docs/subsystems/workflow.md",
-          "label": "Workflows",
           "content_locale": "en-US",
           "source_kind": "official"
         }

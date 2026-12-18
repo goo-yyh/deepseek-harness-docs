@@ -1,17 +1,22 @@
 ---
 import DefaultHead from '@astrojs/starlight/components/Head.astro'
 import Analytics from '@vercel/analytics/astro'
+import { alternateIndex } from '../integrations/alternate-index'
 
 interface HeadEntry {
   tag: string
   attrs?: Record<string, string>
 }
 
-const starlightRoute = (Astro.locals as unknown as { starlightRoute: { head: HeadEntry[] } }).starlightRoute
-starlightRoute.head = starlightRoute.head.filter(({ tag, attrs }) => !(tag === 'link' && attrs?.rel === 'sitemap'))
+const starlightRoute = (Astro.locals as unknown as { starlightRoute: { id: string; head: HeadEntry[] } }).starlightRoute
+starlightRoute.head = starlightRoute.head.filter(({ tag, attrs }) =>
+  !(tag === 'link' && (attrs?.rel === 'sitemap' || (attrs?.rel === 'alternate' && attrs.hreflang))))
+const alternates = alternateIndex.get(Astro.url.pathname.replace(/\/$/, '')) ?? []
 ---
 
 <DefaultHead />
+{starlightRoute.id === '404' && <meta name="robots" content="noindex, follow" />}
+{alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
 <link rel="sitemap" href="/sitemap.xml" />
 <Analytics />
 

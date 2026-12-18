@@ -1,0 +1,79 @@
+[
+  {
+    "locale": "zh-TW",
+    "route_prefix": "/zh-TW",
+    "native_label": "繁體中文",
+    "og_locale": "zh_TW",
+    "source": "zh-CN"
+  },
+  {
+    "locale": "ja",
+    "route_prefix": "/ja",
+    "native_label": "日本語",
+    "og_locale": "ja_JP",
+    "source": "en-US"
+  },
+  {
+    "locale": "ko",
+    "route_prefix": "/ko",
+    "native_label": "한국어",
+    "og_locale": "ko_KR",
+    "source": "en-US"
+  },
+  {
+    "locale": "ru",
+    "route_prefix": "/ru",
+    "native_label": "Русский",
+    "og_locale": "ru_RU",
+    "source": "en-US"
+  },
+  {
+    "locale": "es",
+    "route_prefix": "/es",
+    "native_label": "Español",
+    "og_locale": "es_ES",
+    "source": "en-US"
+  },
+  {
+    "locale": "fr",
+    "route_prefix": "/fr",
+    "native_label": "Français",
+    "og_locale": "fr_FR",
+    "source": "en-US"
+  },
+  {
+    "locale": "de",
+    "route_prefix": "/de",
+    "native_label": "Deutsch",
+    "og_locale": "de_DE",
+    "source": "en-US"
+  },
+  {
+    "locale": "pt",
+    "route_prefix": "/pt",
+    "native_label": "Português",
+    "og_locale": "pt_PT",
+    "source": "en-US"
+  },
+  {
+    "locale": "id",
+    "route_prefix": "/id",
+    "native_label": "Bahasa Indonesia",
+    "og_locale": "id_ID",
+    "source": "en-US"
+  },
+  {
+    "locale": "vi",
+    "route_prefix": "/vi",
+    "native_label": "Tiếng Việt",
+    "og_locale": "vi_VN",
+    "source": "en-US"
+  },
+  {
+    "locale": "tr",
+    "route_prefix": "/tr",
+    "native_label": "Türkçe",
+    "og_locale": "tr_TR",
+    "source": "en-US"
+  }
+]

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
   "projector_version": 1,
   "astro": "7.2.4",
   "starlight": "0.41.7",
   "hashes": {
-    "source_segments": "fed0c67218c0926777d6d5f6853db07997183943f462aab8bff4e2a621beb2b7",
-    "content_map": "22f5fbbff3fe5f26f9ce7ac8f81b0ec9e950d67a0779ccf2ca3bf14e409c861e",
-    "navigation": "e3421a2a14a2662918dfdc7773df0029ed68aab4b333a66679e9f574f94f8231",
-    "seo_metadata": "452ca8574d63676a95cb88f3446ccf4f82439f8cdbe9ce101aebfeeb11e866c3",
-    "redirects": "c46dde0f2e00d09cadf6c1d26a8637f85f8e05c93a99109cd238e6cf6e65df10"
+    "source_segments": "1d5c220a87328845eaa6fd477e23ac623eeae16d437bbbf4ae710e41a0bab202",
+    "content_map": "613938d24f53026dec5e71a4d5975bc5963c32d82292261df3db7c4882766f1c",
+    "navigation": "ce7b567796b57b7e3e0135a322bfe27cda0d737610611f8e1d124578741dd718",
+    "seo_metadata": "063f67022628887fa3f130707b978a02cc351e61bdfbd4ba7762cc8c5572d88f",
+    "redirects": "9e7622618bd9770207aec563431b02a6a609331469512e38aa9137051d1aa3e1"
   }
 }

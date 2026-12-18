@@ -1,0 +1,54 @@
+---
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro'
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro'
+import MobileMenuFooter from '@astrojs/starlight/components/MobileMenuFooter.astro'
+import navigation from '../../config/navigation.json'
+
+// Starlight has already resolved translated labels, active links and fallbacks.
+// Promote a section's overview link only when the manifest identifies it as such.
+const sections = Astro.locals.starlightRoute.sidebar.map((entry, index) => {
+  if (entry.type === 'link') return { label: entry.label, link: entry, items: [] }
+  const menu = navigation.menus[index]
+  const first = entry.entries[0]
+  const overview = menu?.type === 'group' && menu.items?.[0]?.page_id === `menu.${menu.id}`
+    && first?.type === 'link' ? first : undefined
+  return { label: entry.label, link: overview, items: overview ? entry.entries.slice(1) : entry.entries }
+})
+---
+
+<SidebarPersister>
+  <div class="docs-nav">
+    {sections.map(({ label, link, items }) => (
+      <section>
+        <h2>
+          {link ? (
+            <a href={link.href} aria-current={link.isCurrent ? 'page' : undefined}
+              title={items.length ? link.label : undefined}>{label}</a>
+          ) : label}
+        </h2>
+        {items.length > 0 && <SidebarSublist sublist={items} nested />}
+      </section>
+    ))}
+  </div>
+</SidebarPersister>
+
+<div class="docs-mobile-footer md:sl-hidden">
+  <MobileMenuFooter />
+</div>
+
+<script>
+  const pane = document.getElementById('starlight__sidebar')
+  const active = pane?.querySelector<HTMLElement>('.docs-nav [aria-current="page"]')
+  if (pane && active) {
+    // Restore other branches normally, but always reveal the destination.
+    for (let group = active.closest('details'); group; group = group.parentElement?.closest('details') ?? null) {
+      group.open = true
+    }
+    const bounds = pane.getBoundingClientRect()
+    const item = active.getBoundingClientRect()
+    const footer = pane.querySelector<HTMLElement>('.docs-mobile-footer')?.offsetHeight ?? 0
+    if (item.top < bounds.top || item.bottom > bounds.bottom - footer) {
+      pane.scrollTop += item.top - bounds.top - (bounds.height - footer - item.height) / 2
+    }
+  }
+</script>

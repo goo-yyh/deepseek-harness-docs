@@ -10,9 +10,9 @@ site's maintenance guide.
 - The only runtime documentation stack is Astro with Starlight and static
   output. Do not add VitePress back to dependencies, controls, build output, or
   deployment.
-- The only published locales are official Simplified Chinese at the root and
-  official English under `/en/`. Do not add Japanese, Korean, target-locale
-  trees, translation state, translation runners, or translation fallbacks.
+- Official Simplified Chinese uses the root and official English uses `/en/`.
+  Local translations use the case-sensitive prefixes in `config/docs-locales.json`.
+  Keep them separate from the official bilingual source catalog and pairing records.
 - Local routes, menus, page boundaries, titles, and relations come from the
   tracked projection manifests, not the official Guide/Development/Reference
   layout.
@@ -29,7 +29,7 @@ site's maintenance guide.
 
 - `config/upstream-lock.json` pins the official repository commit, Git tree,
   blobs, hashes, byte lengths, controls, assets, and pairing records.
-- `config/docs-manifest.json` owns the 83 current upstream source-page
+- `config/docs-manifest.json` owns upstream source-page
   identities and Chinese/English source pairing. It does not own local routes.
 - `config/source-segments.json` is the deterministic Markdown AST segment
   inventory generated from locked sources.
@@ -67,6 +67,59 @@ site's maintenance guide.
 - A target page must not reproduce the exact ordered segment inventory of an
   entire official page.
 
+## Derived translations
+
+- `config/docs-locales.json` defines each derived locale, prefix, and source.
+  Generate `/zh-TW` from projected Simplified Chinese with pinned OpenCC
+  `s2twp` and the project's Taiwan terminology. Translate all other derived
+  locales from projected English using `config/translation-style.json`.
+- Run `pnpm run content:project` before `pnpm run translate` to refresh source
+  units. The Codex runner saves resumable dictionaries in `translations/<locale>.json`.
+  Reproject after translation. Builds consume local inputs without model calls.
+- Translate visible text, including navigation, titles, descriptions, link
+  labels, and image descriptions. Preserve meaning, Markdown structure, code,
+  commands, flags, identifiers, product names, protocol literals, placeholders,
+  external URLs, and assets. Localize internal routes to the same owners.
+- Review translations in page context. Keep pending languages out of public
+  routes, search, language selectors, alternates, and sitemaps. Never substitute
+  untranslated pages or silently drop a previously published locale on refresh.
+
+### Translation review
+
+- Use the local [terminology table](config/translation-style.json) for each
+  target language. When the sibling `codex_doc_cn` checkout is available, read
+  its `AGENTS.md` translation guidance and the common and target sections in
+  `.agents/skills/diff-translation/references/locale-style-guide.md` there.
+  Consult `review-history.md` next to that guide for known mistakes. Keep this
+  site's locked sources, page boundaries and publication rules.
+- Distinguish ordinary prose from identifiers. Translate “agent” and “session”
+  naturally in instructions. In a `Types:` list, translate the label and keep
+  each exported name such as `Agent` or `Session` on its original link. Read
+  the restored text around placeholders. A protected `dsh` prefix still allowed
+  `dsh-session`, `dsh-scope` and `dsh-client-modules` to lose their suffixes.
+  Preserve the full package name, including case and punctuation.
+- Compare who performs each action, its conditions, exceptions and effects.
+  Check the scope of “only”, “never”, “unless” and “rather than”. For example,
+  the scope package is a library primitive outside the Cordis service model.
+  Extensions depend on `dsh-agent` events and services independently of the
+  loop plugin. LLM history is derived from the log without a separate stored
+  copy. Distinguish the service that stops a process from the caller that
+  determines the reason.
+- For Taiwan Chinese, check ambiguous word boundaries after one OpenCC pass.
+  For example, a write-only key is 「金鑰只能寫入，無法讀回」. Check 「唯讀」
+  versus 「只讀取」, 「本機」 versus 「當地時間」, and 「和面向」 versus
+  「和麵向」. Fix confirmed cases in the source phrase map in
+  `scripts/project-astro-docs.ts`. Avoid replacing every occurrence of a
+  character or rewriting the generated Markdown.
+- Review titles, navigation, instructions, image labels and descriptions
+  together. Check that empty heading anchors stay out of translated descriptions
+  while the anchors and deep links in the body remain intact. Preserve genuine
+  UI literals and code when reviewing unchanged strings.
+- Run `pnpm run translate:audit` with projected English available, then reproject,
+  audit and inspect rendered pages in each affected locale. Report automated
+  coverage separately from the passages reviewed for meaning. Record reusable
+  counterexamples in the translation tests when the rule is deterministic.
+
 ## Astro and generated output
 
 - Use the exact Astro, Starlight, pnpm, and Node requirements pinned in
@@ -77,26 +130,26 @@ site's maintenance guide.
 - Keep indexable content in static semantic HTML. Islands are only for needed
   interaction and may not hide or replace content for crawlers.
 - Preserve Mermaid, syntax highlighting, images, anchors, accessible
-  desktop/mobile navigation, dark mode, and Chinese/English search.
+  desktop/mobile navigation, dark mode, and search in each public locale.
 - Vercel Analytics is injected exactly once through
   `src/components/Head.astro`.
 
 ## Routes, SEO, and search
 
-- Chinese uses root routes and English uses the matching `/en/` routes. No
-  `/ja/` or `/ko/` output, sitemap entry, alternate, search entry, or switcher
-  item may exist.
+- Each active language prefix leads to its localized `/start` page. Keep
+  page routes, navigation, language switching, and search results consistent
+  with the active languages in the same build.
 - Neutral route identity comes from `content-map.json`; language changes do not
   change slugs.
 - The official English-only inherited Cordis page has no Chinese fallback
-  target. Its legacy Chinese URL redirects to the English owner.
+  target. Both Simplified and Traditional Chinese URLs redirect to the English owner.
 - Redirects are explicit, permanent, one-hop, loop-free, and never point every
   old page to one generic destination.
 - One projection path owns descriptions, canonical, hreflang, robots, Open
   Graph, Twitter, JSON-LD, sitemap, and robots.txt behavior.
 - Every indexable page has a unique localized title/description, correct
-  language, absolute self-canonical, reciprocal zh/en hreflang where both
-  exist, `x-default`, and exactly one sitemap entry.
+  language, absolute self-canonical, reciprocal hreflang across all
+  indexable variants, `x-default`, and exactly one sitemap entry.
 - Empty hubs, search/filter pages, fallbacks, redirects, and 404 are noindex and
   absent from the sitemap and Pagefind index.
 - Metadata describes projected source segments and may identify the applicable
@@ -120,25 +173,29 @@ site's maintenance guide.
 - Never auto-assign a new upstream segment, write connecting prose, or change a
   target route during an ordinary source refresh.
 - Material target-route changes require desktop/mobile browser evidence in the
-  affected Chinese/English routes and formal immutable verification.
+  affected public languages and formal immutable verification.
 
 ## IndexNow and deployment
 
 - Keep `public/3ad568e2babd4212b27130365f0c7a16.txt` filename and UTF-8 content
   identical unless intentionally rotating the key.
-- `indexnow:check` reads only fresh `dist/sitemap.xml`, rejects duplicates,
-  off-origin URLs, and any ja/ko path, and validates the built key.
+- `indexnow:check` takes submission URLs only from fresh `dist/sitemap.xml`,
+  checks the set against active indexable routes, rejects duplicates and
+  off-origin URLs, and validates the built key.
 - Submit only after the exact commit succeeds in Vercel Production and the live
   key, sitemap, and representative canonical routes match the local build.
 - IndexNow HTTP 200/202 is receipt or pending key validation only.
-- `main` is the publication branch. Commit, push, deploy, alias, and provider
-  changes require explicit authorization and their normal ref/deployment
-  checks.
+- The user has authorized a completed full `diff-translation` sync to commit
+  its reviewed changes on `main`, push to `origin/main`, verify the exact
+  Vercel Git deployment and submit IndexNow once. Honor narrower requests.
+  Checks, local-only tasks, standalone translation and no-op runs do not
+  publish. Other publication, alias and provider changes require explicit
+  authorization. Keep all ref, deployment and staged-file checks.
 
 ## Generated and local-only files
 
 - Do not commit `node_modules/`, `src/content/docs/`, `public/assets/docs/`,
-  `.astro/`, `dist/`, `.docs-source/`, `diff/`, `.vercel/`, `.chat/`, logs,
+  `.astro/`, `.cache/`, `dist/`, `.docs-source/`, `diff/`, `.vercel/`, `.chat/`, logs,
   browser profiles, cookies, tokens, or environment files.
 - Deterministic reports may be committed only as required evidence and must not
   contain unstable timestamps or ordering.
@@ -164,7 +221,7 @@ pnpm run docs:routes
 - Segment/project/audit checks prove complete one-owner coverage, provenance,
   deterministic output, and no exact full-page reproduction.
 - Build/SEO/route checks verify Astro output, search, metadata, sitemap,
-  redirects, fragments, Analytics injection, and absence of ja/ko output.
+  redirects, fragments, Analytics injection, and active locale coverage.
 - Before Git publication inspect the complete staged scope, run
   `git diff --cached --check`, and scan staged files for secrets and forbidden
   generated output.

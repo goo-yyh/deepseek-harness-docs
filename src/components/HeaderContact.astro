@@ -1,0 +1,95 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro'
+
+const email = 'goolvyouyou@gmail.com'
+const labels: Record<string, string> = {
+  'zh-CN': '联系我', 'en-US': 'Contact', 'zh-TW': '聯絡我',
+  ja: 'お問い合わせ', ko: '문의', ru: 'Связаться', es: 'Contacto', fr: 'Contact',
+  de: 'Kontakt', pt: 'Contacto', id: 'Hubungi kami', vi: 'Liên hệ', tr: 'İletişim',
+}
+const label = labels[Astro.locals.starlightRoute.lang] ?? labels['en-US']
+---
+
+<SocialIcons />
+<details class="header-contact">
+  <summary aria-label={label} title={label}>
+    <Icon name="email" size="1.25rem" />
+  </summary>
+  <a href={`mailto:${email}`}>
+    <strong>{label}</strong>
+    <span>{email}</span>
+  </a>
+</details>
+
+<script>
+  for (const contact of document.querySelectorAll<HTMLDetailsElement>('.header-contact')) {
+    document.addEventListener('click', event => {
+      if (contact.open && event.target instanceof Node && !contact.contains(event.target)) contact.open = false
+    })
+    contact.addEventListener('focusout', event => {
+      if (event.relatedTarget instanceof Node && !contact.contains(event.relatedTarget)) contact.open = false
+    })
+    contact.addEventListener('keyup', event => {
+      if (event.key !== 'Escape' || !contact.open) return
+      event.stopPropagation()
+      contact.open = false
+      contact.querySelector('summary')?.focus()
+    })
+  }
+</script>
+
+<style>
+  .header-contact {
+    position: relative;
+    margin-inline: -0.5rem;
+  }
+  .header-contact summary {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    list-style: none;
+    border-radius: 50%;
+    color: var(--sl-color-gray-3);
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .header-contact a {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: calc(100% + 0.45rem);
+    inset-inline-end: 0;
+    display: grid;
+    gap: 0.2rem;
+    width: max-content;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--sl-color-hairline);
+    border-radius: 0.9rem;
+    background: var(--sl-color-bg-nav);
+    box-shadow: 0 12px 28px rgb(0 0 0 / 14%);
+    color: var(--sl-color-white);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    text-decoration: none;
+  }
+  .header-contact span { color: var(--sl-color-text-accent); }
+  .header-contact a:is(:hover, :focus-visible) span { text-decoration: underline; }
+  .header-contact[open] summary,
+  .header-contact summary:hover {
+    background: var(--docs-surface-soft);
+    color: var(--sl-color-white);
+  }
+  @media (max-width: 49.999rem) {
+    :global(.mobile-preferences .social-icons) { padding-block: 0; }
+    .header-contact summary { width: 2.75rem; height: 2.75rem; }
+    .header-contact a {
+      inset-block: auto calc(100% + 0.4rem);
+      inset-inline: -1rem auto;
+    }
+  }
+  @media (max-width: 22rem) {
+    :global(.mobile-preferences) { column-gap: 0; }
+  }
+</style>

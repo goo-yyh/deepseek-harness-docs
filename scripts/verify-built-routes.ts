@@ -1,6 +1,8 @@
+import { derived } from './locales.ts'
+import { publicPages } from './public-pages.ts'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { LOCALES, localizedRoute, readJson, type ContentMap, type SeoMetadata } from './projection-model.ts'
+import { readJson, type ContentMap, type SeoMetadata } from './projection-model.ts'
 
 interface Redirects { redirects: Array<{ source: string; destination: string; permanent: boolean }> }
 const root = resolve(import.meta.dirname, '..')
@@ -19,14 +21,23 @@ const astroRedirects = [
     file: resolve(dist, 'api/cordis/inherited/index.html'),
   },
 ]
-let expected = 0
-for (const target of contentMap.target_pages) {
-  for (const locale of LOCALES) {
-    if (seo.pages[target.page_id]?.[locale] == null) continue
-    expected += 1
-    const route = localizedRoute(target.neutral_route, locale)
-    if (!existsSync(resolve(dist, route.replace(/^\//, ''), 'index.html'))) errors.push(`missing ${route}`)
+for (const { route_prefix: source, locale } of derived) {
+  astroRedirects.push({ source, destination: source + '/start', file: resolve(dist, source.slice(1), 'index.html') })
+  if (locale === 'zh-TW') {
+    astroRedirects.push({
+      source: source + '/api/cordis/inherited',
+      destination: '/en/api/cordis/inherited',
+      file: resolve(dist, source.slice(1), 'api/cordis/inherited/index.html'),
+    })
   }
+}
+const pages = publicPages(contentMap, seo)
+const allowed = new Set([resolve(dist, '404.html'), ...astroRedirects.map(item => item.file)])
+for (const { route } of pages) {
+  const path = resolve(dist, route.slice(1), 'index.html')
+  if (allowed.has(path)) errors.push(`duplicate route ${route}`)
+  allowed.add(path)
+  if (!existsSync(path)) errors.push(`missing ${route}`)
 }
 function files(directory: string): string[] {
   return readdirSync(directory).flatMap((name) => {
@@ -34,7 +45,9 @@ function files(directory: string): string[] {
     return statSync(path).isDirectory() ? files(path) : [path]
   })
 }
-if (files(dist).some(file => /\/(?:ja|ko)(?:\/|\.)/.test(file.slice(dist.length)))) errors.push('dist contains Japanese or Korean routes')
+for (const file of files(dist)) {
+  if (file.endsWith('.html') && !allowed.has(file)) errors.push(`unexpected HTML route ${file.slice(dist.length)}`)
+}
 for (const redirect of astroRedirects) {
   if (!existsSync(redirect.file)) {
     errors.push(`missing Astro redirect ${redirect.source}`)
@@ -58,4 +71,4 @@ for (const redirect of redirects) {
 }
 if (new Set(redirects.map(item => item.source)).size !== redirects.length) errors.push('redirect sources are duplicated')
 if (errors.length > 0) throw new Error(`docs:routes failed:\n- ${errors.join('\n- ')}`)
-console.log(`docs:routes: ${expected} Astro pages, ${astroRedirects.length} local entry redirects, and ${redirects.length} one-hop deployment redirects passed; no ja/ko output exists.`)
+console.log(`docs:routes: ${pages.length} Astro pages, ${astroRedirects.length} local entry redirects, and ${redirects.length} one-hop deployment redirects passed.`)

@@ -1,0 +1,52 @@
+{
+  "ja": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| ja | エージェント | サブエージェント | プロンプト | プロファイル | ワークツリー | コネクター | コードレビュー |",
+    "- 正文使用自然、克制的现代产品文档语气和统一的「です・ます」体；标题与短标签可使用简洁体。\n- 禁止残留「智能体」「子智能体」「提示詞」「配置档案」。\n- 普通段落不要继承英文硬换行；排除 fenced code 后合并日文字符之间导致不自然空格的 soft break，保留英文品牌和代码字面量周围原有空格。\n- UI 示例：「概要」「設定」「開発者」「このページの内容」「コードをコピー」。"
+  ],
+  "ko": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| ko | 에이전트 | 하위 에이전트 | 프롬프트 | 프로필 | 작업 트리 | 커넥터 | 코드 리뷰 |",
+    "- 使用自然的正式说明体和标准韩语分词。\n- 禁止把「서브에이전트」与「하위 에이전트」、或「워크트리」与「작업 트리」混用；发布前统一到术语表。\n- 禁止残留中文术语、中文标点或其它目标语言正文。\n- UI 示例：「문서 검색」「코드 복사」「이 페이지의 내용」「동영상 재생」。"
+  ],
+  "ru": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| ru | агент | субагент | запрос | профиль | рабочее дерево | коннектор | проверка кода |",
+    "- 使用中性、清晰的产品技术文档语气和自然俄语句序；操作步骤使用礼貌命令式。\n- 面向用户的 `prompt` 优先译为「запрос」；配置键、字段名或固定 UI 字面量保留原文。\n- 「дочерний агент」只用于明确解释父子关系，标题和术语定义统一使用「субагент」。说明性 `sandbox` 使用「песочница」。\n- UI 示例：「Искать в документации」「Копировать код」「На этой странице」「Воспроизвести видео」。"
+  ],
+  "es": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| es | agente | subagente | prompt | perfil | árbol de trabajo | conector | revisión de código |",
+    "- 使用自然、中性的产品文档表达和清晰命令式，避免混用地区变体。\n- 标题使用句首大写，不套用英文 Title Case。说明性 `sandbox` 使用「entorno aislado」或项目既有 `sandbox`，同一页保持一致。\n- UI 示例：「Buscar documentación」「Copiar código」「En esta página」「Reproducir vídeo」。"
+  ],
+  "fr": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| fr | agent | sous-agent | prompt | profil | worktree | connecteur | revue de code |",
+    "- 使用正式、克制的产品技术文档语气和与「vous」对应的命令式；使用自然法语标点和省略形式。\n- Git/Codex 技术语境中的 `worktree` / `worktrees` 在标题、导航、正文和安全扫描说明中统一保留，禁止回退为「arbre de travail」。\n- `skill`、`plugin`、品牌和技术字面量按共同规则保留。\n- UI 示例：「Rechercher」「Copier le code」「Sur cette page」「Lire la vidéo」。"
+  ],
+  "de": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| de | Agent | Subagent | Prompt | Profil | Worktree | Connector / Konnektor | Code-Review |",
+    "- 使用正式「Sie」体、自然技术文档语序和德语名词大写；标题不逐词复制英文。\n- `Connector` 可用于 UI、产品概念和标题；连续说明正文可使用「Konnektor」，但同一章节不得切换。\n- 自然组合可使用连接号，如「ChatGPT-Desktop-App」；数字日期位于行首时检查是否被 Markdown 误识别为有序列表。\n- UI 示例：「Dokumentation durchsuchen」「Code kopieren」「Auf dieser Seite」「Video abspielen」。"
+  ],
+  "pt": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| pt | agente | subagente | prompt | perfil | árvore de trabalho | conector | revisão de código |",
+    "- 统一使用欧洲葡萄牙语及正式语气，采用「utilizador」「ficheiro」「secção」「aplicação」「computador」。\n- 禁止巴西词形「usuário」「arquivo」「seção」「aplicativo」。`file` 使用「ficheiro」；archive 动作、状态和目录分别使用「arquivamento」「estado de arquivamento」「diretório de arquivamento」，不要用一个 `arquivo` 承载 file、store 和 archive。\n- 固定 UI 字面量中的 `worktree` 保留英文；说明性 `sandbox` 可保留并补充自然葡萄牙语解释。\n- UI 示例：「Pesquisar documentação」「Copiar código」「Nesta página」「Reproduzir vídeo」。"
+  ],
+  "id": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| id | agen | subagen | prompt | profil | worktree | konektor | tinjauan kode |",
+    "- 使用自然、正式且清晰的技术文档语气和直接命令式。\n- 说明性 `sandbox` 使用「lingkungan terisolasi」或项目既有 `sandbox`，同一章节保持一致。\n- UI 示例：「Cari dokumentasi」「Salin kode」「Di halaman ini」「Putar video」。"
+  ],
+  "vi": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| vi | tác nhân | tác nhân phụ | prompt | hồ sơ | worktree | trình kết nối | đánh giá mã |",
+    "- 使用自然、现代、正式的技术文档语气和完整越南语变音符号。\n- 标题、正文和组件可见文本统一使用「tác nhân」「tác nhân phụ」，禁止「tác tử」「tác tử con」「tác nhân con」或普通英文 `subagent`；修复时保留句首大写。\n- 说明性 `sandbox` 使用「môi trường cô lập」。\n- UI 示例：「Tìm kiếm tài liệu」「Sao chép mã」「Trên trang này」「Phát video」。"
+  ],
+  "tr": [
+    "| locale | agent | subagent | prompt | profile | worktree | connector | Code review |",
+    "| tr | ajan | alt ajan | prompt | profil | worktree | bağlayıcı | kod incelemesi |",
+    "- 使用自然、正式的技术文档语气和土耳其语句序，正确处理产品名后的撇号与后缀。\n- 普通正文、标题和导航统一使用「ajan」「alt ajan」，禁止英文 `agent` / `subagent` 直接追加土耳其语后缀；代码、字段、命令和真实固定 UI 字面量除外。\n- 保留 `ç`、`ğ`、`ı`、`İ`、`ö`、`ş`、`ü`，禁止 ASCII 近似。形如 `1. adım` 的行首文案要检查 Markdown 列表误判。\n- UI 示例：「Belgelerde ara」「Kodu kopyala」「Bu sayfada」「Videoyu oynat」。"
+  ]
+}

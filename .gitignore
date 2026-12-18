@@ -14,3 +14,5 @@ diff/
 *.log
 .vercel
 .env*
+output/playwright/
+.superdesign/

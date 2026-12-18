@@ -1,13 +1,16 @@
 ---
 name: diff-translation
-description: Synchronize this structured Astro mirror with the official deepseek-ai/deepseek-harness Chinese and English documentation. Use for upstream drift, immutable source refreshes, projection reconciliation, evidence, recovery, and result generation. Japanese and Korean are outside this repository's product and workflow.
+description: Synchronize this structured Astro mirror with the official deepseek-ai/deepseek-harness Chinese and English documentation. Use for upstream drift, immutable source refreshes, projection reconciliation, evidence, recovery, and result generation. Full syncs include incremental translation, locale checks, automatic main publication, Vercel Production validation and IndexNow notification. Also use to resume or audit local translations.
 ---
 
 # DeepSeek Harness source synchronization
 
-This repository no longer translates documentation. The historical skill name
-is retained so existing automation can find the workflow, but every active step
-is limited to locked official Simplified Chinese and English sources.
+Discovery, pairing, and promotion cover locked official Simplified Chinese and
+English sources only. Local translations derive from the reconciled projection.
+For a full sync, continue through step 9 automatically. A resumed full sync
+retains that scope. For standalone translation or audit work, use step 6 on
+the locked inputs without upstream discovery. Respect narrower requests such
+as checking only, local verification, source-only or no publication.
 
 ## Invariants
 
@@ -15,7 +18,7 @@ is limited to locked official Simplified Chinese and English sources.
 - Resolve `master` to a full commit before reading files. Never synchronize a
   moving raw URL.
 - Official Chinese and English Git blobs are source truth. Preserve their bytes
-  exactly; do not send them through a model or edit them by hand.
+  exactly. Never replace source files with model output or hand edits.
 - `config/docs-manifest.json` owns official source identities and pairings.
   Upstream `website/docs.ts` and VitePress controls are frozen discovery inputs,
   not local runtime code.
@@ -30,7 +33,7 @@ is limited to locked official Simplified Chinese and English sources.
 - Promotion copies only the frozen official `docs/`, license, and brand assets,
   then captures their lock. It never copies upstream VitePress runtime files.
 - A source-changing run is incomplete until segment extraction, projection,
-  content audit, Astro build, SEO/routes, and changed-route browser evidence
+  all configured translations, content audit, Astro build, SEO/routes, and browser evidence
   pass against the same input fingerprint.
 - Recovery uses `prepare --recovery-run-id`; it reuses the frozen checkout and
   baseline, never refetches different bytes. Chained recovery after apply or
@@ -38,8 +41,12 @@ is limited to locked official Simplified Chinese and English sources.
   Imported evidence is preserved as inherited evidence; import a new receipt
   bound to the current fingerprint after confirming that the screenshots still
   cover the current rendered inputs, or capture fresh evidence if they do not.
-- Publication, Git, deployment, IndexNow, and search-engine requests remain
-  separate actions and require their normal authorization.
+- The user authorized full syncs with verified changes to commit and push
+  to `origin/main`, wait for the linked Vercel Production deployment and
+  submit IndexNow once. This excludes unrelated changes, direct deployments,
+  provider/alias edits, force pushes and other search-engine actions.
+  A check, standalone translation, report generation or no-change run ends
+  without publication.
 
 Read [catalog-and-source.md](references/catalog-and-source.md) before discovery
 or apply, [validation-gates.md](references/validation-gates.md) before formal
@@ -50,13 +57,25 @@ every material source or projection change.
 
 ### 0. Trigger gate
 
+For full syncs, inspect the worktree, index, branch and remote before editing.
+Start from `main` matching the live `origin/main`. Preserve unrelated work.
+Use a clean isolated checkout for the sync when necessary, with the same
+verified project linkage. Never discard local work or push pre-existing commits.
+If a prior verified run has a publication plan but no receipt, resume step 9
+for that run before treating an unchanged upstream as complete.
+
 ```bash
 python3 .agents/skills/diff-translation/scripts/snapshot_manager.py check \
   --repo-root . --require-update
 ```
 
 - Exit `0`: upstream commit differs; continue to immutable discovery.
-- Exit `20`: no update; report a successful no-op.
+- Exit `20`: no upstream change. For an upstream check, report that fact and
+  stop. For a full sync, check translations using step 6 with `--check-only`.
+  Resume any unfinished translation work even when the local lock has already
+  advanced. For an unfinished material run, continue its evidence and
+  verification flow using the original frozen baseline. Do not claim a no-op
+  based on the upstream commit alone.
 - Any other nonzero exit: stop and preserve the blocker.
 
 ### 1. Freeze input
@@ -134,8 +153,6 @@ pnpm exec tsx scripts/report-projection-drift.ts \
   config/source-segments.json \
   .docs-source/runs/<run-id>/baseline/content-map.json \
   .docs-source/runs/<run-id>/reports/projection-drift.json
-pnpm run content:project
-pnpm run content:audit
 ```
 
 Review the drift report before changing ownership: ordinal IDs can refer to a
@@ -148,16 +165,52 @@ run. Reconcile the map with explicit evidence and continue under a recovery run;
 never mutate frozen evidence. Ask only when a consequential ambiguity cannot be
 resolved from the available sources or the user's instructions.
 
-### 6. Build and browser evidence
+### 6. Refresh every derived language
+
+After reconciling ownership, navigation and metadata, run this required step
+before collecting evidence. Use a single runner. It manages parallel Codex
+workers (`TRANSLATION_WORKERS`, default 4).
+
+```bash
+pnpm run docs:sync translate
+```
+
+- The first pass refreshes the official projected inputs. For every
+  `en-US` target in `config/docs-locales.json`, reuse valid dictionary entries
+  and send only missing or invalid units to Codex CLI. This consumes Codex
+  quota when translation is needed. Apply `config/translation-style.json`
+  and the root `AGENTS.md` rules to visible navigation, titles, descriptions,
+  body text, link labels and image descriptions.
+- The full projection regenerates `zh-TW` from `zh-CN` with pinned OpenCC
+  `s2twp` and Taiwan terminology. It localizes routes and restores protected
+  syntax. Keep the English-only inherited Cordis page out of both Chinese
+  inventories. Then compare each locale's exact page IDs with its own
+  source, run `translate:audit` and `content:audit`.
+- Review the translated diff in page context across affected languages.
+  Check negations, conditions, product terms, code, API identifiers, tables,
+  and links. Inspect unchanged-prose warnings and reused keys when a changed
+  literal is hidden behind the same placeholder. Fix local dictionaries or
+  terminology rules and recheck. Preserve the official bytes.
+- For a local audit, run `pnpm run docs:sync translate --check-only`. It
+  regenerates local projections and reports gaps without writing dictionaries
+  or invoking a model. An incomplete language blocks a full sync even when
+  a normal build can omit it.
+- On interruption, preserve saved entries in `translations/<locale>.json`.
+  Resolve quota, authentication, validation or projection errors and rerun
+  the same refresh command. Never publish a partial projection or fill
+  missing text with English. Finish dictionary writes before fingerprinting.
+  If inputs change after evidence import, follow the recovery procedure.
+
+### 7. Build and browser evidence
 
 ```bash
 pnpm run build
 pnpm run preview
 ```
 
-Inspect every affected target route in Chinese and English when both native
-pages exist. Cover desktop/mobile, light/dark, navigation, outline, search,
-Mermaid, code, tables, images, source attribution, canonical/hreflang, and
+Inspect each affected route in all available public languages. Cover
+desktop/mobile, light/dark, navigation, language switching, outline, search,
+Mermaid, code, tables, images, canonical/hreflang, and
 responsive overflow. Bind screenshot paths and hashes to source paths and
 target routes, then import the evidence:
 
@@ -167,7 +220,7 @@ python3 .agents/skills/diff-translation/scripts/snapshot_manager.py evidence \
   --from-file <browser-evidence.json>
 ```
 
-### 7. Formal verification and result
+### 8. Formal verification and result
 
 ```bash
 python3 .agents/skills/diff-translation/scripts/snapshot_manager.py verify \
@@ -180,11 +233,39 @@ python3 .agents/skills/diff-translation/scripts/snapshot_manager.py result \
 Formal verification and result generation are single-use and append-only. A
 failure stays immutable and continues only through a recovery run.
 
+### 9. Publish a completed full sync
+
+After the verified result, carry out the remaining steps without asking for
+another confirmation. Skip publication when there is no material sync diff.
+Stage only reviewed changes from this run using explicit paths. Include the
+updated dictionaries, manifests, locks and required deterministic reports.
+Inspect `git diff --cached --stat`, the complete staged diff and any new files.
+Check credentials and generated output per root `AGENTS.md`. Fix drift before
+re-verifying. Never use blanket staging to include unrelated files.
+
+```bash
+git diff --cached --check
+python3 .agents/skills/diff-translation/scripts/publish.py --repo-root . --run-id <run-id>
+```
+
+The publisher commits the reviewed tree on `main`, pushes the exact SHA and
+waits for Vercel Git integration. Only after the production alias, key,
+sitemap and every language's canonical start page pass does it invoke
+`pnpm run indexnow:submit`. Keep `result` and `verify` independently callable
+without publishing. See [validation-gates.md](references/validation-gates.md)
+for safe release recovery. Complete pending publication before reporting
+a successful full sync.
+
 ## Completion response
 
 Report run ID, before/after commits, discovery outcome, changed Chinese/English
 source inventory, affected target routes, projection blockers/resolution,
 backup/rollback paths, exact validation commands, page/segment/route counts,
 SEO and fragment results, browser routes/viewports, result path, and any manual
-review blocker. Never report Japanese/Korean status, and never equate build or
-IndexNow receipt with search indexing.
+review blocker. Include per-language reused, pending and remaining unit counts
+from the runner, the OpenCC result, and the verified page counts by source.
+Report the pushed SHA, remote ref check, Production deployment ID and host,
+verified languages, IndexNow HTTP status, URL count and receipt path. Identify
+the last successful stage and any pending stage if publication stops.
+Distinguish a translation failure from official source coverage. Never equate
+a build or IndexNow receipt with search indexing.

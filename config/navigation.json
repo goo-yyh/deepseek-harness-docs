@@ -38,6 +38,10 @@
             },
             {
               "type": "page",
+              "page_id": "deepseek-chat-import"
+            },
+            {
+              "type": "page",
               "page_id": "network-proxy"
             },
             {
@@ -74,6 +78,10 @@
             {
               "type": "page",
               "page_id": "session-control"
+            },
+            {
+              "type": "page",
+              "page_id": "computer-use"
             }
           ]
         },
@@ -89,6 +97,10 @@
             {
               "type": "page",
               "page_id": "mcp-memory"
+            },
+            {
+              "type": "page",
+              "page_id": "computer-use-mcp"
             },
             {
               "type": "page",
@@ -432,26 +444,15 @@
             },
             {
               "type": "page",
+              "page_id": "subsystems.computer-use"
+            },
+            {
+              "type": "page",
               "page_id": "subsystems.skills"
             },
             {
               "type": "page",
               "page_id": "subsystems.ptc-runtime"
-            }
-          ]
-        },
-        {
-          "type": "group",
-          "id": "runtime-agents-workflow",
-          "labels": {
-            "zh-CN": "智能体与工作流",
-            "en-US": "Agents & workflow"
-          },
-          "collapsed": true,
-          "items": [
-            {
-              "type": "page",
-              "page_id": "subsystems.workflow"
             },
             {
               "type": "page",

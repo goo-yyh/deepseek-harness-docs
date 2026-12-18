@@ -1,0 +1,27 @@
+---
+import TableOfContents from '@astrojs/starlight/components/TableOfContents.astro'
+---
+
+<TableOfContents />
+
+<script>
+  // Starlight tracks the current heading. Only scroll the list when its
+  // highlighted link has moved outside the visible portion of a long outline.
+  const list = document.querySelector<HTMLElement>('.right-sidebar-panel starlight-toc nav > ul')
+  if (list) {
+    const revealCurrent = () => {
+      if (!list.clientHeight || list.scrollHeight <= list.clientHeight) return
+      const link = list.querySelector<HTMLAnchorElement>('a[aria-current="true"]')
+      if (!link) return
+      const bounds = list.getBoundingClientRect()
+      const item = link.getBoundingClientRect()
+      if (item.top < bounds.top || item.bottom > bounds.bottom) {
+        list.scrollTop += item.top - bounds.top - (bounds.height - item.height) / 2
+      }
+    }
+    new MutationObserver(revealCurrent).observe(list, {
+      subtree: true, attributes: true, attributeFilter: ['aria-current'],
+    })
+    new ResizeObserver(revealCurrent).observe(list)
+  }
+</script>

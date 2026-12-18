@@ -1,6 +1,7 @@
+import { publicPages } from './public-pages.ts'
 import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { SITE_ORIGIN } from './projection-model.ts'
+import { SITE_ORIGIN, readJson, type ContentMap, type SeoMetadata } from './projection-model.ts'
 
 const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow'
 const KEY_FILE = '3ad568e2babd4212b27130365f0c7a16.txt'
@@ -32,7 +33,12 @@ if (!existsSync(sitemapPath)) fail('missing dist/sitemap.xml; run pnpm run build
 const localKey = key(publicKeyPath)
 if (key(distKeyPath) !== localKey) fail('built key differs from public key')
 const sitemapUrls = urls(readFileSync(sitemapPath, 'utf8'))
-for (const value of sitemapUrls) if (new URL(value).origin !== SITE_ORIGIN || /\/(?:ja|ko)(?:\/|$)/.test(new URL(value).pathname)) fail(`invalid URL ${value}`)
+const allowedUrls = new Set(publicPages(
+  readJson<ContentMap>(resolve(root, 'config/content-map.json')),
+  readJson<SeoMetadata>(resolve(root, 'config/seo-metadata.json')),
+).filter(page => page.metadata.indexability === 'index').map(page => SITE_ORIGIN + page.route))
+for (const value of sitemapUrls) if (!allowedUrls.has(value)) fail(`invalid URL ${value}`)
+if (sitemapUrls.length !== allowedUrls.size) fail('sitemap differs from active locale routes')
 if (dryRun) {
   console.log(`indexnow: ${sitemapUrls.length} production URLs and the root key passed dry-run validation.`)
 } else {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "locale": "en-US",
-  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
   "pages": [
     {
       "page_id": "menu.start",
@@ -10,6 +10,7 @@
         "home#title",
         "guide.quickstart#intro",
         "guide.providers#intro",
+        "guide.deepseek-chat-import#intro",
         "guide.network-proxy#intro",
         "guide.python-sdk#intro",
         "guide.github-review#intro",
@@ -23,13 +24,15 @@
         "guide.schedule#section-007",
         "guide.schedule#section-008",
         "guide.mcp-memory#intro",
+        "guide.computer-use-mcp#intro",
         "reference#intro",
         "guide.public-deployments#intro",
         "guide.desktop-uninstall-cleanup#intro",
         "guide.session-control#title",
+        "guide.computer-use#intro",
         "guide.plugin-market#title"
       ],
-      "projection_sha256": "e59268ba428fb8a94cf9a3b7070c3c48120201a76055c10c4041f90b753d6b7f"
+      "projection_sha256": "886122f68ffdef50620d24b55f33db47a8ed382c5051c7df6e305c80e500c784"
     },
     {
       "page_id": "menu.concepts",
@@ -99,8 +102,8 @@
         "reference.subsystems.filesystem#intro",
         "reference.subsystems.lsp#intro",
         "reference.subsystems.web#intro",
+        "reference.subsystems.computer-use#intro",
         "reference.subsystems.skills#intro",
-        "reference.subsystems.workflow#intro",
         "reference.subsystems.subagent#intro",
         "reference.subsystems.approval#intro",
         "reference.subsystems.permission-presets#intro",
@@ -124,7 +127,7 @@
         "reference.subsystems.client-resources#intro",
         "reference.subsystems.sidebar-right#intro"
       ],
-      "projection_sha256": "74711042d0c83ec0708b306b1fc23c6961ff35ec7256d7dc57bc306e285f5857"
+      "projection_sha256": "9b31cacd0363b0c54de431c45212c7b899c5b8b80ece73c6404fe6cc22cd4eee"
     },
     {
       "page_id": "menu.api",
@@ -189,6 +192,21 @@
       "projection_sha256": "02f496bf4e3d4b05cb387c95cdfcbeb71b88833b4a7dd749cae25268b49f0e08"
     },
     {
+      "page_id": "deepseek-chat-import",
+      "route": "/en/start/deepseek-chat-import",
+      "segment_ids": [
+        "guide.deepseek-chat-import#title",
+        "guide.deepseek-chat-import#section-001",
+        "guide.deepseek-chat-import#section-002",
+        "guide.deepseek-chat-import#section-003",
+        "guide.deepseek-chat-import#section-004",
+        "guide.deepseek-chat-import#section-005",
+        "guide.deepseek-chat-import#section-006",
+        "guide.deepseek-chat-import#section-007"
+      ],
+      "projection_sha256": "df46646e845fe019937be2718318d21eb7bceb1f5fd9e9bb3dc479f77a45021c"
+    },
+    {
       "page_id": "network-proxy",
       "route": "/en/start/network-proxy",
       "segment_ids": [
@@ -244,6 +262,21 @@
         "guide.mcp-memory#section-007"
       ],
       "projection_sha256": "0b5445372c6c26a367e4432eb4d6fd7300deb3f3cc93e404090beacf16857ef6"
+    },
+    {
+      "page_id": "computer-use-mcp",
+      "route": "/en/start/computer-use-mcp",
+      "segment_ids": [
+        "guide.computer-use-mcp#title",
+        "guide.computer-use-mcp#section-001",
+        "guide.computer-use-mcp#section-002",
+        "guide.computer-use-mcp#section-003",
+        "guide.computer-use-mcp#section-004",
+        "guide.computer-use-mcp#section-005",
+        "guide.computer-use-mcp#section-006",
+        "guide.computer-use-mcp#section-007"
+      ],
+      "projection_sha256": "651ca287ce843a77225ae41e90fb1bb24cb677dbe2cd532c68f1a4b4a77668a7"
     },
     {
       "page_id": "basic",
@@ -507,7 +540,7 @@
         "reference.subsystems.core#section-009",
         "reference.subsystems.core#section-010"
       ],
-      "projection_sha256": "7a8b9d6a80f66492359ec642117ff211ba81cd22eacb2fba167738daf0ec58f7"
+      "projection_sha256": "41ea369090055e6e1c1bd69caff8f4322fb82bbebc34fccff9b082d7bf48e7df"
     },
     {
       "page_id": "subsystems.scope",
@@ -538,9 +571,10 @@
         "reference.subsystems.session#section-011",
         "reference.subsystems.session#section-012",
         "reference.subsystems.session#section-013",
-        "reference.subsystems.session#section-014"
+        "reference.subsystems.session#section-014",
+        "reference.subsystems.session#section-015"
       ],
-      "projection_sha256": "9c6e2f52159c6d2b395971b2a2c90729045b23bbc36591b1456a08ab6f83b2f9"
+      "projection_sha256": "11af92ca92a3a38d21cd1de23cd868e6d979d904d5c00524b0f96e9ddd533e0c"
     },
     {
       "page_id": "subsystems.session-query",
@@ -731,9 +765,10 @@
         "reference.subsystems.shell#section-004",
         "reference.subsystems.shell#section-005",
         "reference.subsystems.shell#section-006",
-        "reference.subsystems.shell#section-007"
+        "reference.subsystems.shell#section-007",
+        "reference.subsystems.shell#section-008"
       ],
-      "projection_sha256": "d8b5f9b3621d9c7143974e2605f91f0a266f1c20d53025350632600c95f37b7e"
+      "projection_sha256": "18ad2f11b16088dbac1f6f43c7f35e458a220342c33a5962b4762b6d72bdaa38"
     },
     {
       "page_id": "subsystems.subprocess",
@@ -832,6 +867,19 @@
       "projection_sha256": "a422092d2db0134c7310a08c29a8faa5974346860afaf0b01ebe83e1d4ca046d"
     },
     {
+      "page_id": "subsystems.computer-use",
+      "route": "/en/runtime/computer-use",
+      "segment_ids": [
+        "reference.subsystems.computer-use#title",
+        "reference.subsystems.computer-use#section-001",
+        "reference.subsystems.computer-use#section-002",
+        "reference.subsystems.computer-use#section-003",
+        "reference.subsystems.computer-use#section-004",
+        "reference.subsystems.computer-use#section-005"
+      ],
+      "projection_sha256": "49c8a447968d46a42835e5d057f2021fd2e738fa5ffeadda1723602a93000697"
+    },
+    {
       "page_id": "subsystems.skills",
       "route": "/en/runtime/skills",
       "segment_ids": [
@@ -848,22 +896,6 @@
       "projection_sha256": "9a461b5c98033d0361559c2a046de07ac684f2fadbc2a36df5d5a201baab7a13"
     },
     {
-      "page_id": "subsystems.workflow",
-      "route": "/en/runtime/workflow",
-      "segment_ids": [
-        "reference.subsystems.workflow#title",
-        "reference.subsystems.workflow#section-001",
-        "reference.subsystems.workflow#section-002",
-        "reference.subsystems.workflow#section-003",
-        "reference.subsystems.workflow#section-004",
-        "reference.subsystems.workflow#section-005",
-        "reference.subsystems.workflow#section-006",
-        "reference.subsystems.workflow#section-007",
-        "reference.subsystems.workflow#section-008"
-      ],
-      "projection_sha256": "3da0e691fbb9380d0c853a86f543382f690638bee3dbd860c69616941a65d588"
-    },
-    {
       "page_id": "subsystems.subagent",
       "route": "/en/runtime/subagent",
       "segment_ids": [
@@ -878,7 +910,7 @@
         "reference.subsystems.subagent#section-008",
         "reference.subsystems.subagent#section-009"
       ],
-      "projection_sha256": "d80765b755230a4344321d63b2e52dfe9a4bffb34aa26f480756fdfa4b8fe9c9"
+      "projection_sha256": "c2490486c18a7908b387652d58c3c3cf9eff4ad47c2dd85a1a5f4302be3526f7"
     },
     {
       "page_id": "subsystems.approval",
@@ -915,9 +947,10 @@
         "reference.subsystems.sandbox#section-002",
         "reference.subsystems.sandbox#section-003",
         "reference.subsystems.sandbox#section-004",
-        "reference.subsystems.sandbox#section-005"
+        "reference.subsystems.sandbox#section-005",
+        "reference.subsystems.sandbox#section-006"
       ],
-      "projection_sha256": "81184e53190855fe34797e37df51ded74df03815466ff59b8533edbd59eafec3"
+      "projection_sha256": "73913ef3552e09378b7d227d7ca8cf1b26a1341e0e1f65e1a455c375cdb65f7b"
     },
     {
       "page_id": "subsystems.plan",
@@ -1116,9 +1149,10 @@
         "reference.subsystems.workspace#section-005",
         "reference.subsystems.workspace#section-006",
         "reference.subsystems.workspace#section-007",
-        "reference.subsystems.workspace#section-008"
+        "reference.subsystems.workspace#section-008",
+        "reference.subsystems.workspace#section-009"
       ],
-      "projection_sha256": "5668360ffb06dfbfafacec723a3c92aafc6c47a24621635fbbbb757348061802"
+      "projection_sha256": "39586210626dad38ff92696ed4c1b56730fb4bb4e4547bf4af2e52dfcf2e6d59"
     },
     {
       "page_id": "subsystems.settings",
@@ -1127,9 +1161,10 @@
         "reference.subsystems.settings#title",
         "reference.subsystems.settings#section-001",
         "reference.subsystems.settings#section-002",
-        "reference.subsystems.settings#section-003"
+        "reference.subsystems.settings#section-003",
+        "reference.subsystems.settings#section-004"
       ],
-      "projection_sha256": "fc22449557a719d9b307de4f9cd6162972fdb33ac2ac1722b1aacdc8716b1748"
+      "projection_sha256": "c390803153f08978f3e1fd506efdac4b11cee2ab48d2a38cf04235d25b3d27a3"
     },
     {
       "page_id": "subsystems.credentials",
@@ -1378,9 +1413,19 @@
         "reference.config-catalog#section-194",
         "reference.config-catalog#section-195",
         "reference.config-catalog#section-196",
-        "reference.config-catalog#section-197"
+        "reference.config-catalog#section-197",
+        "reference.config-catalog#section-198",
+        "reference.config-catalog#section-199",
+        "reference.config-catalog#section-200",
+        "reference.config-catalog#section-201",
+        "reference.config-catalog#section-202",
+        "reference.config-catalog#section-203",
+        "reference.config-catalog#section-204",
+        "reference.config-catalog#section-205",
+        "reference.config-catalog#section-206",
+        "reference.config-catalog#section-207"
       ],
-      "projection_sha256": "21cf0681821b537daf12ec73668c80120c7662ac81678b266165cab560d3ced1"
+      "projection_sha256": "f39fd8f1d135437e66f81e47cf89ce2c8e40d26504d61ef2e4277c0f5c557c1a"
     },
     {
       "page_id": "tool-catalog",
@@ -1424,10 +1469,9 @@
         "reference.tool-catalog#section-035",
         "reference.tool-catalog#section-036",
         "reference.tool-catalog#section-037",
-        "reference.tool-catalog#section-038",
-        "reference.tool-catalog#section-039"
+        "reference.tool-catalog#section-038"
       ],
-      "projection_sha256": "a02efe8cdc589aa88f006672bf8acea582549d8de3ce644838a777f161c0ebc4"
+      "projection_sha256": "cd25a6ddbb4ed311d5c135bc2d8f566f720e0f103e7166f2071bb8241ebfd19b"
     },
     {
       "page_id": "persistence-catalog",
@@ -1502,7 +1546,7 @@
         "reference.cordis-api.inherited#section-001",
         "reference.cordis-api.inherited#section-002"
       ],
-      "projection_sha256": "a7385092bef20a03851db39277287c7588c63746ce180bb596fdb4538aadd735"
+      "projection_sha256": "dda29504a6c093163b534efbf206ffe26d1533688b93d31ae861cb3d7c5c0a82"
     },
     {
       "page_id": "cookbook.adding-a-package",
@@ -1610,6 +1654,21 @@
         "guide.session-control#section-007"
       ],
       "projection_sha256": "1843608f086ad3c0ff1cb79114e8ac750433dfc87701e2c0796a8c51c31eab9a"
+    },
+    {
+      "page_id": "computer-use",
+      "route": "/en/start/computer-use",
+      "segment_ids": [
+        "guide.computer-use#title",
+        "guide.computer-use#section-001",
+        "guide.computer-use#section-002",
+        "guide.computer-use#section-003",
+        "guide.computer-use#section-004",
+        "guide.computer-use#section-005",
+        "guide.computer-use#section-006",
+        "guide.computer-use#section-007"
+      ],
+      "projection_sha256": "36889363f1f6fd7136a272b59f8e03c86dcd69247df4ec356548b3860306efd5"
     },
     {
       "page_id": "plugin-market",

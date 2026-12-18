@@ -57,8 +57,5 @@ for (const file of [...lock.published_sources, ...((lock as UpstreamLock & { pai
   if (bytes.byteLength !== file.bytes || sha256(bytes) !== file.sha256) errors.push(`locked bytes differ for ${file.path}`)
 }
 
-if (existsSync(resolve(root, 'docs-locales')) || existsSync(resolve(root, 'config/translation-state'))) {
-  errors.push('Japanese/Korean locale or translation-state directories must not exist')
-}
 if (errors.length > 0) throw new Error(`docs:check failed:\n- ${errors.join('\n- ')}`)
-console.log(`docs:check: ${manifest.pages.length} locked source pages and ${lock.published_sources.length} official files passed for zh-CN/en-US only.`)
+console.log(`docs:check: ${manifest.pages.length} locked source pages and ${lock.published_sources.length} official zh-CN/en-US files passed.`)

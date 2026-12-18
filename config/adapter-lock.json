@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "upstream_commit": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
   "upstream_bindings": [
     {
       "path": "website/docs.ts",
-      "sha256": "b44b2b4e85c2bd45c26c6ee1e628841e8a246c0c1a1dc405faa425cf98242295",
+      "sha256": "cb686cf8cb8b3f212f04c0e4550b5cc3e5880d79a5bb5c5889e6881b0c49c0dd",
       "role": "catalog discovery only"
     },
     {
@@ -21,17 +21,17 @@
   "local_controls": [
     {
       "path": "astro.config.mjs",
-      "sha256": "12be59d40ead8656c1140e9070eff220757ca058488f4bf370369d010a680041",
-      "reason": "Pinned Astro/Starlight static runtime with Chinese and English task-oriented navigation."
+      "sha256": "97ab81cef08468130843e204a77d6ef6f0d8f1b738b58179a4948e95d2bbd687",
+      "reason": "Pinned Astro/Starlight static runtime with multilingual task-oriented navigation."
     },
     {
       "path": "src/styles/docs.css",
-      "sha256": "2b306bac1ac3a71866566a5700258944b652fc16a62d7760187d420c936db3cf",
+      "sha256": "8f3f918f76e0b4a6b7dbb5c5c0f3086862be36399b7949e049c435cbccff1660",
       "reason": "Owns the codex_doc_cn-inspired documentation shell, responsive typography, navigation hierarchy, and light/dark visual tokens."
     },
     {
       "path": "scripts/navigation-model.ts",
-      "sha256": "05b23b625d400c545f476254e45faff99d31dc13c8a6452564941b7b04d93d3d",
+      "sha256": "858255b9dbc195f23a9b78390ae12eb83317df97fa23ee3f51e5716eb5b5582f",
       "reason": "Validates and projects the reviewed bilingual two-level navigation without changing page identities or routes."
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "path": "scripts/project-astro-docs.ts",
-      "sha256": "54e91bd3d04d95d6ad9a34b9a41585550139829584d211692be3b7f6c12556ce",
+      "sha256": "fd72400cbf0fde201e524b82c7450c6b807dd758a93013fed8c0f0df6fb78c68",
       "reason": "Projects one-owner source segments into generated Astro content while keeping upstream provenance out of public page output."
     },
     {
@@ -61,13 +61,13 @@
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "e3b4d102398b9d38b36f1c0b170c60c327690c083726797786d9c1111df50754",
+      "sha256": "7b800b4bc34de740b6fb47a16f743d0ebf0d8cca019b0fd3ecdd6298c8dd8401",
       "reason": "Verifies all Astro pages, local entry redirects, locale fallback routing, and one-hop deployment redirects."
     },
     {
       "path": "src/components/Head.astro",
-      "sha256": "b7b800f6e8141abce469ba8faf19fce4966b685bf991ff646ed057d2e041d5c8",
-      "reason": "Owns the single Vercel Analytics injection and production sitemap discovery link."
+      "sha256": "7e742e3965244beff1619315612e56249748f64f9cbeb60916417d967f289a7d",
+      "reason": "Emits native language alternates, one sitemap discovery link, and one Vercel Analytics injection."
     },
     {
       "path": "scripts/public-attribution.ts",
@@ -76,13 +76,158 @@
     },
     {
       "path": "src/integrations/rehype-table-scroll.mjs",
-      "sha256": "4acf486cc18165a0bbed2659bfdf5c2174b87c3ccfa07c14b036cd59ae2246e3",
+      "sha256": "82c203523cbc555b00c5a85f51511d15716bb1e0fdf171180d07abd0cd520074",
       "reason": "Preserves semantic Markdown tables in accessible responsive scroll regions."
     },
     {
       "path": "src/integrations/table-scroll.ts",
       "sha256": "74f07660baae9bf907e571fa5b34d4182c60d44cef6d2552c00a69cdd149edbc",
       "reason": "Makes only overflowing table regions keyboard-focusable while preserving a no-script fallback."
+    },
+    {
+      "path": "scripts/locale-alternates.ts",
+      "sha256": "dae4cbb9cbbc8168e01ce47adac372b191c3299e44d41ea3264e4d4e7a5d2d84",
+      "reason": "Builds reciprocal language links from the indexable native routes for HTML and the sitemap."
+    },
+    {
+      "path": "scripts/build-sitemap.ts",
+      "sha256": "443608e778a7f8bea3b88d27af5b8ce19c53a4d8285e1baf949075b70c803de8",
+      "reason": "Generates a single sitemap from the reviewed alternate language groups."
+    },
+    {
+      "path": "scripts/audit-seo.ts",
+      "sha256": "ff12337c16002a78124485785c11f51e060aa930e6a289cec861c7da45421284",
+      "reason": "Checks canonical URLs and native language alternates in HTML and the sitemap."
+    },
+    {
+      "path": "src/integrations/rehype-heading-anchors.mjs",
+      "sha256": "691276e7555e44204e9f3ce9daffe205c87b729d7cb285bb5834146cbe6bd07c",
+      "reason": "Preserves explicit source anchors and reserves unique nonempty IDs for generated outline links."
+    },
+    {
+      "path": "scripts/verify-built-fragments.ts",
+      "sha256": "f28cf04a7d7358c5a6c96ed019bbcce894a76a24fac022712264d24345ce23fd",
+      "reason": "Rejects duplicate IDs, empty anchors, and unresolved internal fragments in the built documents."
+    },
+    {
+      "path": "config/docs-locales.json",
+      "sha256": "2a181bbe4638f74f94da506452994ed5ec0ab208e1c80854c935e33baf0cce83",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/translation-units.ts",
+      "sha256": "b5b8ba6b3080815546fa42c7f7907365926b5d39aba4a327a8527b0f0c2fce0f",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/locales.ts",
+      "sha256": "8a9233dff1dd49735c3284065b0035f66efa770c4931ef7c4af74fbaa4849e96",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/public-pages.ts",
+      "sha256": "df71dd3d4ff20392e70dbe9f6240440d081591514c4ca2c7456f8467dee995aa",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "src/content.config.ts",
+      "sha256": "59092d573a3d41fd772d09bf39b7b0358161ff0e51222a22e9417c4c5ffdb94b",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "src/integrations/alternate-index.ts",
+      "sha256": "5fa4f7cd35abbc1c77bf54d3c3c409c5d7ee135c2c38cae88b26b15cbad72fc9",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/submit-indexnow.ts",
+      "sha256": "8eecaa980950d4995bbe0a678ed38426aa9d05c77ab4dca2c4829e69d5450f9c",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/contextual-translation.ts",
+      "sha256": "0fe637857c563859553150348678036b0ee914969dc04dca86026eec42d071d5",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "scripts/audit-translations.ts",
+      "sha256": "64fc6e631ee78fb9ba853fcfc630af0fd4f443687897967ecb1fe1a39636faa2",
+      "reason": "Multilingual projection, routing and validation."
+    },
+    {
+      "path": "src/components/LanguageSwitcher.astro",
+      "sha256": "b519f49c824689b5fc2eae8451cf2fb8ed5264a4fc1f9a9aabacf0fc9c3678a6",
+      "reason": "Provides accessible same-page locale links in the header and mobile drawer."
+    },
+    {
+      "path": "src/components/ThemeToggle.astro",
+      "sha256": "3a936ec588d025da6593a3f1670c72165c0e7dbc0a2e3a13a0ce40210cc1f1c1",
+      "reason": "Switches light and dark modes while respecting saved and system preferences."
+    },
+    {
+      "path": "src/components/HeaderContact.astro",
+      "sha256": "125ff66fc08ad8bc4134059cfe653a9c2ef0b2a8ebc9aaaab8c772a3a81aa67a",
+      "reason": "Adds the localized email contact link to desktop and mobile navigation."
+    },
+    {
+      "path": "src/components/DocsSidebar.astro",
+      "sha256": "9881974b544f6a8fc7d7b8bf3ff03f07bfb3f9aee141e432c1f675963d38bc70",
+      "reason": "Presents localized documentation sections, overview links and nested sidebar navigation."
+    },
+    {
+      "path": "src/env.d.ts",
+      "sha256": "ebc1327d420de00951dc7292f6e21f7e8098cd6373dd8d49d45f0fbccea33aef",
+      "reason": "Types the route data consumed by the documentation shell."
+    },
+    {
+      "path": "src/components/PageOutline.astro",
+      "sha256": "5f02bb66277c44c20276ad92c82288790685c259940968df385f2deae73e727b",
+      "reason": "Keeps the current section in view in the desktop page outline."
+    },
+    {
+      "path": "src/components/DocsHeader.astro",
+      "sha256": "b3f7ed0496e009f197f4fe777e9160b2a4bb08689d8476943fc33794117f7147",
+      "reason": "Displays the campaign alongside the default Starlight header only for Chinese documents."
+    },
+    {
+      "path": "src/components/ArkAnnouncement.astro",
+      "sha256": "c4c4c82986f9a52b7dd16d2f05e1899dcf13f33174f0b45fad4681aede6d825b",
+      "reason": "Accessible header promotion dialog with on-demand campaign images."
+    },
+    {
+      "path": "src/integrations/ark-announcement.ts",
+      "sha256": "2342c78dcf9e36fab9c2e365d826925e091365cf7fe861e67980abd7dbf096b8",
+      "reason": "Simplified and Traditional Chinese campaign copy and destination URLs."
+    },
+    {
+      "path": "src/styles/docs-ark-announcement.css",
+      "sha256": "fa1ddc03aa31c51b9055c39331c984cb1717e6a28d0344fc7d37f55fcfb17354",
+      "reason": "Responsive campaign button and dialog styling."
+    },
+    {
+      "path": "public/images/promotions/volcengine/agent-plan-1440.webp",
+      "sha256": "1ed390fd1b3d4c674f9aa92a22b1496e790f3925b63a9ff37152eb389f521d99",
+      "reason": "Local artwork for the Chinese header promotion."
+    },
+    {
+      "path": "public/images/promotions/volcengine/agent-plan-720.webp",
+      "sha256": "651921ed609e03b820864ac7797f40600c995d55dde33c7495eca894c2151e96",
+      "reason": "Local artwork for the Chinese header promotion."
+    },
+    {
+      "path": "public/images/promotions/volcengine/logo.png",
+      "sha256": "db9fec03aab8a5757eb0ac208263391f12793cfc5fc1b23c87decbd5140b1d44",
+      "reason": "Local artwork for the Chinese header promotion."
+    },
+    {
+      "path": "public/images/promotions/volcengine/seedance-1440.webp",
+      "sha256": "5d608e0dc7536c2c16a287edab3bc7887ac5105b780a7bb4dbde036db301f64b",
+      "reason": "Local artwork for the Chinese header promotion."
+    },
+    {
+      "path": "public/images/promotions/volcengine/seedance-720.webp",
+      "sha256": "d716b88a3c4b60854733c580c26d5292164f0e88b859b6fe89d1382cf0d5351a",
+      "reason": "Local artwork for the Chinese header promotion."
     }
   ]
 }
