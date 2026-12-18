@@ -4219,5 +4219,19 @@
   "The ⟦0⟧ envelope's exact conditional fields, the thirteen core event variants (⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, ⟦13⟧), the ⟦14⟧ projection rules, the ⟦15⟧ reasons, and the execution-enclosure and standalone-event rules are on ⟦16⟧session.md⟦17⟧. How the log is made durable — the ⟦18⟧ interface, ⟦19⟧ provider, ⟦20⟧ checkpoint, crash recovery, and ⟦21⟧ — is on ⟦22⟧persistence.md⟦23⟧.": "⟦0⟧ 엔벌로프에 포함되는 조건부 필드의 정확한 정의, 13가지 핵심 이벤트 유형(⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, ⟦13⟧), ⟦14⟧ 프로젝션 규칙, ⟦15⟧ 사유, 실행 범위와 독립 이벤트 규칙은 ⟦16⟧session.md⟦17⟧ 문서에 나와 있습니다. 로그의 영속화 방식은 ⟦22⟧persistence.md⟦23⟧ 문서에서 설명합니다. 여기에는 ⟦18⟧ 인터페이스, ⟦19⟧ 공급자, ⟦20⟧ 체크포인트, 비정상 종료 후 복구, ⟦21⟧ 항목이 포함됩니다.",
   "Its full fields, the ⟦0⟧/⟦1⟧/⟦2⟧ typed schema DSL, the ⟦3⟧/⟦4⟧ waterfall types, and the tool-presentation UI types are on ⟦5⟧tools.md⟦6⟧.": "전체 필드, ⟦0⟧/⟦1⟧/⟦2⟧로 구성된 타입 스키마 DSL, ⟦3⟧/⟦4⟧ 워터폴 타입, 도구 표시 UI 타입은 ⟦5⟧tools.md⟦6⟧ 문서에서 확인할 수 있습니다.",
   "The index menu at the left of the toolbar switches between sources and opens ⟦0⟧Manage index sources…⟦1⟧, where each source shows its last error. Search matches names, authors, keywords, and titles, descriptions, categories, and labels in every language, and tolerates typos; results come in best-match order until you choose another. The ⟦2⟧Labels⟦3⟧ menu, category pills, and ⟦4⟧Sort⟦5⟧ menu use the categories, labels, and sort keys that the index declares, and ⟦6⟧Publish date⟦7⟧ sorts by each plugin's latest version.": "도구 모음 왼쪽의 인덱스 메뉴에서 소스를 전환하거나 ⟦0⟧인덱스 소스 관리…⟦1⟧ 화면을 열 수 있습니다. 이 화면에서는 각 소스의 마지막 오류가 표시됩니다. 검색은 모든 언어의 이름, 작성자, 키워드, 제목, 설명, 카테고리, 라벨을 대상으로 하며 오타를 허용합니다. 다른 정렬 방식을 선택하기 전까지는 일치도가 높은 순서로 결과가 표시됩니다. ⟦2⟧라벨⟦3⟧ 메뉴, 카테고리 칩, ⟦4⟧정렬⟦5⟧ 메뉴에는 인덱스에 선언된 카테고리, 라벨과 정렬 키가 사용됩니다. ⟦6⟧게시 날짜⟦7⟧ 기준으로 정렬하면 각 플러그인의 최신 버전을 기준으로 순서가 정해집니다.",
-  "⟦0⟧ rejects the whole index when any rule below is violated and shows the reason, with the ⟦1⟧ path of the offending value, under the source in ⟦2⟧Manage index sources…⟦3⟧.": "아래 규칙 중 하나라도 위반하면 ⟦0⟧에서 인덱스 전체를 거부합니다. ⟦2⟧인덱스 소스 관리…⟦3⟧ 화면의 해당 소스 아래에 거부 사유와 문제가 있는 값의 ⟦1⟧ 경로를 표시합니다."
+  "⟦0⟧ rejects the whole index when any rule below is violated and shows the reason, with the ⟦1⟧ path of the offending value, under the source in ⟦2⟧Manage index sources…⟦3⟧.": "아래 규칙 중 하나라도 위반하면 ⟦0⟧에서 인덱스 전체를 거부합니다. ⟦2⟧인덱스 소스 관리…⟦3⟧ 화면의 해당 소스 아래에 거부 사유와 문제가 있는 값의 ⟦1⟧ 경로를 표시합니다.",
+  "Download DSH Desktop": "DSH 데스크톱 다운로드",
+  "Download DeepSeek Harness Desktop": "DeepSeek Harness 데스크톱 앱 다운로드",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "macOS 또는 Windows용 데스크톱 미리 보기 버전을 다운로드하세요. 파일을 처리하고 코드를 작성하며 플러그인으로 작업 공간의 기능을 확장할 수 있습니다.",
+  "Download for macOS": "macOS용 다운로드",
+  "Apple silicon": "Apple Silicon",
+  "Download for Windows": "Windows용 다운로드",
+  "64-bit": "64비트",
+  "Official website": "공식 웹사이트",
+  "Plugin manager": "플러그인 관리",
+  "Run trace": "실행 추적",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "DeepSeek Harness의 공식 플러그인 목록과 플러그인 추가 버튼",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "DeepSeek Harness의 도구 호출 타임라인과 실행 세부 정보",
+  "Enlarge screenshot": "스크린샷 확대",
+  "Close preview": "미리 보기 닫기"
 }

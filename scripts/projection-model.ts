@@ -83,7 +83,8 @@ export interface SegmentInventory {
 export interface TargetPage {
   page_id: string
   neutral_route: string
-  kind: 'topic' | 'entity' | 'api' | 'example-index' | 'version-diff'
+  kind: 'topic' | 'entity' | 'api' | 'example-index' | 'version-diff' | 'desktop-download'
+  upstream_diff?: 'ignore'
   menu_id: MenuId
   order: number
   segments: string[]
@@ -96,6 +97,17 @@ export interface ContentMap {
   schema_version: number
   upstream_commit: string
   target_pages: TargetPage[]
+}
+
+/** Only the standalone installer UI may opt out of official Markdown diffs. */
+export function ignoresUpstreamDiff(page: TargetPage): boolean {
+  if (page.upstream_diff === undefined && page.kind !== 'desktop-download') return false
+  if (page.kind !== 'desktop-download' || page.page_id !== 'desktop-download'
+    || page.neutral_route !== '/start/desktop' || page.upstream_diff !== 'ignore'
+    || page.segments.length || page.source_page_ids.length || page.indexing !== 'index') {
+    throw new Error(`Invalid standalone page or upstream diff exclusion: ${page.page_id}`)
+  }
+  return true
 }
 
 export interface LocaleMetadata {

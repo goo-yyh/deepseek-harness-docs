@@ -308,6 +308,18 @@
       "indexing": "noindex"
     },
     {
+      "page_id": "desktop-download",
+      "neutral_route": "/start/desktop",
+      "kind": "desktop-download",
+      "upstream_diff": "ignore",
+      "menu_id": "start",
+      "order": 0,
+      "segments": [],
+      "source_page_ids": [],
+      "legacy_routes": [],
+      "indexing": "index"
+    },
+    {
       "page_id": "quickstart",
       "neutral_route": "/start/web-ui",
       "kind": "topic",

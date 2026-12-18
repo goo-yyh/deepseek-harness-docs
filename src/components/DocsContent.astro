@@ -1,0 +1,15 @@
+---
+import MarkdownContent from '@astrojs/starlight/components/MarkdownContent.astro'
+import DesktopDownload from './DesktopDownload.astro'
+import map from '../../config/content-map.json'
+
+const { id, locale } = Astro.locals.starlightRoute
+const slug = locale ? id.slice(locale.length + 1) : id
+const desktop = map.target_pages.find(page => page.kind === 'desktop-download')
+---
+
+{desktop?.neutral_route === '/' + slug ? (
+  <DesktopDownload><slot /></DesktopDownload>
+) : (
+  <MarkdownContent><slot /></MarkdownContent>
+)}

@@ -4219,5 +4219,19 @@
   "Run the existing focused behavior tests while developing a contribution:": "Ejecuta las pruebas específicas de comportamiento que ya existen mientras desarrollas una contribución:",
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "Al revisar una transcripción, lee todos los mensajes de sistema que se conservan: los mensajes posteriores contienen actualizaciones, no el prompt completo. La compactación puede consolidarlos. Las definiciones en tiempo de ejecución y el estado de eliminación aún no confirmado son locales al proceso. El texto reproducido o heredado no basta para recuperar el aviso de retirada de una fuente que la sesión actual nunca observó. Consulta las ⟦0⟧limitaciones conocidas⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧Referencia de la API del prompt de sistema⟦1⟧ — tipos y métodos del servicio.",
-  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Referencia del paquete del prompt de sistema⟦1⟧ — admisión de secciones, sustituciones por ámbito, retirada y reconstrucción tras la compactación."
+  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Referencia del paquete del prompt de sistema⟦1⟧ — admisión de secciones, sustituciones por ámbito, retirada y reconstrucción tras la compactación.",
+  "Download DSH Desktop": "Descargar DSH",
+  "Download DeepSeek Harness Desktop": "Descargar DeepSeek Harness para escritorio",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Descarga la versión preliminar para macOS o Windows para trabajar con archivos, escribir código y ampliar tu espacio de trabajo con plugins.",
+  "Download for macOS": "Descargar para macOS",
+  "Apple silicon": "Chip de Apple",
+  "Download for Windows": "Descargar para Windows",
+  "64-bit": "64 bits",
+  "Official website": "Sitio oficial",
+  "Plugin manager": "Gestor de plugins",
+  "Run trace": "Traza de ejecución",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Lista de plugins oficiales y botón para añadir un plugin en DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Cronología de llamadas a herramientas y detalles de ejecución en DeepSeek Harness",
+  "Enlarge screenshot": "Ampliar captura",
+  "Close preview": "Cerrar vista previa"
 }

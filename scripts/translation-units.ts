@@ -1,19 +1,27 @@
 import { readFileSync } from 'node:fs'
-import { parseMarkdown } from './projection-model.ts'
+import { ignoresUpstreamDiff, parseMarkdown, type ContentMap } from './projection-model.ts'
 import type { Nodes } from 'mdast'
 import { transformContextualBody } from './contextual-translation.ts'
+import desktop from '../config/desktop-download.json'
 import navigation from '../config/navigation.json'
 import seo from '../config/seo-metadata.json'
 import map from '../config/content-map.json'
 
-export function navigationLabels() {
+const standalone = new Set((map as ContentMap).target_pages.filter(ignoresUpstreamDiff).map(page => page.page_id))
+
+export function navigationLabels(includeStandalone = true) {
   const labels = new Map<string,string>()
-  function visit(node: { labels?: Record<string,string>, items?: unknown[] }) {
+  function visit(node: { page_id?: string, labels?: Record<string,string>, items?: unknown[] }) {
+    if (!includeStandalone && node.page_id && standalone.has(node.page_id)) return
     if (node.labels) labels.set(node.labels['en-US'], node.labels['zh-CN'])
     node.items?.forEach(item => visit(item as typeof node))
   }
   navigation.menus.forEach(visit)
-  for (const meta of Object.values(seo.pages)) {
+  if (includeStandalone) {
+    for (const label of Object.values(desktop.labels)) labels.set(label['en-US'], label['zh-CN'])
+  }
+  for (const [id, meta] of Object.entries(seo.pages)) {
+    if (!includeStandalone && standalone.has(id)) continue
     labels.set(meta['en-US'].title, meta['zh-CN']?.title ?? meta['en-US'].title)
   }
   return labels
@@ -75,9 +83,11 @@ export function transformEnglishBody(
 export function units(
   fragments = new Map<string, Set<string>>(),
   context?: Map<string, readonly string[]>,
+  standaloneOnly?: Set<string>,
 ): string[] {
-  const entries = new Set(navigationLabels().keys())
+  const entries = new Set(navigationLabels(false).keys())
   for (const target of map.target_pages) {
+    if (standalone.has(target.page_id)) continue
     const raw = readFileSync('src/content/docs/en'+target.neutral_route+'.md','utf8')
     entries.add(JSON.parse(raw.split('\n')[2].slice(13)))
     transformEnglishBody(raw.slice(raw.indexOf('\n---\n')+5), (key, tokens) => {
@@ -93,6 +103,12 @@ export function units(
       }
       return url
     })
+  }
+  // The standalone UI uses its description as the lead, with no Markdown source.
+  // Only exclusive keys are protected. Shared labels still belong to the docs.
+  for (const key of [...navigationLabels().keys(), seo.pages['desktop-download']['en-US'].description]) {
+    if (!entries.has(key)) standaloneOnly?.add(key)
+    entries.add(key)
   }
   return [...entries]
 }

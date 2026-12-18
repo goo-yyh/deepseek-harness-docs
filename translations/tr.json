@@ -4219,5 +4219,19 @@
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "Bir konuşma dökümünü incelerken silinmemiş tüm sistem mesajlarını okuyun; sonraki mesajlar promptun tamamını değil, yalnızca güncellemeleri içerir. Sıkıştırma bu mesajları birleştirebilir. Çalışma zamanı tanımları ve henüz kayda geçirilmemiş kaldırma durumu yalnızca ilgili süreçte geçerlidir. Yeniden oynatılan veya devralınan metin tek başına, mevcut Session'ın hiç görmediği bir kaynağa ilişkin kaldırma bilgisini geri yükleyemez; bkz. ⟦0⟧bilinen sınırlamalar⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧Sistem promptu API başvurusu⟦1⟧ — türler ve hizmet yöntemleri.",
   "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Sistem promptu paketi başvurusu⟦1⟧ — bölümlerin kabulü, belirli kapsamda geçersiz kılma, kaldırma ve sıkıştırma sonrası yeniden oluşturma.",
-  "Chapter 5 also uses an ⟦0⟧ to describe a configuration object's fields and a generic type such as ⟦1⟧ to say which object fields a schema validates. You can copy those declarations as shown; the surrounding text explains what each one connects.": "Beşinci bölümde, yapılandırma nesnesinin alanlarını tanımlamak için ⟦0⟧, şemanın hangi nesne alanlarını doğruladığını belirtmek için de ⟦1⟧ gibi bir genel tür kullanılır. Bu bildirimleri gösterildiği gibi kopyalayabilirsiniz. Çevresindeki metin, her bildirimin neyi birbirine bağladığını açıklar."
+  "Chapter 5 also uses an ⟦0⟧ to describe a configuration object's fields and a generic type such as ⟦1⟧ to say which object fields a schema validates. You can copy those declarations as shown; the surrounding text explains what each one connects.": "Beşinci bölümde, yapılandırma nesnesinin alanlarını tanımlamak için ⟦0⟧, şemanın hangi nesne alanlarını doğruladığını belirtmek için de ⟦1⟧ gibi bir genel tür kullanılır. Bu bildirimleri gösterildiği gibi kopyalayabilirsiniz. Çevresindeki metin, her bildirimin neyi birbirine bağladığını açıklar.",
+  "Download DSH Desktop": "DSH’yi indir",
+  "Download DeepSeek Harness Desktop": "DeepSeek Harness masaüstü uygulamasını indir",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Dosyalarla çalışmak, kod yazmak ve çalışma alanınızı eklentilerle genişletmek için macOS veya Windows önizleme sürümünü indirin.",
+  "Download for macOS": "macOS için indir",
+  "Apple silicon": "Apple çip",
+  "Download for Windows": "Windows için indir",
+  "64-bit": "64 bit",
+  "Official website": "Resmî site",
+  "Plugin manager": "Eklenti yöneticisi",
+  "Run trace": "Yürütme izi",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "DeepSeek Harness resmî eklenti listesi ve eklenti ekleme düğmesi",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "DeepSeek Harness araç çağrılarının zaman çizelgesi ve yürütme ayrıntıları",
+  "Enlarge screenshot": "Ekran görüntüsünü büyüt",
+  "Close preview": "Önizlemeyi kapat"
 }

@@ -1,0 +1,242 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+import desktop from '../../config/desktop-download.json'
+import { derived } from '../../scripts/locales'
+
+const { lang } = Astro.locals.starlightRoute
+const translated = derived.find(item => item.locale === lang)?.labels
+function label(key: keyof typeof desktop.labels) {
+  const source = desktop.labels[key]
+  if (lang === 'zh-CN' || lang === 'en-US') return source[lang]
+  const text = translated?.[source['en-US']]
+  if (!text) throw new Error(`Missing ${lang} desktop label: ${key}`)
+  return text
+}
+const language = lang.startsWith('zh-') ? 'zh' : 'en'
+const previews = [
+  { id: 'plugins', text: label('plugins'), alt: label('pluginsAlt'), icon: 'puzzle' },
+  { id: 'trace', text: label('trace'), alt: label('traceAlt'), icon: 'list-format' },
+] as const
+---
+
+<div class="desktop-download">
+  <div class="intro"><slot /></div>
+  <div class="installers">
+    <a class="installer" href={desktop.mac}>
+      <Icon name="apple" size="1.65rem" />
+      <span>{label('mac')}<small>{label('apple')} · .dmg</small></span>
+      <Icon name="download" size="1.15rem" />
+    </a>
+    <a class="installer" href={desktop.windows}>
+      <svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor" aria-hidden="true">
+        <path d="M0 0h10v10H0zm11 0h10v10H11zM0 11h10v10H0zm11 0h10v10H11z" />
+      </svg>
+      <span>{label('windows')}<small>{label('x64')} · .exe</small></span>
+      <Icon name="download" size="1.15rem" />
+    </a>
+    <a class="official" href={desktop.source[language]} target="_blank" rel="noopener noreferrer">
+      {label('website')}<Icon name="external" />
+    </a>
+  </div>
+
+  <div class="gallery">
+    <div class="views">
+      {previews.map(({ id, text, icon }, index) => (
+        <label>
+          <input type="radio" name="desktop-view" value={id} checked={index === 0} aria-controls={`desktop-${id}`} />
+          <Icon name={icon} size="1.1rem" /> {text}
+        </label>
+      ))}
+    </div>
+    {previews.map(({ id, alt, text }, index) => (
+      <a id={`desktop-${id}`} class="preview" href={`/images/desktop/feat-${id}-${language}.webp`}
+        aria-label={`${label('enlarge')} · ${text}`} aria-haspopup="dialog">
+        <img src={`/images/desktop/feat-${id}-${language}.webp`} width="2590" height="1619"
+          alt={alt} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
+        <span class="zoom" aria-hidden="true"><Icon name="magnifier" size="1.2rem" /></span>
+      </a>
+    ))}
+    <dialog aria-label={label('enlarge')}>
+      <form method="dialog">
+        <button type="button" aria-label={label('enlarge')} aria-pressed="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M3 10h14" /><path class="vertical" d="M10 3v14" />
+          </svg>
+        </button>
+        <button aria-label={label('close')}><Icon name="close" size="1.35rem" /></button>
+      </form>
+      <div class="viewport"></div>
+    </dialog>
+  </div>
+</div>
+
+<script>
+  const gallery = document.querySelector('.desktop-download .gallery')
+  const dialog = gallery?.querySelector('dialog')
+  if (dialog && gallery) {
+    const zoom = dialog.querySelector<HTMLButtonElement>('[aria-pressed]')!
+    const viewport = dialog.querySelector<HTMLElement>('.viewport')!
+    function setZoom(large: boolean) {
+      zoom.setAttribute('aria-pressed', String(large))
+      viewport.scrollTo(0, 0)
+    }
+    zoom.addEventListener('click', () => setZoom(zoom.getAttribute('aria-pressed') !== 'true'))
+    for (const link of gallery.querySelectorAll<HTMLAnchorElement>('a.preview')) {
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        const image = link.querySelector('img')
+        if (!image) return
+        event.preventDefault()
+        const enlarged = image.cloneNode() as HTMLImageElement
+        enlarged.loading = 'eager'
+        viewport.replaceChildren(enlarged)
+        dialog.showModal()
+        setZoom(window.matchMedia('(max-width: 42rem)').matches)
+      })
+    }
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close()
+    })
+  }
+</script>
+
+<style>
+  .desktop-download {
+    --blue: #225be5;
+    --border: var(--sl-color-hairline);
+    overflow-wrap: anywhere;
+  }
+  .intro { color: var(--sl-color-gray-2); }
+  .installers {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+    margin-block: 1.5rem 2.25rem;
+  }
+  .installer, .official, .views label, .zoom, dialog button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    line-height: 1.4;
+    text-decoration: none;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .installer {
+    min-width: 14.5rem;
+    padding: 0.8rem 1.1rem;
+    background: var(--blue);
+    border-radius: 0.8rem;
+    color: white;
+    transition: background 150ms;
+  }
+  .installer:hover { background: #1748c5; }
+  .installer span { flex: 1; }
+  .installer :global(svg) { flex-shrink: 0; }
+  .installer small {
+    display: block;
+    color: #e3edff;
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-top: 0.15rem;
+  }
+  .official {
+    gap: 0.35rem;
+    padding: 0.6rem;
+    color: var(--sl-color-text-accent);
+    font-size: 0.875rem;
+  }
+  .official:hover { text-decoration: underline; }
+  .views {
+    display: flex;
+    align-items: stretch;
+    gap: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1.15rem;
+  }
+  .views label {
+    position: relative;
+    gap: 0.45rem;
+    padding-block: 0.75rem;
+    color: var(--sl-color-gray-3);
+    border-block-end: 2px solid transparent;
+    margin-block-end: -1px;
+  }
+  .views input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+  .views label:has(:focus-visible) { outline: 2px solid var(--sl-color-text-accent); }
+  .views label:hover { color: var(--sl-color-white); }
+  .views label:has(:checked) {
+    color: var(--sl-color-text-accent);
+    border-color: currentColor;
+  }
+  .views :global(svg) { flex-shrink: 0; }
+  .preview {
+    display: block;
+    position: relative;
+    padding: clamp(0.65rem, 2vw, 2rem);
+    background: linear-gradient(125deg, #e1edff, #f2f5ff 45%, #dedfff);
+    border-radius: 1rem;
+    cursor: zoom-in;
+  }
+  :global([data-theme='dark']) .preview { background: linear-gradient(125deg, #172747, #1f2840, #302951); }
+  #desktop-trace, .gallery:has([value='trace']:checked) #desktop-plugins { display: none; }
+  .gallery:has([value='trace']:checked) #desktop-trace { display: block; }
+  .preview img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.5rem;
+    box-shadow: 0 3px 16px #1e327c1f, 0 0 0 1px #1e327c12;
+  }
+  .zoom, dialog button {
+    position: absolute;
+    right: 0.8rem;
+    top: 0.8rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    color: var(--sl-color-white);
+    border: 1px solid var(--border);
+    background: var(--sl-color-bg);
+    box-shadow: 0 2px 6px #0001;
+  }
+  .preview:hover .zoom, dialog button:hover { color: var(--sl-color-text-accent); }
+  dialog {
+    margin: auto;
+    max-width: 96vw;
+    max-height: 96dvh;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    border-radius: 0.65rem;
+  }
+  dialog form { display: flex; justify-content: end; gap: 0.6rem; margin-bottom: 0.6rem; }
+  dialog button { position: static; }
+  dialog button[aria-pressed="true"] .vertical { display: none; }
+  .viewport { max-height: calc(96dvh - 3.25rem); overflow: auto; overscroll-behavior: contain; border-radius: 0.55rem; }
+  dialog::backdrop { background: rgb(6 12 27 / 82%); }
+  dialog :global(img) { width: auto; height: auto; max-width: 96vw; max-height: calc(96dvh - 3.25rem); display: block; }
+  dialog:has([aria-pressed="true"]) :global(img) {
+    width: clamp(62rem, 150vw, 2590px);
+    max-width: none;
+    max-height: none;
+  }
+  :global(html:has(.desktop-download dialog[open])) { overflow: hidden; }
+  @media (max-width: 42rem) {
+    :global(main:has(.desktop-download) h1:lang(zh)) { word-break: keep-all; text-wrap: balance; }
+    .installers { gap: 0.65rem; margin-block: 1.25rem 0.8rem; }
+    .installer { width: 100%; min-width: 0; }
+    .official { margin-inline: auto; }
+    .views { gap: 1rem; }
+    .views label { font-size: 0.875rem; }
+    .zoom { width: 2rem; height: 2rem; top: 0.35rem; right: 0.35rem; }
+  }
+</style>

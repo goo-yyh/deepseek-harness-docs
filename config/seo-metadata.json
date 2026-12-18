@@ -1233,6 +1233,18 @@
         "description": "Serve computer use to another harness and choose a provider. Review desktop sharing, provider lifetime, results, platform requirements, and the Cordis API.",
         "indexability": "index"
       }
+    },
+    "desktop-download": {
+      "zh-CN": {
+        "title": "DeepSeek Harness 桌面端下载",
+        "description": "下载适用于 macOS 或 Windows 的桌面预览版，处理文件、编写代码，还可以通过插件扩展工作区功能。",
+        "indexability": "index"
+      },
+      "en-US": {
+        "title": "Download DeepSeek Harness Desktop",
+        "description": "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.",
+        "indexability": "index"
+      }
     }
   }
 }

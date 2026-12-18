@@ -30,6 +30,14 @@
           "items": [
             {
               "type": "page",
+              "page_id": "desktop-download",
+              "labels": {
+                "zh-CN": "DSH 桌面端下载",
+                "en-US": "Download DSH Desktop"
+              }
+            },
+            {
+              "type": "page",
               "page_id": "quickstart"
             },
             {

@@ -4219,5 +4219,19 @@
   "Admit initial text, then admit unchanged text: the second admission adds no system update.": "Terima teks awal, lalu terima kembali teks yang sama tanpa perubahan: penerimaan kedua tidak menambahkan pembaruan sistem.",
   "Change the callback's state: the next accepted assembly adds only that section's text and replacement notice.": "Ubah status yang dibaca callback: perakitan berikutnya yang diterima hanya menambahkan teks bagian tersebut dan pemberitahuan penggantinya.",
   "Change only surrounding whitespace: no update is added.": "Ubah hanya spasi putih di awal atau akhir: tidak ada pembaruan yang ditambahkan.",
-  "Dispose an override: inherited instructions return through an ordinary replacement. Dispose all visible registrations: an informed Session receives one retirement notice; a fresh Session receives none.": "Hapus pendaftaran yang menimpa instruksi: instruksi yang diwarisi kembali melalui pembaruan pengganti biasa. Hapus semua pendaftaran yang terlihat: Session yang sudah mengetahui instruksi tersebut menerima satu pemberitahuan pencabutan, sedangkan Session baru tidak menerima apa pun."
+  "Dispose an override: inherited instructions return through an ordinary replacement. Dispose all visible registrations: an informed Session receives one retirement notice; a fresh Session receives none.": "Hapus pendaftaran yang menimpa instruksi: instruksi yang diwarisi kembali melalui pembaruan pengganti biasa. Hapus semua pendaftaran yang terlihat: Session yang sudah mengetahui instruksi tersebut menerima satu pemberitahuan pencabutan, sedangkan Session baru tidak menerima apa pun.",
+  "Download DSH Desktop": "Unduh DSH Desktop",
+  "Download DeepSeek Harness Desktop": "Unduh DeepSeek Harness untuk desktop",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Unduh versi pratinjau untuk macOS atau Windows untuk mengelola berkas, menulis kode, dan memperluas fungsi ruang kerja dengan plugin.",
+  "Download for macOS": "Unduh untuk macOS",
+  "Apple silicon": "Chip Apple",
+  "Download for Windows": "Unduh untuk Windows",
+  "64-bit": "64 bit",
+  "Official website": "Situs resmi",
+  "Plugin manager": "Pengelola plugin",
+  "Run trace": "Jejak eksekusi",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Daftar plugin resmi dan tombol untuk menambahkan plugin di DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Linimasa pemanggilan alat dan detail eksekusi di DeepSeek Harness",
+  "Enlarge screenshot": "Perbesar tangkapan layar",
+  "Close preview": "Tutup pratinjau"
 }

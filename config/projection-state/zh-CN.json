@@ -165,6 +165,12 @@
       "projection_sha256": "f07764ad7ec234f2088e6e9ee50b1b83f33d688932c60c719858434935be1e73"
     },
     {
+      "page_id": "desktop-download",
+      "route": "/start/desktop",
+      "segment_ids": [],
+      "projection_sha256": "cc75d5a8397c78b161fe408be656a6582ea1b1e664b21d2606d7d02e71f24e24"
+    },
+    {
       "page_id": "quickstart",
       "route": "/start/web-ui",
       "segment_ids": [

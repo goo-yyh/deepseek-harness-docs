@@ -875,7 +875,7 @@ def command_translate(args: argparse.Namespace) -> int:
     # leaves its saved dictionary entries available to the next invocation.
     if not args.check_only:
         run_command(["pnpm", "run", "content:project", "--sources-only"], root, capture=False)
-        run_command(["pnpm", "run", "translate"], root, capture=False)
+        run_command(["pnpm", "run", "translate", "--upstream-diff"], root, capture=False)
     run_command(["pnpm", "run", "content:project"], root, capture=False)
     if args.check_only:
         run_command(["pnpm", "run", "translate", "--check-only"], root, capture=False)

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
-  "target_page_count": 103,
-  "generated_locale_pages": 205,
-  "generated_tree_sha256": "fbf3f26082061712ad9eb7ca3e404615f62b0690d75861944d81ccfd4dfba5ff",
+  "target_page_count": 104,
+  "generated_locale_pages": 207,
+  "generated_tree_sha256": "4fca3c3900dba075680fd7e514f2cdb844df233dfbcdd0dbf4237ba261456537",
   "pages": [
     {
       "page_id": "menu.start",
@@ -355,6 +355,22 @@
       "route": "/en/versions",
       "output": "src/content/docs/en/versions.md",
       "output_sha256": "5da5a096b08f890fd5663babf0f1a9a89f06c11433a626b5ea02c7cbee22a06a",
+      "segment_ids": []
+    },
+    {
+      "page_id": "desktop-download",
+      "locale": "zh-CN",
+      "route": "/start/desktop",
+      "output": "src/content/docs/start/desktop.md",
+      "output_sha256": "4cf52bd06ca2af910d19fffe8aa7eaa8cce1d86682cc9da40ca3fd59661a04d2",
+      "segment_ids": []
+    },
+    {
+      "page_id": "desktop-download",
+      "locale": "en-US",
+      "route": "/en/start/desktop",
+      "output": "src/content/docs/en/start/desktop.md",
+      "output_sha256": "3acb619e1b200da377d46406837f42c019c81ed998bf6a8c38d7e4f08996739d",
       "segment_ids": []
     },
     {

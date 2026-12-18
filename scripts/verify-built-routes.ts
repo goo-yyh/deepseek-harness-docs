@@ -1,3 +1,4 @@
+import desktop from '../config/desktop-download.json'
 import { derived } from './locales.ts'
 import { publicPages } from './public-pages.ts'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
@@ -35,11 +36,25 @@ const pages = publicPages(contentMap, seo)
 const pageRoutes = new Set(pages.map(page => page.route))
 const indexable = new Set(pages.filter(page => page.metadata.indexability === 'index').map(page => page.route))
 const allowed = new Set([resolve(dist, '404.html'), ...astroRedirects.map(item => item.file)])
-for (const { route } of pages) {
+if (!pages.some(page => page.kind === 'desktop-download')) errors.push('missing desktop download route')
+for (const { route, locale, kind } of pages) {
   const path = resolve(dist, route.slice(1), 'index.html')
   if (allowed.has(path)) errors.push(`duplicate route ${route}`)
   allowed.add(path)
   if (!existsSync(path)) errors.push(`missing ${route}`)
+  else if (kind === 'desktop-download') {
+    const html = readFileSync(path, 'utf8')
+    const language = locale.startsWith('zh-') ? 'zh' : 'en'
+    for (const url of [desktop.mac, desktop.windows]) {
+      if (!html.includes(`href="${url}"`)) errors.push(`${route} missing installer ${url}`)
+    }
+    for (const view of ['plugins', 'trace']) {
+      const asset = `/images/desktop/feat-${view}-${language}.webp`
+      if (!html.includes(`src="${asset}"`) || !existsSync(resolve(dist, asset.slice(1)))) {
+        errors.push(`${route} missing screenshot ${asset}`)
+      }
+    }
+  }
 }
 function files(directory: string): string[] {
   return readdirSync(directory).flatMap((name) => {

@@ -1,6 +1,7 @@
 import OpenCC from 'opencc'
 import { markdownDifference } from './audit-translations.ts'
 import locales from '../config/docs-locales.json'
+import desktop from '../config/desktop-download.json'
 import { navigationLabels, transformBody, transformEnglishBody, units } from './translation-units.ts'
 import type { DerivedLocale } from './locales.ts'
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -90,16 +91,20 @@ function yamlString(value: string): string {
   return JSON.stringify(value)
 }
 
-function pageHead(url: string, locale: string, ogLocale: string, title: string, description: string, indexable: boolean): string {
+function pageHead(url: string, locale: string, ogLocale: string, title: string, description: string, indexable: boolean, kind: TargetPage['kind'], labels?: Record<string, string>): string {
+  const article = indexable && kind !== 'desktop-download'
+  const preview = kind === 'desktop-download'
+    ? `${SITE_ORIGIN}/images/desktop/feat-plugins-${locale.startsWith('zh-') ? 'zh' : 'en'}.webp`
+    : undefined
   const entries: Array<{ tag: string; attrs?: Record<string, string>; content?: string }> = [
     { tag: 'meta', attrs: { name: 'robots', content: indexable ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' : 'noindex, follow' } },
-    { tag: 'meta', attrs: { property: 'og:type', content: indexable ? 'article' : 'website' } },
+    { tag: 'meta', attrs: { property: 'og:type', content: article ? 'article' : 'website' } },
     { tag: 'meta', attrs: { property: 'og:site_name', content: 'DeepSeek Harness Docs' } },
     { tag: 'meta', attrs: { property: 'og:title', content: `${title} | DeepSeek Harness Docs` } },
     { tag: 'meta', attrs: { property: 'og:description', content: description } },
     { tag: 'meta', attrs: { property: 'og:url', content: url } },
     { tag: 'meta', attrs: { property: 'og:locale', content: ogLocale } },
-    { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
+    { tag: 'meta', attrs: { name: 'twitter:card', content: preview ? 'summary_large_image' : 'summary' } },
     { tag: 'meta', attrs: { name: 'twitter:title', content: `${title} | DeepSeek Harness Docs` } },
     { tag: 'meta', attrs: { name: 'twitter:description', content: description } },
     {
@@ -107,16 +112,28 @@ function pageHead(url: string, locale: string, ogLocale: string, title: string, 
       attrs: { type: 'application/ld+json' },
       content: JSON.stringify({
         '@context': 'https://schema.org',
-        '@type': indexable ? 'TechArticle' : 'WebPage',
+        '@type': article ? 'TechArticle' : 'WebPage',
         name: title,
         description,
         url: url,
         inLanguage: locale,
-        license: 'https://github.com/deepseek-ai/deepseek-harness/blob/master/LICENSE',
+        image: preview,
+        license: kind === 'desktop-download' ? undefined : 'https://github.com/deepseek-ai/deepseek-harness/blob/master/LICENSE',
         isPartOf: { '@type': 'WebSite', name: 'DeepSeek Harness Docs', url: `${SITE_ORIGIN}/` },
       }),
     },
   ]
+  if (preview) {
+    const alt = locale === 'zh-CN' || locale === 'en-US'
+      ? desktop.labels.pluginsAlt[locale] : labels?.[desktop.labels.pluginsAlt['en-US']]
+    if (!alt) throw new Error(`Missing download preview description for ${locale}`)
+    entries.push(
+      { tag: 'meta', attrs: { property: 'og:image', content: preview } },
+      { tag: 'meta', attrs: { property: 'og:image:alt', content: alt } },
+      { tag: 'meta', attrs: { name: 'twitter:image', content: preview } },
+      { tag: 'meta', attrs: { name: 'twitter:image:alt', content: alt } },
+    )
+  }
   return entries.map((entry) => {
     const lines = [`  - tag: ${entry.tag}`]
     if (entry.attrs !== undefined) {
@@ -157,16 +174,18 @@ for (const target of contentMap.target_pages) {
     const metadata = seo.pages[target.page_id]?.[locale]
     if (metadata === null || metadata === undefined) continue
     const indexable = metadata.indexability === 'index'
-    const body = renderBody(target, locale)
+    // The download screen uses its reviewed description as the lead. Its controls are rendered by Astro.
+    const body = target.kind === 'desktop-download' ? metadata.description : renderBody(target, locale)
     const frontmatter = [
       '---',
       `title: ${yamlString(metadata.title)}`,
       `description: ${yamlString(metadata.description)}`,
+      ...(target.kind === 'desktop-download' ? ['tableOfContents: false'] : []),
       'editUrl: false',
       `pagefind: ${indexable ? 'true' : 'false'}`,
       'lastUpdated: false',
       'head:',
-      pageHead(SITE_ORIGIN + localizedRoute(target.neutral_route, locale), locale, locale.replace("-", "_"), metadata.title, metadata.description, indexable),
+      pageHead(SITE_ORIGIN + localizedRoute(target.neutral_route, locale), locale, locale.replace("-", "_"), metadata.title, metadata.description, indexable, target.kind),
       '---',
       '',
     ].join('\n')
@@ -199,6 +218,7 @@ if (sourcesOnly) process.exit(0)
 
 const converter = new OpenCC('s2twp.json')
 const taiwanTerms: Record<string,string> = {
+  '还可以通过插件扩展工作区功能':'也可以透過外掛擴充工作區功能',
   '密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。':
     '金鑰只能寫入，無法讀回。儲存後，頁面只會收到已遮蔽敏感資訊的描述資料，絕不會收到明文金鑰。',
   '已保存凭据仍保持只写':'已儲存的認證資訊仍只能寫入，無法讀回',
@@ -265,8 +285,9 @@ for (const config of locales) {
       source === 'en-US' ? new Set(fragments.get(target.neutral_route)) : undefined)
     const projected=[
       '---', 'title: '+yamlString(title), 'description: '+yamlString(description),
+      ...(target.kind === 'desktop-download' ? ['tableOfContents: false'] : []),
       'editUrl: false','pagefind: '+(indexability==='index'),'lastUpdated: false','head:',
-      pageHead(SITE_ORIGIN+route,locale,og_locale,title,description,indexability==='index'),'---',body,
+      pageHead(SITE_ORIGIN+route,locale,og_locale,title,description,indexability==='index',target.kind,item.labels),'---',body,
     ].join('\n')
     const output=resolve(generatedRoot,route.slice(1)+'.md')
     mkdirSync(dirname(output),{recursive:true})

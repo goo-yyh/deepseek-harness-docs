@@ -4219,5 +4219,19 @@
   "Run the existing focused behavior tests while developing a contribution:": "Trong khi phát triển phần nội dung bổ sung, hãy chạy các bài kiểm thử hiện có dành riêng cho hành vi này:",
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "Khi kiểm tra bản ghi hội thoại, hãy đọc tất cả các thông điệp hệ thống còn lại; các thông điệp về sau chứa nội dung cập nhật chứ không chứa toàn bộ prompt. Quá trình thu gọn có thể hợp nhất các thông điệp này. Các định nghĩa lúc chạy và trạng thái hủy đăng ký chưa được ghi nhận chỉ tồn tại trong tiến trình hiện tại. Chỉ dựa vào văn bản phát lại hoặc được kế thừa thì không thể khôi phục thông báo ngừng sử dụng cho một nguồn mà Phiên hiện tại chưa từng ghi nhận; xem ⟦0⟧các hạn chế đã biết⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧Tài liệu tham chiếu API của prompt hệ thống⟦1⟧ — các kiểu dữ liệu và phương thức của dịch vụ.",
-  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Tài liệu tham chiếu gói prompt hệ thống⟦1⟧ — tiếp nhận các phần nội dung, ghi đè theo phạm vi, ngừng sử dụng nguồn và tái tạo sau khi thu gọn."
+  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Tài liệu tham chiếu gói prompt hệ thống⟦1⟧ — tiếp nhận các phần nội dung, ghi đè theo phạm vi, ngừng sử dụng nguồn và tái tạo sau khi thu gọn.",
+  "Download DSH Desktop": "Tải DSH cho máy tính",
+  "Download DeepSeek Harness Desktop": "Tải DeepSeek Harness cho máy tính",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Tải bản dùng thử cho macOS hoặc Windows để làm việc với tệp, viết mã và mở rộng chức năng của không gian làm việc bằng plugin.",
+  "Download for macOS": "Tải cho macOS",
+  "Apple silicon": "Chip Apple",
+  "Download for Windows": "Tải cho Windows",
+  "64-bit": "64 bit",
+  "Official website": "Trang web chính thức",
+  "Plugin manager": "Quản lý plugin",
+  "Run trace": "Nhật ký thực thi",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Danh sách plugin chính thức và nút thêm plugin trong DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Dòng thời gian gọi công cụ và chi tiết thực thi trong DeepSeek Harness",
+  "Enlarge screenshot": "Phóng to ảnh chụp màn hình",
+  "Close preview": "Đóng bản xem trước"
 }

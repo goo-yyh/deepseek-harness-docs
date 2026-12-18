@@ -4219,5 +4219,19 @@
   "For large, mutable system prompts, split independently changing instructions into multiple sections. For example, keep stable response rules separate from frequently updated workspace instructions. Give each part a stable name, its own order and text provider, and an explicit retirement notice. Updates resend the whole changed section; splitting lets you update or retire one part without resending unchanged parts.": "内容が変わる大きなシステムプロンプトでは、変更のタイミングが異なる指示を複数のセクションに分けます。たとえば、変更の少ない応答ルールと、頻繁に更新するワークスペースの指示を分けます。各セクションに固定の名前と個別の順序値、テキストを返す関数、明示的な撤回通知を設定します。更新時には、変更されたセクションの全文が再送されます。セクションを分割すれば、変更のない部分を再送せずに、一部だけを更新または撤回できます。",
   "To make a still-registered section empty, return ⟦0⟧. A new empty section contributes nothing; an existing nonempty section becoming empty uses its replacement notice, or the default retraction when no replacement is supplied. Whitespace-only strings behave the same way, so ⟦1⟧ becoming ⟦2⟧ sends no additional update.": "登録を維持したままセクションを空にするには、⟦0⟧ を返します。新規の空のセクションからは何も送信されません。既存の空でないセクションが空になった場合は、置換通知が使われます。置換通知を指定していない場合は、既定の撤回通知が使われます。空白だけの文字列も同じ扱いなので、⟦1⟧ から ⟦2⟧ に変わっても追加の更新は送信されません。",
   "3. End the registration": "3. 登録を解除する",
-  "Call the returned ⟦0⟧ when the instructions stop applying before plugin unload. Otherwise let Cordis teardown do it. Provide an explicit ⟦1⟧ notice for every section so the model knows which instructions no longer apply. The API permits omission, but a descriptive notice is encouraged. It is literal text and must remain nonempty after trimming; cleanup never calls the disposed text provider again.": "プラグインがアンロードされる前に指示が適用されなくなった場合は、返された ⟦0⟧ を呼び出します。それ以外の場合は、Cordis の終了処理に任せます。どの指示が適用されなくなったかをモデルが判断できるように、各セクションに明示的な ⟦1⟧ 通知を設定します。API では省略できますが、対象の指示が分かる通知を推奨します。通知はそのまま使われるテキストで、前後の空白を除いた後も空であってはなりません。クリーンアップ時に、登録解除済みのテキスト取得関数が再び呼び出されることはありません。"
+  "Call the returned ⟦0⟧ when the instructions stop applying before plugin unload. Otherwise let Cordis teardown do it. Provide an explicit ⟦1⟧ notice for every section so the model knows which instructions no longer apply. The API permits omission, but a descriptive notice is encouraged. It is literal text and must remain nonempty after trimming; cleanup never calls the disposed text provider again.": "プラグインがアンロードされる前に指示が適用されなくなった場合は、返された ⟦0⟧ を呼び出します。それ以外の場合は、Cordis の終了処理に任せます。どの指示が適用されなくなったかをモデルが判断できるように、各セクションに明示的な ⟦1⟧ 通知を設定します。API では省略できますが、対象の指示が分かる通知を推奨します。通知はそのまま使われるテキストで、前後の空白を除いた後も空であってはなりません。クリーンアップ時に、登録解除済みのテキスト取得関数が再び呼び出されることはありません。",
+  "Download DSH Desktop": "DSH デスクトップ版",
+  "Download DeepSeek Harness Desktop": "DeepSeek Harness デスクトップ版 ダウンロード",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "macOS または Windows 向けのデスクトッププレビュー版で、ファイルの操作やコーディングを行えます。プラグインでワークスペースの機能も拡張できます。",
+  "Download for macOS": "macOS 版をダウンロード",
+  "Apple silicon": "Apple シリコン",
+  "Download for Windows": "Windows 版をダウンロード",
+  "64-bit": "64 ビット",
+  "Official website": "公式サイト",
+  "Plugin manager": "プラグイン管理",
+  "Run trace": "実行トレース",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "DeepSeek Harness の公式プラグイン一覧とプラグイン追加ボタン",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "DeepSeek Harness のツール呼び出しのタイムラインと実行の詳細",
+  "Enlarge screenshot": "スクリーンショットを拡大",
+  "Close preview": "プレビューを閉じる"
 }

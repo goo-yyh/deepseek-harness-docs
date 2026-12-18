@@ -58,7 +58,9 @@ const dir = resolve(root, 'translations')
 const checkOnly = process.argv.includes('--check-only')
 if (!checkOnly) mkdirSync(dir, { recursive: true })
 const contexts = new Map<string, readonly string[]>()
-const sources = units(undefined, contexts)
+const standaloneOnly = new Set<string>()
+const sources = units(undefined, contexts, standaloneOnly)
+const upstreamDiff = process.argv.includes('--upstream-diff')
 const workers = Number(process.env.TRANSLATION_WORKERS ?? 4)
 if (!Number.isInteger(workers) || workers < 1 || workers > Object.keys(styles).length * 3) {
   throw Error('TRANSLATION_WORKERS must be an integer between 1 and three times the number of locales.')
@@ -78,6 +80,12 @@ const jobs = targets.map(locale => {
     if (Object.hasOwn(previous, source) && valid(source, previous[source])) dictionary[source] = previous[source]
   }
   const pending = sources.filter(s => !Object.hasOwn(dictionary, s))
+  // Reuse these entries in every dictionary write but never send them to the
+  // model during an upstream refresh. Missing UI text needs a separate repair.
+  const missingUI = upstreamDiff && pending.filter(key => standaloneOnly.has(key))
+  if (missingUI && missingUI.length) {
+    throw Error(`${locale}: repair desktop-download translations separately before sync: ${missingUI.join(', ')}`)
+  }
   console.log(locale, 'reused', sources.length - pending.length, 'pending', pending.length)
   return { locale, file, dictionary, pending }
 })

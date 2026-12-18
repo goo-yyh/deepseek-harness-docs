@@ -48,11 +48,15 @@ function hasAlternates(tags: string[], expected: AlternateLink[]): boolean {
 }
 
 const titles = new Set<string>()
-for (const { locale, route, metadata, ogLocale } of publicPages(contentMap, seo)) {
+const descriptions = new Set<string>()
+for (const { locale, route, metadata, ogLocale, kind } of publicPages(contentMap, seo)) {
   if (metadata.indexability === 'index') {
     const titleKey = locale + ':' + metadata.title.trim().toLocaleLowerCase(locale)
     if (titles.has(titleKey)) errors.push(`${route} has a duplicate title`)
     titles.add(titleKey)
+    const descriptionKey = locale + ':' + metadata.description.trim().toLocaleLowerCase(locale)
+    if (descriptions.has(descriptionKey)) errors.push(`${route} has a duplicate description`)
+    descriptions.add(descriptionKey)
   }
   if (!metadata.title.trim() || !metadata.description.trim()) errors.push(`${route} has empty metadata`)
   const file = htmlPath(route)
@@ -75,6 +79,17 @@ for (const { locale, route, metadata, ogLocale } of publicPages(contentMap, seo)
   if (!hasMeta(html, 'property', 'og:locale', ogLocale)) errors.push(`${route} has wrong og:locale`)
   if (!hasMeta(html, 'property', 'og:url', canonical)) errors.push(`${route} has wrong og:url`)
   if (!hasMeta(html, 'name', 'twitter:description', metadata.description)) errors.push(`${route} has wrong Twitter description`)
+  if (kind === 'desktop-download') {
+    if (!shouldIndex || !hasMeta(html, 'property', 'og:type', 'website') ||
+        !html.includes('"@type":"WebPage"')) errors.push(`${route} must be an indexable download page`)
+    if (sitemapUrls.get(canonical)?.includes('<lastmod>')) errors.push(`${route} must not inherit the upstream commit date`)
+    const image = (html.match(/<img\b[^>]+>/gi) ?? []).find(tag => attr(tag, 'src')?.startsWith('/images/desktop/feat-plugins-'))
+    const alt = image && attr(image, 'alt')
+    const url = SITE_ORIGIN + (image && attr(image, 'src'))
+    if (!alt || !hasMeta(html, 'property', 'og:image', url) || !hasMeta(html, 'property', 'og:image:alt', alt)
+      || !hasMeta(html, 'name', 'twitter:image', url) || !hasMeta(html, 'name', 'twitter:image:alt', alt)
+      || !html.includes(`"image":"${url}"`)) errors.push(`${route} missing or mismatched download preview`)
+  }
   if (!html.includes('application/ld+json') || !html.includes(`"inLanguage":"${locale}"`) || !html.includes(`"url":"${canonical}"`)) errors.push(`${route} has incomplete JSON-LD`)
   if (shouldIndex) {
     indexable += 1

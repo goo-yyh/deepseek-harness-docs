@@ -1,0 +1,54 @@
+{
+  "source": {
+    "zh": "https://www.deepseek.com/harness/",
+    "en": "https://www.deepseek.com/en/harness/"
+  },
+  "mac": "https://download.deepseek.com/desktop/dsh-latest-macos-arm64.dmg",
+  "windows": "https://download.deepseek.com/desktop/dsh-latest-windows-x64.exe",
+  "labels": {
+    "mac": {
+      "zh-CN": "下载 macOS 版",
+      "en-US": "Download for macOS"
+    },
+    "apple": {
+      "zh-CN": "Apple 芯片",
+      "en-US": "Apple silicon"
+    },
+    "windows": {
+      "zh-CN": "下载 Windows 版",
+      "en-US": "Download for Windows"
+    },
+    "x64": {
+      "zh-CN": "64 位",
+      "en-US": "64-bit"
+    },
+    "website": {
+      "zh-CN": "官方网站",
+      "en-US": "Official website"
+    },
+    "plugins": {
+      "zh-CN": "插件管理",
+      "en-US": "Plugin manager"
+    },
+    "trace": {
+      "zh-CN": "运行轨迹",
+      "en-US": "Run trace"
+    },
+    "pluginsAlt": {
+      "zh-CN": "DeepSeek Harness 插件管理界面中的官方插件列表与添加插件入口",
+      "en-US": "Official plugins and the option to add a plugin in DeepSeek Harness"
+    },
+    "traceAlt": {
+      "zh-CN": "DeepSeek Harness 运行轨迹中的工具调用时间线和执行详情",
+      "en-US": "Timeline of tool calls and execution details in DeepSeek Harness"
+    },
+    "enlarge": {
+      "zh-CN": "放大截图",
+      "en-US": "Enlarge screenshot"
+    },
+    "close": {
+      "zh-CN": "关闭预览",
+      "en-US": "Close preview"
+    }
+  }
+}

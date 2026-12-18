@@ -172,6 +172,12 @@ site's maintenance guide.
   ownership, incomplete coverage, or empty target blocks publication.
 - Never auto-assign a new upstream segment, write connecting prose, or change a
   target route during an ordinary source refresh.
+- `desktop-download` (`/start/desktop` in all locales) is a standalone UI
+  marked `upstream_diff: "ignore"` in `config/content-map.json`. Preserve its
+  navigation, local metadata, installer links, screenshots and translations
+  during upstream diffs. It owns no Markdown segments. Keep its public build,
+  search, SEO, sitemap and route checks. This exemption never applies to
+  official pages such as `/start/desktop-uninstall-cleanup`.
 - Material target-route changes require desktop/mobile browser evidence in the
   affected public languages and formal immutable verification.
 

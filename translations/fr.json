@@ -4219,5 +4219,19 @@
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "Lorsque vous examinez une transcription, lisez tous les messages système encore présents : les messages ultérieurs contiennent des mises à jour, pas le prompt complet. La compaction peut les regrouper. Les définitions d’exécution et l’état des désinscriptions non validées sont propres au processus. Le texte rejoué ou hérité ne suffit pas à rétablir l’avis de retrait d’une source que la session actuelle n’a jamais observée ; consultez les ⟦0⟧limitations connues⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧Référence de l’API du prompt système⟦1⟧ — types et méthodes du service.",
   "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Référence du package de gestion du prompt système⟦1⟧ — admission des sections, remplacements par portée, retrait et reconstruction après compaction.",
-  "Omit ⟦0⟧ to get the default notice naming the changed section, or set it to ⟦1⟧ to omit the prefix. The notice applies only to an update of previously admitted instructions, not their introduction. Calling ⟦2⟧ again in the same scope overrides the previous registration until the new one is disposed; reading mutable state in ⟦3⟧ avoids adding an override.": "Omettez ⟦0⟧ pour afficher la notification par défaut, qui indique le nom de la section modifiée, ou définissez sa valeur sur ⟦1⟧ pour supprimer le préfixe. La notification s’affiche uniquement lors de la mise à jour d’instructions déjà prises en compte, et non lors de leur ajout initial. Un nouvel appel à ⟦2⟧ dans la même portée remplace temporairement l’enregistrement précédent, jusqu’à la suppression du nouvel enregistrement. La lecture de l’état mutable dans ⟦3⟧ permet d’éviter ce remplacement."
+  "Omit ⟦0⟧ to get the default notice naming the changed section, or set it to ⟦1⟧ to omit the prefix. The notice applies only to an update of previously admitted instructions, not their introduction. Calling ⟦2⟧ again in the same scope overrides the previous registration until the new one is disposed; reading mutable state in ⟦3⟧ avoids adding an override.": "Omettez ⟦0⟧ pour afficher la notification par défaut, qui indique le nom de la section modifiée, ou définissez sa valeur sur ⟦1⟧ pour supprimer le préfixe. La notification s’affiche uniquement lors de la mise à jour d’instructions déjà prises en compte, et non lors de leur ajout initial. Un nouvel appel à ⟦2⟧ dans la même portée remplace temporairement l’enregistrement précédent, jusqu’à la suppression du nouvel enregistrement. La lecture de l’état mutable dans ⟦3⟧ permet d’éviter ce remplacement.",
+  "Download DSH Desktop": "Télécharger DSH",
+  "Download DeepSeek Harness Desktop": "Télécharger DeepSeek Harness pour ordinateur",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Téléchargez la préversion pour macOS ou Windows pour gérer vos fichiers, écrire du code et enrichir votre espace de travail avec des plugins.",
+  "Download for macOS": "Télécharger pour macOS",
+  "Apple silicon": "Puce Apple",
+  "Download for Windows": "Télécharger pour Windows",
+  "64-bit": "64 bits",
+  "Official website": "Site officiel",
+  "Plugin manager": "Gestion des plugins",
+  "Run trace": "Trace d’exécution",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Liste des plugins officiels et bouton d’ajout de plugin dans DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Chronologie des appels d’outils et détails de l’exécution dans DeepSeek Harness",
+  "Enlarge screenshot": "Agrandir la capture",
+  "Close preview": "Fermer l’aperçu"
 }

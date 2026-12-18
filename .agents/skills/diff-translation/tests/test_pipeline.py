@@ -219,7 +219,7 @@ class TranslationSyncTests(unittest.TestCase):
         with mock.patch.object(module, "run_command") as command, contextlib.redirect_stdout(io.StringIO()):
             module.command_translate(args)
             self.assertEqual([call.args[0][2:] for call in command.call_args_list], [
-                ["content:project", "--sources-only"], ["translate"], ["content:project"],
+                ["content:project", "--sources-only"], ["translate", "--upstream-diff"], ["content:project"],
                 ["translate:audit"], ["content:audit"],
             ])
         with mock.patch.object(module, "run_command", side_effect=[None, module.SyncError("quota")]) as command:

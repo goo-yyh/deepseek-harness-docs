@@ -4219,5 +4219,19 @@
   "Run the existing focused behavior tests while developing a contribution:": "Führen Sie bei der Entwicklung eines Beitrags die vorhandenen gezielten Verhaltenstests aus:",
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "Lesen Sie beim Prüfen eines Transkripts alle noch vorhandenen Systemnachrichten. Spätere Nachrichten enthalten nur Aktualisierungen, nicht den vollständigen Prompt. Durch Kompaktierung lassen sie sich zusammenführen. Laufzeitdefinitionen und der noch nicht in den Verlauf übernommene Freigabestatus bleiben auf den jeweiligen Prozess beschränkt. Aus wiedergegebenem oder geerbtem Text allein lässt sich kein Aufhebungshinweis für eine Quelle rekonstruieren, die der aktuellen Sitzung nie bekannt war. Siehe die ⟦0⟧bekannten Einschränkungen⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧API-Referenz zum System-Prompt⟦1⟧ — Typen und Dienstmethoden.",
-  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Paketreferenz zum System-Prompt⟦1⟧ — Übernahme von Abschnitten, bereichsspezifische Überschreibungen, Aufhebung von Quellen und Neuaufbau nach der Kompaktierung."
+  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Paketreferenz zum System-Prompt⟦1⟧ — Übernahme von Abschnitten, bereichsspezifische Überschreibungen, Aufhebung von Quellen und Neuaufbau nach der Kompaktierung.",
+  "Download DSH Desktop": "DSH herunterladen",
+  "Download DeepSeek Harness Desktop": "DeepSeek Harness für den Desktop herunterladen",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Mit der Vorabversion für macOS oder Windows können Sie Dateien bearbeiten, Code schreiben und Ihren Arbeitsbereich mit Plugins erweitern.",
+  "Download for macOS": "Für macOS herunterladen",
+  "Apple silicon": "Apple-Chip",
+  "Download for Windows": "Für Windows herunterladen",
+  "64-bit": "64 Bit",
+  "Official website": "Offizielle Website",
+  "Plugin manager": "Plugin-Verwaltung",
+  "Run trace": "Ausführungsverlauf",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Offizielle Plugins und Schaltfläche zum Hinzufügen eines Plugins in DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Zeitlicher Verlauf der Werkzeugaufrufe und Ausführungsdetails in DeepSeek Harness",
+  "Enlarge screenshot": "Screenshot vergrößern",
+  "Close preview": "Vorschau schließen"
 }

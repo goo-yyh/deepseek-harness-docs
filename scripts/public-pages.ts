@@ -25,7 +25,7 @@ export function publicPages(contentMap: ContentMap, seo: SeoMetadata) {
         }
         return []
       }
-      return [{ ...page, metadata }]
+      return [{ ...page, metadata, kind: target.kind }]
     })
   })
 }

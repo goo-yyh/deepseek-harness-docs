@@ -1,5 +1,10 @@
 # Diff triage rules
 
+Exclude only the local `desktop-download` UI marked `upstream_diff: "ignore"`
+from official segment comparisons. It owns no sources and needs no replacement
+prose. Keep upstream desktop topics in scope. A direct change to the download
+page or its rendering still needs the applicable UI and SEO checks below.
+
 - **Low**: bounded source spelling, literal, link, or reviewed target metadata
   change with segment ownership and routes unchanged.
 - **Mid**: bounded prose/code/table/image changes or same-source segment

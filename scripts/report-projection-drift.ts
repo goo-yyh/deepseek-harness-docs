@@ -2,14 +2,15 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { type ContentMap, type SegmentInventory, type SourceSegment } from './projection-model.ts'
+import { ignoresUpstreamDiff, type ContentMap, type SegmentInventory, type SourceSegment } from './projection-model.ts'
 
 const key = (segment: SourceSegment) => `${segment.locale}:${segment.segment_id}`
 
 export function reportProjectionDrift(before: SegmentInventory, after: SegmentInventory, map: ContentMap) {
   const oldByKey = new Map(before.segments.map(segment => [key(segment), segment]))
   const newByKey = new Map(after.segments.map(segment => [key(segment), segment]))
-  const owners = new Map(map.target_pages.flatMap(page => page.segments.map(id => [id, page.neutral_route] as const)))
+  const owners = new Map(map.target_pages.filter(page => !ignoresUpstreamDiff(page))
+    .flatMap(page => page.segments.map(id => [id, page.neutral_route] as const)))
   const describe = (segment: SourceSegment) => ({
     segment_id: segment.segment_id,
     locale: segment.locale,

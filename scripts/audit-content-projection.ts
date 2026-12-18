@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import {
   LOCALES,
+  ignoresUpstreamDiff,
   readJson,
   sha256,
   stableJson,
@@ -56,7 +57,10 @@ errors.push(...validateNavigation(navigation, contentMap))
 const allSegmentIds = new Set(inventory.segments.filter(item => item.locale === 'en-US').map(item => item.segment_id))
 const owners = new Map<string, string[]>()
 for (const page of contentMap.target_pages) {
-  if (page.segments.length === 0 && page.indexing === 'index') errors.push(`${page.page_id} is indexable but has no source segments.`)
+  if (ignoresUpstreamDiff(page)) continue
+  if (page.segments.length === 0 && page.indexing === 'index') {
+    errors.push(`${page.page_id} is indexable but has no source segments.`)
+  }
   for (const id of page.segments) {
     const entries = owners.get(id) ?? []
     entries.push(page.page_id)

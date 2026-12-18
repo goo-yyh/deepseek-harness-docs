@@ -21,7 +21,7 @@
   "local_controls": [
     {
       "path": "astro.config.mjs",
-      "sha256": "4c4b776411eb7f50f011aac2248d6acfa7f4dee2c809a7470783d7a5c027a8fc",
+      "sha256": "ede38d1b49954bb45d0d170c56ae5fa2bdeb2e0adbce8db81b9669fbf1318a22",
       "reason": "Pinned Astro/Starlight static runtime with multilingual task-oriented navigation."
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "path": "scripts/projection-model.ts",
-      "sha256": "345b77c5fa447a028f27049f1ca9ebc0ad9c81c6298d008f5689b872fab64ef9",
+      "sha256": "3df3c461fab429737f5aba2f3e8686788c268f6452bcccb3762cf36c43b27f65",
       "reason": "Defines locked AST segments, neutral routes, locale boundaries, and source provenance."
     },
     {
@@ -51,17 +51,17 @@
     },
     {
       "path": "scripts/project-astro-docs.ts",
-      "sha256": "fd72400cbf0fde201e524b82c7450c6b807dd758a93013fed8c0f0df6fb78c68",
+      "sha256": "68049718a9f90a3e63a446fd95922387059744bd60c9c86489b26ac2930d01b2",
       "reason": "Projects one-owner source segments into generated Astro content while keeping upstream provenance out of public page output."
     },
     {
       "path": "scripts/audit-content-projection.ts",
-      "sha256": "7d90d2b27587226ccf58e2f3b11b210a78cb2e818c61fedf95a04db9a0f6733d",
+      "sha256": "91aaf9d24d34227486d2eac1194955bcaf4f0b0b8a2475eca650600b52e8a979",
       "reason": "Fails closed on missing or duplicate ownership, exact source-page reproduction, public source attribution, or receipt drift."
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "33fb77017e2c27f068cb9c5f220d4207af627f0066ed051ef36a135b7bd88a0b",
+      "sha256": "dbbddb9f093f351353c4d83263e08b81acb7e53802639e28dd6203eca2cd75f4",
       "reason": "Verifies all Astro pages, local entry redirects, locale fallback routing, and one-hop deployment redirects."
     },
     {
@@ -91,12 +91,12 @@
     },
     {
       "path": "scripts/build-sitemap.ts",
-      "sha256": "443608e778a7f8bea3b88d27af5b8ce19c53a4d8285e1baf949075b70c803de8",
+      "sha256": "90f26072088ab02512ae906fe1ddde13a949e57fc2a2cc81d143da1d23ab969d",
       "reason": "Generates a single sitemap from the reviewed alternate language groups."
     },
     {
       "path": "scripts/audit-seo.ts",
-      "sha256": "ff12337c16002a78124485785c11f51e060aa930e6a289cec861c7da45421284",
+      "sha256": "e46980c4b9c6a8af391694ef859ad0d9b4f7cd60e7f73a349cc15dd5c65185a4",
       "reason": "Checks canonical URLs and native language alternates in HTML and the sitemap."
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "path": "scripts/translation-units.ts",
-      "sha256": "b5b8ba6b3080815546fa42c7f7907365926b5d39aba4a327a8527b0f0c2fce0f",
+      "sha256": "813b99ced8c0eabad4eb69b93186c1af39256c707f5f71221092a4f4dd5bce88",
       "reason": "Multilingual projection, routing and validation."
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "path": "scripts/public-pages.ts",
-      "sha256": "df71dd3d4ff20392e70dbe9f6240440d081591514c4ca2c7456f8467dee995aa",
+      "sha256": "77b7b658116d397d6e0526618ab7cbfc9474677b536f28b189ac8001cc4a23f9",
       "reason": "Multilingual projection, routing and validation."
     },
     {
@@ -233,6 +233,41 @@
       "path": "src/components/TopicPagination.astro",
       "sha256": "308f7ef7966420ba20c3d581654ece4a51702b468d8d6dac058384800b673ad8",
       "reason": "Provide localized links to the section overview and other topics alongside pagination."
+    },
+    {
+      "path": "src/components/DocsContent.astro",
+      "sha256": "617dd83070062031d877b2c6de45559a52d9c58e97df0d22f61f8fb035fc2dab",
+      "reason": "Render the desktop download screen within the Starlight shell."
+    },
+    {
+      "path": "src/components/DesktopDownload.astro",
+      "sha256": "04c1c0266d627eec7aa3db5373795e488e6bae64a953b4470f2c0029dfda9279",
+      "reason": "Official installer links and accessible screenshot gallery."
+    },
+    {
+      "path": "config/desktop-download.json",
+      "sha256": "f1b1f3b88c6c3c6fdcdb90cee8cec878a252c9c70b797e3c20da7d1c9dbc928c",
+      "reason": "Official desktop installer sources and localized control labels."
+    },
+    {
+      "path": "public/images/desktop/feat-plugins-en.webp",
+      "sha256": "bd8b4f698246a548e07f982294849364c9f87cced83d46f4dd0d6d9783b5e24e",
+      "reason": "Official screenshot from https://www.deepseek.com/harness/images/feat-plugins-en.webp"
+    },
+    {
+      "path": "public/images/desktop/feat-plugins-zh.webp",
+      "sha256": "f8fa9e6a600c287062b62a4fe3fe67c3b65a7cfee2862427723134bf1a3875a6",
+      "reason": "Official screenshot from https://www.deepseek.com/harness/images/feat-plugins-zh.webp"
+    },
+    {
+      "path": "public/images/desktop/feat-trace-en.webp",
+      "sha256": "dae69a9bef22b4734d4e10817fb1af7fa6c2d44c91a86e10f0f3642bcc573276",
+      "reason": "Official screenshot from https://www.deepseek.com/harness/images/feat-trace-en.webp"
+    },
+    {
+      "path": "public/images/desktop/feat-trace-zh.webp",
+      "sha256": "8a8b3d9fcbe1e535c567b59bd2c4dc0e50167e0fc02a803951a881f5b34975b5",
+      "reason": "Official screenshot from https://www.deepseek.com/harness/images/feat-trace-zh.webp"
     }
   ]
 }

@@ -4219,5 +4219,19 @@
   "Run the existing focused behavior tests while developing a contribution:": "При разработке новой секции запускайте существующие тесты, проверяющие это поведение:",
   "Read all surviving system messages when inspecting a transcript; later messages contain updates, not the complete prompt. Compaction can consolidate them. Runtime definitions and uncommitted disposal state are process-local. Replayed or inherited text alone cannot recover retirement for a source never observed by the current Session; see the ⟦0⟧known limitations⟦1⟧.": "При просмотре истории сеанса читайте все сохранившиеся системные сообщения: более поздние сообщения содержат только обновления, а не весь запрос. При сжатии контекста эти сообщения могут объединяться. Определения среды выполнения и ещё не зафиксированные сведения об отмене регистраций хранятся только в текущем процессе. По одному лишь воспроизведённому или унаследованному тексту нельзя восстановить уведомление об удалении источника, если текущий сеанс никогда не обнаруживал его регистрацию; см. ⟦0⟧известные ограничения⟦1⟧.",
   "⟦0⟧System-prompt API reference⟦1⟧ — types and service methods.": "⟦0⟧Справочник по API системного запроса⟦1⟧ — типы и методы сервиса.",
-  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Справочник по пакету системного запроса⟦1⟧ — включение секций, переопределение в пределах области действия, удаление источников и повторная сборка после сжатия контекста."
+  "⟦0⟧System-prompt package reference⟦1⟧ — section admission, scoped overrides, retirement, and post-compaction rebuilding.": "⟦0⟧Справочник по пакету системного запроса⟦1⟧ — включение секций, переопределение в пределах области действия, удаление источников и повторная сборка после сжатия контекста.",
+  "Download DSH Desktop": "Скачать DSH",
+  "Download DeepSeek Harness Desktop": "Скачать DeepSeek Harness для компьютера",
+  "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.": "Скачайте предварительную версию для macOS или Windows, чтобы работать с файлами, писать код и расширять возможности рабочего пространства с помощью плагинов.",
+  "Download for macOS": "Скачать для macOS",
+  "Apple silicon": "Процессоры Apple",
+  "Download for Windows": "Скачать для Windows",
+  "64-bit": "64-разрядная версия",
+  "Official website": "Официальный сайт",
+  "Plugin manager": "Управление плагинами",
+  "Run trace": "Трассировка",
+  "Official plugins and the option to add a plugin in DeepSeek Harness": "Список официальных плагинов и кнопка добавления плагина в DeepSeek Harness",
+  "Timeline of tool calls and execution details in DeepSeek Harness": "Хронология вызовов инструментов и сведения о выполнении в DeepSeek Harness",
+  "Enlarge screenshot": "Увеличить снимок экрана",
+  "Close preview": "Закрыть просмотр"
 }

@@ -25,6 +25,13 @@ as checking only, local verification, source-only or no publication.
 - `config/content-map.json` owns local Astro page identity. Reconcile new or
   changed segments using source evidence and the existing navigation; record
   every ownership and route decision and fail closed on ambiguity.
+- The **standalone desktop download page** (`desktop-download`, all locales
+  of `/start/desktop`) alone carries `upstream_diff: "ignore"`. Skip it during
+  upstream pairing, drift triage, segment assignment and source-change browser
+  sampling. Its empty segment list is intentional. Preserve its navigation,
+  SEO, `config/desktop-download.json`, screenshots and reviewed UI translations.
+  Never filter upstream paths or titles by the word “desktop”. Official
+  desktop documentation, including uninstall instructions, still syncs.
 - Every run under `.docs-source/runs/<run-id>/` is immutable. Do not overwrite
   discovery, apply, evidence, verification, or result records.
 - Analyze and document catalog/control, license, brand asset, pairing, fallback,
@@ -181,6 +188,11 @@ pnpm run docs:sync translate
   quota when translation is needed. Apply `config/translation-style.json`
   and the root `AGENTS.md` rules to visible navigation, titles, descriptions,
   body text, link labels and image descriptions.
+- The sync runner passes `--upstream-diff` to reuse the download page's
+  exclusive dictionary entries without sending them to Codex. Missing or
+  invalid entries require separate UI maintenance. Retain the page in locale
+  coverage, builds, search, SEO, sitemap, routes and release checks. Review it
+  directly when its own UI or shared rendering changes.
 - The full projection regenerates `zh-TW` from `zh-CN` with pinned OpenCC
   `s2twp` and Taiwan terminology. It localizes routes and restores protected
   syntax. Keep the English-only inherited Cordis page out of both Chinese
