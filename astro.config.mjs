@@ -52,6 +52,7 @@ export default defineConfig({
         Head: './src/components/Head.astro',
         Header: './src/components/DocsHeader.astro',
         Sidebar: './src/components/DocsSidebar.astro',
+        Pagination: './src/components/TopicPagination.astro',
         TableOfContents: './src/components/PageOutline.astro',
         SocialIcons: './src/components/HeaderContact.astro',
         LanguageSelect: './src/components/LanguageSwitcher.astro',

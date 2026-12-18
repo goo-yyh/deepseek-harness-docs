@@ -1,0 +1,81 @@
+---
+import Pagination from '@astrojs/starlight/components/Pagination.astro'
+
+const { sidebar, pagination } = Astro.locals.starlightRoute
+const excluded = new Set([
+  pagination.prev?.href, pagination.next?.href,
+  // These two fallback URLs redirect to the English-only page.
+  '/api/cordis/inherited', '/zh-TW/api/cordis/inherited',
+])
+
+function currentTopic() {
+  for (const section of sidebar) {
+    if (section.type !== 'group') continue
+    const [overview, ...items] = section.entries
+    if (overview?.type !== 'link' || overview.isCurrent) continue
+    for (const item of items) {
+      const entries = item.type === 'group' ? item.entries : items
+      const siblings = entries.filter(entry => entry.type === 'link')
+      if (!siblings.some(link => link.isCurrent)) continue
+      return {
+        label: section.label,
+        href: overview.href,
+        group: item.type === 'group' ? item.label : undefined,
+        links: siblings.filter(link => !link.isCurrent && !excluded.has(link.href)),
+      }
+    }
+  }
+}
+
+const topic = currentTopic()
+---
+
+{topic && (
+  <nav class="topic-links print:hidden" aria-label={topic.group ?? topic.label} data-pagefind-ignore="all">
+    <div>
+      <a href={topic.href}>{topic.label}</a>
+      {topic.group && <><span aria-hidden="true">›</span>{topic.group}</>}
+    </div>
+    {topic.links.length > 0 && (
+      <ul>
+        {topic.links.map(link => <li><a href={link.href}>{link.label}</a></li>)}
+      </ul>
+    )}
+  </nav>
+)}
+<Pagination />
+
+<style>
+  .topic-links {
+    border-block-start: 1px solid var(--sl-color-hairline-light);
+    padding-block-start: 1rem;
+    font-size: var(--sl-text-sm);
+    overflow-wrap: anywhere;
+  }
+  div {
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+  span {
+    margin-inline: 0.6rem;
+    color: var(--sl-color-gray-3);
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+    gap: 0.25rem 1.5rem;
+    list-style: none;
+    margin: 0.5rem 0 0;
+    padding: 0;
+  }
+  a {
+    display: inline-block;
+    padding-block: 0.2rem;
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+  }
+  a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+</style>

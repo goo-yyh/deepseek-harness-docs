@@ -32,6 +32,8 @@ for (const { route_prefix: source, locale } of derived) {
   }
 }
 const pages = publicPages(contentMap, seo)
+const pageRoutes = new Set(pages.map(page => page.route))
+const indexable = new Set(pages.filter(page => page.metadata.indexability === 'index').map(page => page.route))
 const allowed = new Set([resolve(dist, '404.html'), ...astroRedirects.map(item => item.file)])
 for (const { route } of pages) {
   const path = resolve(dist, route.slice(1), 'index.html')
@@ -49,6 +51,9 @@ for (const file of files(dist)) {
   if (file.endsWith('.html') && !allowed.has(file)) errors.push(`unexpected HTML route ${file.slice(dist.length)}`)
 }
 for (const redirect of astroRedirects) {
+  if (!vercel.some(rule => rule.source === redirect.source && rule.destination === redirect.destination)) {
+    errors.push(`missing deployment redirect for Astro entry ${redirect.source}`)
+  }
   if (!existsSync(redirect.file)) {
     errors.push(`missing Astro redirect ${redirect.source}`)
     continue
@@ -65,10 +70,12 @@ for (const redirect of astroRedirects) {
 if (JSON.stringify(redirects) !== JSON.stringify(vercel)) errors.push('vercel redirects differ from config/redirects.json')
 const sources = new Set(redirects.map(item => item.source))
 for (const redirect of redirects) {
+  if (pageRoutes.has(redirect.source)) errors.push(`redirect shadows page ${redirect.source}`)
+  if (!indexable.has(redirect.destination)) errors.push(`${redirect.source} targets missing or noindex page ${redirect.destination}`)
   if (!redirect.permanent) errors.push(`${redirect.source} is not permanent`)
   if (redirect.source === redirect.destination) errors.push(`${redirect.source} redirects to itself`)
   if (sources.has(redirect.destination)) errors.push(`${redirect.source} creates a redirect chain through ${redirect.destination}`)
 }
-if (new Set(redirects.map(item => item.source)).size !== redirects.length) errors.push('redirect sources are duplicated')
+if (sources.size !== redirects.length) errors.push('redirect sources are duplicated')
 if (errors.length > 0) throw new Error(`docs:routes failed:\n- ${errors.join('\n- ')}`)
 console.log(`docs:routes: ${pages.length} Astro pages, ${astroRedirects.length} local entry redirects, and ${redirects.length} one-hop deployment redirects passed.`)

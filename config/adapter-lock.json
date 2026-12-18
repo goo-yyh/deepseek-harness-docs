@@ -21,7 +21,7 @@
   "local_controls": [
     {
       "path": "astro.config.mjs",
-      "sha256": "97ab81cef08468130843e204a77d6ef6f0d8f1b738b58179a4948e95d2bbd687",
+      "sha256": "4c4b776411eb7f50f011aac2248d6acfa7f4dee2c809a7470783d7a5c027a8fc",
       "reason": "Pinned Astro/Starlight static runtime with multilingual task-oriented navigation."
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "7b800b4bc34de740b6fb47a16f743d0ebf0d8cca019b0fd3ecdd6298c8dd8401",
+      "sha256": "33fb77017e2c27f068cb9c5f220d4207af627f0066ed051ef36a135b7bd88a0b",
       "reason": "Verifies all Astro pages, local entry redirects, locale fallback routing, and one-hop deployment redirects."
     },
     {
@@ -176,7 +176,7 @@
     },
     {
       "path": "src/env.d.ts",
-      "sha256": "ebc1327d420de00951dc7292f6e21f7e8098cd6373dd8d49d45f0fbccea33aef",
+      "sha256": "d6594971f56158849a88fa7bc8c25ad37dd5d261d036ebefd9b9391cc74d2291",
       "reason": "Types the route data consumed by the documentation shell."
     },
     {
@@ -228,6 +228,11 @@
       "path": "public/images/promotions/volcengine/seedance-720.webp",
       "sha256": "d716b88a3c4b60854733c580c26d5292164f0e88b859b6fe89d1382cf0d5351a",
       "reason": "Local artwork for the Chinese header promotion."
+    },
+    {
+      "path": "src/components/TopicPagination.astro",
+      "sha256": "308f7ef7966420ba20c3d581654ece4a51702b468d8d6dac058384800b673ad8",
+      "reason": "Provide localized links to the section overview and other topics alongside pagination."
     }
   ]
 }

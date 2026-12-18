@@ -1104,6 +1104,1071 @@
       "source": "/en/runtime/workflow",
       "destination": "/en/runtime/subagent",
       "permanent": true
+    },
+    {
+      "source": "/ja/",
+      "destination": "/ja/start",
+      "permanent": true
+    },
+    {
+      "source": "/ko/",
+      "destination": "/ko/start",
+      "permanent": true
+    },
+    {
+      "source": "/ja/guide/quickstart",
+      "destination": "/ja/start/web-ui",
+      "permanent": true
+    },
+    {
+      "source": "/ko/guide/quickstart",
+      "destination": "/ko/start/web-ui",
+      "permanent": true
+    },
+    {
+      "source": "/ja/guide/providers",
+      "destination": "/ja/start/models",
+      "permanent": true
+    },
+    {
+      "source": "/ko/guide/providers",
+      "destination": "/ko/start/models",
+      "permanent": true
+    },
+    {
+      "source": "/ja/guide/python-sdk",
+      "destination": "/ja/start/python-sdk",
+      "permanent": true
+    },
+    {
+      "source": "/ko/guide/python-sdk",
+      "destination": "/ko/start/python-sdk",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/basic/",
+      "destination": "/ja/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/basic/",
+      "destination": "/ko/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/basic/tool",
+      "destination": "/ja/build/tool",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/basic/tool",
+      "destination": "/ko/build/tool",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/basic/config",
+      "destination": "/ja/build/config",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/basic/config",
+      "destination": "/ko/build/config",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/basic/publish",
+      "destination": "/ja/build/publish",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/basic/publish",
+      "destination": "/ko/build/publish",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/framework/",
+      "destination": "/ja/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/framework/",
+      "destination": "/ko/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/framework/service",
+      "destination": "/ja/concepts/service",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/framework/service",
+      "destination": "/ko/concepts/service",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/framework/events",
+      "destination": "/ja/concepts/events",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/framework/events",
+      "destination": "/ko/concepts/events",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/practice/",
+      "destination": "/ja/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/practice/",
+      "destination": "/ko/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/practice/llm-adapter",
+      "destination": "/ja/build/llm-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/practice/llm-adapter",
+      "destination": "/ko/build/llm-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/",
+      "destination": "/ja/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/",
+      "destination": "/ko/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/01-first-plugin",
+      "destination": "/ja/concepts/cordis/tutorial/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/01-first-plugin",
+      "destination": "/ko/concepts/cordis/tutorial/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/02-lifecycle-and-effects",
+      "destination": "/ja/concepts/cordis/tutorial/lifecycle-and-effects",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/02-lifecycle-and-effects",
+      "destination": "/ko/concepts/cordis/tutorial/lifecycle-and-effects",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/03-services",
+      "destination": "/ja/concepts/cordis/tutorial/services",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/03-services",
+      "destination": "/ko/concepts/cordis/tutorial/services",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/04-events",
+      "destination": "/ja/concepts/cordis/tutorial/events",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/04-events",
+      "destination": "/ko/concepts/cordis/tutorial/events",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/05-config",
+      "destination": "/ja/concepts/cordis/tutorial/config",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/05-config",
+      "destination": "/ko/concepts/cordis/tutorial/config",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/06-composition-and-hmr",
+      "destination": "/ja/concepts/cordis/tutorial/composition-and-hmr",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/06-composition-and-hmr",
+      "destination": "/ko/concepts/cordis/tutorial/composition-and-hmr",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial/07-into-the-harness",
+      "destination": "/ja/concepts/cordis/tutorial/into-the-harness",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial/07-into-the-harness",
+      "destination": "/ko/concepts/cordis/tutorial/into-the-harness",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-primer",
+      "destination": "/ja/concepts/cordis/primer",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-primer",
+      "destination": "/ko/concepts/cordis/primer",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/",
+      "destination": "/ja/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/",
+      "destination": "/ko/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/core",
+      "destination": "/ja/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/core",
+      "destination": "/ko/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/scope",
+      "destination": "/ja/runtime/scope",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/scope",
+      "destination": "/ko/runtime/scope",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/invariants",
+      "destination": "/ja/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/invariants",
+      "destination": "/ko/runtime/core",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session",
+      "destination": "/ja/runtime/session",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session",
+      "destination": "/ko/runtime/session",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session-query",
+      "destination": "/ja/runtime/session-query",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session-query",
+      "destination": "/ko/runtime/session-query",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session-reference",
+      "destination": "/ja/runtime/session-reference",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session-reference",
+      "destination": "/ko/runtime/session-reference",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session-title",
+      "destination": "/ja/runtime/session-title",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session-title",
+      "destination": "/ko/runtime/session-title",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session-projection",
+      "destination": "/ja/runtime/session-projection",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session-projection",
+      "destination": "/ko/runtime/session-projection",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/persistence",
+      "destination": "/ja/runtime/persistence",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/persistence",
+      "destination": "/ko/runtime/persistence",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/spill",
+      "destination": "/ja/runtime/spill",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/spill",
+      "destination": "/ko/runtime/spill",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/session-telemetry",
+      "destination": "/ja/runtime/session-telemetry",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/session-telemetry",
+      "destination": "/ko/runtime/session-telemetry",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/llm-streaming",
+      "destination": "/ja/runtime/llm-streaming",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/llm-streaming",
+      "destination": "/ko/runtime/llm-streaming",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/token-meter",
+      "destination": "/ja/runtime/token-meter",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/token-meter",
+      "destination": "/ko/runtime/token-meter",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/system-prompt",
+      "destination": "/ja/runtime/system-prompt",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/system-prompt",
+      "destination": "/ko/runtime/system-prompt",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/compaction",
+      "destination": "/ja/runtime/compaction",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/compaction",
+      "destination": "/ko/runtime/compaction",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/tools",
+      "destination": "/ja/runtime/tools",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/tools",
+      "destination": "/ko/runtime/tools",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/shell",
+      "destination": "/ja/runtime/shell",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/shell",
+      "destination": "/ko/runtime/shell",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/subprocess",
+      "destination": "/ja/runtime/subprocess",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/subprocess",
+      "destination": "/ko/runtime/subprocess",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/terminal",
+      "destination": "/ja/runtime/terminal",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/terminal",
+      "destination": "/ko/runtime/terminal",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/jobs",
+      "destination": "/ja/runtime/jobs",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/jobs",
+      "destination": "/ko/runtime/jobs",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/filesystem",
+      "destination": "/ja/runtime/filesystem",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/filesystem",
+      "destination": "/ko/runtime/filesystem",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/lsp",
+      "destination": "/ja/runtime/lsp",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/lsp",
+      "destination": "/ko/runtime/lsp",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/code-runtime",
+      "destination": "/ja/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/code-runtime",
+      "destination": "/ko/runtime/ptc-runtime",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/web",
+      "destination": "/ja/runtime/web",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/web",
+      "destination": "/ko/runtime/web",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/skills",
+      "destination": "/ja/runtime/skills",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/skills",
+      "destination": "/ko/runtime/skills",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/workflow",
+      "destination": "/ja/runtime/subagent",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/workflow",
+      "destination": "/ko/runtime/subagent",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/subagent",
+      "destination": "/ja/runtime/subagent",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/subagent",
+      "destination": "/ko/runtime/subagent",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/approval",
+      "destination": "/ja/runtime/approval",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/approval",
+      "destination": "/ko/runtime/approval",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/permission-presets",
+      "destination": "/ja/runtime/permission-presets",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/permission-presets",
+      "destination": "/ko/runtime/permission-presets",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/sandbox",
+      "destination": "/ja/runtime/sandbox",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/sandbox",
+      "destination": "/ko/runtime/sandbox",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/plan",
+      "destination": "/ja/runtime/plan",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/plan",
+      "destination": "/ko/runtime/plan",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/user-questions",
+      "destination": "/ja/runtime/user-questions",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/user-questions",
+      "destination": "/ko/runtime/user-questions",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/commands",
+      "destination": "/ja/runtime/commands",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/commands",
+      "destination": "/ko/runtime/commands",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/goal",
+      "destination": "/ja/runtime/goal",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/goal",
+      "destination": "/ko/runtime/goal",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/schedule",
+      "destination": "/ja/runtime/schedule",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/schedule",
+      "destination": "/ko/runtime/schedule",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/web-server",
+      "destination": "/ja/runtime/web-server",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/web-server",
+      "destination": "/ko/runtime/web-server",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/typert",
+      "destination": "/ja/runtime/typert",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/typert",
+      "destination": "/ko/runtime/typert",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/client-modules",
+      "destination": "/ja/runtime/client-modules",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/client-modules",
+      "destination": "/ko/runtime/client-modules",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/storage",
+      "destination": "/ja/runtime/storage",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/storage",
+      "destination": "/ko/runtime/storage",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/workspace",
+      "destination": "/ja/runtime/workspace",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/workspace",
+      "destination": "/ko/runtime/workspace",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/settings",
+      "destination": "/ja/runtime/settings",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/settings",
+      "destination": "/ko/runtime/settings",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems/credentials",
+      "destination": "/ja/runtime/credentials",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems/credentials",
+      "destination": "/ko/runtime/credentials",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/",
+      "destination": "/ja/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/",
+      "destination": "/ko/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/capability-seams",
+      "destination": "/ja/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/capability-seams",
+      "destination": "/ko/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/agent-lifecycle",
+      "destination": "/ja/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/agent-lifecycle",
+      "destination": "/ko/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/tool-execution-pipeline",
+      "destination": "/ja/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/tool-execution-pipeline",
+      "destination": "/ko/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/config-catalog",
+      "destination": "/ja/api/catalogs/config-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/config-catalog",
+      "destination": "/ko/api/catalogs/config-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/tool-catalog",
+      "destination": "/ja/api/catalogs/tool-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/tool-catalog",
+      "destination": "/ko/api/catalogs/tool-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/persistence-catalog",
+      "destination": "/ja/api/catalogs/persistence-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/persistence-catalog",
+      "destination": "/ko/api/catalogs/persistence-catalog",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/context",
+      "destination": "/ja/api/cordis/context",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/context",
+      "destination": "/ko/api/cordis/context",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/events",
+      "destination": "/ja/api/cordis/events",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/events",
+      "destination": "/ko/api/cordis/events",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/fiber",
+      "destination": "/ja/api/cordis/fiber",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/fiber",
+      "destination": "/ko/api/cordis/fiber",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/registry",
+      "destination": "/ja/api/cordis/registry",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/registry",
+      "destination": "/ko/api/cordis/registry",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/service",
+      "destination": "/ja/api/cordis/service",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/service",
+      "destination": "/ko/api/cordis/service",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cordis-api/inherited",
+      "destination": "/ja/api/cordis/inherited",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cordis-api/inherited",
+      "destination": "/ko/api/cordis/inherited",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cookbook/adding-a-package",
+      "destination": "/ja/examples/adding-a-package",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cookbook/adding-a-package",
+      "destination": "/ko/examples/adding-a-package",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cookbook/adding-a-tool",
+      "destination": "/ja/examples/adding-a-tool",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cookbook/adding-a-tool",
+      "destination": "/ko/examples/adding-a-tool",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cookbook/adding-an-llm-adapter",
+      "destination": "/ja/examples/adding-an-llm-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cookbook/adding-an-llm-adapter",
+      "destination": "/ko/examples/adding-an-llm-adapter",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cookbook/extension-cookbook",
+      "destination": "/ja/examples/extension-cookbook",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cookbook/extension-cookbook",
+      "destination": "/ko/examples/extension-cookbook",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/cookbook/adding-a-conversation-node",
+      "destination": "/ja/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/cookbook/adding-a-conversation-node",
+      "destination": "/ko/runtime/conversation",
+      "permanent": true
+    },
+    {
+      "source": "/zh-TW/",
+      "destination": "/zh-TW/start",
+      "permanent": true
+    },
+    {
+      "source": "/ru/",
+      "destination": "/ru/start",
+      "permanent": true
+    },
+    {
+      "source": "/es/",
+      "destination": "/es/start",
+      "permanent": true
+    },
+    {
+      "source": "/fr/",
+      "destination": "/fr/start",
+      "permanent": true
+    },
+    {
+      "source": "/de/",
+      "destination": "/de/start",
+      "permanent": true
+    },
+    {
+      "source": "/pt/",
+      "destination": "/pt/start",
+      "permanent": true
+    },
+    {
+      "source": "/id/",
+      "destination": "/id/start",
+      "permanent": true
+    },
+    {
+      "source": "/vi/",
+      "destination": "/vi/start",
+      "permanent": true
+    },
+    {
+      "source": "/tr/",
+      "destination": "/tr/start",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/en/start",
+      "permanent": true
+    },
+    {
+      "source": "/develop/basic",
+      "destination": "/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/en/develop/basic",
+      "destination": "/en/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/develop/framework",
+      "destination": "/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/en/develop/framework",
+      "destination": "/en/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/develop/practice",
+      "destination": "/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/en/develop/practice",
+      "destination": "/en/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/develop/cordis-tutorial",
+      "destination": "/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/en/develop/cordis-tutorial",
+      "destination": "/en/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/reference/subsystems",
+      "destination": "/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference/subsystems",
+      "destination": "/en/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/reference",
+      "destination": "/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/en/reference",
+      "destination": "/en/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/ja",
+      "destination": "/ja/start",
+      "permanent": true
+    },
+    {
+      "source": "/ko",
+      "destination": "/ko/start",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/basic",
+      "destination": "/ja/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/basic",
+      "destination": "/ko/build/first-plugin",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/framework",
+      "destination": "/ja/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/framework",
+      "destination": "/ko/concepts/plugin-lifecycle",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/practice",
+      "destination": "/ja/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/practice",
+      "destination": "/ko/build/capability-layering",
+      "permanent": true
+    },
+    {
+      "source": "/ja/develop/cordis-tutorial",
+      "destination": "/ja/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/ko/develop/cordis-tutorial",
+      "destination": "/ko/concepts/cordis/tutorial",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference/subsystems",
+      "destination": "/ja/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference/subsystems",
+      "destination": "/ko/concepts",
+      "permanent": true
+    },
+    {
+      "source": "/ja/reference",
+      "destination": "/ja/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/ko/reference",
+      "destination": "/ko/concepts/reference",
+      "permanent": true
+    },
+    {
+      "source": "/zh-TW",
+      "destination": "/zh-TW/start",
+      "permanent": true
+    },
+    {
+      "source": "/ru",
+      "destination": "/ru/start",
+      "permanent": true
+    },
+    {
+      "source": "/es",
+      "destination": "/es/start",
+      "permanent": true
+    },
+    {
+      "source": "/fr",
+      "destination": "/fr/start",
+      "permanent": true
+    },
+    {
+      "source": "/de",
+      "destination": "/de/start",
+      "permanent": true
+    },
+    {
+      "source": "/pt",
+      "destination": "/pt/start",
+      "permanent": true
+    },
+    {
+      "source": "/id",
+      "destination": "/id/start",
+      "permanent": true
+    },
+    {
+      "source": "/vi",
+      "destination": "/vi/start",
+      "permanent": true
+    },
+    {
+      "source": "/tr",
+      "destination": "/tr/start",
+      "permanent": true
+    },
+    {
+      "source": "/api/cordis/inherited",
+      "destination": "/en/api/cordis/inherited",
+      "permanent": true
+    },
+    {
+      "source": "/zh-TW/api/cordis/inherited",
+      "destination": "/en/api/cordis/inherited",
+      "permanent": true
     }
   ],
   "headers": [
