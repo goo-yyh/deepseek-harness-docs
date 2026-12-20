@@ -61,13 +61,13 @@
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "dbbddb9f093f351353c4d83263e08b81acb7e53802639e28dd6203eca2cd75f4",
-      "reason": "Verifies all Astro pages, local entry redirects, locale fallback routing, and one-hop deployment redirects."
+      "sha256": "1d930bef465765aa9b650a8e072e1e31124df3af44291ed97e1883f162d3e71d",
+      "reason": "Verify document and site information routes, redirects, desktop downloads and production ad boundaries."
     },
     {
       "path": "src/components/Head.astro",
-      "sha256": "7e742e3965244beff1619315612e56249748f64f9cbeb60916417d967f289a7d",
-      "reason": "Emits native language alternates, one sitemap discovery link, and one Vercel Analytics injection."
+      "sha256": "3c4063b33e003e44cffdd4a1bafefbb15d8444230edfdb442ce34ed0cfd60938",
+      "reason": "Inject analytics once and expose AdSense verification only in production."
     },
     {
       "path": "scripts/public-attribution.ts",
@@ -166,8 +166,8 @@
     },
     {
       "path": "src/components/HeaderContact.astro",
-      "sha256": "125ff66fc08ad8bc4134059cfe653a9c2ef0b2a8ebc9aaaab8c772a3a81aa67a",
-      "reason": "Adds the localized email contact link to desktop and mobile navigation."
+      "sha256": "0b02b278e35b08169b7f122d3892e61fac52c79edfea54ce885f352e7ecef742",
+      "reason": "Display the same maintenance contact as the localized privacy notice."
     },
     {
       "path": "src/components/DocsSidebar.astro",
@@ -231,13 +231,13 @@
     },
     {
       "path": "src/components/TopicPagination.astro",
-      "sha256": "308f7ef7966420ba20c3d581654ece4a51702b468d8d6dac058384800b673ad8",
-      "reason": "Provide localized links to the section overview and other topics alongside pagination."
+      "sha256": "cc22528ca6c9eeb0b30692d6e26d23613ff221277b5b1ee5a6eaa46413a39af9",
+      "reason": "Show related topics, pagination and localized site information links."
     },
     {
       "path": "src/components/DocsContent.astro",
-      "sha256": "617dd83070062031d877b2c6de45559a52d9c58e97df0d22f61f8fb035fc2dab",
-      "reason": "Render the desktop download screen within the Starlight shell."
+      "sha256": "14fceb53d10df74d4f70197182597d97a308552ff6bf53ceb22949e80b04e2b6",
+      "reason": "Keep desktop downloads and non-indexable pages outside manual ad placement."
     },
     {
       "path": "src/components/DesktopDownload.astro",
@@ -268,6 +268,36 @@
       "path": "public/images/desktop/feat-trace-zh.webp",
       "sha256": "8a8b3d9fcbe1e535c567b59bd2c4dc0e50167e0fc02a803951a881f5b34975b5",
       "reason": "Official screenshot from https://www.deepseek.com/harness/images/feat-trace-zh.webp"
+    },
+    {
+      "path": "src/components/DocumentAd.astro",
+      "sha256": "acf36cf18ead37e98487048729877610696a185c76ca17259381ea310747e959",
+      "reason": "Restrict optional manual ad delivery to long documents on the production origin."
+    },
+    {
+      "path": "src/integrations/adsense.ts",
+      "sha256": "959f4979d7a5f42fe24f1295c49f966a8250bd3ab4a75c2cb08b9252438cb2c4",
+      "reason": "Separate site verification from opt-in production ad delivery."
+    },
+    {
+      "path": "public/ads.txt",
+      "sha256": "55cda48717dab01e79068bd36eedccc8e846d3e25664b17dc9480a69ded457ed",
+      "reason": "Identify the authorized AdSense seller."
+    },
+    {
+      "path": "config/site-info.json",
+      "sha256": "248060b20156ec85168ba602cb1212ce0cc5fd80526d37d0f9183e977072f141",
+      "reason": "Localize the independent site and privacy notices."
+    },
+    {
+      "path": "src/integrations/site-info.ts",
+      "sha256": "71f9fd2247c63bdf7225b0301586ff1767dc7b093c7b2cf163a67e5c43c5f761",
+      "reason": "Bind site information and contact details to active languages."
+    },
+    {
+      "path": "src/pages/[...prefix]/site-info.astro",
+      "sha256": "e7806b3e76c277c639fc7c941cc8822d46ae394c010e9a3ce45bc042e8918446",
+      "reason": "Render an ad-free site notice with privacy controls and the MIT license."
     }
   ]
 }

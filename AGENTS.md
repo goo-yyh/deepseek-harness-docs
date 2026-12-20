@@ -133,6 +133,11 @@ site's maintenance guide.
   desktop/mobile navigation, dark mode, and search in each public locale.
 - Vercel Analytics is injected exactly once through
   `src/components/Head.astro`.
+- Google AdSense shares the publisher account with `codex_doc_cn`. Keep
+  verification independent of ad delivery. Never load Google ads during local
+  development, preview, or automated QA. Require both a Vercel Production
+  build and the exact public origin, even when serving a production artifact.
+  Preserve the manual slot opt-in and keep downloads and site notices ad-free.
 
 ## Routes, SEO, and search
 

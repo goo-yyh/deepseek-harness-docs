@@ -2,6 +2,7 @@
 import DefaultHead from '@astrojs/starlight/components/Head.astro'
 import Analytics from '@vercel/analytics/astro'
 import { alternateIndex } from '../integrations/alternate-index'
+import { adConfig, client } from '../integrations/adsense'
 
 interface HeadEntry {
   tag: string
@@ -12,9 +13,11 @@ const starlightRoute = (Astro.locals as unknown as { starlightRoute: { id: strin
 starlightRoute.head = starlightRoute.head.filter(({ tag, attrs }) =>
   !(tag === 'link' && (attrs?.rel === 'sitemap' || (attrs?.rel === 'alternate' && attrs.hreflang))))
 const alternates = alternateIndex.get(Astro.url.pathname.replace(/\/$/, '')) ?? []
+const { verify } = adConfig(import.meta.env.PROD, process.env)
 ---
 
 <DefaultHead />
+{verify && starlightRoute.id !== '404' && <meta name="google-adsense-account" content={client} />}
 {starlightRoute.id === '404' && <meta name="robots" content="noindex, follow" />}
 {alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
 <link rel="sitemap" href="/sitemap.xml" />

@@ -1,6 +1,8 @@
 import desktop from '../config/desktop-download.json'
 import { derived } from './locales.ts'
 import { publicPages } from './public-pages.ts'
+import { languages, contactEmail } from '../src/integrations/site-info.ts'
+import { adConfig, client } from '../src/integrations/adsense.ts'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { readJson, type ContentMap, type SeoMetadata } from './projection-model.ts'
@@ -36,14 +38,41 @@ const pages = publicPages(contentMap, seo)
 const pageRoutes = new Set(pages.map(page => page.route))
 const indexable = new Set(pages.filter(page => page.metadata.indexability === 'index').map(page => page.route))
 const allowed = new Set([resolve(dist, '404.html'), ...astroRedirects.map(item => item.file)])
+const { verify, slot } = adConfig(true, process.env)
+if (readFileSync(resolve(dist, 'ads.txt'), 'utf8').trim() !== 'google.com, ' + client.slice(3) + ', DIRECT, f08c47fec0942fa0') {
+  errors.push('ads.txt does not match the AdSense publisher')
+}
+for (const { href, locale } of languages) {
+  const file = resolve(dist, href.slice(1), 'index.html')
+  if (allowed.has(file) || pageRoutes.has(href) || redirects.some(item => item.source === href)) {
+    errors.push('site information route conflict ' + href)
+  }
+  allowed.add(file)
+  const html = readFileSync(file, 'utf8')
+  if (!html.includes('lang="' + locale + '"') || !html.includes('name="robots" content="noindex, follow"')
+    || !html.includes('mailto:' + contactEmail) || !html.includes('Copyright (c) 2026 DeepSeek')
+    || !html.includes('https://myadcenter.google.com/') || html.includes('data-pagefind-body')
+    || html.includes('adsbygoogle')) errors.push('invalid site information ' + href)
+}
 if (!pages.some(page => page.kind === 'desktop-download')) errors.push('missing desktop download route')
 for (const { route, locale, kind } of pages) {
   const path = resolve(dist, route.slice(1), 'index.html')
   if (allowed.has(path)) errors.push(`duplicate route ${route}`)
   allowed.add(path)
   if (!existsSync(path)) errors.push(`missing ${route}`)
-  else if (kind === 'desktop-download') {
+  else {
     const html = readFileSync(path, 'utf8')
+    const info = languages.find(item => item.locale === locale)!
+    for (const suffix of ['', '#privacy', '#license']) {
+      if (!html.includes('href="' + info.href + suffix + '"')) errors.push(route + ' missing site information link ' + suffix)
+    }
+    const verification = html.match(/<meta name="google-adsense-account"[^>]*>/g) ?? []
+    if (verification.length !== Number(verify) || (verify && !verification[0]?.includes(client))) {
+      errors.push(route + ' incorrect AdSense verification')
+    }
+    const showUnit = Boolean(slot) && kind !== 'desktop-download' && indexable.has(route)
+    if (html.includes('pagead2.googlesyndication.com') !== showUnit) errors.push(route + ' incorrect AdSense loader')
+    if (kind !== 'desktop-download') continue
     const language = locale.startsWith('zh-') ? 'zh' : 'en'
     for (const url of [desktop.mac, desktop.windows]) {
       if (!html.includes(`href="${url}"`)) errors.push(`${route} missing installer ${url}`)

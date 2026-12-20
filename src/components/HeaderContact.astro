@@ -2,7 +2,7 @@
 import { Icon } from '@astrojs/starlight/components'
 import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro'
 
-const email = 'goolvyouyou@gmail.com'
+import { contactEmail as email } from '../integrations/site-info'
 const labels: Record<string, string> = {
   'zh-CN': '联系我', 'en-US': 'Contact', 'zh-TW': '聯絡我',
   ja: 'お問い合わせ', ko: '문의', ru: 'Связаться', es: 'Contacto', fr: 'Contact',

@@ -1,0 +1,36 @@
+---
+import { adConfig, client } from '../integrations/adsense'
+
+const { slot } = adConfig(import.meta.env.PROD, process.env)
+const origin = Astro.site!.origin
+---
+{slot && (
+  <div class="document-ad print:hidden" data-pagefind-ignore="all">
+    <script is:inline define:vars={{ origin, client, slot }}>
+      // A production artifact can also be served on localhost or a deployment alias.
+      const container = document.currentScript.parentElement
+      const article = container.previousElementSibling
+      if (location.origin === origin && !navigator.webdriver && !/\bHeadlessChrome\b/i.test(navigator.userAgent)
+        && article?.classList.contains('sl-markdown-content') && article.offsetHeight >= 2 * innerHeight) {
+        const unit = document.createElement('ins')
+        unit.className = 'adsbygoogle'
+        unit.style.display = 'block'
+        unit.dataset.adClient = client
+        unit.dataset.adSlot = slot
+        unit.dataset.adFormat = 'auto'
+        unit.dataset.fullWidthResponsive = 'true'
+        container.append(unit)
+        const script = document.createElement('script')
+        script.async = true
+        script.crossOrigin = 'anonymous'
+        script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + client
+        document.head.append(script)
+        ;(window.adsbygoogle = window.adsbygoogle || []).push({})
+      }
+    </script>
+  </div>
+)}
+<style>
+  .document-ad:has(ins) { margin-block: 4rem; }
+  .document-ad:not(:has(ins)), .document-ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+</style>

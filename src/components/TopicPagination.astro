@@ -1,5 +1,6 @@
 ---
 import Pagination from '@astrojs/starlight/components/Pagination.astro'
+import { languages } from '../integrations/site-info'
 
 const { sidebar, pagination } = Astro.locals.starlightRoute
 const excluded = new Set([
@@ -28,6 +29,7 @@ function currentTopic() {
 }
 
 const topic = currentTopic()
+const info = languages.find(item => item.locale === Astro.locals.starlightRoute.lang)!
 ---
 
 {topic && (
@@ -44,8 +46,23 @@ const topic = currentTopic()
   </nav>
 )}
 <Pagination />
+<div class="site-links print:hidden" data-pagefind-ignore="all">
+  <a href={info.href}>{info.labels.about}</a>
+  <a href={info.href + '#privacy'}>{info.labels.privacy}</a>
+  <a href={info.href + '#license'}>{info.labels.license}</a>
+</div>
 
 <style>
+  .site-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.25rem;
+    font-size: var(--sl-text-sm);
+    font-weight: 400;
+    border-top: 1px solid var(--sl-color-hairline-light);
+    padding-top: 1rem;
+  }
+  .site-links a { color: var(--sl-color-gray-2); }
   .topic-links {
     border-block-start: 1px solid var(--sl-color-hairline-light);
     padding-block-start: 1rem;

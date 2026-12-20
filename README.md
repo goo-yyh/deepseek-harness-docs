@@ -35,6 +35,16 @@ byte length；`config/docs-manifest.json` 维护上游 page identity 与中英�
 上游资料按仓库内 `LICENSE` 的 MIT License 使用，归属见 `NOTICE.md`。公开文档页面
 不展示来源归属区块或上游 source metadata；内部锁和投影收据继续保留完整溯源。
 
+## AdSense 与站点说明
+
+所有公开语言的页脚都链接到本语言的 `/site-info`。此页展示独立运营说明、联系方式、隐私政策和仓库内的 MIT 许可，不进入文档搜索和站点地图。文案在 `config/site-info.json`。
+
+本站与 `codex_doc_cn` 共用发布商账号。公开的 `public/ads.txt` 和 Vercel Production 构建生成的 `google-adsense-account` 元标记用于审核，无须加载广告脚本。默认关闭投放，审核通过也不会自动开启。
+
+如需投放，先确认 AdSense 中该站点已就绪、自动广告关闭，并按地区配置[用户同意管理](https://support.google.com/adsense/answer/13554116)。在 Vercel Production 设置手动展示广告单元的十位数字 `ADSENSE_SLOT` 和 `ADSENSE_ENABLED=true`，重新构建。删除开关或设为 `false` 并重新构建即可停用。
+
+仅正式域名下正文高度达到两个视口的可索引文档允许在文末加载一个广告单元。桌面下载页、站点说明、404、本地开发、预览域名和自动化测试均不加载广告。验证开关时使用模拟请求，避免向 Google 发送测试展示或点击。
+
 ## 内容投影
 
 真值层如下：

@@ -1,0 +1,145 @@
+{
+  "zh-CN": {
+    "about": "关于本站",
+    "privacy": "隐私政策",
+    "license": "文档许可",
+    "intro": "DeepSeek Harness Docs 独立运营，与 DeepSeek 没有隶属关系。本站按使用任务重新编排官方中英文文档，提供多语言译本、站内搜索和桌面客户端下载入口。如发现翻译或链接有误，或有隐私方面的问题，请联系维护者。",
+    "analytics": "浏览器会在本地保存你的主题偏好。本站使用 Vercel Web Analytics 统计页面访问量、来源、设备类型和推广链接点击情况。",
+    "advertising": "展示 Google AdSense 广告时，Google 及其广告合作伙伴可能会在你的浏览器中设置或读取 Cookie，收集 IP 地址和设备标识符，并根据你在本站或其他网站的访问记录投放和衡量广告。你可以在浏览器中管理 Cookie，也可以通过以下链接关闭个性化广告。",
+    "data": "Google 如何使用合作伙伴网站的数据",
+    "optOut": "在 Google 我的广告中心关闭个性化广告",
+    "choices": "管理其他广告商的偏好设置"
+  },
+  "en-US": {
+    "about": "About this site",
+    "privacy": "Privacy policy",
+    "license": "Documentation license",
+    "intro": "DeepSeek Harness Docs is independently maintained and has no affiliation with DeepSeek. We organize the official Chinese and English documentation by task and provide translations, site search and links to desktop downloads. Contact the maintainer about translation errors, broken links or privacy questions.",
+    "analytics": "Your browser stores your theme preference locally. We use Vercel Web Analytics to measure page views, referrals, device types and clicks on promotional links.",
+    "advertising": "When Google AdSense ads appear, Google and its advertising partners may set or read cookies, collect IP addresses and device identifiers, and use visits to this and other sites to serve and measure ads. You can manage cookies in your browser and opt out of personalized ads using the links below.",
+    "data": "How Google uses data from partner sites",
+    "optOut": "Turn off personalized ads in Google My Ad Center",
+    "choices": "Manage preferences for other advertisers"
+  },
+  "ja": {
+    "about": "このサイトについて",
+    "privacy": "プライバシーポリシー",
+    "license": "ドキュメントのライセンス",
+    "intro": "DeepSeek Harness Docs は DeepSeek とは関係のない独立運営のサイトです。中国語と英語の公式ドキュメントを目的別に整理し、各言語の翻訳、サイト内検索、デスクトップ版のダウンロードリンクを提供しています。誤訳やリンク切れのご報告、プライバシーに関するご質問は管理者までお寄せください。",
+    "analytics": "テーマ設定はブラウザーに保存されます。Vercel Web Analytics でページの閲覧数、参照元、端末の種類、プロモーションリンクのクリック数を集計します。",
+    "advertising": "Google AdSense の広告を表示する際、Google と広告パートナーは Cookie の設定や読み取り、IP アドレスや端末識別子の収集を行い、当サイトや他のサイトの閲覧履歴を広告配信や効果測定に利用する場合があります。Cookie はブラウザーで管理できます。広告のパーソナライズは以下のリンクから無効にできます。",
+    "data": "Google によるパートナーサイトのデータの利用方法",
+    "optOut": "Google マイ アド センターで広告のパーソナライズを無効にする",
+    "choices": "他の広告主の設定を管理する"
+  },
+  "ko": {
+    "about": "사이트 소개",
+    "privacy": "개인정보 처리방침",
+    "license": "문서 라이선스",
+    "intro": "DeepSeek Harness Docs는 DeepSeek와 제휴 관계가 없는 독립 사이트입니다. 중국어와 영어로 작성된 공식 문서를 작업별로 정리하고 번역본, 사이트 검색, 데스크톱 앱 다운로드 링크를 제공합니다. 번역 오류, 끊어진 링크 또는 개인정보 관련 문의는 운영자에게 보내 주세요.",
+    "analytics": "브라우저는 테마 설정을 기기에 저장합니다. 이 사이트는 Vercel Web Analytics로 페이지 조회수, 유입 경로, 기기 유형 및 홍보 링크 클릭 수를 집계합니다.",
+    "advertising": "Google AdSense 광고가 표시될 때 Google과 광고 파트너는 쿠키를 설정하거나 읽고 IP 주소와 기기 식별자를 수집할 수 있으며, 이 사이트와 다른 사이트의 방문 기록을 활용해 광고를 게재하고 성과를 측정할 수 있습니다. 브라우저에서 쿠키를 관리하고 아래 링크에서 개인 맞춤 광고를 끌 수 있습니다.",
+    "data": "Google에서 파트너 사이트의 데이터를 사용하는 방법",
+    "optOut": "Google 내 광고 센터에서 개인 맞춤 광고 끄기",
+    "choices": "다른 광고주의 설정 관리"
+  },
+  "ru": {
+    "about": "О сайте",
+    "privacy": "Политика конфиденциальности",
+    "license": "Лицензия на документацию",
+    "intro": "DeepSeek Harness Docs — независимый сайт, не связанный с DeepSeek. Мы сгруппировали официальную документацию на китайском и английском языках по задачам, добавили переводы, поиск по сайту и ссылки для скачивания настольного приложения. Об ошибках перевода, неработающих ссылках и вопросах конфиденциальности можно сообщить администратору.",
+    "analytics": "Браузер сохраняет выбранную тему на вашем устройстве. С помощью Vercel Web Analytics мы отслеживаем просмотры страниц, источники переходов, типы устройств и нажатия на рекламные ссылки.",
+    "advertising": "При показе объявлений Google AdSense компания Google и её рекламные партнёры могут сохранять и считывать файлы cookie, собирать IP-адреса и идентификаторы устройств, а также использовать историю посещений этого и других сайтов для показа рекламы и оценки её эффективности. Управлять файлами cookie можно в браузере. Чтобы отключить персонализированную рекламу, воспользуйтесь ссылками ниже.",
+    "data": "Как Google использует данные с сайтов партнёров",
+    "optOut": "Отключить персонализацию в Центре управления рекламой Google",
+    "choices": "Настроить предпочтения для других рекламодателей"
+  },
+  "es": {
+    "about": "Acerca del sitio",
+    "privacy": "Política de privacidad",
+    "license": "Licencia de la documentación",
+    "intro": "DeepSeek Harness Docs es un sitio independiente sin afiliación con DeepSeek. Organizamos la documentación oficial en chino e inglés por tareas y ofrecemos traducciones, un buscador y enlaces para descargar la aplicación de escritorio. Contacta con el responsable del sitio para informar de errores de traducción o enlaces rotos, o para consultar dudas sobre privacidad.",
+    "analytics": "El navegador guarda tu preferencia de tema en el dispositivo. Usamos Vercel Web Analytics para medir las visitas a las páginas, las fuentes de tráfico, los tipos de dispositivos y los clics en enlaces promocionales.",
+    "advertising": "Al mostrar anuncios de Google AdSense, Google y sus socios publicitarios pueden guardar o leer cookies, recopilar direcciones IP e identificadores de dispositivos y usar el historial de visitas a este y otros sitios para mostrar anuncios y medir su rendimiento. Puedes gestionar las cookies en el navegador y desactivar los anuncios personalizados mediante los siguientes enlaces.",
+    "data": "Cómo usa Google los datos de los sitios asociados",
+    "optOut": "Desactivar los anuncios personalizados en Mi centro de anuncios de Google",
+    "choices": "Gestionar las preferencias de otros anunciantes"
+  },
+  "fr": {
+    "about": "À propos du site",
+    "privacy": "Politique de confidentialité",
+    "license": "Licence de la documentation",
+    "intro": "DeepSeek Harness Docs est un site indépendant sans affiliation avec DeepSeek. Nous organisons la documentation officielle en chinois et en anglais par tâche et proposons des traductions, un moteur de recherche et des liens de téléchargement de l’application de bureau. Pour signaler une erreur de traduction ou un lien rompu, ou pour toute question de confidentialité, contactez la personne responsable du site.",
+    "analytics": "Votre navigateur enregistre votre choix de thème sur votre appareil. Vercel Web Analytics nous permet de mesurer les pages vues, les sources de trafic, les types d’appareils et les clics sur les liens promotionnels.",
+    "advertising": "Lors de l’affichage d’annonces Google AdSense, Google et ses partenaires publicitaires peuvent déposer ou lire des cookies, collecter des adresses IP et des identifiants d’appareils et utiliser votre historique de navigation sur ce site et d’autres sites pour diffuser des annonces et mesurer leur efficacité. Vous pouvez gérer les cookies dans votre navigateur et désactiver les annonces personnalisées via les liens ci-dessous.",
+    "data": "Utilisation par Google des données des sites partenaires",
+    "optOut": "Désactiver les annonces personnalisées dans Mes préférences publicitaires Google",
+    "choices": "Gérer les préférences pour les autres annonceurs"
+  },
+  "de": {
+    "about": "Über diese Website",
+    "privacy": "Datenschutzerklärung",
+    "license": "Lizenz der Dokumentation",
+    "intro": "DeepSeek Harness Docs wird unabhängig betrieben und ist nicht mit DeepSeek verbunden. Wir ordnen die offizielle chinesische und englische Dokumentation nach Aufgaben und bieten Übersetzungen, eine Suchfunktion und Downloadlinks zur Desktop-App an. Bei Übersetzungsfehlern, defekten Links oder Fragen zum Datenschutz wenden Sie sich bitte an den Betreiber.",
+    "analytics": "Ihr Browser speichert Ihre Designauswahl lokal. Mit Vercel Web Analytics erfassen wir Seitenaufrufe, Zugriffsquellen, Gerätetypen und Klicks auf Werbelinks.",
+    "advertising": "Bei der Anzeige von Google AdSense-Werbung können Google und seine Werbepartner Cookies setzen oder auslesen, IP-Adressen und Gerätekennungen erfassen und Ihre Besuche auf dieser und anderen Websites nutzen, um Werbung auszuspielen und deren Wirkung zu messen. Sie können Cookies im Browser verwalten und personalisierte Werbung über die folgenden Links deaktivieren.",
+    "data": "So verwendet Google Daten von Partnerwebsites",
+    "optOut": "Personalisierte Werbung in Mein Anzeigen-Center von Google deaktivieren",
+    "choices": "Einstellungen für andere Werbetreibende verwalten"
+  },
+  "pt": {
+    "about": "Sobre o site",
+    "privacy": "Política de privacidade",
+    "license": "Licença da documentação",
+    "intro": "O DeepSeek Harness Docs é um site independente sem ligação à DeepSeek. Organizamos a documentação oficial em chinês e inglês por tarefa e disponibilizamos traduções, pesquisa no site e ligações para transferir a aplicação de computador. Contacte o responsável pelo site para comunicar erros de tradução ou ligações inválidas ou para esclarecer dúvidas sobre privacidade.",
+    "analytics": "O navegador guarda a sua preferência de tema no dispositivo. Utilizamos o Vercel Web Analytics para medir as visualizações de páginas, as origens do tráfego, os tipos de dispositivos e os cliques em ligações promocionais.",
+    "advertising": "Ao apresentar anúncios do Google AdSense, a Google e os seus parceiros publicitários podem guardar ou ler cookies, recolher endereços IP e identificadores de dispositivos e utilizar o histórico de visitas a este e a outros sites para apresentar anúncios e avaliar o seu desempenho. Pode gerir os cookies no navegador e desativar os anúncios personalizados através das ligações abaixo.",
+    "data": "Como a Google utiliza os dados de sites parceiros",
+    "optOut": "Desativar anúncios personalizados no Meu centro de anúncios da Google",
+    "choices": "Gerir as preferências relativas a outros anunciantes"
+  },
+  "id": {
+    "about": "Tentang situs ini",
+    "privacy": "Kebijakan privasi",
+    "license": "Lisensi dokumentasi",
+    "intro": "DeepSeek Harness Docs dikelola secara independen dan tidak berafiliasi dengan DeepSeek. Kami menyusun dokumentasi resmi berbahasa Mandarin dan Inggris berdasarkan tugas serta menyediakan terjemahan, pencarian situs, dan tautan untuk mengunduh aplikasi desktop. Hubungi pengelola situs jika ada kesalahan terjemahan, tautan rusak, atau pertanyaan tentang privasi.",
+    "analytics": "Browser menyimpan pilihan tema di perangkat Anda. Kami menggunakan Vercel Web Analytics untuk mengukur jumlah tayangan halaman, sumber kunjungan, jenis perangkat, dan klik pada tautan promosi.",
+    "advertising": "Saat iklan Google AdSense ditampilkan, Google dan mitra periklanannya dapat menyimpan atau membaca cookie, mengumpulkan alamat IP serta ID perangkat, dan menggunakan riwayat kunjungan ke situs ini dan situs lain untuk menayangkan iklan serta mengukur kinerjanya. Anda dapat mengelola cookie di browser dan menonaktifkan iklan yang dipersonalisasi melalui tautan berikut.",
+    "data": "Cara Google menggunakan data dari situs mitra",
+    "optOut": "Nonaktifkan personalisasi iklan di Pusat Iklan Saya Google",
+    "choices": "Kelola preferensi untuk pengiklan lain"
+  },
+  "vi": {
+    "about": "Giới thiệu",
+    "privacy": "Chính sách quyền riêng tư",
+    "license": "Giấy phép tài liệu",
+    "intro": "DeepSeek Harness Docs hoạt động độc lập và không trực thuộc DeepSeek. Chúng tôi sắp xếp tài liệu chính thức bằng tiếng Trung và tiếng Anh theo từng tác vụ, cung cấp bản dịch, tính năng tìm kiếm và liên kết tải ứng dụng cho máy tính. Hãy liên hệ với người quản lý trang web nếu bạn phát hiện lỗi dịch, liên kết hỏng hoặc có câu hỏi về quyền riêng tư.",
+    "analytics": "Trình duyệt lưu lựa chọn giao diện trên thiết bị của bạn. Chúng tôi dùng Vercel Web Analytics để thống kê lượt xem trang, nguồn truy cập, loại thiết bị và lượt nhấp vào liên kết quảng bá.",
+    "advertising": "Khi quảng cáo Google AdSense xuất hiện, Google và các đối tác quảng cáo có thể lưu hoặc đọc cookie, thu thập địa chỉ IP và mã nhận dạng thiết bị, đồng thời sử dụng lịch sử truy cập trang này và các trang khác để phân phối quảng cáo và đo lường hiệu quả. Bạn có thể quản lý cookie trong trình duyệt và tắt quảng cáo được cá nhân hóa qua các liên kết dưới đây.",
+    "data": "Cách Google sử dụng dữ liệu từ trang web của đối tác",
+    "optOut": "Tắt quảng cáo được cá nhân hóa trong Trung tâm quảng cáo của tôi trên Google",
+    "choices": "Quản lý lựa chọn đối với các nhà quảng cáo khác"
+  },
+  "tr": {
+    "about": "Site hakkında",
+    "privacy": "Gizlilik politikası",
+    "license": "Belge lisansı",
+    "intro": "DeepSeek Harness Docs bağımsız olarak yönetilir ve DeepSeek ile bağlantısı yoktur. Resmî Çince ve İngilizce belgeleri görevlere göre düzenliyor, çeviriler, site içi arama ve masaüstü uygulaması için indirme bağlantıları sunuyoruz. Çeviri hataları, bozuk bağlantılar veya gizlilikle ilgili sorularınız için site yöneticisine ulaşabilirsiniz.",
+    "analytics": "Tarayıcınız tema tercihinizi cihazınızda saklar. Sayfa görüntülemelerini, trafik kaynaklarını, cihaz türlerini ve tanıtım bağlantılarına yapılan tıklamaları Vercel Web Analytics ile ölçüyoruz.",
+    "advertising": "Google AdSense reklamları gösterildiğinde Google ve reklam ortakları çerezleri kaydedebilir veya okuyabilir, IP adreslerini ve cihaz tanımlayıcılarını toplayabilir, reklam sunmak ve reklam performansını ölçmek için bu siteye ve diğer sitelere yaptığınız ziyaretlerin geçmişini kullanabilir. Çerezleri tarayıcınızdan yönetebilir ve aşağıdaki bağlantılardan kişiselleştirilmiş reklamları kapatabilirsiniz.",
+    "data": "Google, iş ortağı sitelerinden gelen verileri nasıl kullanır?",
+    "optOut": "Google Reklam Merkezim'de kişiselleştirilmiş reklamları kapatın",
+    "choices": "Diğer reklamverenlerle ilgili tercihleri yönetin"
+  },
+  "zh-TW": {
+    "about": "關於本站",
+    "privacy": "隱私權政策",
+    "license": "文件授權",
+    "intro": "DeepSeek Harness Docs 獨立營運，與 DeepSeek 沒有隸屬關係。本站按使用任務重新編排官方中英文文件，提供多語言譯本、站內搜尋和桌面版下載入口。如發現翻譯或連結有誤，或有隱私方面的問題，請聯絡維護者。",
+    "analytics": "瀏覽器會在本機儲存你的主題偏好。本站使用 Vercel Web Analytics 統計頁面瀏覽量、來源、裝置類型和推廣連結點選情況。",
+    "advertising": "展示 Google AdSense 廣告時，Google 及其廣告合作夥伴可能會在你的瀏覽器中設定或讀取 Cookie，收集 IP 位址和裝置識別碼，並根據你在本站或其他網站的瀏覽紀錄放送廣告並評估成效。你可以在瀏覽器中管理 Cookie，也可以透過以下連結關閉個人化廣告。",
+    "data": "Google 如何使用合作夥伴網站的資料",
+    "optOut": "在 Google 我的廣告中心關閉個人化廣告",
+    "choices": "管理其他廣告商的偏好設定"
+  }
+}
