@@ -7,8 +7,6 @@ import { buildRelatedRoutes, relatedLinks } from '../../scripts/related-pages'
 const { sidebar, pagination } = Astro.locals.starlightRoute
 const excluded = new Set([
   pagination.prev?.href, pagination.next?.href,
-  // These two fallback URLs redirect to the English-only page.
-  '/api/cordis/inherited', '/zh-TW/api/cordis/inherited',
 ])
 
 function currentTopic() {

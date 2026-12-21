@@ -863,7 +863,7 @@
     },
     {
       "source": "/reference/cordis-api/inherited",
-      "destination": "/en/api/cordis/inherited",
+      "destination": "/api/cordis/inherited",
       "permanent": true
     },
     {
@@ -2154,16 +2154,6 @@
     {
       "source": "/tr",
       "destination": "/tr/start",
-      "permanent": true
-    },
-    {
-      "source": "/api/cordis/inherited",
-      "destination": "/en/api/cordis/inherited",
-      "permanent": true
-    },
-    {
-      "source": "/zh-TW/api/cordis/inherited",
-      "destination": "/en/api/cordis/inherited",
       "permanent": true
     }
   ]

@@ -1,6 +1,7 @@
 import OpenCC from 'opencc'
 import { markdownDifference } from './audit-translations.ts'
 import locales from '../config/docs-locales.json'
+import simplifiedChinese from '../translations/zh-CN.json'
 import desktop from '../config/desktop-download.json'
 import { navigationLabels, transformBody, transformEnglishBody, units } from './translation-units.ts'
 import type { DerivedLocale } from './locales.ts'
@@ -53,7 +54,7 @@ const ownerBySegment = new Map(contentMap.target_pages.flatMap(target => target.
 for (const sourcePage of manifest.pages) {
   const target = targetBySource.get(sourcePage.id)
   if (target === undefined) continue
-  const nativeLocales = new Set(LOCALES.filter(locale => sourcePage.locales[locale].content_locale === locale))
+  const nativeLocales = new Set(LOCALES.filter(locale => sourcePage.locales[locale].content_locale === locale || target.local_translation?.locale === locale))
   for (const locale of LOCALES) {
     const source = sourcePage.locales[locale].source
     sourceToRoute.set(source, { route: target.neutral_route, nativeLocales })
@@ -158,6 +159,26 @@ function pageHead(url: string, locale: string, ogLocale: string, metadata: Local
 }
 
 function renderBody(target: TargetPage, locale: LocaleId): string {
+  const local = target.local_translation
+  if (local && locale === local.locale) {
+    const hashes = target.segments.map(id => segmentByLocaleAndId.get(local.source + ':' + id)?.raw_sha256)
+    if (target.page_id !== 'cordis-api.inherited' || local.source !== 'en-US' || locale !== 'zh-CN'
+        || target.segments.some(id => segmentByLocaleAndId.has(locale + ':' + id))
+        || hashes.some(hash => !hash) || sha256(JSON.stringify(hashes)) !== local.source_sha256) {
+      throw new Error('Review the local Chinese translation against changed Cordis sources')
+    }
+    const english = renderBody(target, local.source)
+    const dictionary: Record<string, string> = simplifiedChinese
+    const translated = transformEnglishBody(english, key => {
+      if (!Object.hasOwn(dictionary, key) || !/\p{Script=Han}/u.test(dictionary[key])) {
+        throw new Error('Missing Chinese Cordis translation for ' + key)
+      }
+      return dictionary[key]
+    }, url => url.replace(/^\/en\//, '/'))
+    const difference = markdownDifference(english, translated)
+    if (difference) throw new Error('Cordis Markdown structure changed: ' + difference)
+    return translated
+  }
   const segments = target.segments.map(id => segmentByLocaleAndId.get(`${locale}:${id}`)).filter((item): item is SourceSegment => item !== undefined)
   const chunks: string[] = []
   let lastSourcePage = ''
@@ -180,7 +201,7 @@ function renderBody(target: TargetPage, locale: LocaleId): string {
 }
 
 let written = 0
-const outputPages: Array<{ page_id: string; locale: LocaleId; route: string; output: string; output_sha256: string; segment_ids: string[] }> = []
+const outputPages: Array<{ page_id: string; locale: LocaleId; route: string; output: string; output_sha256: string; segment_ids: string[]; translated_from?: LocaleId }> = []
 for (const target of contentMap.target_pages) {
   for (const locale of LOCALES) {
     const metadata = seo.pages[target.page_id]?.[locale]
@@ -212,6 +233,7 @@ for (const target of contentMap.target_pages) {
       output: output.slice(repoRoot.length + 1),
       output_sha256: sha256(projected),
       segment_ids: target.segments,
+      translated_from: target.local_translation?.locale === locale ? target.local_translation.source : undefined,
     })
     written += 1
   }
@@ -230,6 +252,10 @@ if (sourcesOnly) process.exit(0)
 
 const converter = new OpenCC('s2twp.json')
 const taiwanTerms: Record<string,string> = {
+  '仅在通过加载器启动时可用':'僅在透過載入器啟動時可用', '当前实例':'目前的實例',
+  '首个有效返回值':'第一個有效的回傳值', '刷新服务绑定':'更新服務繫結',
+  '进程收到信号，正在退出':'處理程序收到訊號，正在結束執行',
+  '通过这些句柄访问运行中的上下文图':'透過這些控制代碼存取執行中的上下文圖',
   '还可以通过插件扩展工作区功能':'也可以透過外掛擴充工作區功能',
   '密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。':
     '金鑰只能寫入，無法讀回。儲存後，頁面只會收到已遮蔽敏感資訊的描述資料，絕不會收到明文金鑰。',

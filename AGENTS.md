@@ -146,8 +146,10 @@ site's maintenance guide.
   with the active languages in the same build.
 - Neutral route identity comes from `content-map.json`; language changes do not
   change slugs.
-- The official English-only inherited Cordis page has no Chinese fallback
-  target. Both Simplified and Traditional Chinese URLs redirect to the English owner.
+- The inherited Cordis API has an English-only upstream source. Keep the local
+  Simplified Chinese translation in `translations/zh-CN.json` bound to the
+  reviewed English segments, and generate Traditional Chinese from it.
+  Both Chinese URLs are self-canonical. Never create an official source pair.
 - Redirects are explicit, permanent, one-hop, loop-free, and never point every
   old page to one generic destination.
 - One projection path owns descriptions, canonical, hreflang, robots, Open

@@ -25,9 +25,6 @@ export default defineConfig({
     '/': '/start',
     '/en': '/en/start',
     ...Object.fromEntries(derived.map(({ route_prefix }) => [route_prefix, route_prefix + '/start'])),
-    ...Object.fromEntries(derived.filter(({ source }) => source === 'zh-CN')
-      .map(({ route_prefix }) => [route_prefix + '/api/cordis/inherited', '/en/api/cordis/inherited'])),
-    '/api/cordis/inherited': '/en/api/cordis/inherited',
   },
   build: { format: 'directory' },
   markdown: { processor: unified({ remarkPlugins: [remarkMermaid], rehypePlugins: [rehypeHeadingAnchors, rehypeTableScroll] }) },

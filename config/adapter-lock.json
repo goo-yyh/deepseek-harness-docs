@@ -21,7 +21,7 @@
   "local_controls": [
     {
       "path": "astro.config.mjs",
-      "sha256": "ede38d1b49954bb45d0d170c56ae5fa2bdeb2e0adbce8db81b9669fbf1318a22",
+      "sha256": "f96f4ec4e9903f9af341edaeb3da29a22db458bb206dfc59d1e5c35c1036fe74",
       "reason": "Pinned Astro/Starlight static runtime with multilingual task-oriented navigation."
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "path": "scripts/projection-model.ts",
-      "sha256": "5a012252b9972e6dd570c3f96058d27e256c6f21da0fd592ee30166999cfb303",
+      "sha256": "d3a80fc7c35a291bf67803467046a310c82939e58a052184362c0169c5ab4fa0",
       "reason": "Defines locked AST segments, neutral routes, locale boundaries, and source provenance."
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "path": "scripts/project-astro-docs.ts",
-      "sha256": "790f2a5aebdbdbe66b87fd4ce8e2dbfe7a478c42e7589699345991bf0b2faf74",
+      "sha256": "3266f31fa742c41d0dc2dfafe34af4fa447aa8b58267cf53603581f6cf481e29",
       "reason": "Projects one-owner source segments into generated Astro content while keeping upstream provenance out of public page output."
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "315b4d9e9d39b1cc7e0766fc4ae028958bdf11794aa441e4478524a6d8ec2cb7",
+      "sha256": "a0ec868b86027e7e67feadbc936001829cbe85c4b8c23d4aa4cd19803f77d127",
       "reason": "Verify document and site information routes, redirects, desktop downloads and production ad boundaries."
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "path": "scripts/public-pages.ts",
-      "sha256": "77b7b658116d397d6e0526618ab7cbfc9474677b536f28b189ac8001cc4a23f9",
+      "sha256": "2fba43df6075c478a5e5f6e444b523377afe32e2ffe2744da106845ec7dc6c3f",
       "reason": "Multilingual projection, routing and validation."
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "path": "src/components/TopicPagination.astro",
-      "sha256": "e6fa4bc25a6975fef00a1e4d8c9780deec53a9f91d34ba32800393d8217a9e70",
+      "sha256": "40bc5c02269affba27fd2451ee0e47309a89434eecf57be4c60c035de345f6d3",
       "reason": "Show related topics, pagination and localized site information links."
     },
     {

@@ -1343,7 +1343,11 @@
       }
     },
     "cordis-api.inherited": {
-      "zh-CN": null,
+      "zh-CN": {
+        "title": "从 Cordis 继承的 API",
+        "description": "查阅 Cordis 核心、加载器、热模块替换和定时器提供的 ctx 成员及事件，了解各项服务的用途和事件的触发时机。",
+        "indexability": "index"
+      },
       "en-US": {
         "title": "Inherited Cordis API",
         "description": "Look up the context members and events inherited from Cordis core, the loader, hot module replacement, and the timer.",

@@ -89,6 +89,7 @@ export interface TargetPage {
   order: number
   segments: string[]
   source_page_ids: string[]
+  local_translation?: { locale: 'zh-CN'; source: 'en-US'; source_sha256: string }
   related_page_ids?: string[]
   legacy_routes: string[]
   indexing: 'index' | 'noindex'

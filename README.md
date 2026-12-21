@@ -24,7 +24,7 @@ Astro + Starlight，将锁定的官方 Markdown 按完整语义段落投影到�
 
 仅检查时运行 `pnpm run docs:sync translate --check-only`。此命令重新生成投影，不调用模型，也不写词典。完整同步要求所有配置语言都通过检查。再运行 `pnpm run build`，复核正文、页面切换与搜索。
 
-繁中使用 OpenCC 1.4.1 的 s2twp 从简中生成。其他语言的导航、元数据和正文取自英文投影，按原文键保存到 `translations/<locale>.json`。技术词汇和各语种用法见 `scripts/translation-units.ts` 和 `config/translation-style.json`。代码、链接目标和结构由投影程序维护。译文是本站派生内容，不修改 `docs/`。英文独有的 Cordis inherited 页面没有简繁中文译本。
+繁中使用 OpenCC 1.4.1 的 s2twp 从简中生成。其他语言的导航、元数据和正文取自英文投影，按原文键保存到 `translations/<locale>.json`。技术词汇和各语种用法见 `scripts/translation-units.ts` 和 `config/translation-style.json`。代码、链接目标和结构由投影程序维护。译文是本站派生内容，不修改 `docs/`。Cordis 继承 API 的官方来源只有英文。本站使用 `translations/zh-CN.json` 翻译该页，再从简中生成繁中。源段指纹变化时，先对照原文审核译文并更新 `content-map.json` 中的 `local_translation`，保留官方来源与配对记录。
 
 站点提供七组自己的信息架构：开始使用、核心机制、构建与扩展、运行与编排、
 API 与类型、示例索引、版本变化。重新组织页面只能提高独立用途与可发现性，不能

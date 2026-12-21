@@ -2566,7 +2566,12 @@
       "legacy_routes": [
         "/reference/cordis-api/inherited"
       ],
-      "indexing": "index"
+      "indexing": "index",
+      "local_translation": {
+        "locale": "zh-CN",
+        "source": "en-US",
+        "source_sha256": "5a267587a0c69195162d2c606ebc288f0e1bcb5d9973aae4ed836bf2047e4593"
+      }
     },
     {
       "page_id": "cookbook.adding-a-package",

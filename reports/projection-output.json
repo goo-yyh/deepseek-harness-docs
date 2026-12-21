@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream_commit": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
   "target_page_count": 104,
-  "generated_locale_pages": 207,
+  "generated_locale_pages": 208,
   "generated_tree_sha256": "4fca3c3900dba075680fd7e514f2cdb844df233dfbcdd0dbf4237ba261456537",
   "pages": [
     {
@@ -1204,7 +1204,7 @@
       "locale": "zh-CN",
       "route": "/runtime/core",
       "output": "src/content/docs/runtime/core.md",
-      "output_sha256": "71271c05a674453ad2b4717c952004bf51ef5522961b09afa24cbce339d01cad",
+      "output_sha256": "6f1eaf2aa10ca1d93499c320203fbf49c7c0187572e11e7b6d5006d3eab7ed46",
       "segment_ids": [
         "reference.subsystems.core#title",
         "reference.subsystems.core#section-001",
@@ -1270,7 +1270,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session",
       "output": "src/content/docs/runtime/session.md",
-      "output_sha256": "d8e66e3ea135690c4560b2aadef1097d91d15d63f059f8f7de609250819ed05f",
+      "output_sha256": "d814addd6d9e800c8ba0530597fd8a513bcfb85d96f6b3428e61921ce0c92f2f",
       "segment_ids": [
         "reference.subsystems.session#title",
         "reference.subsystems.session#section-001",
@@ -1320,7 +1320,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session-query",
       "output": "src/content/docs/runtime/session-query.md",
-      "output_sha256": "ff87624f4a78eafd43e43b294957579ce826d5359b7bbb3259b0cbeca01f173d",
+      "output_sha256": "88c17c3c3e0a3a504c2491c780820a40c16f8e26def0f31e769019741c9421cb",
       "segment_ids": [
         "reference.subsystems.session-query#title",
         "reference.subsystems.session-query#section-001",
@@ -1356,7 +1356,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session-reference",
       "output": "src/content/docs/runtime/session-reference.md",
-      "output_sha256": "9c0615bbe1210318af9de0a3aaa2e9d670488ecfbe1c4abfe457bc824ddaffe3",
+      "output_sha256": "bd4c0b030372793e29b652ef57a34c1a6134b1cf363a818cbad988625335d1fd",
       "segment_ids": [
         "reference.subsystems.session-reference#title",
         "reference.subsystems.session-reference#section-001",
@@ -1386,7 +1386,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session-title",
       "output": "src/content/docs/runtime/session-title.md",
-      "output_sha256": "c65fcb07c6f0dd151d372db456436e98c3ef35995faec2c87a6ad9d10f3ecd48",
+      "output_sha256": "e1551d2411bd6e6d3cf66820b61bb895c2c8d309de26ad42e51a83f4521c1eeb",
       "segment_ids": [
         "reference.subsystems.session-title#title",
         "reference.subsystems.session-title#section-001",
@@ -1414,7 +1414,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session-projection",
       "output": "src/content/docs/runtime/session-projection.md",
-      "output_sha256": "879b96352ab955d6c80971a2b6680d75f262f4d6850519b05b7c3384cd9c8ee4",
+      "output_sha256": "8c0466e6a459d58bb66cca801db62d317a75b61b1c50bc52fd65e50acf1c35f4",
       "segment_ids": [
         "reference.subsystems.session-projection#title",
         "reference.subsystems.session-projection#section-001",
@@ -1444,7 +1444,7 @@
       "locale": "zh-CN",
       "route": "/runtime/persistence",
       "output": "src/content/docs/runtime/persistence.md",
-      "output_sha256": "04404112d9996e4a6737cda8e6153c83d3c9f0baab0e9729a326e273c7188245",
+      "output_sha256": "a3bc3931abdff0acc322e1b6b902f389d527c797647ea65dfd9ef88fe36fa791",
       "segment_ids": [
         "reference.subsystems.persistence#title",
         "reference.subsystems.persistence#section-001",
@@ -1486,7 +1486,7 @@
       "locale": "zh-CN",
       "route": "/runtime/spill",
       "output": "src/content/docs/runtime/spill.md",
-      "output_sha256": "e33375443340d16da418c700bcaca72bc71091ee706748877c4672fae9a6074b",
+      "output_sha256": "9e2f480f33040538b749b080a3ba6e310a7f0828c4ee86ec5dd09ccfb4e20b46",
       "segment_ids": [
         "reference.subsystems.spill#title",
         "reference.subsystems.spill#section-001",
@@ -1514,7 +1514,7 @@
       "locale": "zh-CN",
       "route": "/runtime/session-telemetry",
       "output": "src/content/docs/runtime/session-telemetry.md",
-      "output_sha256": "5ae691725b821e84f8a8257678c33a9568386e0305cf247b3a7a9cf22672001a",
+      "output_sha256": "cc029374f2598fc01d29d6c0f58436e730e17b7a1cc64251f184d8b0f5870560",
       "segment_ids": [
         "reference.subsystems.session-telemetry#title",
         "reference.subsystems.session-telemetry#section-001",
@@ -1546,7 +1546,7 @@
       "locale": "zh-CN",
       "route": "/runtime/llm-streaming",
       "output": "src/content/docs/runtime/llm-streaming.md",
-      "output_sha256": "d76ed551128dab56147c5ac44abb79805c2ebb43d09ceec2b46d63c0b6b27609",
+      "output_sha256": "e4be67f75399ce5b8d149b9215ba8b9f1d891e30f894d9862e4be09a2aefe9ef",
       "segment_ids": [
         "reference.subsystems.llm-streaming#title",
         "reference.subsystems.llm-streaming#section-001",
@@ -1598,7 +1598,7 @@
       "locale": "zh-CN",
       "route": "/runtime/token-meter",
       "output": "src/content/docs/runtime/token-meter.md",
-      "output_sha256": "3d284b88a51469403ef1f34268b379586e92692bb5dfbe0393c56996982fafba",
+      "output_sha256": "ad2a5ab96cfb7513e718f624b24d3083e4bd86a0b9f5f910022d5d8a8a93ff4d",
       "segment_ids": [
         "reference.subsystems.token-meter#title",
         "reference.subsystems.token-meter#section-001",
@@ -1626,7 +1626,7 @@
       "locale": "zh-CN",
       "route": "/runtime/system-prompt",
       "output": "src/content/docs/runtime/system-prompt.md",
-      "output_sha256": "367e11a6759ec1ff7a671cb120c136a45e7b073694720f17c80277c88239540e",
+      "output_sha256": "f831b70cb957d4b2e9010bf48fc084577deb13e15145f1becb780e8495bc5bfa",
       "segment_ids": [
         "reference.subsystems.system-prompt#title",
         "reference.subsystems.system-prompt#section-001",
@@ -1656,7 +1656,7 @@
       "locale": "zh-CN",
       "route": "/runtime/compaction",
       "output": "src/content/docs/runtime/compaction.md",
-      "output_sha256": "8b04ad382445d6edb7309840236638159b95ded6111dd0ed436a7067efe82689",
+      "output_sha256": "5cd7c4d0baa395e9322ccc342c58d9268e52a28d8afd49bbc182c4cbd2580c04",
       "segment_ids": [
         "reference.subsystems.compaction#title",
         "reference.subsystems.compaction#section-001",
@@ -1688,7 +1688,7 @@
       "locale": "zh-CN",
       "route": "/runtime/tools",
       "output": "src/content/docs/runtime/tools.md",
-      "output_sha256": "df22d43302309afbc3f1e621926f34ed8d82bc8ef9322bb2ded6a7d48ec38a13",
+      "output_sha256": "3bc24dac519781d8115276db00fb4a2bc3ee995981cd57f58195d30d433a480d",
       "segment_ids": [
         "reference.subsystems.tools#title",
         "reference.subsystems.tools#section-001",
@@ -1724,7 +1724,7 @@
       "locale": "zh-CN",
       "route": "/runtime/shell",
       "output": "src/content/docs/runtime/shell.md",
-      "output_sha256": "0c439e8da4ecc267363ed3fb3c851ef8448a057ef9dcb4da8841105548c9fdac",
+      "output_sha256": "d0f6dda12651163853675330426a238464f49f9fb5a9fd55b36e10c7e7d79241",
       "segment_ids": [
         "reference.subsystems.shell#title",
         "reference.subsystems.shell#section-001",
@@ -1760,7 +1760,7 @@
       "locale": "zh-CN",
       "route": "/runtime/subprocess",
       "output": "src/content/docs/runtime/subprocess.md",
-      "output_sha256": "7daf058f6294eec8b22081fee87f778a66f87efe8be7f971f3ec20bbbd362771",
+      "output_sha256": "c2583c0eac11aa2124d16d1acfc92e56831c3442fa8bbd54db026a04aa19fc9a",
       "segment_ids": [
         "reference.subsystems.subprocess#title",
         "reference.subsystems.subprocess#section-001",
@@ -1798,7 +1798,7 @@
       "locale": "zh-CN",
       "route": "/runtime/terminal",
       "output": "src/content/docs/runtime/terminal.md",
-      "output_sha256": "ac5b2827329d8037ca50d01a5ba80f1aadd283e2efb32c82163d6c224b84b5cd",
+      "output_sha256": "7d6d59166416d351c89df4824230f0769a362bb4bc7699ea1419921b68668d40",
       "segment_ids": [
         "reference.subsystems.terminal#title",
         "reference.subsystems.terminal#section-001",
@@ -1828,7 +1828,7 @@
       "locale": "zh-CN",
       "route": "/runtime/jobs",
       "output": "src/content/docs/runtime/jobs.md",
-      "output_sha256": "81ade927ec6a9a40fc58f1de58d1f64ec3f8dc561fce285bfe05563e3d347949",
+      "output_sha256": "3d14f6f9905828db53a2c5aac888eecffcfb407515d5fa4fcbbedd2f4b71fa8f",
       "segment_ids": [
         "reference.subsystems.jobs#title",
         "reference.subsystems.jobs#section-001",
@@ -1864,7 +1864,7 @@
       "locale": "zh-CN",
       "route": "/runtime/filesystem",
       "output": "src/content/docs/runtime/filesystem.md",
-      "output_sha256": "20458662263324e33ec5c25f19b80d609c76d7f885c3c39f87c757f4cc4754f7",
+      "output_sha256": "4f2a243b3e4fa14f221d8be1bb6003167be57fde65302b88dbf3eab5f5c95117",
       "segment_ids": [
         "reference.subsystems.filesystem#title",
         "reference.subsystems.filesystem#section-001",
@@ -1908,7 +1908,7 @@
       "locale": "zh-CN",
       "route": "/runtime/lsp",
       "output": "src/content/docs/runtime/lsp.md",
-      "output_sha256": "2ef8da88d3b1c41ef97a129856b857c350fee5dd463579b2dc0f5a6e53a9e658",
+      "output_sha256": "e3ba34c72255d1404f9cf0756c785a663d034dc5170530aa8bced05f4bcbcfe0",
       "segment_ids": [
         "reference.subsystems.lsp#title",
         "reference.subsystems.lsp#section-001",
@@ -1940,7 +1940,7 @@
       "locale": "zh-CN",
       "route": "/runtime/web",
       "output": "src/content/docs/runtime/web.md",
-      "output_sha256": "976ddf35c2ecec9442591664c4cfc3e69ed932941a12a2ca8af8b09e89252e63",
+      "output_sha256": "5971a2896c872b34fce2b0ba16e88069a0425b63eb3dac43ca166961b4290f44",
       "segment_ids": [
         "reference.subsystems.web#title",
         "reference.subsystems.web#section-001",
@@ -1976,7 +1976,7 @@
       "locale": "zh-CN",
       "route": "/runtime/computer-use",
       "output": "src/content/docs/runtime/computer-use.md",
-      "output_sha256": "37460ef655f302283402ae8cc5a075cd69751ec39e11549ae9ebe1a15dcd3450",
+      "output_sha256": "4faeae6ea91519da43b55a18b9e61cff39edabe7c632a174970de91ecd929681",
       "segment_ids": [
         "reference.subsystems.computer-use#title",
         "reference.subsystems.computer-use#section-001",
@@ -2006,7 +2006,7 @@
       "locale": "zh-CN",
       "route": "/runtime/skills",
       "output": "src/content/docs/runtime/skills.md",
-      "output_sha256": "6a6c44996292dc57871824dcc1d8198396778a5461a409a32db0fd0eda92b234",
+      "output_sha256": "a608abbc47c41f1bbfe0381dfe064524ae609817a317b1229500053318f2891a",
       "segment_ids": [
         "reference.subsystems.skills#title",
         "reference.subsystems.skills#section-001",
@@ -2042,7 +2042,7 @@
       "locale": "zh-CN",
       "route": "/runtime/subagent",
       "output": "src/content/docs/runtime/subagent.md",
-      "output_sha256": "986bf7d280a0a6eab5a4d411b11694e5169f0e5b7f8cc36d20e8fd98ef68a49c",
+      "output_sha256": "d3000663dbdfef9c60085b4f1697572b2d88b702bca6f462b2e49c989cc0cd1a",
       "segment_ids": [
         "reference.subsystems.subagent#title",
         "reference.subsystems.subagent#section-001",
@@ -2080,7 +2080,7 @@
       "locale": "zh-CN",
       "route": "/runtime/approval",
       "output": "src/content/docs/runtime/approval.md",
-      "output_sha256": "fff69f7b3e13e128f79eeb00b5886d5a0f029e00b515a293ab7cc35f7af9ec8a",
+      "output_sha256": "861ec8078452adc12a7be412ecb42a66b7e4d565e3dc1fd755416918cca3b695",
       "segment_ids": [
         "reference.subsystems.approval#title",
         "reference.subsystems.approval#section-001",
@@ -2110,7 +2110,7 @@
       "locale": "zh-CN",
       "route": "/runtime/permission-presets",
       "output": "src/content/docs/runtime/permission-presets.md",
-      "output_sha256": "d19f223590141e8d42c6dc4312f9691a48ae1723944034d749960683ceed3675",
+      "output_sha256": "28186d12021083b8bc91d8c83cfe680475b952c37f41c7bb4c162317762a071a",
       "segment_ids": [
         "reference.subsystems.permission-presets#title",
         "reference.subsystems.permission-presets#section-001",
@@ -2140,7 +2140,7 @@
       "locale": "zh-CN",
       "route": "/runtime/sandbox",
       "output": "src/content/docs/runtime/sandbox.md",
-      "output_sha256": "8e38c7e5d934932cf7423d936457dbd24e62f4066f29a9c4c4b796f47609b135",
+      "output_sha256": "39c0c0fb5a92a163616a3e05d35b245ed08489891cf277622fb5c2544b1a5fdf",
       "segment_ids": [
         "reference.subsystems.sandbox#title",
         "reference.subsystems.sandbox#section-001",
@@ -2172,7 +2172,7 @@
       "locale": "zh-CN",
       "route": "/runtime/plan",
       "output": "src/content/docs/runtime/plan.md",
-      "output_sha256": "5046772b655eef172dd5ec73cc4e83a008da9a85b3a317aeecea17f0877f8810",
+      "output_sha256": "c0772ca5abda939d2da87ad5d959fe238523ddcef1780ea996c0ad051f999368",
       "segment_ids": [
         "reference.subsystems.plan#title",
         "reference.subsystems.plan#section-001",
@@ -2204,7 +2204,7 @@
       "locale": "zh-CN",
       "route": "/runtime/user-questions",
       "output": "src/content/docs/runtime/user-questions.md",
-      "output_sha256": "f51f1f0ca87c91d258c43e1e7ee68a4e6e62324bf8e6c73b24cb7635227b7209",
+      "output_sha256": "d6760bed2a1f5d2c9f9b474974c4258c63dfba7e21143042b03f7b2dc9c8bebe",
       "segment_ids": [
         "reference.subsystems.user-questions#title",
         "reference.subsystems.user-questions#section-001",
@@ -2240,7 +2240,7 @@
       "locale": "zh-CN",
       "route": "/runtime/commands",
       "output": "src/content/docs/runtime/commands.md",
-      "output_sha256": "be98695dc97a0e5802c9b1335e5011cd4da0b1f7a6a375ccc4d20d6aae8045d6",
+      "output_sha256": "69dda183a4db758815fafbb414712632e1af0badf924324a7288754428fa98f6",
       "segment_ids": [
         "reference.subsystems.commands#title",
         "reference.subsystems.commands#section-001",
@@ -2270,7 +2270,7 @@
       "locale": "zh-CN",
       "route": "/runtime/goal",
       "output": "src/content/docs/runtime/goal.md",
-      "output_sha256": "47f7fe62d69a5d99f892ed7ab9bff4fbe3bab11c90193d123164114de8d0f6e2",
+      "output_sha256": "ec3e616d72612d1f4b39576f2d2f92d960a6549b5a71d1346f414b1576ba89b0",
       "segment_ids": [
         "reference.subsystems.goal#title",
         "reference.subsystems.goal#section-001",
@@ -2300,7 +2300,7 @@
       "locale": "zh-CN",
       "route": "/runtime/schedule",
       "output": "src/content/docs/runtime/schedule.md",
-      "output_sha256": "b27f668101008327ac0b072e6536cfa74bc4623126deb80d9884816ce4cd02fe",
+      "output_sha256": "fcc38153a5de6c1ee7ad2bdd38cf3bf20531c12d6f7dc03fb25fef4680f92c7a",
       "segment_ids": [
         "reference.subsystems.schedule#title",
         "reference.subsystems.schedule#section-001",
@@ -2352,7 +2352,7 @@
       "locale": "zh-CN",
       "route": "/runtime/web-server",
       "output": "src/content/docs/runtime/web-server.md",
-      "output_sha256": "f711892055c82eebbc2f93d11a1181e3c31597b19bfe87bd01baf6cd9d6e2e9e",
+      "output_sha256": "7346ba9e6cfcea5729c8995f8b9cc3a60f70c4411077c1935a6317b292d11421",
       "segment_ids": [
         "reference.subsystems.web-server#title",
         "reference.subsystems.web-server#section-001",
@@ -2380,7 +2380,7 @@
       "locale": "zh-CN",
       "route": "/runtime/web-client",
       "output": "src/content/docs/runtime/web-client.md",
-      "output_sha256": "20abad996058c94e1a5af15e283430984c190d6e7a9b52910177ceef29e45ed9",
+      "output_sha256": "a13725554b2b0771b2680ccb96993e698f0d84a57e26bebe7c6de7590caf8b0c",
       "segment_ids": [
         "reference.subsystems.web-client#title",
         "reference.subsystems.web-client#section-001",
@@ -2420,7 +2420,7 @@
       "locale": "zh-CN",
       "route": "/runtime/client-modules",
       "output": "src/content/docs/runtime/client-modules.md",
-      "output_sha256": "f74448d5478531ffc4435e22bf86ac85eb8907321cfe871d52c88940ee8f6445",
+      "output_sha256": "2e7c395b4da27aa64e4e2f128982ef84aab2132bbfc7f75c4ae14a365ab6be1c",
       "segment_ids": [
         "reference.subsystems.client-modules#title",
         "reference.subsystems.client-modules#section-001",
@@ -2520,7 +2520,7 @@
       "locale": "zh-CN",
       "route": "/runtime/typert",
       "output": "src/content/docs/runtime/typert.md",
-      "output_sha256": "c94042965d8f5378fd8c0b3e5c727594b70c596223b08024866967ff02c13cde",
+      "output_sha256": "6841bf3e94bce365638e68225d69d613108f3ee13bac786654cead88412d0230",
       "segment_ids": [
         "reference.subsystems.typert#title",
         "reference.subsystems.typert#section-001",
@@ -2554,7 +2554,7 @@
       "locale": "zh-CN",
       "route": "/runtime/storage",
       "output": "src/content/docs/runtime/storage.md",
-      "output_sha256": "1d9700196d013fbed796720444f858f92023208ea6733ac58ca85dbea23f9a10",
+      "output_sha256": "04563cbd804c27a9bbda3d0cd1df4bc24cf961f86b48f7e6d7400a74bec1a1df",
       "segment_ids": [
         "reference.subsystems.storage#title",
         "reference.subsystems.storage#section-001",
@@ -2590,7 +2590,7 @@
       "locale": "zh-CN",
       "route": "/runtime/workspace",
       "output": "src/content/docs/runtime/workspace.md",
-      "output_sha256": "7e5de95a3e635a20b2facc6d837e1dcff62b8a1e0a40cca78d12152270aefbae",
+      "output_sha256": "610dee0430143029d9349790188e729f931bfc1773ef43fab001615aba09536d",
       "segment_ids": [
         "reference.subsystems.workspace#title",
         "reference.subsystems.workspace#section-001",
@@ -2628,7 +2628,7 @@
       "locale": "zh-CN",
       "route": "/runtime/settings",
       "output": "src/content/docs/runtime/settings.md",
-      "output_sha256": "b5763c07262fc0105e2f88dec2ba090a61db28507a5ab2207e084d4ded303d28",
+      "output_sha256": "dca613a7f96636a30444d3cebf869e5aca049d67adeaca0893cd9289820b942f",
       "segment_ids": [
         "reference.subsystems.settings#title",
         "reference.subsystems.settings#section-001",
@@ -2656,7 +2656,7 @@
       "locale": "zh-CN",
       "route": "/runtime/credentials",
       "output": "src/content/docs/runtime/credentials.md",
-      "output_sha256": "da16056e3091ff87a80ec1a83bc451082131fd930eba11c9dd9b5a5400b6191b",
+      "output_sha256": "266db0a1baabc522afc1a5bd25af59925153b4357fcda5e796449f1bcd81f0d0",
       "segment_ids": [
         "reference.subsystems.credentials#title",
         "reference.subsystems.credentials#section-001",
@@ -3441,6 +3441,19 @@
     },
     {
       "page_id": "cordis-api.inherited",
+      "locale": "zh-CN",
+      "route": "/api/cordis/inherited",
+      "output": "src/content/docs/api/cordis/inherited.md",
+      "output_sha256": "eb512162f6f5a9956d897482d9a12675b1deb096b798b707d09abafc25e27bd6",
+      "segment_ids": [
+        "reference.cordis-api.inherited#title",
+        "reference.cordis-api.inherited#section-001",
+        "reference.cordis-api.inherited#section-002"
+      ],
+      "translated_from": "en-US"
+    },
+    {
+      "page_id": "cordis-api.inherited",
       "locale": "en-US",
       "route": "/en/api/cordis/inherited",
       "output": "src/content/docs/en/api/cordis/inherited.md",
@@ -3772,7 +3785,7 @@
       "locale": "zh-CN",
       "route": "/runtime/ptc-runtime",
       "output": "src/content/docs/runtime/ptc-runtime.md",
-      "output_sha256": "bd0a807bc30889e11d1184eefdba341d9b239c8a6268508c0c590ba0ce525bad",
+      "output_sha256": "f476b440c6cc0d5c9ef878ff234e64a7cc596351842d32b2fe06e7290c6cfc3f",
       "segment_ids": [
         "reference.subsystems.ptc-runtime#title",
         "reference.subsystems.ptc-runtime#section-001",

@@ -19,12 +19,7 @@ export function publicPages(contentMap: ContentMap, seo: SeoMetadata) {
       ogLocale: item.og_locale,
     }))
     return [...originals, ...translations].flatMap(({ metadata, ...page }) => {
-      if (metadata == null) {
-        if (page.locale !== 'zh-CN' && page.locale !== 'zh-TW' || target.neutral_route !== '/api/cordis/inherited') {
-          throw new Error(`Missing metadata for ${page.route}`)
-        }
-        return []
-      }
+      if (metadata == null) throw new Error('Missing metadata for ' + page.route)
       return [{ ...page, metadata, kind: target.kind }]
     })
   })

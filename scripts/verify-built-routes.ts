@@ -19,21 +19,9 @@ const errors: string[] = []
 const astroRedirects = [
   { source: '/', destination: '/start', file: resolve(dist, 'index.html') },
   { source: '/en', destination: '/en/start', file: resolve(dist, 'en/index.html') },
-  {
-    source: '/api/cordis/inherited',
-    destination: '/en/api/cordis/inherited',
-    file: resolve(dist, 'api/cordis/inherited/index.html'),
-  },
 ]
-for (const { route_prefix: source, locale } of derived) {
+for (const { route_prefix: source } of derived) {
   astroRedirects.push({ source, destination: source + '/start', file: resolve(dist, source.slice(1), 'index.html') })
-  if (locale === 'zh-TW') {
-    astroRedirects.push({
-      source: source + '/api/cordis/inherited',
-      destination: '/en/api/cordis/inherited',
-      file: resolve(dist, source.slice(1), 'api/cordis/inherited/index.html'),
-    })
-  }
 }
 const pages = publicPages(contentMap, seo)
 const pageRoutes = new Set(pages.map(page => page.route))

@@ -31,6 +31,10 @@
     "date": "2026-12-18",
     "sha256": "31ef5570acdf9f3d498c6870449d44e8ed755e1324230997b2ae4efdc2286adb"
   },
+  "/api/cordis/inherited": {
+    "date": "2026-12-21",
+    "sha256": "f7db618f89d03236a60278fe0afc5819027b07860a2558bbf59c2ca65652caf3"
+  },
   "/api/cordis/registry": {
     "date": "2026-12-18",
     "sha256": "067717b3475c805c73ccded38e7d13445a420c44d46c96c7b3a8ba2926744c90"
@@ -3872,84 +3876,84 @@
     "sha256": "817c0a40570281e62bf72fd121d83c37e09f0ff6b07d8d23751579d2501c2c04"
   },
   "/runtime/approval": {
-    "date": "2026-12-04",
-    "sha256": "66dfc8a0b224f428e45e34d2232a6b774d09c25b325c4ab76a4706f3ca660868"
+    "date": "2026-12-21",
+    "sha256": "46250ca4655686d2d4e35cd5b6200445fadec5c191fc569fd990b525eae04ae7"
   },
   "/runtime/client-modules": {
-    "date": "2026-12-04",
-    "sha256": "b718f8d54a40dfd45f3478066465a93e1d7798ec9aa89e380758d33563cea8b1"
+    "date": "2026-12-21",
+    "sha256": "4459cb12ce284e6b67843be8cf96e286f93788f7263bbdaeebf8f753f79fcdbe"
   },
   "/runtime/client-resources": {
     "date": "2026-12-04",
     "sha256": "c4d8af67bbc17d851c60c9c608e3b1d0ec9b75a2248f855a7dcc438fe782edde"
   },
   "/runtime/commands": {
-    "date": "2026-12-04",
-    "sha256": "7a8b3749e305fa2c5f041389e202f4aca5936589bd333a34d9e38660d9f1f830"
+    "date": "2026-12-21",
+    "sha256": "545a912ae3f0042907bde982fa80bbf0e9c910cdc1599fac286b7cebb5017232"
   },
   "/runtime/compaction": {
     "date": "2026-12-21",
-    "sha256": "65c8d9b6c8b40c7439b13dfb18b9c207f0ce9bce08499d22f5a1093dec7949c4"
+    "sha256": "e8e4c019edbebb60df1fc06efa87764d4fbe9245c71b6d5a3c66420977cddd9c"
   },
   "/runtime/computer-use": {
-    "date": "2026-12-18",
-    "sha256": "110b823cbe45c20cad135aa6bf50eab315ce3d0637b6a9cf2564ac3f46cdd8d8"
+    "date": "2026-12-21",
+    "sha256": "26c6328c4b9070b21e4691edbddabfb98d6ba3fd774320ab6e5eb18eb9751717"
   },
   "/runtime/conversation": {
     "date": "2026-12-21",
     "sha256": "1a010d20df9b667f1f954ad8a09e097fbc07651e6f68dc2c4a6b2fb16afce157"
   },
   "/runtime/core": {
-    "date": "2026-12-18",
-    "sha256": "06ed3927df85d406b78dd37e994907fae7f1ec45c849ad64780f3081e0034a5a"
+    "date": "2026-12-21",
+    "sha256": "6478c4155ab09036b420013b427acaa5b375284c272952dbe9eb7f8b03b652f0"
   },
   "/runtime/credentials": {
-    "date": "2026-12-04",
-    "sha256": "7882e857c4a272fb4757f95c14963e31d82c2a3c82e074d6bd5de05d63491ba1"
+    "date": "2026-12-21",
+    "sha256": "b6c7cb073b2e45fbcc38319c8dcc1e82db435576f1f9058db7d7d1f83d9033ef"
   },
   "/runtime/filesystem": {
-    "date": "2026-12-18",
-    "sha256": "e46a9b5c4397830b8f0a003d8eb0775d7fa91f143fe357094c4b7404877fab5e"
+    "date": "2026-12-21",
+    "sha256": "7730d55f1d46c285087751aababe3bd30513236d832f818f12f1258463d8b935"
   },
   "/runtime/goal": {
-    "date": "2026-12-04",
-    "sha256": "2b25be5cf9c6eb9644880b20a7a33a548b94d5f8f9846d8c3d53869a2302638f"
+    "date": "2026-12-21",
+    "sha256": "cad72f2c578ab37efc2e529667b217bd94d02cc556ab21a7f813288a8243751b"
   },
   "/runtime/jobs": {
-    "date": "2026-12-18",
-    "sha256": "b017d00366d54ec158858e74f2711bde4aacd0b5fc8a3ba5f2ca9645a3696c20"
+    "date": "2026-12-21",
+    "sha256": "ef52a0d95390b391526077e50f6fc26ba61ac98b2b2076b164ca32cef58843a5"
   },
   "/runtime/llm-streaming": {
     "date": "2026-12-21",
-    "sha256": "f7e02227274fba916127adb9cd01722beeaac63382dae1ff3bbc3cbc9db21802"
+    "sha256": "648ec210efbc515d1c1027f6b73e1d768ebed59bb845d3f487ada7d216327ad9"
   },
   "/runtime/lsp": {
-    "date": "2026-12-04",
-    "sha256": "0abd2919013a67289c0087a044e350257eaee81a64ee4c73cf87c212895868d0"
+    "date": "2026-12-21",
+    "sha256": "663b0b3da0b940ae56e0e10246af3be455b9aa4fe647ceb561caf83ef3119b76"
   },
   "/runtime/permission-presets": {
     "date": "2026-12-21",
-    "sha256": "1a7d57aa50d8e2f149823bcd35f40bfb11b6c0680da9706571e843df40f42e87"
+    "sha256": "330e2dd7398b60eb70516fd768e8a0ca5fcb7139f192d84a692db775c237693f"
   },
   "/runtime/persistence": {
-    "date": "2026-12-18",
-    "sha256": "d20812f85f571adf5033944703e10b2f2160fc08773ed7e7bbe37fbcf85472d3"
+    "date": "2026-12-21",
+    "sha256": "b0a5f26f27459ff8887a1b4f441369295bebf63763e564ebdeef82079030b61d"
   },
   "/runtime/plan": {
-    "date": "2026-12-04",
-    "sha256": "4160351340285f8b962359972e72fa98111446154c77938c7a3ed7b6ffdbce49"
+    "date": "2026-12-21",
+    "sha256": "4f2da621e2a36079abbaf4a2166656852024274f53531f7883657d56d129562c"
   },
   "/runtime/ptc-runtime": {
-    "date": "2026-12-18",
-    "sha256": "377c5e26619ee6908146152f3d8bc3e8cbf6ab478d566f88b5b6380f8f49c8cd"
+    "date": "2026-12-21",
+    "sha256": "f2c529428e8841b08691768fa29ceb9b883ae87c160135b44fb579496607aa3d"
   },
   "/runtime/sandbox": {
-    "date": "2026-12-18",
-    "sha256": "4900b8b2b9331be5e162589726ed3208d8af702de672f1eea0511eade1ea4a46"
+    "date": "2026-12-21",
+    "sha256": "13d8d571a3fc40caf30615953d7fa49bb0bef5ec10592237efab16755ba5ba71"
   },
   "/runtime/schedule": {
-    "date": "2026-12-04",
-    "sha256": "6b0d52cb3f1b1d513b43f18475c504a98d8aa105c73ba0e9218ec1ed1465fd69"
+    "date": "2026-12-21",
+    "sha256": "008f07e45d38d9f6e44670f7fc8d86d631d9f75472fab0022a8c21311546709f"
   },
   "/runtime/scope": {
     "date": "2026-12-04",
@@ -3957,35 +3961,35 @@
   },
   "/runtime/session": {
     "date": "2026-12-21",
-    "sha256": "29f1f24fe1ff116b767e471783607e5bfd857d042ab5a31960606690d6328e0a"
+    "sha256": "8f599eb61676da56eaa1e206e7de018ff777382193e355bae8d3e15aea3be83a"
   },
   "/runtime/session-projection": {
-    "date": "2026-12-18",
-    "sha256": "fe9d46e4dc1e339d15d768e5c4965cc3b3b20e0978ef2d6a75cc983d05c86add"
+    "date": "2026-12-21",
+    "sha256": "035f0346bdedd2ed4afea5504fe262a81f276e44087ab9d3af2ef15b468d7792"
   },
   "/runtime/session-query": {
-    "date": "2026-12-04",
-    "sha256": "222d41da28b7932eed710c079a16b87107d25c77e9d1aade245b7320ab5e0ff9"
+    "date": "2026-12-21",
+    "sha256": "40529a5557cb3ddba8ba37a2f45bebeca870bad0e4b0a594f8bff942d3cb53a5"
   },
   "/runtime/session-reference": {
-    "date": "2026-12-18",
-    "sha256": "4a21cf9c22d0b1f71d92cd39a022fcddec00ceba828ffa8ca89abbe43dc54446"
+    "date": "2026-12-21",
+    "sha256": "656924c87059a703f4279a5fa3bfa721c2ef4d5d9e6301f861ff06dd0d52b5c9"
   },
   "/runtime/session-telemetry": {
-    "date": "2026-12-04",
-    "sha256": "83d89e4f08afd6f9cdedbc71721bad26bd36229446bb86e61f69a8903b30c957"
+    "date": "2026-12-21",
+    "sha256": "4ce46999643a76c907fffec314d10bc117da911b18477874bf93960bd6572dea"
   },
   "/runtime/session-title": {
-    "date": "2026-12-18",
-    "sha256": "04aa48af2810a75b93a10b834f2370968370ae02abe84f0f0c56f859e9885da4"
+    "date": "2026-12-21",
+    "sha256": "64e605158572af450cc9a228deaa179614ee7c3f38bbb1715d79c04028ea2622"
   },
   "/runtime/settings": {
     "date": "2026-12-21",
-    "sha256": "f982387e67cf9a73f6bbc39d0fe0c68ba5c0da09c545d36617c30640cdcdf95d"
+    "sha256": "dbd2962d9560c537909818e5881ecc1b047d47ec5362b369e90ffd07a89a5c76"
   },
   "/runtime/shell": {
-    "date": "2026-12-18",
-    "sha256": "4e16f754ddb2a58f38784e7a9decfbc6963f738d740f2e8f280faf0a603cea9c"
+    "date": "2026-12-21",
+    "sha256": "5e3a136974faea99273232caef9b7287141223ab5b1ad2ac39d5f4effed48bae"
   },
   "/runtime/sidebar-right": {
     "date": "2026-12-18",
@@ -3993,67 +3997,67 @@
   },
   "/runtime/skills": {
     "date": "2026-12-21",
-    "sha256": "f8496ee8bc4be3fde5a97ab9a59c9e2ed24819df307d619be743ded7b18baed8"
+    "sha256": "62d3b456d53e4503c6e1efa54e74fc9e94be2bf4f58ab1a16775f3324dd4f8c1"
   },
   "/runtime/slots": {
     "date": "2026-12-18",
     "sha256": "0e2d6200c184f818c17c66a84330cfa6c701d29bfa4b8a24791b515d1cf0f758"
   },
   "/runtime/spill": {
-    "date": "2026-12-04",
-    "sha256": "a4fb2579f9a9e901111a39a1e25c789e373ee60713d68abb37bfcf59b4491a60"
+    "date": "2026-12-21",
+    "sha256": "068da04aa51b76007e3938f53057182769cbb11678465f26b0b859f39333646d"
   },
   "/runtime/storage": {
-    "date": "2026-12-04",
-    "sha256": "b7c1be6e4bb1ab0578516aaca9625faef387b25c495d31a5cbb9f5d3b4c2590a"
+    "date": "2026-12-21",
+    "sha256": "df53011aad11c5e5cdd33e97bb4abc12cb7c7f16b86c6775cd6c8a6ce97aa380"
   },
   "/runtime/subagent": {
-    "date": "2026-12-18",
-    "sha256": "fa2a946cfb7b045e1732e46b6359c907a9f791e7613c7f11269d26d61057cbbc"
+    "date": "2026-12-21",
+    "sha256": "4aa42ba2e838198e45ffb9267e700f4f73a26fb688d6184a2f576538e716b5e7"
   },
   "/runtime/subprocess": {
-    "date": "2026-12-04",
-    "sha256": "64674a52f4a968442f05c9d789b5d8d466b91c4870e140ab141d3c49f6129163"
+    "date": "2026-12-21",
+    "sha256": "b2e3e9902b2420146b01beda1a1e44aff68a604b5b5a229621d772d9714ac7c2"
   },
   "/runtime/system-prompt": {
     "date": "2026-12-21",
-    "sha256": "c8fdbaf8ec36f94fb020df29223d8fd1f3ca2d49f7601344923a7b70518aa529"
+    "sha256": "6f366721142c6beeb912c21750a4f0138ed0c6919a210dec332b4f478d80a3d1"
   },
   "/runtime/terminal": {
-    "date": "2026-12-18",
-    "sha256": "e79787575c7402e09b6295181eefa66deb399102d8526247af80bc8e3c4b2b19"
+    "date": "2026-12-21",
+    "sha256": "3132da4bbce5c333ff9e4c2896d572afe7522cb79eceb48c1ae171043153f2c3"
   },
   "/runtime/token-meter": {
-    "date": "2026-12-04",
-    "sha256": "678f3701059ea07890b5a82caf4bdd33a67e077ff009a1c8c9ff5c092623ab8b"
+    "date": "2026-12-21",
+    "sha256": "842f6609b3eb51334a2d435da67a22767c712abcc6b5c0d418a60860bb6b42ab"
   },
   "/runtime/tools": {
     "date": "2026-12-21",
-    "sha256": "3d1ab86db52863e96a787b0bab5a576ff7362e2155f8ff3040ac31434c945163"
+    "sha256": "9ec3ad78e22fcba33c01d7de1765a73a68ba05c0f040345aa9efbc94b162ae56"
   },
   "/runtime/typert": {
-    "date": "2026-12-18",
-    "sha256": "dd0cc5fd50f1fda25601360c0df1f00cb5ab33bd907b3194439530e0e8d292f4"
+    "date": "2026-12-21",
+    "sha256": "586c014eec77169e2595fe24ea8a93cd3377c26f33ffb3f7f65a13bef292649a"
   },
   "/runtime/user-questions": {
-    "date": "2026-12-18",
-    "sha256": "4648f39488e40a1f497cbe816ee1e8f75cf09be2b34071f6c921858c8865fe9f"
+    "date": "2026-12-21",
+    "sha256": "f6feaf33d3affad81790b7d5d1d5baaa944637de4adf8a27da678be72e2e0484"
   },
   "/runtime/web": {
     "date": "2026-12-21",
-    "sha256": "cd6139bd3e40e499b986ce9c0d66a0b52a5689257408fce4d50c7bed688265a4"
+    "sha256": "28f681c013223bb5130f60d410489ed20c2232ef303c934b58804994a90b9452"
   },
   "/runtime/web-client": {
     "date": "2026-12-21",
-    "sha256": "b9fcd72677df938898cdb6d22505b26fcae5eaa40cf632c86a18a65e67c1f3b7"
+    "sha256": "acc85ad16648686838a469fe4ffbce78e4fe2a6d6f068f1d46b8c19bfedea934"
   },
   "/runtime/web-server": {
-    "date": "2026-12-18",
-    "sha256": "bf09bcbafee42ee6bb6827b12c83a898af33c2f25f9fe253d4a7f2b051df9da0"
+    "date": "2026-12-21",
+    "sha256": "b9da08002bee8b6e3d6a4a84f597edafb63c108fcd102d51acfd17f435196de8"
   },
   "/runtime/workspace": {
     "date": "2026-12-21",
-    "sha256": "45977c7a2c91fac6d9d8c2e2ae9ba1b02c42f24d50fa66de96317e61bdf6e5bf"
+    "sha256": "4eae9d8aa2f666b6d0e5b2c78a145b04ff2d8cd0582319b12785666d69fe737a"
   },
   "/start": {
     "date": "2026-12-21",
@@ -4971,6 +4975,10 @@
     "date": "2026-12-18",
     "sha256": "958fd7c4be433343489cebe5ca2d2873269d16ba93cc0425bbe9a4848bf45e3d"
   },
+  "/zh-TW/api/cordis/inherited": {
+    "date": "2026-12-21",
+    "sha256": "6c59fd6608997a589cc2669b7c1045d9cf72e815a4fa7beecc940055b5841a34"
+  },
   "/zh-TW/api/cordis/registry": {
     "date": "2026-12-18",
     "sha256": "061175251c9ac86b78df16f347fb107df1a552d52a7a96cc530e77bfe8d40cff"
@@ -5104,84 +5112,84 @@
     "sha256": "85283847d4a2d1b734da00fac6b7638f12ecbd444d46aeba9bafbbcd48b6d87b"
   },
   "/zh-TW/runtime/approval": {
-    "date": "2026-12-18",
-    "sha256": "b96ee2ae491e3ac16d41fa3fcf43c324ebd286782ddc0041752a9f10b942496b"
+    "date": "2026-12-21",
+    "sha256": "6ae3fd9a63a07f0bb42d8b5ee572347b027bb42f83c944aa9cb191007a54fb8d"
   },
   "/zh-TW/runtime/client-modules": {
-    "date": "2026-12-18",
-    "sha256": "4153c19c1c04496269b2a5af3184c2f96073fe4131c8276d919156dc11eb6856"
+    "date": "2026-12-21",
+    "sha256": "1d9eff6eb8f0d93b9234e83fc8e58a13541b88a5ac04e918d0b1a39bf632b62d"
   },
   "/zh-TW/runtime/client-resources": {
     "date": "2026-12-18",
     "sha256": "6c8739a343b0c1c0eee9d5d7647723cddfe3b6a88cf8a190587e2126aaf0e796"
   },
   "/zh-TW/runtime/commands": {
-    "date": "2026-12-18",
-    "sha256": "52e87998e32af754504ccaaab1b825af3b94ba1de5e59e9b629abad238a55cec"
+    "date": "2026-12-21",
+    "sha256": "86935a221c16b42b9dbf66163e1a8fdfd8300d6e61e14604b2fc31008104e471"
   },
   "/zh-TW/runtime/compaction": {
     "date": "2026-12-21",
-    "sha256": "b621fce7dbba21b49911506f8fd6c274c47f12adcd9b84dde12c77873add6a73"
+    "sha256": "a89ad11eb4d4a69a2482623233586ebe255ee097603595ef527364d4d85c9c7a"
   },
   "/zh-TW/runtime/computer-use": {
-    "date": "2026-12-18",
-    "sha256": "6d2b500988b08d619558b15fdc255bd778925eaa5e8a6a12f0c9bb3cb652aba0"
+    "date": "2026-12-21",
+    "sha256": "71f6613efd60dc09ece37938570b762898c4e7c77ea56369de47bfe349065608"
   },
   "/zh-TW/runtime/conversation": {
     "date": "2026-12-21",
     "sha256": "6ea7a61a98c077349944558ef22159927b2a39f494d4772c36a6e8b79e03dc21"
   },
   "/zh-TW/runtime/core": {
-    "date": "2026-12-18",
-    "sha256": "0ef703d975224b620d1d628e3450409e25d8b34eb527704b2f7fab4d4438e979"
+    "date": "2026-12-21",
+    "sha256": "87174c4423376508237fe4e6562d5eafa4ac36946a876dbcdf7512a12931a0d0"
   },
   "/zh-TW/runtime/credentials": {
-    "date": "2026-12-18",
-    "sha256": "8850f3bd53d733912153836041896343139de12dc68d125a1e3343b216699514"
+    "date": "2026-12-21",
+    "sha256": "69bf5c3e2959f1264fbf817113456d1cee2957ba5ac008fd7186002d84d8ca84"
   },
   "/zh-TW/runtime/filesystem": {
-    "date": "2026-12-18",
-    "sha256": "68b7c61d4c6b7cd5ceb588711e6485acfc10672d06119fb35e79b031ac4abcc5"
+    "date": "2026-12-21",
+    "sha256": "47643bca6437d19cf34dde7102f416512fb042bda6e48acce16e1a692012c69e"
   },
   "/zh-TW/runtime/goal": {
-    "date": "2026-12-18",
-    "sha256": "efa3558892fd028d7b96ea98ec1067ad83c1d986a1aac7b920695655ad133854"
+    "date": "2026-12-21",
+    "sha256": "5c927f81ab524b5aa92aca93044755e328554b41b127b7cb9d326aca10d8fb51"
   },
   "/zh-TW/runtime/jobs": {
-    "date": "2026-12-18",
-    "sha256": "ebc2c056a3ba4d418c2b7fc1d10b8953b425c5fc140a481a447d8fa8e285e2b2"
+    "date": "2026-12-21",
+    "sha256": "941527b001707950735aa0e92d8da59a4d46b53e9a9253a1f4c7c3063557fe5c"
   },
   "/zh-TW/runtime/llm-streaming": {
     "date": "2026-12-21",
-    "sha256": "441e35e745761fda40fef6a91a9e17ebe90fb088f60562e96cad5789c1edfca9"
+    "sha256": "643bdc4a478db02d3cf0a4499d361be1245cc16de6e3d28501153003df510459"
   },
   "/zh-TW/runtime/lsp": {
-    "date": "2026-12-18",
-    "sha256": "40312a5feacfc228e2bd25e5e6332146925b3b612b9ea0ba39d1cf43feed4380"
+    "date": "2026-12-21",
+    "sha256": "d3e30cd16a95f866499d01edb6a6a3cd360fe138b530598e14d7e58fcfa9b57d"
   },
   "/zh-TW/runtime/permission-presets": {
     "date": "2026-12-21",
-    "sha256": "1fa404a6663125c93677e89a97642d4973bc2d50e29145a6655e174b751d8686"
+    "sha256": "c5d155e94050b883e9a22a591a50ad2264778c8a56b70ca044a0bc630403ccbb"
   },
   "/zh-TW/runtime/persistence": {
-    "date": "2026-12-18",
-    "sha256": "28c5eb15ca0c68539f664bf885eb15880971ca60c9790fc4371c64f0ce634999"
+    "date": "2026-12-21",
+    "sha256": "c4329ec04c8c1fdc8fc21c36b5ea3e96ba89b5a81eb013bc6ada7384f85b2cae"
   },
   "/zh-TW/runtime/plan": {
-    "date": "2026-12-18",
-    "sha256": "6af359cce04c9ace9081507baa60b143406e91f6869d21c155a475306c72c6dd"
+    "date": "2026-12-21",
+    "sha256": "b31eef62597db007c98164b3b4a043c3d1a194d39e9155d90217b9cbe4eacf91"
   },
   "/zh-TW/runtime/ptc-runtime": {
-    "date": "2026-12-18",
-    "sha256": "95df6b6244a615ab39bffe5505af2de8558c35537459894f7cb984f4cf060bfb"
+    "date": "2026-12-21",
+    "sha256": "bce5ea397378d3ada8f4a09606725154898da163606680b50abebb9a94ec89dd"
   },
   "/zh-TW/runtime/sandbox": {
-    "date": "2026-12-18",
-    "sha256": "fd758d036f2fc73731d1fe90ac9af4d71598f6dc3af7c645642b82c9dfd25f8e"
+    "date": "2026-12-21",
+    "sha256": "24234f204c33503c01e2ebc1d0cfb5f36bdb2548b197ed44c5d31f25d9461a6f"
   },
   "/zh-TW/runtime/schedule": {
-    "date": "2026-12-18",
-    "sha256": "cb3c3ac10ab9e89c77596a6bef3f4bd01491285cab54f554417c51d3771bf4cd"
+    "date": "2026-12-21",
+    "sha256": "bd461d2490a6b9554f4508d107109dcf68ba6e4afaf7997e498fe4a70ae1faed"
   },
   "/zh-TW/runtime/scope": {
     "date": "2026-12-18",
@@ -5189,35 +5197,35 @@
   },
   "/zh-TW/runtime/session": {
     "date": "2026-12-21",
-    "sha256": "5a517d895c776499bcda7ecfd7d6f134fdad83990b5f1456ca8a4a123dd4cd2b"
+    "sha256": "ed2f2818965b8e25ce4b97cbc68473e21b48b9c7abccf8288a95a44c98848847"
   },
   "/zh-TW/runtime/session-projection": {
-    "date": "2026-12-18",
-    "sha256": "6376d91b44d4a7d77e52ad2088d89d17d43a89f6a03ac0cb32605d9ab6225360"
+    "date": "2026-12-21",
+    "sha256": "33740318da0b5faf67c48351d0956789a0e6994583ee4b20f903cfae378cb5ea"
   },
   "/zh-TW/runtime/session-query": {
-    "date": "2026-12-18",
-    "sha256": "12aded6bdc7fa9f8dda4a3aa6b503ef13d055de99e2f6af70cb83f508a34b1ca"
+    "date": "2026-12-21",
+    "sha256": "354ca50cb2d6a074d8f051a7c9e35151a483ad9f11c48b032e27a636116a1d7b"
   },
   "/zh-TW/runtime/session-reference": {
-    "date": "2026-12-18",
-    "sha256": "85e46ef466daca36f5f32531cbdf7b470a0cc43e39b1c451ef7085c3e9dd5bd9"
+    "date": "2026-12-21",
+    "sha256": "e434ca32874a2342a1b2437d26f672eed7a3d90816b60df0132dd502efdb7e3f"
   },
   "/zh-TW/runtime/session-telemetry": {
-    "date": "2026-12-18",
-    "sha256": "c674cccfbd21aef6a2db80ee9932d794a3f7707f53fa88d18d706519ee0e6fc6"
+    "date": "2026-12-21",
+    "sha256": "fdc2a3169b3f42294206f5a8fb0f9f94aa854d81eeacc2b2ed0e84e3ddf0f55d"
   },
   "/zh-TW/runtime/session-title": {
-    "date": "2026-12-18",
-    "sha256": "c249f9aa0d31793bc99364f85d9215dc52d5532ba0ebbf78f552141774c50ecf"
+    "date": "2026-12-21",
+    "sha256": "49bccce4e84b4e30af5f349760c5c4250840194e69741ba1be3b28008334797c"
   },
   "/zh-TW/runtime/settings": {
     "date": "2026-12-21",
-    "sha256": "c928b76c0a1742907e5128fa9c89859094ba4c1547a854b7911a95d3a2adb421"
+    "sha256": "2cb05f2d51c2000ccddd35cf52ea4c994a6180d99ca498ef8d272513bcd7916e"
   },
   "/zh-TW/runtime/shell": {
-    "date": "2026-12-18",
-    "sha256": "d2b8dad6fd919b554ba78c30ababf92f0e72d9e9ced9282e8c6b47435e7d8a68"
+    "date": "2026-12-21",
+    "sha256": "66c01f78097454736647a9cba6593ebdb4fbdd57f6c66b75bbeee72c31cdae84"
   },
   "/zh-TW/runtime/sidebar-right": {
     "date": "2026-12-18",
@@ -5225,67 +5233,67 @@
   },
   "/zh-TW/runtime/skills": {
     "date": "2026-12-21",
-    "sha256": "28778b39a13b699eef4c9e7bd4cbf9bb6082842cdba445788c3f55d2cd7342ef"
+    "sha256": "e268491a9db54d7e36c124ba09c3763f72c1c216b791d9dc917e59280b7fda80"
   },
   "/zh-TW/runtime/slots": {
     "date": "2026-12-18",
     "sha256": "641bf330663cfb2fab73237fefbeefe556e50d24d1b365162a281bf3c11ca59a"
   },
   "/zh-TW/runtime/spill": {
-    "date": "2026-12-18",
-    "sha256": "02aca2fcef8b4cd3a1d5c685a2a312b8258f164d215fc573cf00f000bc899662"
+    "date": "2026-12-21",
+    "sha256": "de270f7b4337155c4b1980850d05f9f0fa0acc7a5464303e8de0e180a05f4091"
   },
   "/zh-TW/runtime/storage": {
-    "date": "2026-12-18",
-    "sha256": "988bed0e4f91cfed6089a0f2ec6cdba9ec4fb68001e561c95eaf11f70e04da95"
+    "date": "2026-12-21",
+    "sha256": "08ebab37876eff727dab6eb052eaba74e960efda5eb0560aadab65992ae5124d"
   },
   "/zh-TW/runtime/subagent": {
-    "date": "2026-12-18",
-    "sha256": "9c72c9834af00f43d4cb50be50dfc5e3bf8fdaeecea9b1b4f97cec502ba90425"
+    "date": "2026-12-21",
+    "sha256": "c7b44ea84fb9cabeb44262c59e58746896687bad10a6cf2e98d3ba06a8c727da"
   },
   "/zh-TW/runtime/subprocess": {
-    "date": "2026-12-18",
-    "sha256": "8ca5b954b821eea9a954ce3d9219a8b7da58381d53d4d4e21b57766de81f723e"
+    "date": "2026-12-21",
+    "sha256": "3818f2af81c43c8fb1d5a81d7fcbd99bac17f74f06c279a3a4e900d810ab5614"
   },
   "/zh-TW/runtime/system-prompt": {
     "date": "2026-12-21",
-    "sha256": "692ed735c932613906d0112aeaf76ca00dd9a2eabb0146516f8fe8b7665bbd20"
+    "sha256": "36be48edbafa0f6b901e99277940b37cb20f7e45fba374fae637d7186f97f359"
   },
   "/zh-TW/runtime/terminal": {
-    "date": "2026-12-18",
-    "sha256": "361b7c23ceb19ca495b0e95ed088892a9c7f8e3faaff205bbfbf4a143fc9e608"
+    "date": "2026-12-21",
+    "sha256": "e5890469e533064196241bfff419ae892445f26866a1e9fb2701befa8fb4f2a6"
   },
   "/zh-TW/runtime/token-meter": {
-    "date": "2026-12-18",
-    "sha256": "d0bd084f5267af5ff069b56d7c248a363c67448a782fde63d894ef66a0a124fa"
+    "date": "2026-12-21",
+    "sha256": "05df21fb1969ce523b4b207f5c165999ac4d3d71d3b60b2c3e0ce6b174ae3763"
   },
   "/zh-TW/runtime/tools": {
     "date": "2026-12-21",
-    "sha256": "23987d69789a60098027f781dfcee36e709e6962a136c74becbea3209346c69e"
+    "sha256": "9243e1ad7ce67677778ee12d11211058a06860298643c0f129413a470a93bde2"
   },
   "/zh-TW/runtime/typert": {
-    "date": "2026-12-18",
-    "sha256": "47b4d82442ced0a4111098b5a9515b5e0064b36f2b04d607590f2dcae0a0d85d"
+    "date": "2026-12-21",
+    "sha256": "139d4893f24bec8d55a659ededdb583018a834f07fd7212eacaba3a01ab1f88f"
   },
   "/zh-TW/runtime/user-questions": {
-    "date": "2026-12-18",
-    "sha256": "8458668b62d588a83b1fba4ce926c391554c5a3bd797e99621a077fa3c0735dc"
+    "date": "2026-12-21",
+    "sha256": "62b8e1f20364a004660423bf50244fb416328b919040bf894952f397967d5bd5"
   },
   "/zh-TW/runtime/web": {
     "date": "2026-12-21",
-    "sha256": "eee76624fd3d4019a6d80dcbba8f0bfe7ac11221dd5f6323f6787b612d5488cf"
+    "sha256": "3e77be9da5df9fa30afdfa170d55ac23121016edd388cc831884c9e0190a90d7"
   },
   "/zh-TW/runtime/web-client": {
     "date": "2026-12-21",
-    "sha256": "7f5dfde11673cec7b112d817f0f63598b8e4d207023159c27ddac0eacb18b056"
+    "sha256": "5bd84b9d08a1010b17facae66b7ee9b5060475698665c4e3bc47449bc4c7c252"
   },
   "/zh-TW/runtime/web-server": {
-    "date": "2026-12-18",
-    "sha256": "256d725c3aa500896f5eac5068ea9668958894b7966e8febdb3ca89ca9f39911"
+    "date": "2026-12-21",
+    "sha256": "51bc14456e47e371989652c7b7508050dd615b11bca064a9f4b6b1f1b54c38fa"
   },
   "/zh-TW/runtime/workspace": {
     "date": "2026-12-21",
-    "sha256": "418f05fc8eb55395a7bba839179c1ee75ccddb861b7f2326b40588ad6a8ac106"
+    "sha256": "173875c49fa892fb2d3fd50d5f23c7dbce2f28d039dbfda1e1fdc09c7fb0a8aa"
   },
   "/zh-TW/start": {
     "date": "2026-12-21",

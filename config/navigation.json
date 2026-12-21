@@ -669,7 +669,7 @@
               "type": "page",
               "page_id": "cordis-api.inherited",
               "labels": {
-                "zh-CN": "继承 API（英文）",
+                "zh-CN": "继承的 API",
                 "en-US": "Inherited API"
               }
             }

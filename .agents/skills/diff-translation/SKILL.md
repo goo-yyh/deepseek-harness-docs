@@ -195,8 +195,11 @@ pnpm run docs:sync translate
   directly when its own UI or shared rendering changes.
 - The full projection regenerates `zh-TW` from `zh-CN` with pinned OpenCC
   `s2twp` and Taiwan terminology. It localizes routes and restores protected
-  syntax. Keep the English-only inherited Cordis page out of both Chinese
-  inventories. Then compare each locale's exact page IDs with its own
+  syntax. The English-only Cordis inherited source has a reviewed local
+  Chinese translation in `translations/zh-CN.json`. Check its projected
+  segments against the source digest in `content-map.json`. Review any drift
+  before rebinding it. Preserve both translated routes and the English-only
+  official inventory. Then compare each locale's exact page IDs with its own
   source, run `translate:audit` and `content:audit`.
 - Review the translated diff in page context across affected languages.
   Check negations, conditions, product terms, code, API identifiers, tables,
