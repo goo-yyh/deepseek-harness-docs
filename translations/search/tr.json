@@ -1,0 +1,414 @@
+{
+  "menu.start": {
+    "title": "Web arayüzü ve Python SDK ile ilk adımlar",
+    "description": "Modeli ve çalışma alanını ayarlayın, sohbetleri içe aktarın veya hatırlatıcı planlayın. Bellek sağlayıcıları ve GitHub inceleme kılavuzlarına göz atın."
+  },
+  "menu.concepts": {
+    "title": "Cordis eklentileri ve ajanın yaşam döngüsü",
+    "description": "Model çağrısından araçların çalıştırılmasına kadar bir ajan turunu izleyin. Cordis eklentilerinin, hizmetlerin ve olayların nasıl birlikte çalıştığını öğrenin."
+  },
+  "menu.build": {
+    "title": "Eklenti, araç ve LLM bağdaştırıcısı geliştirme",
+    "description": "Yerel bir eklenti oluşturun, araç ekleyin ve ayarları doğrulayın. Eklentiyi paketleyip bir LLM sağlayıcısına bağlama adımlarını izleyin."
+  },
+  "menu.runtime": {
+    "title": "Ajanın çalışma zamanı nasıl işler?",
+    "description": "Olay günlüğü, model istekleri ve araç çağrıları üzerinden bir oturumu izleyin. Çalışma alanı, beceri, izin ve web istemcisi API’lerini inceleyin."
+  },
+  "menu.api": {
+    "title": "Cordis API’si ve Harness tür katalogları",
+    "description": "Cordis arayüzlerini, eklenti yapılandırma alanlarını, modele sunulan araç şemalarını ve oturum günlüğüne kaydedilen olay türlerini inceleyin."
+  },
+  "menu.examples": {
+    "title": "Harness eklentileri ve genişletme örnekleri",
+    "description": "Araç, LLM bağdaştırıcısı, ayarlar kartı veya sistem mesajı ekleme örneklerini inceleyin. Yeni bir çalışma alanı paketini kaydetme adımlarını izleyin."
+  },
+  "quickstart": {
+    "title": "DeepSeek Harness web arayüzünde ilk görevi başlatma",
+    "description": "DeepSeek API key alanını doldurun, proje dizinini çalışma alanı olarak seçin ve yeni bir oturumda görev başlatın. Ajanın ne zaman onay istediğini öğrenin."
+  },
+  "providers": {
+    "title": "DeepSeek ve diğer model sağlayıcılarını yapılandırma",
+    "description": "API key alanını doldurun, özel bir API uç noktası ekleyin ve model seçin. Bağlantı ve yapılandırma hatalarının nedenlerini inceleyin."
+  },
+  "network-proxy": {
+    "title": "dsh komutu için ağ proxy’si ayarlama",
+    "description": "Kabukta veya Harness ana dizininde HTTP_PROXY ve HTTPS_PROXY değerlerini belirleyin. Doğrudan erişilecek sunucuları NO_PROXY ile seçip istekleri kontrol edin."
+  },
+  "python-sdk": {
+    "title": "Python SDK kurulumu ve ajan çalıştırma",
+    "description": "Yalıtılmış bir Python ortamına deepseek-harness-sdk paketini kurun, örneği çalıştırın ve asgari profilde hangi eklentilerin yükleneceğini seçin."
+  },
+  "github-review": {
+    "title": "GitHub webhook’larıyla kod incelemesi başlatma",
+    "description": "Deneysel webhook eklentileriyle GitHub pull request olaylarını yerel çalışma alanına bağlayın. İnceleme kuralını ve buna özel uç noktayı yapılandırın."
+  },
+  "mcp-memory": {
+    "title": "Ajan belleği için MCP server bağlantısı",
+    "description": "Bellek sağlayıcısını stdio veya Streamable HTTP üzerinden bağlayın. Ajanın kaydettiği bir bilgiyi yeni bir oturumda hatırlayabildiğini doğrulayın."
+  },
+  "basic": {
+    "title": "Harness eklentisi oluşturma ve yükleme",
+    "description": "Yerel bir eklenti yazın, cordis.yml dosyasına kaydedin ve hizmet bağımlılıklarını belirtin. Üç eklenti biçimini ve kaynak temizliğini inceleyin."
+  },
+  "basic.tool": {
+    "title": "defineTool ile araç oluşturma ve çağırma",
+    "description": "TypeScript eklentisinde bir selamlama aracı tanımlayın, zorunlu girdisini belirtin ve aracı ctx.tools ile kaydedin. Eklentiyi çalıştırıp aracı çağırın."
+  },
+  "basic.config": {
+    "title": "Schemastery ile eklenti yapılandırmasını doğrulama",
+    "description": "Config türünü, şemayı ve varsayılan değerleri tanımlayın. Geçersiz girdileri sınayın ve ayar değişikliklerinin sıcak modül değişimiyle ilişkisini inceleyin."
+  },
+  "basic.publish": {
+    "title": "Eklentiyi paketleme ve profile kurma",
+    "description": "Paket demeti ve profil bildirimlerini karşılaştırın. Eklenti yükleme sırasını ve derleme betiklerinin GitHub’dan kuruluma etkisini inceleyin."
+  },
+  "framework": {
+    "title": "Cordis eklentilerinde yaşam döngüsü ve temizlik",
+    "description": "Bir eklentinin bağımlılıkları bekleme, etkinleşme ve devreden çıkma aşamalarını izleyin. İç içe bağlamları, etkileri ve sıcak değiştirmeyi inceleyin."
+  },
+  "framework.service": {
+    "title": "Cordis hizmetlerini kaydetme ve kullanma",
+    "description": "Bağlama adlandırılmış bir hizmet kaydedin, hangi eklentilerin bu hizmete bağlı olduğunu bildirin ve farklı tüketiciler için hizmet örneklerini yalıtın."
+  },
+  "framework.events": {
+    "title": "Cordis olaylarını dinleme ve gönderme",
+    "description": "Olay gönderim yöntemini seçin, türü belirli dinleyiciler tanımlayın ve günlük tutan bir eklenti yazın. Cordis olaylarıyla oturum kayıtlarını karşılaştırın."
+  },
+  "practice": {
+    "title": "Değiştirilebilir sağlayıcılarla hizmet tasarımı",
+    "description": "Bash örneğiyle hizmet tanımı, sağlayıcı ve tüketiciyi ayırın. Hangi rollerin ayrı paket gerektirdiğini ve hangilerinin bir paketi paylaşabileceğini belirleyin."
+  },
+  "practice.llm-adapter": {
+    "title": "Akış yanıtları için LLM bağdaştırıcısı geliştirme",
+    "description": "LlmAdapter sınıfını genişletin, GenerateOptions ile istek oluşturup StreamChunk olayları döndürün. Bağdaştırıcıyı kaydedip cordis.yml ile ayarlayın."
+  },
+  "practice.dynamic-cordis": {
+    "title": "Çalışan ajana MCP araçları ekleme",
+    "description": "Creator modunda MCP istemci demetini kurun. Araçların geçerli oturumda etkin olup olmadığını kontrol edin ve ping ile bağlantıyı sınayın."
+  },
+  "cordis-tutorial": {
+    "title": "TypeScript ile Cordis eklentisi geliştirme eğitimi",
+    "description": "Yerel bir Cordis projesi hazırlayın. Yedi bölümde ilk eklentinizden çalışan bir Harness aracına ilerleyin. Eğitim için API key gerekmez."
+  },
+  "cordis-tutorial.01-first-plugin": {
+    "title": "İlk Cordis eklentinizi yazma ve çalıştırma",
+    "description": "TypeScript ile bir selamlama mesajı yazdıran eklenti oluşturun ve Cordis uygulamasına yükleyin. Eklentiyi dışa aktarmanın üç yolunu karşılaştırın."
+  },
+  "cordis-tutorial.02-lifecycle-and-effects": {
+    "title": "Cordis’te etkiler ve kaynak temizliği",
+    "description": "ctx.effect() ile bir zamanlayıcı kaydedin, temizleme işlevi döndürün ve eklentinin durum değişikliklerini izleyin. Cordis’in yönettiği etkileri kontrol edin."
+  },
+  "cordis-tutorial.03-services": {
+    "title": "Cordis eklentisine türü belirli bir hizmet ekleme",
+    "description": "Selamlama hizmetinin türünü Context’e ekleyin ve hizmeti inject ile kullanın. Zorunlu ve isteğe bağlı bağımlılıkların yüklemeye etkisini inceleyin."
+  },
+  "cordis-tutorial.04-events": {
+    "title": "TypeScript ile Cordis olay dinleyicisi oluşturma",
+    "description": "Sayaçtaki değişiklikleri dinleyicilere bildiren bir hizmet yazın. Olay gönderim yöntemlerini karşılaştırın ve waterfall ile çağrıyı dönüştürün veya durdurun."
+  },
+  "cordis-tutorial.05-config": {
+    "title": "Cordis eklentisine yapılandırma şeması ekleme",
+    "description": "Schemastery ile selamlama metnini ve alıcı listesini ayarlayın. Geçersiz değerleri sınayın, değişken alanları ve hesaplanan ayarları inceleyin."
+  },
+  "cordis-tutorial.06-composition-and-hmr": {
+    "title": "Cordis eklentilerini birleştirme ve HMR kullanımı",
+    "description": "cordis.yml içinde sabit kimlikler atayın, eklentileri gruplandırın ve hizmetleri yalıtın. Sıcak modül değişimini deneyip yükleme sorunlarını araştırın."
+  },
+  "cordis-tutorial.07-into-the-harness": {
+    "title": "Cordis’te Harness aracını ve gözlemciyi çalıştırma",
+    "description": "Selamlama aracı ile gözlemci eklentisini kaydedip bir Cordis uygulamasında birlikte çalıştırın. Tam bir ajanın bu düzene neler kattığını inceleyin."
+  },
+  "cordis-primer": {
+    "title": "Harness geliştiricileri için Cordis temelleri",
+    "description": "Eklentilerde bağlam, hizmet ve etki kullanımını inceleyin. Olay gönderim yöntemini seçin, waterfall çağrısını izleyin ve yükleyici ayarlarını okuyun."
+  },
+  "subsystems.core": {
+    "title": "Çekirdek paketler ve ajan yönetimi",
+    "description": "Ajan oluşturan, oturum yöneten ve araç kaydeden paketleri bulun. Ajan tanıtıcısının araya girme kararlarında ve tur sınırlarında kullanımını izleyin."
+  },
+  "subsystems.scope": {
+    "title": "Kapsama özgü kayıt ve olay yönlendirme",
+    "description": "ScopeKey ve scopeTarget ile olayları nesne kimliğine göre yönlendirin. Kapsam içi kayıt yönetimini ve katmanların kayıt defterinde birleşmesini inceleyin."
+  },
+  "subsystems.session": {
+    "title": "Oturum olayları, mesaj geçmişi ve dallanma",
+    "description": "Oturum günlüğünden model mesajlarının nasıl türetildiğini, oturumun nasıl dallandığını ve tur bitiş nedeninin nasıl kaydedildiğini inceleyin."
+  },
+  "subsystems.session-query": {
+    "title": "Oturum arama ve olay geçmişini okuma",
+    "description": "Oturumları filtreleyin, tam metin arama sonuçlarına göz atın ve oturum kökenini izleyin. Bir olay aralığını veya güncel model bağlamını inceleyin."
+  },
+  "subsystems.session-reference": {
+    "title": "Prompt içinde dosya ve oturum referansları",
+    "description": "Çalışma dizininde dosya arayın ve diğer oturumlara verilen referansları çözün. Çözümleyicinin mesaj hazırlama ve hata bildirme adımlarını inceleyin."
+  },
+  "subsystems.session-title": {
+    "title": "Oturum başlıklarının oluşturulması ve saklanması",
+    "description": "Başlık değişikliğinde hangi kullanıcı mesajlarının, sağlayıcının ve model isteğinin kullanıldığını bulun. Son başlığı günlükten veya projeksiyondan okuyun."
+  },
+  "subsystems.session-projection": {
+    "title": "Oturum projeksiyonları ve değişiklik akışı",
+    "description": "Bir projeksiyon kaydedin, durumunu oturum olaylarından yeniden oluşturun ve anlık görüntüleri veya özetleri okuyun. Değişiklik akışını izleyin."
+  },
+  "subsystems.persistence": {
+    "title": "Oturum depolama, yazma yetkisi ve kurtarma",
+    "description": "Oturumu SessionHandle ile okuyup yazın. Tampon boşaltma noktalarını, kesilen turların kurtarılmasını ve günlük biçimi uyumluluğunu inceleyin."
+  },
+  "subsystems.spill": {
+    "title": "Araç çıktısı ve oturum metnini ayrı depolama",
+    "description": "Metni saveText ile kaydedin. Dönen konum bilgisini, erişim ipucunu ve bayt sayısını inceleyin. Veri sahibiyle veriyi üreten bileşeni ayırt edin."
+  },
+  "subsystems.session-telemetry": {
+    "title": "Oturum telemetrisini toplama, paylaşma ve maskeleme",
+    "description": "Canlı ve isteğe bağlı kaydı karşılaştırın. Arka ucun bildirdiği paylaşım modunu kontrol edin ve kayıtları session-telemetry/record zincirinde izleyin."
+  },
+  "subsystems.llm-streaming": {
+    "title": "LLM akışı, mesaj blokları ve yeniden denemeler",
+    "description": "StreamChunk olaylarından asistan mesajının oluşumunu izleyin. Bağdaştırıcı davranışını, yeniden denemeleri, hata türlerini ve token kullanımını inceleyin."
+  },
+  "subsystems.token-meter": {
+    "title": "Token ölçümü ve bağlam penceresinin doluluk düzeyi",
+    "description": "Bir günlük sürümü için TokenMeasurement verilerini okuyun. Ölçüm temelini, bölüm başına token sayısını ve ContextPressureProjection verilerini inceleyin."
+  },
+  "subsystems.system-prompt": {
+    "title": "Ajanın sistem prompt’u nasıl oluşturulur?",
+    "description": "Belirli bir kapsamda ajana sunulan prompt bölümlerini ve araç şemalarını inceleyin. Oturumun sistem talimatlarındaki değişiklikleri nasıl algıladığını öğrenin."
+  },
+  "subsystems.compaction": {
+    "title": "Bağlam sıkıştırma ve araç sonuçlarını budama",
+    "description": "Sıkıştırmayı günlükten izleyin ve özetin modele nasıl ulaştığını öğrenin. Görüntülerin girdiden çıkarılmasını ve araç çıktılarının budanmasını inceleyin."
+  },
+  "subsystems.tools": {
+    "title": "Araç kaydı, şemaları ve yürütme kuralları",
+    "description": "Girdi ve çıktıları tanımlayın, ToolDefinition kaydedin ve devralınan araçları kapsama göre sınırlayın. Yürütme ilkelerini ve sonuç sunumunu inceleyin."
+  },
+  "subsystems.shell": {
+    "title": "Bash komutlarının yürütülmesi ve kabuk ortamı",
+    "description": "Ortam ayarlarından yürütme tanımına kadar bir Bash isteğini izleyin. Ön plan sonuçlarını, arka plan süreçlerini ve korumalı alanın özelliklerini inceleyin."
+  },
+  "subsystems.subprocess": {
+    "title": "Alt süreç başlatma, veri akışları ve sonlandırma",
+    "description": "Yürütülebilir dosyaları bulun, standart akışları ayarlayın ve çıktıyı alın. Süreç tanıtıcısının çıkış bildirimini ve durdurma yetkisini inceleyin."
+  },
+  "subsystems.terminal": {
+    "title": "Kalıcı terminal oturumları ve PTY çıktısı",
+    "description": "Terminale girdi gönderin, saklanan çıktıyı okuyun ve oturumun hangi ajana ait olduğunu kontrol edin. Bekleme süresinin dolmasıyla süreç çıkışını ayırt edin."
+  },
+  "subsystems.jobs": {
+    "title": "Arka plan görevlerinin durumu, çıktısı ve olayları",
+    "description": "Oturum olaylarından görevi kayıttan tamamlanmaya kadar izleyin. İlerlemeyi ve tamponlanmış çıktıyı inceleyin, hangi ajanın erişimi olduğunu bulun."
+  },
+  "subsystems.filesystem": {
+    "title": "Dosya işlemleri, yamalar ve yazma koruması",
+    "description": "Sağlayıcıların dosya yollarını çözümleme, eski sürümde düzenlemeyi önleme ve yama uygulama adımlarını inceleyin. Erişimi ilke olaylarından izleyin."
+  },
+  "subsystems.lsp": {
+    "title": "Language Server Protocol ile kodda gezinme",
+    "description": "Tanımları, referansları ve imleçle gösterilen bilgileri bulun. İmleç konumlarını LSP’nin sıfırdan başlayan UTF-16 koordinatlarıyla karşılaştırın."
+  },
+  "subsystems.web": {
+    "title": "Web araması, sayfa getirme ve sağlayıcı seçimi",
+    "description": "Arama ve sayfa getirme isteklerini karşılaştırın. ctx.web ile sağlayıcı seçimini ve bir URL’ye erişirken uygulanan ağ ilkelerini inceleyin."
+  },
+  "subsystems.skills": {
+    "title": "Beceri keşfi, sağlayıcı önceliği ve yükleme",
+    "description": "ctx.skills ile aynı adlı beceriler arasından seçim yapma kurallarını inceleyin. Yerel arama sırasını, becerilerin listelenmesini ve yüklenmesini izleyin."
+  },
+  "subsystems.subagent": {
+    "title": "Alt ajan başlatma, mesajlaşma ve sonuçlar",
+    "description": "Bir alt ajan başlatın, model seçin ve mesaj alışverişinde bulunun. Kesinti davranışını, alt ajan kayıtlarını ve SubagentProvider sözleşmesini inceleyin."
+  },
+  "subsystems.approval": {
+    "title": "Kullanıcı onay istekleri ve denetim olayları",
+    "description": "Oturum politikasından karara kadar onay isteğini izleyin. Denetim olaylarını istek kimliğiyle eşleştirin ve çağıranın her sonucu nasıl işlediğini inceleyin."
+  },
+  "subsystems.permission-presets": {
+    "title": "Korumalı alan ve onay için izin ön ayarları",
+    "description": "workspace-write ve danger-full-access seçeneklerini karşılaştırın. Ön ayarın ne zaman custom olduğunu ve değişikliğin oturuma nasıl kaydedildiğini inceleyin."
+  },
+  "subsystems.sandbox": {
+    "title": "Süreçler için korumalı alan ve kısıtlamalar",
+    "description": "Dosya sistemi kısıtlamalarını karşılaştırın. Çağrı ilkesini, arka ucun komutları nasıl sarmaladığını ve ilke uygulama hatalarını inceleyin."
+  },
+  "subsystems.plan": {
+    "title": "Plan modu, bekleyen seçimler ve durum kurtarma",
+    "description": "/plan ile yapılan seçimi ajanın kabul edilen bir sonraki adımına kadar izleyin. Günlüğün plan modunu nasıl koruduğunu ve ajanın moddan nasıl çıktığını öğrenin."
+  },
+  "subsystems.user-questions": {
+    "title": "Ajan soruları, yanıt seçenekleri ve zaman aşımı",
+    "description": "Seçenekli bir soru oluşturun, yanıt biçimini inceleyin ve hizmetin zaman aşımlarını, geciken yanıtları ve hataları nasıl ele aldığını kontrol edin."
+  },
+  "subsystems.commands": {
+    "title": "Kullanıcı komutlarını kaydetme ve ayrıştırma",
+    "description": "Bir komutu girdi ipuçları ve ek politikasıyla kaydedin. Komutun keşfedilip ayrıştırılmasından çağrılmasına ve sonucun alınmasına kadar tüm adımları izleyin."
+  },
+  "subsystems.goal": {
+    "title": "Oturum hedefleri, sürümler ve çalışmaya devam etme",
+    "description": "Bir hedefi kimliği ve sürümüyle izleyin. Çalışma zamanının değişiklikleri kaydetme, hedef aşamasını bildirme ve sürdürme kararı alma sürecini inceleyin."
+  },
+  "subsystems.schedule": {
+    "title": "Oturum hatırlatıcıları, yineleme ve iletim",
+    "description": "Görevlerin, kaçırılan çalıştırmaların ve hatırlatıcıların nasıl yönetildiğini inceleyin. Sabit aralık, takvim, cron ve RRULE seçeneklerini karşılaştırın."
+  },
+  "subsystems.web-server": {
+    "title": "HTTP sunucusu rotaları ve istek işleyicileri",
+    "description": "HTTP sunucusuna tam yol veya ön ekle eşleşen rotalar kaydedin, dinleyiciyi yapılandırın ve işleyicinin yanıtı tamamlanana kadar nasıl yönettiğini inceleyin."
+  },
+  "subsystems.web-client": {
+    "title": "Web istemcisinin başlatılması ve yeniden bağlanması",
+    "description": "Açılışı ana makinedeki başlatma grafiğinden React’e kadar izleyin. Uzak çağrıları, istemci modeli güncellemelerini ve yeniden bağlantıyı inceleyin."
+  },
+  "subsystems.client-modules": {
+    "title": "İstemci modüllerini keşfetme ve tarayıcıya yükleme",
+    "description": "Ana makinenin modülleri tarama, WebBootGraph oluşturma ve paket sunma adımlarını inceleyin. Başlatma girdilerini Node sürecinden tarayıcıya kadar izleyin."
+  },
+  "subsystems.slots": {
+    "title": "Web istemcisi yuvaları ve arayüz uzantıları",
+    "description": "Yuvanın kapsamını, girdilerini ve çokluğunu tanımlayın. Alt yuvaların nasıl görüntülendiğini ve Cordis’in eski katkıları nasıl kaldırdığını inceleyin."
+  },
+  "subsystems.conversation": {
+    "title": "Konuşma oluşturma ve olayları yeniden oynatma",
+    "description": "Oturum olaylarının konuşma gruplarına ve sohbet verilerine dönüşümünü izleyin. Önceki olayların ve yeniden oynatmanın web istemcisine etkisini inceleyin."
+  },
+  "subsystems.typert": {
+    "title": "Typert uzak çağrıları ve ana makine ağ geçidi",
+    "description": "Ana makinedeki bir nesneyi iletim kimliğiyle eşleştirin. Uzak bir yöntem tanımlayın ve çağrıyı tüketiciden Typert ağ geçidine kadar izleyin."
+  },
+  "subsystems.storage": {
+    "title": "Depolama arka uçları ve sürümlü etki alanları",
+    "description": "Depolama arka ucunu kaydedin, sürümlü bir etki alanı tanımlayıp açın ve değişiklikleri dinleyin. ctx.storage ile ctx.storageDomain ilişkisini inceleyin."
+  },
+  "subsystems.workspace": {
+    "title": "Çalışma alanı kimlikleri ve oturum sabitleme",
+    "description": "Bir dizinin hangi çalışma alanına ait olduğunu bulun. Denetleyicinin varsayılan alanı nasıl başlattığını ve sabitlenmiş oturumları nasıl yönettiğini inceleyin."
+  },
+  "subsystems.settings": {
+    "title": "Eklenti ayar formları ve model kataloğu",
+    "description": "Bir eklenti örneğinin ayar formunu bulun. update, replace ve mutate işlemlerini karşılaştırın ve kullanılabilir modelleri sağlayıcıya göre listeleyin."
+  },
+  "subsystems.credentials": {
+    "title": "Kimlik bilgisi referansları ve güncellemeler",
+    "description": "Kimlik bilgisini adına göre bulun, değerini açığa çıkarmadan kaynağını inceleyin ve sağlayıcının kaydettiği değişiklikleri dinleyin."
+  },
+  "reference": {
+    "title": "Ajan mimarisi ve DeepSeek Harness’in başlatılması",
+    "description": "Cordis profilleri ve paket demetlerinden model turuna kadar açılışı izleyin. Araçların, oturum olaylarının ve yeni yeteneklerin mimarideki yerini inceleyin."
+  },
+  "api-gateway": {
+    "title": "API ağ geçidiyle uzak yöntemlere erişim",
+    "description": "Remote ve RemoteScope ile istemciye açılan yöntemleri inceleyin. Tür üretimini, çalışma zamanı çağrılarını ve geliştirmedeki yedek yolu izleyin."
+  },
+  "config-catalog": {
+    "title": "Pakete göre eklenti yapılandırma alanları",
+    "description": "Bir paketin cordis.yml içinde kabul ettiği yapılandırma türünü, ihtiyaç duyduğu hizmetleri ve ayarlarda başvurulan türlerin tanımlarını bulun."
+  },
+  "tool-catalog": {
+    "title": "Araç adları, eklenti paketleri ve JSON şemaları",
+    "description": "Bir aracı adına göre arayıp hangi eklentinin sunduğunu bulun. Girdi şemasını, bağımlılıkları, diğer adları ve bildirilen yazma etkilerini inceleyin."
+  },
+  "persistence-catalog": {
+    "title": "Oturum olayı türleri ve kalıcılık şemaları",
+    "description": "Oturum kaydında kullanılan olay zarfını, veri türlerini ve şema parmak izlerini inceleyin. Olay ailesine göre çözümlenmiş türleri bulun."
+  },
+  "cordis-api.context": {
+    "title": "Cordis Context sembolleri ve hizmetlere erişim",
+    "description": "Kök bağlam, etki tanılama, dinleyici filtreleme ve yalıtım sembollerini bulun. Hizmet deposunu ve mixin API’lerini inceleyin."
+  },
+  "cordis-api.events": {
+    "title": "Cordis olayları için EventOptions ve DispatchMode",
+    "description": "ctx.on() ve ctx.once() seçeneklerini inceleyin. emit, parallel, serial, bail ve waterfall yöntemlerinin bekleme ve durdurma koşullarını karşılaştırın."
+  },
+  "cordis-api.fiber": {
+    "title": "Cordis Fiber API’si ve yaşam döngüsü etkileri",
+    "description": "Çalışan eklentinin Fiber örneğini, bağlamını, ayarlarını ve bağımlılıklarını inceleyin. Etki meta verilerini, temizleme işlevlerini ve hataları bulun."
+  },
+  "cordis-api.registry": {
+    "title": "Cordis’te Plugin ve Inject türleri",
+    "description": "Eklenti giriş noktalarını ve Inject türünün dizi ile nesne biçimlerini karşılaştırın. Bağımlılıklarda araya girme ayarlarının nasıl yapıldığını inceleyin."
+  },
+  "cordis-api.service": {
+    "title": "Cordis Service API’si ve statik semboller",
+    "description": "Başlatma, kullanılabilirlik, çağrılabilir örnekler ve meta veriler için Service anahtarlarını bulun. Her anahtarın ne zaman kullanıldığını inceleyin."
+  },
+  "cordis-api.inherited": {
+    "title": "Cordis bağlamının devraldığı üyeler ve olaylar",
+    "description": "Çekirdek, yükleyici, sıcak modül değişimi ve zamanlayıcıdan devralınan Cordis bağlamı üyelerini ve her olayın ne zaman tetiklendiğini inceleyin."
+  },
+  "cookbook.adding-a-package": {
+    "title": "Depoya çalışma alanı paketi ekleme",
+    "description": "Paket yapısını seçin, dosyaları oluşturun ve paketi kök ayarlara kaydedin. README gereksinimlerini, eklenti meta verilerini ve doğrulama adımlarını inceleyin."
+  },
+  "cookbook.adding-a-tool": {
+    "title": "Araç geliştirme ve yürütme sözleşmesini doğrulama",
+    "description": "execute() yöntemini uygulayın, uzun süren işleri yönetin ve istemcilerin sonuçları nasıl göstereceğini belirleyin. Yürütme ilkesini kontrol edip aracı sınayın."
+  },
+  "cookbook.adding-an-llm-adapter": {
+    "title": "LLM sağlayıcısı için bağdaştırıcı kaydı ve doğrulama",
+    "description": "TypeScript örneğiyle bağdaştırıcıyı kaydedin. Akış protokolü koşullarını, model meta verilerini ve ayrıştırma ile aktarım arasındaki sınırı inceleyin."
+  },
+  "cookbook.adding-a-settings-card": {
+    "title": "Eklenti sayfasına düzenlenebilir ayarlar ekleme",
+    "description": "Anlık güncellenen alanları tanımlayıp eklentiyi oluşturun. Yeniden başlatınca ayarların korunduğunu doğrulayın. Başka bir eklentinin sayfasına denetim ekleyin."
+  },
+  "cookbook.extension-cookbook": {
+    "title": "Harness uzantısı için eklenti yapısı seçme",
+    "description": "Araç, izin kancası, arayüz bileşeni, dış protokol sürücüsü ve kod incelemesi uzantısı örneklerini karşılaştırıp özelliğinize uygun eklenti yapısını seçin."
+  },
+  "public-deployments": {
+    "title": "Web arayüzünü ters proxy arkasında yayımlama",
+    "description": "Genel URL’yi ve güvenilen ana makineleri ayarlayın. Proxy’nin bağlama yollarını, WebSocket geçişlerini, çerezleri ve TLS’yi nasıl işlediğini inceleyin."
+  },
+  "desktop-uninstall-cleanup": {
+    "title": "macOS veya Windows’ta DSH Desktop’ı kaldırma",
+    "description": "Uygulamayı ve dsh komutunun kaydını kaldırın. İsteğe bağlı temizleme betiklerini çalıştırmadan önce hangi verilerin kalıcı olarak silineceğini kontrol edin."
+  },
+  "session-control": {
+    "title": "Ajan oturumları arasında mesaj gönderme",
+    "description": "Web profilinde session_send_message özelliğini açın, hedef oturumu kimliğiyle seçin ve mesajın gelen kutusuna eklendiğini message_id ile doğrulayın."
+  },
+  "plugin-market": {
+    "title": "Dizinden eklenti bulma ve kurma",
+    "description": "Discover sekmesini etkinleştirin, eklenti demetlerine göz atın ve dizinden birini kurun. Referans oluşturucuyla bir JSON dizini oluşturup yayımlayın."
+  },
+  "subsystems.ptc-runtime": {
+    "title": "PTC programları ve ana makine işlevleri",
+    "description": "PTC isteğinde sağlayıcı seçimini ve yürütmeyi izleyin. Ana makine işlevlerinin programa genel işlev olarak sunulmasını, çıktı ve hata bildirimlerini inceleyin."
+  },
+  "subsystems.client-resources": {
+    "title": "Web istemcisinde kaynak adresleri ve sağlayıcılar",
+    "description": "Kaynak protokolü için sağlayıcı kaydedin ve yuva bileşeninde useResource ile değerleri okuyun. İstemcilerin kaynakları tutup bırakma biçimini inceleyin."
+  },
+  "subsystems.sidebar-right": {
+    "title": "Sağ kenar çubuğunda sekmeler ve kaynaklarda gezinme",
+    "description": "Sekme türü kaydedin, adresle bir kaynak açın ve oturumun sağ kenar çubuğunda belge gösterin. Workspace Files özelliğinin bu alanı nasıl kullandığını inceleyin."
+  },
+  "experimental-persistence-catalog": {
+    "title": "Oturum günlüğündeki deneysel eklenti kayıtları",
+    "description": "Deneysel paketlere ait PluginRecordMap bildirimlerini bulun. Bu kayıtların biçim geçişleriyle ve kalıcılık şemalarının parmak izleriyle ilişkisini inceleyin."
+  },
+  "cookbook.contributing-system-messages": {
+    "title": "Eklentiden sistem talimatları ekleme",
+    "description": "Talimatları ctx.systemPrompt.section() ile adlandırıp kaydedin, kapsam seçin ve metni güncelleyin. Ajanın bölümleri ne zaman ekleyip çıkardığını inceleyin."
+  },
+  "deepseek-chat-import": {
+    "title": "DeepSeek hesabından veya ZIP’ten sohbet aktarma",
+    "description": "Genel ayarlarda içe aktarma yöntemini seçin, hangi mesajların aktarılacağını kontrol edin ve içe aktarılan konuşmaya sohbet modunda devam edin."
+  },
+  "computer-use": {
+    "title": "Masaüstü görevleri için bilgisayar kullanımını açma",
+    "description": "Bilgisayar kullanımını açıp kapatın, ajana görev verin ve tercihleri ayarlayın. Kaynak koddan derleme için gereken izinleri ve mevcut sınırlamaları inceleyin."
+  },
+  "computer-use-mcp": {
+    "title": "MCP istemcisini bilgisayar kullanımına bağlama",
+    "description": "dsh komutunu kurun, sistem izinlerini verin ve MCP istemcisini masaüstü araçlarını kullanacak şekilde ayarlayın. Araçları ve ortam değişkenlerini kontrol edin."
+  },
+  "subsystems.computer-use": {
+    "title": "Bilgisayar kullanımı ve MCP ile masaüstü paylaşımı",
+    "description": "Sağlayıcıları, yaşam sürelerini ve platform gereksinimlerini karşılaştırın. Masaüstü araçlarının başka bir MCP istemcisine nasıl sunulduğunu inceleyin."
+  },
+  "desktop-download": {
+    "title": "DeepSeek Harness Desktop’ı macOS ve Windows için indirin",
+    "description": "Apple silicon işlemcili Mac veya 64 bit Windows için önizlemeyi indirin. Eklenti yöneticisini ve araç çağrılarının zaman çizelgesini inceleyin."
+  }
+}

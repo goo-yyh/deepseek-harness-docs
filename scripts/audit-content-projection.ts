@@ -1,3 +1,5 @@
+import { readSearchCopy } from './search-metadata.ts'
+import locales from '../config/docs-locales.json'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import {
@@ -23,7 +25,7 @@ interface ProjectionOutput {
 
 interface ProjectionLock {
   upstream_commit: string
-  hashes: Record<'source_segments' | 'content_map' | 'navigation' | 'seo_metadata' | 'redirects', string>
+  hashes: Record<'source_segments' | 'content_map' | 'navigation' | 'seo_metadata' | 'search_translations' | 'redirects', string>
 }
 
 const repoRoot = resolve(import.meta.dirname, '..')
@@ -41,6 +43,8 @@ const lockedInputs = {
   content_map: contentMap,
   navigation,
   seo_metadata: seo,
+  search_translations: Object.fromEntries(locales.filter(x => x.source === 'en-US')
+    .map(({ locale }) => [locale, readSearchCopy(locale)])),
   redirects: readJson<unknown>(resolve(repoRoot, 'config/redirects.json')),
 }
 if (projectionLock.upstream_commit !== manifest.upstream_commit) {

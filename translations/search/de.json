@@ -1,0 +1,414 @@
+{
+  "menu.start": {
+    "title": "Einstieg in die Weboberfläche und das SDK",
+    "description": "Richten Sie Modell und Arbeitsbereich ein, importieren Sie Chats oder planen Sie Erinnerungen. Hier finden Sie auch den Einstieg ins Python SDK."
+  },
+  "menu.concepts": {
+    "title": "Cordis-Plugins im Lebenszyklus eines Agenten",
+    "description": "Verfolgen Sie einen Agentenschritt vom Modellaufruf bis zur Tool-Ausführung und erfahren Sie, wie Cordis-Dienste und Ereignisse zusammenspielen."
+  },
+  "menu.build": {
+    "title": "Plugins, Tools und LLM-Adapter entwickeln",
+    "description": "Erweitern Sie ein lokales Plugin um ein Tool, prüfen Sie die Konfiguration, erstellen Sie ein Paket und binden Sie einen LLM-Anbieter an."
+  },
+  "menu.runtime": {
+    "title": "So funktioniert die Agentenlaufzeit",
+    "description": "Verfolgen Sie Modellanfragen und Tool-Aufrufe einer Sitzung. Hier finden Sie die APIs für Arbeitsbereiche, Skills, Berechtigungen und Web Client."
+  },
+  "menu.api": {
+    "title": "Cordis-API und Typkataloge von Harness",
+    "description": "Schlagen Sie Cordis-Schnittstellen, Konfigurationsfelder der Plugins, Tool-Schemas für das Modell und Ereignistypen im Sitzungsprotokoll nach."
+  },
+  "menu.examples": {
+    "title": "Beispiele für Plugins und Erweiterungen",
+    "description": "Anhand von Beispielen ergänzen Sie ein Tool, einen LLM-Adapter, eine Einstellungskarte oder eine Systemnachricht und registrieren ein Workspace-Paket."
+  },
+  "quickstart": {
+    "title": "Erste Aufgabe in der Weboberfläche starten",
+    "description": "Geben Sie Ihren API key für DeepSeek ein, wählen Sie das Projektverzeichnis und starten Sie eine Sitzung. Sehen Sie, wann der Agent um Zustimmung bittet."
+  },
+  "providers": {
+    "title": "Modellanbieter und API-Schlüssel einrichten",
+    "description": "Richten Sie DeepSeek oder einen anderen Anbieter mit eigenem API-Endpunkt ein, wählen Sie ein Modell und prüfen Sie Verbindungsfehler."
+  },
+  "network-proxy": {
+    "title": "Proxy für den Befehl dsh einrichten",
+    "description": "Setzen Sie HTTP_PROXY und HTTPS_PROXY in der Shell oder im Harness-Verzeichnis. Legen Sie mit NO_PROXY fest, welche Hosts direkt erreichbar bleiben."
+  },
+  "python-sdk": {
+    "title": "Python SDK installieren und einen Agenten starten",
+    "description": "Installieren Sie deepseek-harness-sdk in einer isolierten Python-Umgebung. Führen Sie das Beispiel aus und wählen Sie Plugins für ein minimales Profil."
+  },
+  "github-review": {
+    "title": "Code-Reviews über GitHub-Webhooks starten",
+    "description": "Verbinden Sie Pull-Request-Ereignisse über experimentelle Plugins mit einem lokalen Arbeitsbereich und richten Sie die Review-Regel samt Endpunkt ein."
+  },
+  "mcp-memory": {
+    "title": "MCP server für das Agentengedächtnis anbinden",
+    "description": "Richten Sie den Anbieter über stdio oder Streamable HTTP ein. Prüfen Sie, ob der Agent gespeicherte Informationen in einer neuen Sitzung abrufen kann."
+  },
+  "basic": {
+    "title": "Harness-Plugin erstellen und laden",
+    "description": "Tragen Sie ein lokales Plugin in cordis.yml ein und geben Sie die benötigten Dienste an. Vergleichen Sie die drei Plugin-Formen und ihre Bereinigung."
+  },
+  "basic.tool": {
+    "title": "Mit defineTool ein Tool erstellen und aufrufen",
+    "description": "Schreiben Sie ein Begrüßungstool in einem TypeScript-Plugin. Geben Sie die erforderliche Eingabe an, registrieren Sie es mit ctx.tools und rufen Sie es auf."
+  },
+  "basic.config": {
+    "title": "Plugin-Konfiguration mit Schemastery prüfen",
+    "description": "Definieren Sie den Typ Config, sein Schema und Standardwerte. Prüfen Sie ungültige Eingaben und das Verhalten bei einem Modulaustausch im laufenden Betrieb."
+  },
+  "basic.publish": {
+    "title": "Plugin als Paket in einem Profil installieren",
+    "description": "Vergleichen Sie die Manifeste von Bundle und Profil. Prüfen Sie die Ladereihenfolge und den Einfluss von Build-Skripten bei der Installation von GitHub."
+  },
+  "framework": {
+    "title": "Zustände und Bereinigung von Cordis-Plugins",
+    "description": "Verfolgen Sie ein Plugin von ausstehenden Abhängigkeiten bis zur Freigabe. Erfahren Sie, wie Cordis verschachtelte Kontexte, Effekte und Hot Reload verwaltet."
+  },
+  "framework.service": {
+    "title": "Cordis-Dienste bereitstellen und nutzen",
+    "description": "Registrieren Sie einen benannten Dienst im Kontext. Deklarieren Sie abhängige Plugins und isolieren Sie Dienstinstanzen für verschiedene Verbraucher."
+  },
+  "framework.events": {
+    "title": "Cordis-Ereignisse auslösen und empfangen",
+    "description": "Wählen Sie den Verteilungsmodus und erstellen Sie ein Protokollierungsplugin mit typisierten Listenern. Vergleichen Sie Cordis-Ereignisse mit Sitzungseinträgen."
+  },
+  "practice": {
+    "title": "Dienste mit austauschbaren Anbietern entwerfen",
+    "description": "Trennen Sie am Beispiel von Bash Dienstdefinition, Anbieter und Verbraucher. Entscheiden Sie, welche Rollen sich ein Paket teilen können."
+  },
+  "practice.llm-adapter": {
+    "title": "LLM-Adapter für Streaming implementieren",
+    "description": "Erweitern Sie LlmAdapter, setzen Sie GenerateOptions in Anfragen um und liefern Sie StreamChunk-Ereignisse. Konfigurieren Sie den Adapter in cordis.yml."
+  },
+  "practice.dynamic-cordis": {
+    "title": "Einem laufenden Agenten MCP-Tools hinzufügen",
+    "description": "Installieren Sie im Modus Creator ein MCP-Client-Bundle. Prüfen Sie die aktiven Tools der aktuellen Sitzung und testen Sie die Verbindung per Ping."
+  },
+  "cordis-tutorial": {
+    "title": "Cordis-Tutorial für TypeScript-Plugins",
+    "description": "Richten Sie ein lokales Cordis-Projekt ein. In sieben Kapiteln gelangen Sie vom ersten Plugin zum Harness-Tool, ganz ohne API-Schlüssel für ein Modell."
+  },
+  "cordis-tutorial.01-first-plugin": {
+    "title": "Das erste Cordis-Plugin schreiben und ausführen",
+    "description": "Schreiben Sie ein TypeScript-Plugin, das einen Gruß ausgibt, und laden Sie es in eine Cordis-App. Vergleichen Sie die drei Exportvarianten für Plugins."
+  },
+  "cordis-tutorial.02-lifecycle-and-effects": {
+    "title": "Effekte und Ressourcen in Cordis verwalten",
+    "description": "Registrieren Sie einen Timer mit ctx.effect(), geben Sie eine Aufräumfunktion zurück und verfolgen Sie die Zustände der Plugin-Fiber."
+  },
+  "cordis-tutorial.03-services": {
+    "title": "Typisierten Dienst in ein Cordis-Plugin einbinden",
+    "description": "Ergänzen Sie Context um den Typ des Begrüßungsdienstes und nutzen Sie inject. Prüfen Sie den Einfluss optionaler und erforderlicher Abhängigkeiten beim Laden."
+  },
+  "cordis-tutorial.04-events": {
+    "title": "Cordis-Event-Listener in TypeScript erstellen",
+    "description": "Entwickeln Sie einen Dienst, der Änderungen zählt und Listener benachrichtigt. Mit waterfall können Sie einen Aufruf verändern oder abbrechen."
+  },
+  "cordis-tutorial.05-config": {
+    "title": "Konfigurationsschema für ein Cordis-Plugin anlegen",
+    "description": "Legen Sie Gruß und Empfängerliste mit Schemastery fest. Testen Sie ungültige Werte, flüchtige Felder und berechnete Einstellungen."
+  },
+  "cordis-tutorial.06-composition-and-hmr": {
+    "title": "Cordis-Plugins kombinieren und Hot Reload aktivieren",
+    "description": "Vergeben Sie stabile IDs, gruppieren Sie Plugins und isolieren Sie Dienste in cordis.yml. Testen Sie Hot Reload und prüfen Sie Ladefehler."
+  },
+  "cordis-tutorial.07-into-the-harness": {
+    "title": "Harness-Tool und Beobachter in Cordis ausführen",
+    "description": "Registrieren Sie ein Begrüßungstool und ein Beobachter-Plugin in einer Cordis-App. Führen Sie beide aus und prüfen Sie, was ein vollständiger Agent ergänzt."
+  },
+  "cordis-primer": {
+    "title": "Cordis-Grundlagen für die Entwicklung mit Harness",
+    "description": "Lernen Sie Kontexte, Dienste und Effekte in Plugins kennen. Verfolgen Sie einen waterfall-Aufruf und lesen Sie die Konfiguration des Loaders."
+  },
+  "subsystems.core": {
+    "title": "Kernpakete und Zuständigkeiten für Agenten",
+    "description": "Ermitteln Sie, welche Pakete Agenten erstellen, Sitzungen verwalten und Tools registrieren. Verfolgen Sie Eingriffe und die Grenzen einzelner Schritte."
+  },
+  "subsystems.scope": {
+    "title": "Registrierungen und Ereignisse nach Gültigkeitsbereich",
+    "description": "Leiten Sie Ereignisse mit ScopeKey und scopeTarget anhand der Objektidentität weiter. Prüfen Sie, wie die Registry mehrere Ebenen verbindet."
+  },
+  "subsystems.session": {
+    "title": "Sitzungsereignisse, Nachrichtenverlauf und Abzweigungen",
+    "description": "Erfahren Sie, wie Modellnachrichten aus dem Ereignisprotokoll entstehen, wie Sitzungen verzweigen und wie der Grund für das Ende eines Schritts erfasst wird."
+  },
+  "subsystems.session-query": {
+    "title": "Sitzungen durchsuchen und Ereignisverlauf lesen",
+    "description": "Filtern Sie Sitzungen, blättern Sie durch Volltexttreffer und verfolgen Sie die Herkunft einer Sitzung. Lesen Sie Ereignisse oder den aktuellen Modellkontext."
+  },
+  "subsystems.session-reference": {
+    "title": "Dateien und Sitzungen in Prompts referenzieren",
+    "description": "Suchen Sie Dateien im Arbeitsverzeichnis und lösen Sie Sitzungsverweise auf. Prüfen Sie, wie der Resolver Nachrichten vorbereitet und Fehler meldet."
+  },
+  "subsystems.session-title": {
+    "title": "Wie Sitzungstitel entstehen und gespeichert werden",
+    "description": "Ermitteln Sie zu einer Titelversion die Nutzernachrichten, den Anbieter und die Modellanfrage. Lesen Sie den Titel aus dem Protokoll oder der Projektion."
+  },
+  "subsystems.session-projection": {
+    "title": "Sitzungsprojektionen und Änderungsfeed",
+    "description": "Registrieren Sie eine Projektion und bilden Sie ihren Zustand aus Ereignissen nach. Lesen Sie Momentaufnahmen und verfolgen Sie Änderungen über den Feed."
+  },
+  "subsystems.persistence": {
+    "title": "Sitzungsspeicher, Schreibzugriff und Wiederherstellung",
+    "description": "Lesen und ändern Sie Sitzungen mit SessionHandle. Prüfen Sie Speicherzeitpunkte, die Wiederaufnahme unterbrochener Schritte und kompatible Protokollformate."
+  },
+  "subsystems.spill": {
+    "title": "Tool-Ausgaben und Sitzungstexte auslagern",
+    "description": "Speichern Sie Text mit saveText und lesen Sie Speicherort, Abrufhinweis und Bytezahl aus. Unterscheiden Sie Eigentümer und Erzeuger der Daten."
+  },
+  "subsystems.session-telemetry": {
+    "title": "Sitzungstelemetrie, Freigabe und Schwärzung",
+    "description": "Vergleichen Sie die Live-Erfassung mit der Erfassung auf Abruf. Prüfen Sie den Freigabemodus des Backends und verfolgen Sie Daten über session-telemetry/record."
+  },
+  "subsystems.llm-streaming": {
+    "title": "LLM-Streaming, Nachrichtenblöcke und Wiederholungen",
+    "description": "Verfolgen Sie, wie aus StreamChunk-Ereignissen eine Assistentennachricht entsteht. Prüfen Sie Wiederholungsregeln, Fehlertypen und Token-Verbrauch."
+  },
+  "subsystems.token-meter": {
+    "title": "Token-Messung und Auslastung des Kontexts",
+    "description": "Lesen Sie TokenMeasurement für eine Protokollversion. Prüfen Sie die Ausgangsmessung, die Token-Zahlen je Bereich und die Auslastung des Kontexts."
+  },
+  "subsystems.system-prompt": {
+    "title": "Wie der System-Prompt zusammengestellt wird",
+    "description": "Prüfen Sie, welche Prompt-Abschnitte und Tool-Schemas dem Agenten im jeweiligen Gültigkeitsbereich zur Verfügung stehen und wie die Sitzung Änderungen erkennt."
+  },
+  "subsystems.compaction": {
+    "title": "Sitzungen komprimieren und Tool-Ergebnisse kürzen",
+    "description": "Verfolgen Sie die Zusammenfassung vom Protokoll bis zum Modell. Prüfen Sie, wie Bilder ausgelagert werden und was das Kürzen der Tool-Ergebnisse bewirkt."
+  },
+  "subsystems.tools": {
+    "title": "Tools registrieren und ausführen",
+    "description": "Legen Sie Ein- und Ausgaben fest, registrieren Sie eine ToolDefinition und begrenzen Sie geerbte Tools je Gültigkeitsbereich. Verfolgen Sie einen Tool-Aufruf."
+  },
+  "subsystems.shell": {
+    "title": "Bash-Ausführung und Shell-Umgebungen",
+    "description": "Verfolgen Sie eine Bash-Anfrage von der Einrichtung der Shell bis zur Ausführung. Prüfen Sie Ergebnisse, Hintergrundprozesse und Sandbox-Einstellungen."
+  },
+  "subsystems.subprocess": {
+    "title": "Unterprozesse starten, auslesen und beenden",
+    "description": "Ermitteln Sie ausführbare Dateien, richten Sie Standarddatenströme ein und erfassen Sie Ausgaben. Prüfen Sie, welche Prozesse ein Handle beenden kann."
+  },
+  "subsystems.terminal": {
+    "title": "Dauerhafte Terminalsitzungen und PTY-Ausgaben",
+    "description": "Senden Sie Eingaben und lesen Sie gespeicherte Ausgaben. Unterscheiden Sie eine Zeitüberschreitung vom Prozessende und ermitteln Sie den zuständigen Agenten."
+  },
+  "subsystems.jobs": {
+    "title": "Status, Ausgabe und Ereignisse von Hintergrundaufgaben",
+    "description": "Verfolgen Sie Aufgaben anhand der Sitzungsereignisse. Lesen Sie Fortschritt und gepufferte Ausgabe aus und prüfen Sie, welcher Agent Zugriff hat."
+  },
+  "subsystems.filesystem": {
+    "title": "Dateizugriff, Patches und Schutz vor veralteten Änderungen",
+    "description": "Prüfen Sie, wie Anbieter Pfade auflösen, Patches anwenden und Änderungen an veralteten Versionen verhindern. Verfolgen Sie den Zugriff auf Dateien."
+  },
+  "subsystems.lsp": {
+    "title": "Mit dem Language Server Protocol im Code navigieren",
+    "description": "Suchen Sie Definitionen, Verweise und Implementierungen. Vergleichen Sie die Cursorposition mit den bei null beginnenden UTF-16-Koordinaten von LSP."
+  },
+  "subsystems.web": {
+    "title": "Websuche, Seitenabruf und Anbieterauswahl",
+    "description": "Vergleichen Sie Suchanfragen mit Seitenabrufen. Prüfen Sie, wie ctx.web einen Anbieter auswählt und welche Netzwerkrichtlinien beim Abruf einer URL gelten."
+  },
+  "subsystems.skills": {
+    "title": "Skills finden, priorisieren und laden",
+    "description": "Prüfen Sie die lokale Suchreihenfolge und wie ctx.skills mit gleichen Namen bei mehreren Anbietern umgeht. Erfahren Sie, wie Sitzungen Skill-Definitionen laden."
+  },
+  "subsystems.subagent": {
+    "title": "Subagenten starten und Ergebnisse abrufen",
+    "description": "Starten Sie einen Subagenten, wählen Sie das Modell und tauschen Sie Nachrichten aus. Prüfen Sie Unterbrechungen, untergeordnete Agenten und SubagentProvider."
+  },
+  "subsystems.approval": {
+    "title": "Benutzerfreigaben und Audit-Ereignisse",
+    "description": "Verfolgen Sie eine Freigabeanfrage von der Sitzungsrichtlinie bis zur Entscheidung. Ordnen Sie Audit-Ereignisse über die Anfrage-ID zu."
+  },
+  "subsystems.permission-presets": {
+    "title": "Voreinstellungen für Sandbox und Freigaben",
+    "description": "Vergleichen Sie workspace-write und danger-full-access. Prüfen Sie, wann ein Profil als benutzerdefiniert gilt und wie die Sitzung Änderungen erfasst."
+  },
+  "subsystems.sandbox": {
+    "title": "Prozess-Sandbox und Durchsetzung von Richtlinien",
+    "description": "Vergleichen Sie Dateisystembeschränkungen und prüfen Sie die Richtlinie eines Aufrufs. Erfahren Sie, wie das Backend Befehle kapselt und Fehler meldet."
+  },
+  "subsystems.plan": {
+    "title": "Planungsmodus, ausstehende Auswahl und Wiederaufnahme",
+    "description": "Verfolgen Sie die Auswahl mit /plan bis zum nächsten akzeptierten Schritt. Prüfen Sie, wie das Protokoll den Modus festhält und wie der Agent ihn verlässt."
+  },
+  "subsystems.user-questions": {
+    "title": "Agentenfragen, Antwortoptionen und Zeitlimits",
+    "description": "Erstellen Sie eine Frage mit Optionen. Prüfen Sie das Antwortformat und erfahren Sie, wie der Dienst Zeitlimits und späte Antworten behandelt."
+  },
+  "subsystems.commands": {
+    "title": "Benutzerbefehle registrieren und auswerten",
+    "description": "Registrieren Sie einen Befehl mit Eingabehinweisen und Regeln für Anhänge. Verfolgen Sie Erkennung, Analyse und Ausführung bis zum Ergebnis."
+  },
+  "subsystems.goal": {
+    "title": "Sitzungsziele, Änderungen und Fortsetzung der Arbeit",
+    "description": "Ermitteln Sie Ziel und Version über die ID. Prüfen Sie, wie die Laufzeit Änderungen erfasst, die Phase meldet und die Wiederaufnahme der Arbeit steuert."
+  },
+  "subsystems.schedule": {
+    "title": "Erinnerungen in einer Sitzung planen und zustellen",
+    "description": "Prüfen Sie, wie Aufgaben gespeichert und verpasste Ausführungen behandelt werden. Vergleichen Sie feste Intervalle, Kalenderregeln, cron und RRULE."
+  },
+  "subsystems.web-server": {
+    "title": "Routen und Anfrageverarbeitung im HTTP-Server",
+    "description": "Registrieren Sie exakte Routen oder Präfixe, konfigurieren Sie den Listener und verfolgen Sie, wie der Handler die Antwort bis zum Abschluss verwaltet."
+  },
+  "subsystems.web-client": {
+    "title": "Start, Datenfluss und erneute Verbindung des Webclients",
+    "description": "Verfolgen Sie den Browserstart vom Startgraphen des Hosts bis zu React. Prüfen Sie Fernaufrufe, Aktualisierungen des Clientmodells und den Verbindungsaufbau."
+  },
+  "subsystems.client-modules": {
+    "title": "Client-Module finden und im Browser laden",
+    "description": "Verfolgen Sie Starteinträge vom Node-Prozess bis zum Browser. Erfahren Sie, wie der Host Module erkennt, den WebBootGraph erstellt und Bundles ausliefert."
+  },
+  "subsystems.slots": {
+    "title": "Slots und Oberflächenerweiterungen im Webclient",
+    "description": "Definieren Sie Gültigkeitsbereich, Eingabeeigenschaften und Kardinalität eines Slots. Prüfen Sie die Anzeige von Unterelementen und das Entfernen von Beiträgen."
+  },
+  "subsystems.conversation": {
+    "title": "Gesprächsverlauf aus Sitzungsereignissen aufbauen",
+    "description": "Verfolgen Sie, wie der Webclient Ereignisse gruppiert und für den Chat aufbereitet. Prüfen Sie, was sich beim erneuten Abspielen früherer Ereignisse ändert."
+  },
+  "subsystems.typert": {
+    "title": "Typert-Fernaufrufe über das Host-Gateway",
+    "description": "Ordnen Sie einem Hostobjekt seine Transportkennung zu, deklarieren Sie eine entfernte Methode und verfolgen Sie den Aufruf über das Typert-Gateway."
+  },
+  "subsystems.storage": {
+    "title": "Speicher-Backends und versionierte Domänen",
+    "description": "Registrieren Sie ein Speicher-Backend und öffnen Sie eine versionierte Domäne. Prüfen Sie, wie ctx.storage und ctx.storageDomain Änderungen melden."
+  },
+  "subsystems.workspace": {
+    "title": "Workspace-IDs, Verzeichnisse und angeheftete Sitzungen",
+    "description": "Erfahren Sie, wie die Registry Verzeichnisse einem Workspace zuordnet, wie der Controller den Standard-Workspace einrichtet und angeheftete Sitzungen verwaltet."
+  },
+  "subsystems.settings": {
+    "title": "Einstellungsformulare, Live-Änderungen und Modellkatalog",
+    "description": "Finden Sie das Formular einer Plugin-Instanz, vergleichen Sie update, replace und mutate und rufen Sie die verfügbaren Modelle nach Anbieter ab."
+  },
+  "subsystems.credentials": {
+    "title": "Anmeldedaten auflösen und aktualisieren",
+    "description": "Rufen Sie Anmeldedaten nach Namen ab, prüfen Sie die Quelle ohne Offenlegung des Werts und verfolgen Sie Änderungen nach Anbieterupdates."
+  },
+  "reference": {
+    "title": "Agentenarchitektur und Anwendungsstart",
+    "description": "Verfolgen Sie den Start von Cordis-Profilen und Bundles bis zum Modellaufruf. Ordnen Sie Tools, Sitzungsereignisse und neue Funktionen in die Architektur ein."
+  },
+  "api-gateway": {
+    "title": "So stellt das API-Gateway entfernte Methoden bereit",
+    "description": "Prüfen Sie, wie Remote und RemoteScope Hostmethoden für den Client auswählen. Verfolgen Sie Typgenerierung, Aufrufe und den Fallback während der Entwicklung."
+  },
+  "config-catalog": {
+    "title": "Plugin-Konfigurationsfelder nach Paket",
+    "description": "Schlagen Sie nach, welchen Konfigurationstyp ein Paket in cordis.yml akzeptiert, welche Dienste es einbindet und wo die referenzierten Typen definiert sind."
+  },
+  "tool-catalog": {
+    "title": "Tool-Namen, Pakete und JSON-Schemas",
+    "description": "Finden Sie über den Tool-Namen das zugehörige Plugin. Prüfen Sie Eingabeschema, Abhängigkeiten, alternative Namen und deklarierte Schreibzugriffe."
+  },
+  "persistence-catalog": {
+    "title": "Ereignistypen und Schemas der Sitzungspersistenz",
+    "description": "Prüfen Sie Ereignishülle, Nutzdatentypen und Schema-Fingerabdrücke für gespeicherte Sitzungen. Schlagen Sie aufgelöste Typen je Ereignisfamilie nach."
+  },
+  "cordis-api.context": {
+    "title": "Symbole von Context und Zugriff auf Cordis-Dienste",
+    "description": "Finden Sie die Symbole für Stammkontext, Effektdiagnose, Listener-Filter und Isolation. Prüfen Sie die APIs für Dienstspeicher und Mixins."
+  },
+  "cordis-api.events": {
+    "title": "EventOptions und DispatchMode in Cordis",
+    "description": "Prüfen Sie die Optionen von ctx.on() und ctx.once(). Vergleichen Sie, wann emit, parallel, serial, bail und waterfall auf Listener warten oder abbrechen."
+  },
+  "cordis-api.fiber": {
+    "title": "Cordis-API für Fiber und Lebenszykluseffekte",
+    "description": "Prüfen Sie Kontext, Konfiguration und Abhängigkeiten der Fiber-Instanz eines Plugins. Finden Sie Effektmetadaten, Aufräumfunktionen und Validierungsfehler."
+  },
+  "cordis-api.registry": {
+    "title": "Die Cordis-Typen Plugin und Inject",
+    "description": "Vergleichen Sie Plugin-Einstiegspunkte sowie Array- und Objektform von Inject. Prüfen Sie, wie eine Abhängigkeit die Intercept-Konfiguration festlegt."
+  },
+  "cordis-api.service": {
+    "title": "Cordis-API für Service und statische Symbole",
+    "description": "Prüfen Sie, wann Cordis die einzelnen Service-Schlüssel für Initialisierung, Verfügbarkeit, aufrufbare Instanzen und Metadaten einsetzt."
+  },
+  "cordis-api.inherited": {
+    "title": "Geerbte Mitglieder von ctx und Ereignisse in Cordis",
+    "description": "Prüfen Sie, was der Kontext von Cordis-Kern, Loader, Hot Module Replacement und Timer erbt und wann die einzelnen Ereignisse ausgelöst werden."
+  },
+  "cookbook.adding-a-package": {
+    "title": "Ein Workspace-Paket zum Repository hinzufügen",
+    "description": "Erstellen Sie die Paketdateien und registrieren Sie das Paket in der Stammkonfiguration. Prüfen Sie Aufbau, README-Vorgaben, Plugin-Metadaten und Validierung."
+  },
+  "cookbook.adding-a-tool": {
+    "title": "Ausführungsvertrag eines Tools implementieren und prüfen",
+    "description": "Implementieren Sie execute(), behandeln Sie lange Aufgaben und legen Sie die Ergebnisanzeige fest. Prüfen Sie die Ausführungsrichtlinie und testen Sie das Tool."
+  },
+  "cookbook.adding-an-llm-adapter": {
+    "title": "Adapter für einen LLM-Anbieter registrieren und prüfen",
+    "description": "Registrieren Sie einen Adapter anhand des TypeScript-Beispiels. Prüfen Sie Streaming-Protokoll, Modellmetadaten und die Trennung von Parsing und Transport."
+  },
+  "cookbook.adding-a-settings-card": {
+    "title": "Bearbeitbare Einstellungen auf einer Plugin-Seite ergänzen",
+    "description": "Definieren Sie zur Laufzeit änderbare Felder und prüfen Sie die Werte nach dem Neustart. Ergänzen Sie ein Bedienelement auf der Seite eines anderen Plugins."
+  },
+  "cookbook.extension-cookbook": {
+    "title": "Das passende Plugin-Muster für eine Erweiterung wählen",
+    "description": "Vergleichen Sie Beispiele für Tools, Berechtigungsprüfungen, UI-Erweiterungen, Treiber für externe Protokolle und Plugins für Code-Reviews."
+  },
+  "public-deployments": {
+    "title": "Weboberfläche hinter einem Reverse Proxy veröffentlichen",
+    "description": "Konfigurieren Sie die öffentliche URL und vertrauenswürdige Hosts. Prüfen Sie, wie der Proxy Einhängepfade, WebSocket-Upgrades, Cookies und TLS behandelt."
+  },
+  "desktop-uninstall-cleanup": {
+    "title": "DSH Desktop unter macOS oder Windows deinstallieren",
+    "description": "Entfernen Sie die App und die Registrierung des Befehls dsh. Prüfen Sie vorab, welche lokalen Daten die optionalen Bereinigungsskripte dauerhaft löschen."
+  },
+  "session-control": {
+    "title": "Nachrichten zwischen Agentensitzungen senden",
+    "description": "Aktivieren Sie session_send_message im Webprofil. Geben Sie die Sitzungs-ID an und prüfen Sie, was message_id über den Eingang der Nachricht aussagt."
+  },
+  "plugin-market": {
+    "title": "Plugins über einen Index finden und installieren",
+    "description": "Installieren Sie mit Discover ein Plugin-Bundle aus einem Index. Erstellen Sie mit dem Referenzgenerator einen JSON-Index und veröffentlichen Sie ihn."
+  },
+  "subsystems.ptc-runtime": {
+    "title": "PTC-Programme ausführen und Hostfunktionen einbinden",
+    "description": "Verfolgen Sie eine PTC-Anfrage bis zur Ausführung. Prüfen Sie, wie Hostfunktionen global verfügbar werden und wie die Laufzeit Ausgaben und Fehler meldet."
+  },
+  "subsystems.client-resources": {
+    "title": "Ressourcenadressen und Anbieter im Webclient",
+    "description": "Registrieren Sie einen Protokollanbieter und lesen Sie Werte mit useResource in einer Slot-Komponente. Prüfen Sie, wie der Client Ressourcen hält und freigibt."
+  },
+  "subsystems.sidebar-right": {
+    "title": "Tabs und Ressourcen in der rechten Seitenleiste",
+    "description": "Registrieren Sie einen Tab-Typ und öffnen Sie Ressourcen über ihre Adresse. Sehen Sie, wie Dokumente und Workspace Files dieselbe Seitenleiste nutzen."
+  },
+  "experimental-persistence-catalog": {
+    "title": "Einträge experimenteller Plugins im Sitzungsprotokoll",
+    "description": "Finden Sie die PluginRecordMap-Deklarationen experimenteller Pakete und prüfen Sie ihren Bezug zu Formatmigrationen und Fingerabdrücken der Persistenzschemas."
+  },
+  "cookbook.contributing-system-messages": {
+    "title": "Systemanweisungen aus einem Plugin hinzufügen",
+    "description": "Registrieren Sie mit ctx.systemPrompt.section() einen Abschnitt. Legen Sie seinen Gültigkeitsbereich fest und prüfen Sie, wann der Agent ihn einbindet."
+  },
+  "deepseek-chat-import": {
+    "title": "Chats aus einem DeepSeek-Konto oder einer ZIP-Datei importieren",
+    "description": "Wählen Sie die Importmethode in den allgemeinen Einstellungen. Prüfen Sie, welche Nachrichten übernommen werden, und führen Sie das Gespräch im Chatmodus fort."
+  },
+  "computer-use": {
+    "title": "Computersteuerung für Desktop-Aufgaben aktivieren",
+    "description": "Aktivieren Sie die Computersteuerung, stellen Sie dem Agenten eine Aufgabe und passen Sie Optionen an. Prüfen Sie Grenzen und Rechte für eigene Builds."
+  },
+  "computer-use-mcp": {
+    "title": "MCP-Client mit der Computersteuerung verbinden",
+    "description": "Installieren Sie den Befehl dsh, erteilen Sie Systemrechte und richten Sie den MCP-Client ein. Prüfen Sie die verfügbaren Tools und Umgebungsvariablen."
+  },
+  "subsystems.computer-use": {
+    "title": "Anbieter für Computersteuerung und Desktop-Freigabe",
+    "description": "Vergleichen Sie Anbieter, Lebensdauer und Plattformanforderungen. Prüfen Sie, wie sich Desktop-Tools für einen anderen MCP-Client bereitstellen lassen."
+  },
+  "desktop-download": {
+    "title": "DeepSeek Harness Desktop für macOS oder Windows herunterladen",
+    "description": "Laden Sie die Vorabversion für Macs mit Apple-Chip oder für 64-Bit-Windows herunter. Prüfen Sie die Plugin-Verwaltung und den Zeitverlauf der Tool-Aufrufe."
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "menu.start": {
+    "title": "Web UI と SDK で始める DeepSeek Harness",
+    "description": "モデルとワークスペースを設定し、チャットを取り込む手順を紹介します。リマインダーの予約や Python SDK の使い方、GitHub とのレビュー連携も解説します。"
+  },
+  "menu.concepts": {
+    "title": "Cordis プラグインとエージェントのライフサイクル",
+    "description": "モデルの呼び出しからツールの実行まで、エージェントの 1 ターンを追いながら、Cordis のサービスとイベントが各プラグインをどうつなぐかを解説します。"
+  },
+  "menu.build": {
+    "title": "プラグインとツール、LLM アダプターの開発",
+    "description": "ローカルプラグインにツールを追加し、設定を検証します。プラグインをパッケージ化する手順と LLM プロバイダーへの接続方法も紹介します。"
+  },
+  "menu.runtime": {
+    "title": "エージェントのランタイムと実行の流れ",
+    "description": "セッションのイベントログからモデルへのリクエストやツール呼び出しをたどります。スキルや権限、Web クライアントの API も参照できます。"
+  },
+  "menu.api": {
+    "title": "Cordis API と Harness の型リファレンス",
+    "description": "Cordis のインターフェース、プラグイン別の設定項目、モデルに渡すツールのスキーマ、セッションログのイベント型を調べられます。"
+  },
+  "menu.examples": {
+    "title": "プラグインの実装例と機能の拡張方法",
+    "description": "ツールや LLM アダプター、設定カード、システムメッセージを追加する例と、ワークスペースに新しいパッケージを登録する手順を紹介します。"
+  },
+  "desktop-download": {
+    "title": "DeepSeek Harness デスクトップ版をダウンロード",
+    "description": "Apple シリコン搭載 Mac と 64 ビット版 Windows 向けのプレビュー版を入手できます。プラグイン管理画面やツール呼び出しの実行履歴も確認できます。"
+  },
+  "quickstart": {
+    "title": "Web UI で最初のタスクを実行する",
+    "description": "DeepSeek の API key を入力し、プロジェクトのディレクトリをワークスペースに指定します。新しいセッションを開始し、エージェントが承認を求める場面を確認します。"
+  },
+  "providers": {
+    "title": "モデルプロバイダーと API key の設定方法",
+    "description": "DeepSeek や他社のモデルを選び、独自の API エンドポイントを追加する手順を説明します。接続や設定に問題がある場合の確認項目も紹介します。"
+  },
+  "deepseek-chat-import": {
+    "title": "DeepSeek のアカウントや ZIP からチャットを取り込む",
+    "description": "一般設定でインポート方法を選び、移行できるメッセージを確認します。取り込んだ会話はチャットモードで再開できます。"
+  },
+  "network-proxy": {
+    "title": "dsh コマンドのプロキシ設定",
+    "description": "シェルや Harness のホームで HTTP_PROXY と HTTPS_PROXY を設定します。NO_PROXY で特定のホストを除外し、プロキシを経由する通信を確認します。"
+  },
+  "python-sdk": {
+    "title": "Python SDK をインストールしてエージェントを実行する",
+    "description": "独立した Python 環境に deepseek-harness-sdk をインストールしてサンプルを実行し、最小構成のプロファイルで読み込むプラグインを選びます。"
+  },
+  "github-review": {
+    "title": "GitHub の Webhook でコードレビューを開始する",
+    "description": "実験段階のプラグインで GitHub のプルリクエストをローカルのワークスペースに連携します。レビュー規則と専用エンドポイントを設定する手順を説明します。"
+  },
+  "mcp-memory": {
+    "title": "エージェントのメモリ用に MCP server を接続する",
+    "description": "stdio または Streamable HTTP でメモリプロバイダーを設定し、エージェントが記憶を保存して新しいセッションで呼び出せるかを確認します。"
+  },
+  "computer-use-mcp": {
+    "title": "MCP クライアントからデスクトップを操作する",
+    "description": "dsh コマンドをインストールし、システムの権限を付与して MCP クライアントを設定します。利用できる操作ツールと環境変数も確認できます。"
+  },
+  "basic": {
+    "title": "Harness プラグインの作成と読み込み",
+    "description": "ローカルプラグインを cordis.yml に登録してサービスへの依存関係を宣言します。3 つのプラグイン形式と Cordis の自動クリーンアップの仕組みを解説します。"
+  },
+  "basic.tool": {
+    "title": "defineTool でツールを作成して呼び出す",
+    "description": "TypeScript プラグインに挨拶用のツールを定義し、必須の入力を指定します。ctx.tools に登録してからプラグインを実行し、ツールを呼び出します。"
+  },
+  "basic.config": {
+    "title": "Schemastery でプラグイン設定を検証する",
+    "description": "Config 型とスキーマを定義し、既定値や無効な入力の扱いを確認します。設定変更時のホットモジュール置換の動作も説明します。"
+  },
+  "basic.publish": {
+    "title": "プラグインのパッケージ化とプロファイルへの導入",
+    "description": "バンドルとプロファイルのマニフェストを比較し、読み込み順を確認します。GitHub からインストールする際のビルドスクリプトの注意点も説明します。"
+  },
+  "framework": {
+    "title": "Cordis プラグインの状態遷移と終了処理",
+    "description": "依存関係を待つ状態から有効化、破棄までをたどります。入れ子のコンテキストとエフェクトの管理、ホットリロード時の動作も確認できます。"
+  },
+  "framework.service": {
+    "title": "Cordis サービスの提供と利用",
+    "description": "名前付きサービスをコンテキストに登録し、プラグインの依存関係を宣言します。利用側ごとにサービスのインスタンスを分離する方法も紹介します。"
+  },
+  "framework.events": {
+    "title": "Cordis イベントの発行と購読",
+    "description": "イベントの配信方法を選び、型付きリスナーを宣言してログ記録プラグインを作ります。セッション記録と Cordis イベントの違いも解説します。"
+  },
+  "practice": {
+    "title": "プロバイダーを差し替えられる機能の設計",
+    "description": "Bash を例に、サービスの定義、提供、利用という 3 つの役割を分けます。役割ごとにパッケージを分ける場合と共用できる場合を説明します。"
+  },
+  "practice.llm-adapter": {
+    "title": "ストリーミング対応 LLM アダプターの実装",
+    "description": "LlmAdapter を拡張し、GenerateOptions をプロバイダーへのリクエストに変換して StreamChunk を返します。登録と cordis.yml の設定も説明します。"
+  },
+  "practice.dynamic-cordis": {
+    "title": "実行中のエージェントに MCP ツールを追加する",
+    "description": "Creator モードで MCP クライアントのバンドルをインストールします。現在のセッションでツールが有効かを確認し、ping で接続をテストします。"
+  },
+  "cordis-tutorial": {
+    "title": "TypeScript で学ぶ Cordis プラグイン開発入門",
+    "description": "ローカル環境の準備から Harness ツールの実装まで、全 7 章で解説します。モデルの API key がなくても演習を進められます。"
+  },
+  "cordis-tutorial.01-first-plugin": {
+    "title": "初めての Cordis プラグインを作成して実行する",
+    "description": "挨拶を出力する TypeScript プラグインを作り、Cordis アプリに読み込みます。プラグインをエクスポートする 3 つの方法を比較します。"
+  },
+  "cordis-tutorial.02-lifecycle-and-effects": {
+    "title": "Cordis のエフェクト管理とリソース解放",
+    "description": "ctx.effect() でタイマーを登録し、後処理用の関数を返します。ファイバーの状態をたどり、Cordis が自動で管理するエフェクトを確認します。"
+  },
+  "cordis-tutorial.03-services": {
+    "title": "Cordis プラグインに型付きサービスを注入する",
+    "description": "挨拶用のサービスを作り、Context に型を追加して inject で利用します。必須と任意の依存関係が読み込みにどう影響するかも解説します。"
+  },
+  "cordis-tutorial.04-events": {
+    "title": "TypeScript で Cordis のイベントリスナーを作る",
+    "description": "変更を数えてリスナーに通知するサービスを作ります。配信モードを比較し、waterfall で結果を変換したり、処理を打ち切ったりする方法を学びます。"
+  },
+  "cordis-tutorial.05-config": {
+    "title": "Cordis プラグインの設定スキーマを作る",
+    "description": "Schemastery で挨拶文と挨拶する相手の一覧を設定し、無効な値を試します。揮発性フィールドや計算によって決まる設定値の扱いも解説します。"
+  },
+  "cordis-tutorial.06-composition-and-hmr": {
+    "title": "Cordis プラグインの組み合わせとホットリロード",
+    "description": "cordis.yml で固定 ID を割り当て、プラグインをグループ化してサービスを分離します。HMR を試し、読み込まれないプラグインの原因を調べます。"
+  },
+  "cordis-tutorial.07-into-the-harness": {
+    "title": "Cordis で Harness ツールと監視プラグインを実行する",
+    "description": "挨拶用ツールと監視用のプラグインを登録し、同じ Cordis アプリで動かします。エージェントを組み込むと何が加わるかも確認できます。"
+  },
+  "cordis-primer": {
+    "title": "Harness 開発者のための Cordis の基礎",
+    "description": "プラグインが使うコンテキスト、サービス、エフェクトの役割を説明します。イベントの配信モードや waterfall の流れ、ローダーの設定も確認できます。"
+  },
+  "subsystems.core": {
+    "title": "コアパッケージの役割とエージェントの管理",
+    "description": "エージェントの作成、セッションの管理、ツール登録を担う各パッケージを確認します。エージェントのハンドルを通じて、処理に介入するかどうかの判断やターンの区切りをたどります。"
+  },
+  "subsystems.scope": {
+    "title": "スコープ別の登録とイベントの振り分け",
+    "description": "ScopeKey と scopeTarget を使ってオブジェクトの同一性に基づきイベントを振り分けます。各スコープの登録をレジストリが統合する仕組みも解説します。"
+  },
+  "subsystems.session": {
+    "title": "セッションのイベント履歴と分岐の仕組み",
+    "description": "追記専用ログのイベントからモデルに渡すメッセージを組み立てる仕組みを説明します。セッションの分岐やターンの終了理由がどう記録されるかも確認できます。"
+  },
+  "subsystems.session-query": {
+    "title": "セッションの全文検索とイベント履歴の取得",
+    "description": "条件でセッションを絞り込み、検索結果をページごとに読み、分岐元をたどります。指定範囲のイベントや現在のモデルコンテキストも取得できます。"
+  },
+  "subsystems.session-reference": {
+    "title": "プロンプト内のファイル参照とセッション参照",
+    "description": "作業ディレクトリから候補ファイルを探し、別のセッションへの参照を解決します。リゾルバーがメッセージを準備し、エラーを報告する流れも説明します。"
+  },
+  "subsystems.session-title": {
+    "title": "セッションタイトルの生成と保存",
+    "description": "タイトルの改訂ごとに、元のユーザーメッセージやプロバイダー、モデルへのリクエストをたどります。ログやプロジェクションから最新のタイトルを取得できます。"
+  },
+  "subsystems.session-projection": {
+    "title": "セッションのプロジェクションと変更通知",
+    "description": "プロジェクションを登録し、イベントから状態を再構築します。スナップショットや概要を取得し、変更フィードで更新を追跡する手順を説明します。"
+  },
+  "subsystems.persistence": {
+    "title": "セッションの永続化と復旧、書き込みリース",
+    "description": "SessionHandle で保存済みセッションを読み書きします。書き出しのチェックポイント、中断したターンの復旧、ログ形式の互換性を確認できます。"
+  },
+  "subsystems.spill": {
+    "title": "ツール出力とセッションテキストのスピルストレージ",
+    "description": "saveText でテキストを保存し、返される保存先、取得のヒント、バイト数を確認します。データの所有者と生成元の情報の違いも説明します。"
+  },
+  "subsystems.session-telemetry": {
+    "title": "セッションのテレメトリ収集と共有、機密情報のマスク",
+    "description": "リアルタイム収集とオンデマンド収集を比較します。バックエンドの共有モードを確認し、session-telemetry/record でのレコードの処理を追います。"
+  },
+  "subsystems.llm-streaming": {
+    "title": "LLM ストリーミングとメッセージの構成、再試行",
+    "description": "StreamChunk イベントからアシスタントのメッセージを組み立てる過程を追います。アダプターの動作、再試行の条件、エラー種別、トークン使用量を調べられます。"
+  },
+  "subsystems.token-meter": {
+    "title": "トークン数の測定とコンテキストの使用状況",
+    "description": "指定したログのリビジョンに対応する TokenMeasurement を読み取り、測定の基準、項目別のトークン数、コンテキストの逼迫度を確認します。"
+  },
+  "subsystems.system-prompt": {
+    "title": "システムプロンプトの組み立てと変更検出",
+    "description": "スコープごとにエージェントが利用できるプロンプトの各セクションとツールのスキーマを確認し、セッションがシステム指示の変更を検出する仕組みを説明します。"
+  },
+  "subsystems.compaction": {
+    "title": "セッションのコンテキスト圧縮とツール結果の整理",
+    "description": "セッションログで圧縮処理をたどり、要約がモデルに届く仕組みを説明します。画像の退避やツール結果の削減で何が残るかも確認できます。"
+  },
+  "subsystems.tools": {
+    "title": "ツールの登録とスキーマ定義、実行の流れ",
+    "description": "ツールの入出力を定義して ToolDefinition を登録し、継承するツールをスコープ別に制限します。実行ポリシーの適用から結果の表示までをたどります。"
+  },
+  "subsystems.shell": {
+    "title": "Bash コマンドの実行とシェル環境",
+    "description": "環境の準備から Bash の実行仕様が決まるまでをたどります。フォアグラウンドの実行結果やバックグラウンドプロセス、サンドボックスの情報も確認できます。"
+  },
+  "subsystems.subprocess": {
+    "title": "サブプロセスの起動、入出力と終了",
+    "description": "実行ファイルを特定し、標準ストリームを設定して出力を取得します。プロセスハンドルが返す終了情報や停止できるプロセスの範囲も確認できます。"
+  },
+  "subsystems.terminal": {
+    "title": "永続ターミナルセッションと PTY の入出力",
+    "description": "ターミナルに入力を送り、保持された出力を読み取ります。待機のタイムアウトとプロセス終了の見分け方や、セッションの所有者を確認する方法も紹介します。"
+  },
+  "subsystems.jobs": {
+    "title": "バックグラウンドタスクの状態と出力、イベント",
+    "description": "セッションイベントを使ってタスクの登録から完了までを追跡します。進捗やバッファー内の出力、タスクにアクセスできるエージェントを確認できます。"
+  },
+  "subsystems.filesystem": {
+    "title": "ファイル操作とパッチ適用、書き込み時の保護",
+    "description": "プロバイダーがパスから対象ファイルを特定し、古い版に基づく編集を防いでパッチを適用する仕組みを説明します。ポリシーイベントからアクセス履歴もたどれます。"
+  },
+  "subsystems.lsp": {
+    "title": "LSP でコードの定義や参照を検索する",
+    "description": "定義、参照、実装、ホバー情報の取得方法を紹介します。ツールのカーソル位置と、LSP が使う 0 始まりの UTF-16 座標を比較できます。"
+  },
+  "subsystems.web": {
+    "title": "Web 検索とページ取得、プロバイダーの選択",
+    "description": "検索と取得のリクエストを比較し、ctx.web が利用可能なプロバイダーを選ぶ仕組みを説明します。URL からの取得時に適用されるネットワークポリシーも確認できます。"
+  },
+  "subsystems.computer-use": {
+    "title": "コンピューター操作のプロバイダーとデスクトップ共有",
+    "description": "各プロバイダーの登録期間や実行環境の要件を比較します。別の MCP クライアントにデスクトップ操作ツールを提供する方法も解説します。"
+  },
+  "subsystems.skills": {
+    "title": "スキルの検出順序と優先順位、定義の読み込み",
+    "description": "複数のプロバイダーに同名のスキルがある場合の ctx.skills の動作を説明します。ローカル検索の順序やセッションでの一覧取得、定義の読み込みも確認できます。"
+  },
+  "subsystems.subagent": {
+    "title": "サブエージェントの起動とメッセージ交換、結果の取得",
+    "description": "サブエージェントを起動してモデルを選び、メッセージをやり取りします。中断時の動作や子孫の記録、SubagentProvider の仕様も確認できます。"
+  },
+  "subsystems.approval": {
+    "title": "ユーザー承認のリクエストと監査イベント",
+    "description": "セッションのポリシーから承認の判断までを追います。リクエスト ID で監査イベントを照合し、呼び出し側が各結果を処理する方法を確認できます。"
+  },
+  "subsystems.permission-presets": {
+    "title": "サンドボックスと承認の権限プリセット",
+    "description": "workspace-write と danger-full-access の違いを比較します。プリセットが custom と判定される条件や、切り替えがセッションに記録される仕組みを説明します。"
+  },
+  "subsystems.sandbox": {
+    "title": "プロセスサンドボックスのモードと制限の適用",
+    "description": "ファイルシステムの制限を比較し、呼び出しごとのポリシーを確認します。バックエンドがコマンドをラップする仕組みや制限を適用できない場合のエラーも説明します。"
+  },
+  "subsystems.plan": {
+    "title": "プランモードの選択と状態の復元",
+    "description": "/plan での選択が、次に受理されたステップにどう反映されるかを追います。ログから状態を復元する方法とエージェントがモードを終了する流れも解説します。"
+  },
+  "subsystems.user-questions": {
+    "title": "エージェントの質問と回答の選択肢、タイムアウト",
+    "description": "選択肢付きの質問を作り、回答の形式を確認します。待機時間を過ぎて届く回答やタイムアウト、エラーをサービスがどう処理するかも解説します。"
+  },
+  "subsystems.commands": {
+    "title": "ユーザーコマンドの登録と入力の解析",
+    "description": "入力のヒントや添付ファイルのポリシーを指定してコマンドを登録します。コマンドの検出、入力の解析から呼び出し、結果の取得までをたどります。"
+  },
+  "subsystems.goal": {
+    "title": "セッションの目標管理と変更履歴、作業の再開",
+    "description": "ID とリビジョンで目標を追跡します。ランタイムが変更を記録し、目標の進行段階を通知して作業の再開を判断する仕組みを説明します。"
+  },
+  "subsystems.schedule": {
+    "title": "セッションのリマインダーと繰り返し設定",
+    "description": "固定間隔、カレンダー、cron、RRULE による指定を比べます。スケジューラーがタスクを保存し、実行時刻を過ぎた場合に対処して通知を届ける仕組みを説明します。"
+  },
+  "subsystems.web-server": {
+    "title": "HTTP サーバーのルートとリクエスト処理",
+    "description": "完全一致と前方一致のルートを登録し、リスナーを設定します。ハンドラーが応答の完了までどのように処理を管理するかも確認できます。"
+  },
+  "subsystems.web-client": {
+    "title": "Web クライアントの起動とデータの流れ、再接続",
+    "description": "ホストが用意する起動グラフから React の起動までをたどります。リモート呼び出し、クライアントモデルの更新、切断後の再接続の仕組みを説明します。"
+  },
+  "subsystems.client-modules": {
+    "title": "クライアントモジュールの検出とブラウザーへの読み込み",
+    "description": "ホストがモジュールを検出して WebBootGraph を構築し、バンドルを配信する流れを解説します。Node プロセスからブラウザーまで起動項目を追跡できます。"
+  },
+  "subsystems.slots": {
+    "title": "Web クライアントのスロットで UI を拡張する",
+    "description": "スロットにスコープ、入力プロパティ、項目数を指定します。親エントリが子スロットを描画する仕組みと、Cordis が破棄済みの項目を取り除く流れを説明します。"
+  },
+  "subsystems.conversation": {
+    "title": "会話の組み立てとセッションイベントの再生",
+    "description": "指定範囲のイベントを会話グループやチャット用データに変換する過程を追います。イベントの再生や過去の記録が Web クライアントの表示に及ぼす影響も説明します。"
+  },
+  "subsystems.typert": {
+    "title": "Typert のリモート呼び出しとホスト側ゲートウェイ",
+    "description": "ホストのオブジェクトに通信用の識別子を対応付け、リモートメソッドを宣言します。利用側から Typert ゲートウェイを経由する呼び出しの流れをたどります。"
+  },
+  "subsystems.storage": {
+    "title": "ストレージのバックエンドとドメインのバージョン管理",
+    "description": "バックエンドを登録し、バージョン付きドメインを宣言して開きます。ctx.storage と ctx.storageDomain の連携や変更の監視方法も説明します。"
+  },
+  "subsystems.workspace": {
+    "title": "ワークスペースの ID とディレクトリ、セッションのピン留め",
+    "description": "レジストリがディレクトリからワークスペースを特定する仕組みを説明します。既定のワークスペースの初期化とピン留めしたセッションの扱いも確認できます。"
+  },
+  "subsystems.settings": {
+    "title": "設定フォームの編集とモデルカタログの参照",
+    "description": "プラグインのインスタンスに対応するフォームを特定し、update、replace、mutate の動作を比較します。プロバイダー別に利用可能なモデルも取得できます。"
+  },
+  "subsystems.credentials": {
+    "title": "認証情報の参照解決と更新通知",
+    "description": "名前から認証情報を解決し、値を公開せずに取得元を調べる方法を説明します。プロバイダーが更新を確定した後の変更通知も受け取れます。"
+  },
+  "reference": {
+    "title": "DeepSeek Harness の起動とエージェントの構成",
+    "description": "Cordis のプロファイルとバンドルからモデルが応答するまでをたどります。ツール、セッションイベント、新しい機能がアーキテクチャのどこに位置するかを説明します。"
+  },
+  "api-gateway": {
+    "title": "API ゲートウェイでリモートメソッドを公開する仕組み",
+    "description": "Remote と RemoteScope がクライアントに公開するメソッドを選ぶ仕組みを解説します。型の生成、実行時の呼び出し、開発時のフォールバックも取り上げます。"
+  },
+  "config-catalog": {
+    "title": "パッケージ別のプラグイン設定項目一覧",
+    "description": "各パッケージが cordis.yml で受け付ける設定の型、注入するサービス、設定から参照する型の定義を調べられます。"
+  },
+  "tool-catalog": {
+    "title": "ツール名と提供パッケージ、JSON スキーマの一覧",
+    "description": "ツール名から提供元のプラグインを特定できます。入力スキーマ、依存関係、別名、書き込みに伴う影響の宣言も調べられます。"
+  },
+  "persistence-catalog": {
+    "title": "セッションイベントの型と永続化スキーマ",
+    "description": "永続化に使うイベントの共通構造、ペイロードの型、スキーマのフィンガープリントを確認できます。イベントの種類ごとに解決済みの型を調べられます。"
+  },
+  "cordis-api.context": {
+    "title": "Cordis Context のシンボルとサービスへのアクセス",
+    "description": "ルートコンテキスト、エフェクトの診断、リスナーの絞り込み、分離に使うシンボルを調べられます。サービスストアとミックスインの API も参照できます。"
+  },
+  "cordis-api.events": {
+    "title": "Cordis の EventOptions と DispatchMode",
+    "description": "ctx.on() と ctx.once() のリスナー設定を確認します。emit、parallel、serial、bail、waterfall が処理の完了を待つ条件や配信を止める条件を比較できます。"
+  },
+  "cordis-api.fiber": {
+    "title": "Cordis Fiber API とライフサイクルのエフェクト",
+    "description": "実行中のプラグインの Fiber からコンテキスト、設定、依存関係を確認します。エフェクトのメタデータや後処理用の関数、検証エラーも調べられます。"
+  },
+  "cordis-api.registry": {
+    "title": "Cordis の Plugin 型と Inject 型",
+    "description": "プラグインのエントリーポイントと、配列またはオブジェクトで指定する Inject の違いを確認します。依存先に対するインターセプト設定の指定方法も説明します。"
+  },
+  "cordis-api.service": {
+    "title": "Cordis Service API の静的シンボル一覧",
+    "description": "サービスの初期化、利用可否の判定、呼び出し可能なインスタンス、メタデータに使う Service のキーと、Cordis が各キーを参照するタイミングを調べられます。"
+  },
+  "cordis-api.inherited": {
+    "title": "Cordis のコンテキストが継承するメンバーとイベント",
+    "description": "Cordis コア、ローダー、HMR、タイマーから引き継ぐ ctx のメンバーとイベントを一覧で確認できます。各イベントの発生条件も調べられます。"
+  },
+  "cookbook.adding-a-package": {
+    "title": "リポジトリにワークスペースパッケージを追加する",
+    "description": "パッケージのファイルを作成し、ルートの設定に登録して構成を決めます。README の要件、プラグインのメタデータ、検証手順も確認できます。"
+  },
+  "cookbook.adding-a-tool": {
+    "title": "ツールの実装と実行仕様の検証",
+    "description": "execute() を実装し、長時間の処理への対応やクライアントでの結果表示を定義します。実行ポリシーを確認してツールをテストする手順も紹介します。"
+  },
+  "cookbook.adding-an-llm-adapter": {
+    "title": "LLM プロバイダー用アダプターの登録と検証",
+    "description": "TypeScript の例に沿ってアダプターを登録します。ストリーミングプロトコルの要件、モデルのメタデータ、解析と通信の役割分担を確認できます。"
+  },
+  "cookbook.adding-a-settings-card": {
+    "title": "プラグインのページに編集可能な設定カードを追加する",
+    "description": "実行中に変更できる項目を宣言し、保存した設定が再起動後も残るかを確認します。別のプラグインのページに操作項目を追加する方法も紹介します。"
+  },
+  "cookbook.extension-cookbook": {
+    "title": "拡張機能に合うプラグインの構成パターンを選ぶ",
+    "description": "ツール、権限チェック用フック、UI、外部プロトコルのドライバー、レビュー拡張の例を比較し、実装したい機能に適した仕組みを選びます。"
+  },
+  "public-deployments": {
+    "title": "リバースプロキシ経由で Web UI を公開する",
+    "description": "公開 URL と信頼するホストを設定します。ブラウザーから接続するために必要なマウントパス、WebSocket へのアップグレード、Cookie、TLS の扱いを説明します。"
+  },
+  "desktop-uninstall-cleanup": {
+    "title": "macOS と Windows で DSH Desktop をアンインストールする",
+    "description": "デスクトップアプリを削除し、dsh コマンドの登録を解除します。追加のクリーンアップスクリプトを実行する前に、完全に削除されるローカルデータの範囲を確認できます。"
+  },
+  "session-control": {
+    "title": "エージェントのセッション間でメッセージを送信する",
+    "description": "Web プロファイルで session_send_message を有効にし、ID で別のセッションを指定します。送信の受け付け結果と配信の制限も確認できます。"
+  },
+  "computer-use": {
+    "title": "エージェントにデスクトップ操作を依頼する",
+    "description": "コンピューター操作の有効化と無効化、タスクの依頼、環境設定の変更手順を説明します。ソースからビルドした場合の権限や現在の制限も確認できます。"
+  },
+  "plugin-market": {
+    "title": "インデックスからプラグインを探してインストールする",
+    "description": "Discover を有効にし、バンドルを探してインストールします。リファレンス実装のジェネレーターで JSON インデックスを作成し、公開する手順も紹介します。"
+  },
+  "subsystems.ptc-runtime": {
+    "title": "PTC プログラムの実行とホスト関数のバインド",
+    "description": "プロバイダーの決定から PTC プログラムの実行までをたどります。ホスト関数をグローバルに公開する仕組みや、出力とエラーの通知方法を説明します。"
+  },
+  "subsystems.client-resources": {
+    "title": "Web クライアントのリソースアドレスとプロバイダー",
+    "description": "リソースのプロトコルに対応するプロバイダーを登録し、スロット内で useResource を使って値を読み取ります。リソースの保持と解放についても説明します。"
+  },
+  "subsystems.sidebar-right": {
+    "title": "右サイドバーのタブとリソースの表示",
+    "description": "タブの種類を登録し、アドレスからページやリソースを開いてセッションの右サイドバーに文書を表示します。Workspace Files の利用例も紹介します。"
+  },
+  "experimental-persistence-catalog": {
+    "title": "セッションログに残る実験段階のプラグインの記録",
+    "description": "実験段階のパッケージが宣言する PluginRecordMap を参照し、ログ形式の移行や永続化スキーマのフィンガープリントとの関係を確認できます。"
+  },
+  "cookbook.contributing-system-messages": {
+    "title": "プラグインからシステム指示を追加する",
+    "description": "ctx.systemPrompt.section() で指示に名前を付けて登録し、適用範囲とテキストを設定します。各セクションがエージェントのステップに含まれる条件と解除時の挙動を説明します。"
+  }
+}

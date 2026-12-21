@@ -6,15 +6,19 @@
       "zh-CN": {
         "title": "开始使用",
         "description": "请先按照 根目录 README 中的说明启动 Web UI；命令会打印其访问地址。本指南从服务器已经运行的状态开始。 dsh 进程会把启动时所在的目录作为默认文件系统位置；全新的 Web UI 则不会选中任何工作区，你需要添加一个工作区。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "入门指南与常用设置",
+          "description": "从 Web UI 开始，配置模型和工作区，导入已有对话或安排提醒。也可以查看 Python SDK、记忆服务和 GitHub 评审的接入方法。"
+        }
       },
       "en-US": {
         "title": "Start",
         "description": "Start the Web UI through the root README ; the command prints its URL. This guide begins after that server is running. The dsh process uses its invoking…",
         "indexability": "index",
         "search": {
-          "title": "Get started with the Web UI and SDK",
-          "description": "Set up a model and workspace, import chats or schedule reminders. Find the Web UI, memory provider, Python SDK and GitHub review guides."
+          "title": "Getting started with the Web UI and Python SDK",
+          "description": "Choose a model and workspace, import DeepSeek chats or schedule a reminder. Find setup guides for memory, the Python SDK and GitHub reviews."
         }
       }
     },
@@ -22,15 +26,19 @@
       "zh-CN": {
         "title": "核心机制",
         "description": "本页介绍 Cordis 插件模型和生命周期状态机。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "智能体运行机制与 Cordis 插件",
+          "description": "跟踪一次智能体回合中的模型请求和工具调用，了解 Cordis 如何通过插件、服务和事件连接各个运行时组件。"
+        }
       },
       "en-US": {
         "title": "Core concepts",
         "description": "This page describes the Cordis plugin model and lifecycle state machine.",
         "indexability": "index",
         "search": {
-          "title": "Cordis plugins and the agent lifecycle",
-          "description": "Follow an agent turn from model calls to tool execution. See how Cordis plugins, services and events connect the parts of the runtime."
+          "title": "Agent turns, plugins and the Cordis lifecycle",
+          "description": "Trace one turn from a model request to a tool call and see how Cordis plugins communicate through services and events."
         }
       }
     },
@@ -38,15 +46,19 @@
       "zh-CN": {
         "title": "构建与扩展",
         "description": "本教程会创建一个最小的 Harness 插件，并将其加载到 Web UI 中。请从已完成 从源码运行路径 的仓库检出开始。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "插件开发、工具注册与模型接入",
+          "description": "编写本地插件，为它添加工具并校验配置。了解如何打包插件，以及如何使用适配器接入新的大语言模型服务。"
+        }
       },
       "en-US": {
         "title": "Build & extend",
         "description": "This tutorial creates a minimal Harness plugin and loads it into the Web UI. Start from a repository checkout that has completed the run-from-source path .",
         "indexability": "index",
         "search": {
-          "title": "Build plugins, tools and LLM adapters",
-          "description": "Start with a local plugin, give it a tool and validate its configuration. Learn how to package the plugin and connect an LLM provider."
+          "title": "Plugin development, custom tools and LLM adapters",
+          "description": "Create a local plugin, register a tool and validate its settings. Follow the packaging guide or write an adapter for a model provider."
         }
       }
     },
@@ -54,15 +66,19 @@
       "zh-CN": {
         "title": "运行与编排",
         "description": "子系统即 packages/core ，包含每个组合都会启动的包：事件溯源的会话日志、系统提示词组装、工具注册表、agent（智能体）类型，以及驱动它们的具体循环。本页说明 agent / agent-loop 这对包所声明的内容：agent 如何被创建与拥有，以及 Agent…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "智能体运行时与会话编排",
+          "description": "沿事件日志跟踪会话中的模型请求和工具调用，查找工作区、技能、权限以及 Web 客户端的运行时接口。"
+        }
       },
       "en-US": {
         "title": "Runtime & orchestration",
         "description": "The core subsystem is packages/core — the packages every composition boots: the event-sourced session log, system-prompt assembly, the tool registry, the…",
         "indexability": "index",
         "search": {
-          "title": "How the agent runtime works",
-          "description": "Trace a session through the event log, model requests and tool calls. Find the APIs for workspaces, skills, permissions and the Web Client."
+          "title": "Agent runtime, sessions and tool execution",
+          "description": "Follow a session from its event log through model requests and tool calls. Browse the runtime APIs for workspaces, skills, permissions and the Web Client."
         }
       }
     },
@@ -70,15 +86,19 @@
       "zh-CN": {
         "title": "API 与类型",
         "description": "每个 config: 块均可由 cordis.yml 条目设置：针对每个可加载的 harness 包，原样列出其 apply 函数或服务构造函数接收的配置声明（包括 JSDoc），并附上所有引用类型——包内类型直接粘贴，其他类型则提供链接。粘贴的内容是插件声明的完整配置类型——运行时 schema…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis API 与类型目录",
+          "description": "查找 Cordis 接口、插件配置字段、模型可调用工具的参数结构，以及会话日志中记录的事件类型。"
+        }
       },
       "en-US": {
         "title": "API & types",
         "description": "Every config: block a cordis.yml entry can set: for each loadable harness package, the verbatim config declaration (JSDoc included) its apply function or…",
         "indexability": "index",
         "search": {
-          "title": "Cordis API and Harness type catalogs",
-          "description": "Look up Cordis interfaces, configuration fields for each plugin, model-facing tool schemas and the event types stored in session logs."
+          "title": "Cordis API, tool schemas and event types",
+          "description": "Browse Cordis interfaces and plugin configuration fields. Look up the tools exposed to a model and the event types recorded in a session."
         }
       }
     },
@@ -86,15 +106,19 @@
       "zh-CN": {
         "title": "示例索引",
         "description": "为新建 @deepseek-ai/dsh-<name> 包提供的逐文件清单。本清单以 bash 和适配器这两个包为模板进行验证；如果清单与模板有出入，请在此修正。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "插件与扩展开发示例",
+          "description": "按开发任务查找示例，了解如何添加工作区包、注册工具、接入模型、扩展设置界面或提供系统消息。"
+        }
       },
       "en-US": {
         "title": "Examples",
         "description": "The file-by-file checklist for a new @deepseek-ai/dsh-<name> package. This checklist is validated against the bash and adapter packages as templates; if…",
         "indexability": "index",
         "search": {
-          "title": "Plugin examples and extension patterns",
-          "description": "Find examples for adding a tool, an LLM adapter, a settings card or a system message, plus the steps to register a new workspace package."
+          "title": "Examples for tools, model adapters and plugins",
+          "description": "Use practical examples to add an LLM adapter, tool, settings card or system message. Find the steps for registering a workspace package."
         }
       }
     },
@@ -114,15 +138,19 @@
       "zh-CN": {
         "title": "使用 Web UI",
         "description": "打开 设置 → 模型 ，输入 DeepSeek API 密钥 并保存。模型路由会立即可用，不需要重启服务器。 模型配置指南 介绍其他提供方和自定义 OpenAI 兼容端点。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "使用 Web UI 创建会话并运行任务",
+          "description": "在 Web UI 中填写 DeepSeek API 密钥，选择项目目录作为工作区，发起第一个任务并了解智能体何时会请求批准。"
+        }
       },
       "en-US": {
         "title": "Use the Web UI",
         "description": "Open Settings → Models , enter a DeepSeek API key , and save it. The model route becomes usable immediately without restarting the server. The model…",
         "indexability": "index",
         "search": {
-          "title": "Run your first task in the Web UI",
-          "description": "Enter a DeepSeek API key, choose a project directory as your workspace and start a task in a new session. See when the agent asks for approval."
+          "title": "Web UI setup and your first agent task",
+          "description": "Add your DeepSeek API key, select a project folder and open a session in the Web UI. See which actions prompt the agent to ask for approval."
         }
       }
     },
@@ -130,15 +158,19 @@
       "zh-CN": {
         "title": "配置模型",
         "description": "打开 设置 → 模型 。DeepSeek API 卡片提供一个 API 密钥字段；输入密钥并保存。 模型页：DeepSeek 卡片，及其下方的添加模型提供商入口 密钥是只写的。保存后，页面只会收到脱敏描述符，永远不会收到明文密钥。密钥存储在 $DSH_HOME/.credentials.yaml…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "配置模型、API 密钥与自定义端点",
+          "description": "添加 DeepSeek 或第三方模型提供商，设置 API 密钥和自定义端点，选择要使用的模型并排查连接或配置问题。"
+        }
       },
       "en-US": {
         "title": "Configure models",
         "description": "Open Settings → Models . The DeepSeek API card exposes one API-key field; enter the key and save it. The Models page: the DeepSeek card, with Add model…",
         "indexability": "index",
         "search": {
-          "title": "Configure model providers and API keys",
-          "description": "Set up DeepSeek or a third-party provider, add a custom API endpoint, select a model and troubleshoot connection or configuration problems."
+          "title": "Model provider setup, API keys and custom endpoints",
+          "description": "Connect DeepSeek or another provider, set the API endpoint and choose a model. Check the configuration when a connection fails."
         }
       }
     },
@@ -146,15 +178,19 @@
       "zh-CN": {
         "title": "在网络代理后面运行 DSH",
         "description": "export HTTPS_PROXY=http://127.0.0.1:7890 export HTTP_PROXY=http://127.0.0.1:7890 把这两行写进 shell 配置，这样每次调用 dsh 都会继承它们；也可以写进 $DSH_HOME/.env （默认 ~/.dsh/.env…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "为 dsh 配置 HTTP 和 HTTPS 代理",
+          "description": "在终端或 Harness 主目录中设置 HTTP_PROXY 和 HTTPS_PROXY，用 NO_PROXY 指定直连主机，并确认代理的生效范围。"
+        }
       },
       "en-US": {
         "title": "Run DSH behind a network proxy",
         "description": "export HTTPS_PROXY=http://127.0.0.1:7890 export HTTP_PROXY=http://127.0.0.1:7890 Put both lines in your shell profile so every dsh invocation inherits…",
         "indexability": "index",
         "search": {
-          "title": "Configure a proxy for the dsh command",
-          "description": "Set HTTP_PROXY and HTTPS_PROXY for a shell or Harness home. Use NO_PROXY to keep selected hosts direct and check which requests use the proxy."
+          "title": "HTTP proxy settings and NO_PROXY for dsh",
+          "description": "Set HTTP_PROXY and HTTPS_PROXY in the shell or Harness home. Exclude specific hosts with NO_PROXY and check which requests follow these settings."
         }
       }
     },
@@ -162,15 +198,19 @@
       "zh-CN": {
         "title": "Python SDK 入门",
         "description": "Python 3.10 或更高版本 Git Linux x64、Linux arm64、arm64 上的 macOS 14 或更高版本，或 Windows x64 DeepSeek 兼容的 API endpoint 与凭据 隔离的 workspace 与隔离的 Harness home",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "安装 Python SDK 并运行智能体",
+          "description": "在独立的 Python 环境中安装 deepseek-harness-sdk，运行示例，并为精简配置选择需要加载的插件。"
+        }
       },
       "en-US": {
         "title": "Get started with the Python SDK",
         "description": "Python 3.10 or newer Git Linux x64, Linux arm64, macOS 14 or newer on arm64, or Windows x64 A DeepSeek-compatible API endpoint and credential An isolated…",
         "indexability": "index",
         "search": {
-          "title": "Install the Python SDK and run an agent",
-          "description": "Install deepseek-harness-sdk in an isolated Python environment, run the example and choose which plugins to load in a minimal profile."
+          "title": "Python SDK installation and first agent run",
+          "description": "Set up deepseek-harness-sdk in a Python virtual environment, run the sample and select the plugins to load in a minimal profile."
         }
       }
     },
@@ -178,15 +218,19 @@
       "zh-CN": {
         "title": "通过 GitHub Webhook 创建评审会话",
         "description": "一个可由 DSH 注册为 Web Workspace 的本地 checkout。 一个可通过 DSH_GITHUB_WEBHOOK_SECRET 凭据引用访问的高熵 GitHub webhook 密钥。 一个可以把单个公共 URL 转发到 loopback 监听器的 TLS 反向代理或 tunnel。…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 GitHub Webhook 触发代码评审",
+          "description": "配置实验性 Webhook 插件、评审规则和专用端点，让 GitHub 拉取请求事件在本地工作区启动评审会话。"
+        }
       },
       "en-US": {
         "title": "Create review Sessions from GitHub webhooks",
         "description": "A local checkout that DSH may register as a Web Workspace. A high-entropy GitHub webhook secret available through the DSH_GITHUB_WEBHOOK_SECRET…",
         "indexability": "index",
         "search": {
-          "title": "Start review sessions from GitHub webhooks",
-          "description": "Connect GitHub pull request events to a local workspace with the experimental webhook plugins. Configure the review rule and its dedicated endpoint."
+          "title": "GitHub pull request reviews with webhooks",
+          "description": "Configure the experimental webhook plugins, a dedicated endpoint and a review rule to open a local review session from a pull request event."
         }
       }
     },
@@ -194,15 +238,19 @@
       "zh-CN": {
         "title": "连接第三方记忆 MCP 服务",
         "description": "DSH 解析选中的 Cordis overlay，启动已配置的 stdio 命令或连接已配置的 Streamable HTTP URL，发现 MCP 工具，并以 mcp__<serverName>__<tool> 的形式公开这些工具。DSH 不负责 下载服务器、初始化其数据库、选择模型或…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "通过 MCP 接入第三方记忆服务",
+          "description": "通过 stdio 或 Streamable HTTP 连接记忆服务，验证智能体能否写入记忆并在新会话中读取。"
+        }
       },
       "en-US": {
         "title": "Connect a third-party memory MCP server",
         "description": "DSH parses the selected Cordis overlay, starts a configured stdio command or connects to a configured Streamable HTTP URL, discovers MCP tools, and…",
         "indexability": "index",
         "search": {
-          "title": "Connect an MCP server for agent memory",
-          "description": "Set up a memory provider over stdio or Streamable HTTP. Verify that an agent can write a memory and recall it in a new session."
+          "title": "MCP memory providers for cross-session recall",
+          "description": "Connect a memory service over stdio or Streamable HTTP. Test it by saving a memory and asking the agent to recall it in a new session."
         }
       }
     },
@@ -210,15 +258,19 @@
       "zh-CN": {
         "title": "第一个插件",
         "description": "在仓库根目录创建本教程使用的临时项目： mkdir -p scratch-plugin/src",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "创建本地插件并在 cordis.yml 中加载",
+          "description": "比较三种插件写法，声明所需服务并将插件注册到 cordis.yml，了解插件卸载时 Cordis 如何清理资源。"
+        }
       },
       "en-US": {
         "title": "Your first plugin",
         "description": "From the repository root, create a scratch project for the tutorial: mkdir -p scratch-plugin/src",
         "indexability": "index",
         "search": {
-          "title": "Create and load a Harness plugin",
-          "description": "Write a local plugin, register it in cordis.yml and declare service dependencies. Compare the three plugin forms and how Cordis cleans them up."
+          "title": "Load a local plugin with cordis.yml",
+          "description": "Choose a plugin format, declare service dependencies and register your plugin in cordis.yml. See how Cordis handles cleanup on disposal."
         }
       }
     },
@@ -226,15 +278,19 @@
       "zh-CN": {
         "title": "开发一个工具",
         "description": "将 scratch-plugin/src/my-plugin.ts 替换为： import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools' export…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 defineTool 开发和调用工具",
+          "description": "在 TypeScript 插件中定义问候工具，声明必填参数并通过 ctx.tools 注册，然后运行插件并调用工具。"
+        }
       },
       "en-US": {
         "title": "Build a tool",
         "description": "Replace scratch-plugin/src/my-plugin.ts with: import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools'…",
         "indexability": "index",
         "search": {
-          "title": "Build and call a tool with defineTool",
-          "description": "Create a greeting tool in a TypeScript plugin, declare its required input and register it with ctx.tools. Run the plugin and call the tool."
+          "title": "Define and register a tool with defineTool",
+          "description": "Build a TypeScript greeting tool, specify its required input and register it with ctx.tools. Run the plugin to try the tool."
         }
       }
     },
@@ -242,15 +298,19 @@
       "zh-CN": {
         "title": "插件配置",
         "description": "在插件中导出一个 Config 类型和同名的 Schemastery schema；默认值直接写在 schema 中： import type { Context } from '@deepseek-ai/cordis' import Schema from…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "使用 Schemastery 校验插件配置",
+          "description": "声明 Config 类型和配置结构，设置字段默认值并测试无效输入，了解配置变更如何影响模块热替换。"
+        }
       },
       "en-US": {
         "title": "Plugin configuration",
         "description": "Export a Config type and a same-named Schemastery schema. Put defaults directly on the schema fields: import type { Context } from '@deepseek-ai/cordis'…",
         "indexability": "index",
         "search": {
-          "title": "Validate plugin configuration with Schemastery",
-          "description": "Define a Config type and schema, set field defaults and check invalid input. See how configuration changes interact with hot module replacement."
+          "title": "Plugin configuration validation with Schemastery",
+          "description": "Pair a Config type with a schema, supply default values and test invalid input. See how configuration changes affect hot module replacement."
         }
       }
     },
@@ -258,15 +318,19 @@
       "zh-CN": {
         "title": "打包与安装插件",
         "description": "安装机制建立在两个概念之上。二者都由一份 package.json 描述，但它们在 dsh 键下携带的 manifest（元数据清单）种类不同，回答的问题也不同： 组合包 是附带一个配置层的 npm 包。它的 manifest 声明 dsh.bundle…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "打包插件并安装到配置方案",
+          "description": "比较插件包和配置方案的清单文件，了解插件加载顺序，以及从 GitHub 安装时构建脚本的影响。"
+        }
       },
       "en-US": {
         "title": "Package and install a plugin",
         "description": "Installation is built on two concepts. Both are described by a package.json , but they carry different kinds of manifest under the dsh key, and they…",
         "indexability": "index",
         "search": {
-          "title": "Package a plugin and install it in a profile",
-          "description": "Compare bundle and profile manifests, follow plugin loading order and check how build scripts affect installation from GitHub."
+          "title": "Plugin packaging, profiles and GitHub installation",
+          "description": "Compare bundle and profile manifests, trace plugin loading order and check how build scripts affect installs from GitHub."
         }
       }
     },
@@ -274,15 +338,19 @@
       "zh-CN": {
         "title": "插件与生命周期",
         "description": "每个被加载的插件都拥有一个 Fiber 作用域，其状态如下： PENDING → LOADING → ACTIVE ↘ FAILED ACTIVE → UNLOADING → DISPOSED 状态 含义 PENDING 已声明，但所需依赖未就绪 LOADING 依赖就绪，正在执行 apply…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 插件生命周期与资源清理",
+          "description": "跟踪插件从等待依赖到激活和释放的过程，了解嵌套上下文、副作用和模块热替换的处理方式。"
+        }
       },
       "en-US": {
         "title": "Plugins and lifecycle",
         "description": "Every loaded plugin owns a Fiber scope with the following states: PENDING → LOADING → ACTIVE ↘ FAILED ACTIVE → UNLOADING → DISPOSED State Meaning PENDING…",
         "indexability": "index",
         "search": {
-          "title": "Cordis plugin states and cleanup",
-          "description": "Follow a plugin from pending dependencies to activation and disposal. See how Cordis manages nested contexts, effects and hot replacement."
+          "title": "Cordis plugin lifecycle and disposal",
+          "description": "Track a plugin as it waits for dependencies, becomes active and releases resources. See how nested contexts and effects behave during hot replacement."
         }
       }
     },
@@ -290,15 +358,19 @@
       "zh-CN": {
         "title": "服务与依赖",
         "description": "在 Harness 中， tools 、 llm 、 agents 都是服务。服务是挂载在 ctx 上的命名能力： ctx.tools // ToolRuntime service ctx.llm // LLM service ctx.agents // Agent service…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "注册 Cordis 服务与声明插件依赖",
+          "description": "在上下文中注册具名服务，声明需要该服务的插件，并为不同的使用方隔离服务实例。"
+        }
       },
       "en-US": {
         "title": "Services and dependencies",
         "description": "In Harness, tools , llm , and agents are services. Each is a named capability mounted on ctx : ctx.tools // ToolRuntime service ctx.llm // LLM service…",
         "indexability": "index",
         "search": {
-          "title": "Provide and consume Cordis services",
-          "description": "Register a named service on the context, declare which plugins depend on it and isolate service instances for different consumers."
+          "title": "Cordis service registration and dependencies",
+          "description": "Register a service by name, declare it as a plugin dependency and isolate instances so consumers can use different providers."
         }
       }
     },
@@ -306,15 +378,19 @@
       "zh-CN": {
         "title": "事件系统",
         "description": "监听事件 ctx.on('event-name', (payload) => { // Handle the event. }) 触发事件 ctx.emit('event-name', payload)",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 事件监听与分发模式",
+          "description": "选择事件分发方式，声明带类型的监听器并实现日志插件，了解 Cordis 事件与会话记录的区别。"
+        }
       },
       "en-US": {
         "title": "Event system",
         "description": "Listen for an event ctx.on('event-name', (payload) => { // Handle the event. }) Emit an event ctx.emit('event-name', payload)",
         "indexability": "index",
         "search": {
-          "title": "Listen for and dispatch Cordis events",
-          "description": "Choose an event dispatch mode, declare typed listeners and build a logging plugin. See how Cordis events differ from session records."
+          "title": "Cordis event listeners and dispatch modes",
+          "description": "Choose a dispatch mode and register typed listeners in a logging plugin. Compare the events Cordis dispatches with records in a session log."
         }
       }
     },
@@ -322,15 +398,19 @@
       "zh-CN": {
         "title": "能力的三种角色设计",
         "description": "当一项能力足够通用，需要支持可替换的提供方时（例如 Bash 执行），harness 会区分三种角色： Service Definition 、 Service Provider 和 Consumer 。角色需要独立演进或替换时，将它们放入不同包；否则一个包可以承担多个角色。完整能力构成其…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "按服务定义、提供方和使用方拆分能力",
+          "description": "以 Bash 为例区分一项能力的三种角色，判断哪些角色需要独立成包，哪些可以合并，以及如何替换实现。"
+        }
       },
       "en-US": {
         "title": "Three-role capability design",
         "description": "When a capability is general enough to need replaceable providers, such as Bash execution, Harness separates three roles: a Service Definition , a…",
         "indexability": "index",
         "search": {
-          "title": "Design a capability with replaceable providers",
-          "description": "Use the Bash example to separate a service definition, provider and consumer. Decide which roles need their own packages and which can share one."
+          "title": "Service definitions, providers and consumers",
+          "description": "Use the Bash example to design a replaceable provider and decide which parts of a capability belong in separate packages."
         }
       }
     },
@@ -338,15 +418,19 @@
       "zh-CN": {
         "title": "LLM 适配器",
         "description": "LLM 适配器是一个继承 LlmAdapter 并实现 stream() 方法的类，它会将 Harness 的提供方无关请求转换为具体提供方的 API 调用，并将响应转换回 Harness 分片。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "实现流式 LLM 适配器",
+          "description": "扩展 LlmAdapter，将 GenerateOptions 转成模型请求并返回 StreamChunk 事件，再注册适配器并写入 cordis.yml。"
+        }
       },
       "en-US": {
         "title": "LLM adapters",
         "description": "An LLM adapter extends LlmAdapter and implements stream() , translating Harness's provider-neutral request into a provider API call and translating the…",
         "indexability": "index",
         "search": {
-          "title": "Implement an LLM streaming adapter",
-          "description": "Extend LlmAdapter, map GenerateOptions to a provider request and return StreamChunk events. Register the adapter and configure it in cordis.yml."
+          "title": "Streaming LLM adapters with LlmAdapter",
+          "description": "Translate GenerateOptions into a provider request and emit StreamChunk events. Register the adapter and enable it in cordis.yml."
         }
       }
     },
@@ -354,15 +438,19 @@
       "zh-CN": {
         "title": "用 Cordis 工具扩展运行中的智能体",
         "description": "启动 Web profile 并选择创造模式。准备一个可访问且提供 ping 的 Streamable HTTP MCP 服务器，将其实际端点填入以下提示词： 将 <endpoint> 处的 MCP 服务器配置到当前 profile，命名为 demo 。立即启用它的工具，然后调用它的 ping…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "为运行中的智能体动态添加 MCP 工具",
+          "description": "在 Creator 模式下安装 MCP 客户端插件包，检查热重载后工具是否已启用、是否需要重启，并用 ping 验证连接。"
+        }
       },
       "en-US": {
         "title": "Extend a running agent with Cordis tools",
         "description": "Start the Web profile and select Creator mode. With a reachable Streamable HTTP MCP server that exposes ping , send this prompt using its actual…",
         "indexability": "index",
         "search": {
-          "title": "Add MCP tools to a running agent",
-          "description": "Use Creator mode to install an MCP client bundle. Check whether the tools are active in the current session and verify the connection with a ping."
+          "title": "Add MCP tools to a running agent with HMR",
+          "description": "Install an MCP client bundle in Creator mode. Check whether hot reload activated the tools or a restart is required, then test the connection with a ping."
         }
       }
     },
@@ -370,15 +458,19 @@
       "zh-CN": {
         "title": "Cordis 教程",
         "description": "<a id=\"setup\"> </a> 你需要克隆本仓库并安装依赖； 开发指南 列出了前置条件。本教程不需要 API 密钥；所有示例均可在无密钥环境中运行。 git clone https://github.com/deepseek-ai/deepseek-harness.git cd…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 插件开发教程（TypeScript）",
+          "description": "搭建本地 Cordis 项目，通过七章教程从第一个插件逐步完成一个 Harness 工具。学习这些示例无需模型 API 密钥。"
+        }
       },
       "en-US": {
         "title": "Cordis tutorial",
         "description": "You need a clone of this repository with dependencies installed; the development guide lists the prerequisites. No API key is needed for this tutorial…",
         "indexability": "index",
         "search": {
-          "title": "Cordis tutorial for TypeScript plugins",
-          "description": "Prepare a local Cordis project and follow seven chapters from a first plugin to a working Harness tool. The tutorial runs without a model API key."
+          "title": "Cordis tutorial from first plugin to Harness tool",
+          "description": "Set up a local TypeScript project and work through seven chapters on Cordis plugin development without a model API key."
         }
       }
     },
@@ -386,15 +478,19 @@
       "zh-CN": {
         "title": "1. 编写第一个插件",
         "description": "在 tmp/cordis-tutorial 目录中（参见 环境设置 ）创建 hello.ts ： import type { Context } from '@deepseek-ai/cordis' export const name = 'hello' export function…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "编写并运行第一个 Cordis 插件",
+          "description": "在 TypeScript 中编写输出问候语的插件，将它加载到 Cordis 应用中，并比较三种插件导出方式。"
+        }
       },
       "en-US": {
         "title": "1. Your first plugin",
         "description": "In your tmp/cordis-tutorial directory (see setup ), create hello.ts : import type { Context } from '@deepseek-ai/cordis' export const name = 'hello'…",
         "indexability": "index",
         "search": {
-          "title": "Write and run a first Cordis plugin",
-          "description": "Create a TypeScript plugin that prints a greeting and load it in a Cordis app. Compare the three ways to export a plugin."
+          "title": "Your first TypeScript plugin for Cordis",
+          "description": "Write a plugin that prints a greeting, load it in a Cordis application and compare the three supported ways to export it."
         }
       }
     },
@@ -402,15 +498,19 @@
       "zh-CN": {
         "title": "2. 生命周期与 effect",
         "description": "对于 Cordis 尚未管理的资源，例如定时器、连接或 watcher，应将其包装在 ctx.effect() 中并返回 disposer（资源释放函数）： 创建 lifecycle.ts ，将它放在 tmp/cordis-tutorial 中： import type { Context } from…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 ctx.effect 管理定时器与资源释放",
+          "description": "注册定时器并返回清理函数，跟踪插件的 fiber 状态，确认哪些副作用会由 Cordis 自动管理。"
+        }
       },
       "en-US": {
         "title": "2. Lifecycle and effects",
         "description": "For a resource Cordis does not already manage — a timer, a connection, a watcher — wrap it in ctx.effect() and return a disposer: Create lifecycle.ts in…",
         "indexability": "index",
         "search": {
-          "title": "Manage Cordis effects and resource cleanup",
-          "description": "Register a timer with ctx.effect(), return a disposer and trace the plugin through its fiber states. Check which effects Cordis already manages."
+          "title": "Timer cleanup and plugin states with ctx.effect",
+          "description": "Register a timer, return a disposer and follow the plugin through its fiber states. Identify which effects Cordis already cleans up for you."
         }
       }
     },
@@ -418,15 +518,19 @@
       "zh-CN": {
         "title": "3. 服务",
         "description": "创建 greeter.ts ，将它放在 tmp/cordis-tutorial 中： import { Service, type Context } from '@deepseek-ai/cordis' declare module '@deepseek-ai/cordis' { interface…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "向 Cordis 插件注入带类型的服务",
+          "description": "创建问候服务，为 Context 补充类型并用 inject 注入服务，比较必需依赖与可选依赖对插件加载的影响。"
+        }
       },
       "en-US": {
         "title": "3. Services",
         "description": "Create greeter.ts in tmp/cordis-tutorial : import { Service, type Context } from '@deepseek-ai/cordis' declare module '@deepseek-ai/cordis' { interface…",
         "indexability": "index",
         "search": {
-          "title": "Inject a typed service into a Cordis plugin",
-          "description": "Create a greeter service, add its type to Context and consume it with inject. See how required and optional dependencies affect loading."
+          "title": "Typed service injection in Cordis plugins",
+          "description": "Define a greeter service, extend the Context type and inject the service into a plugin. Compare required and optional dependencies at load time."
         }
       }
     },
@@ -434,15 +538,19 @@
       "zh-CN": {
         "title": "4. 事件",
         "description": "创建 stats.ts ，将它放在 tmp/cordis-tutorial 中。它是一项负责计数并在每次变化时发出通知的服务： import { Service, type Context } from '@deepseek-ai/cordis' declare module…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 TypeScript 编写 Cordis 事件监听器",
+          "description": "编写一个统计变更次数并通知监听器的服务，比较不同分发模式，使用瀑布式调用转换返回值或中断后续处理。"
+        }
       },
       "en-US": {
         "title": "4. Events",
         "description": "Create stats.ts in tmp/cordis-tutorial — a service that counts things and announces each change: import { Service, type Context } from…",
         "indexability": "index",
         "search": {
-          "title": "Build a Cordis event listener with TypeScript",
-          "description": "Write a service that counts changes and reports them to listeners. Compare dispatch modes and use a waterfall to transform or stop a call."
+          "title": "TypeScript event listeners and waterfall dispatch",
+          "description": "Build a service that counts changes and notifies listeners. Compare dispatch methods and try a waterfall that transforms or stops a call."
         }
       }
     },
@@ -450,15 +558,19 @@
       "zh-CN": {
         "title": "5. 配置",
         "description": "创建 config-demo.ts ，并将其放在 tmp/cordis-tutorial 中： import type { Context } from '@deepseek-ai/cordis' import Schema from '@deepseek-ai/schemastery' export…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "为 Cordis 插件定义配置结构",
+          "description": "用 Schemastery 配置问候语和目标列表，测试无效值，了解易变字段与计算设置的行为。"
+        }
       },
       "en-US": {
         "title": "5. Configuration",
         "description": "Create config-demo.ts in tmp/cordis-tutorial : import type { Context } from '@deepseek-ai/cordis' import Schema from '@deepseek-ai/schemastery' export…",
         "indexability": "index",
         "search": {
-          "title": "Add a schema to a configurable Cordis plugin",
-          "description": "Configure a greeting and a list of targets with Schemastery. Test invalid values and see how volatile fields and computed settings work."
+          "title": "Schema defaults and dynamic settings in Cordis",
+          "description": "Configure a greeting and its recipients with Schemastery. Try invalid values and explore how volatile fields and computed settings behave."
         }
       }
     },
@@ -466,15 +578,19 @@
       "zh-CN": {
         "title": "6. 组合与 HMR（热模块替换）",
         "description": "Cordis 配置项除了 name 和 config ，还接受其他元数据： - id: greeter # stable identity for this entry name: './greeter.ts' - id: consumer name: './consumer.ts' disabled…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "组合 Cordis 插件与配置模块热替换",
+          "description": "在 cordis.yml 中为插件项设置稳定的 ID，组合插件并隔离服务。测试热重载并排查插件未加载的原因。"
+        }
       },
       "en-US": {
         "title": "6. Composition and HMR",
         "description": "A config entry accepts metadata beyond name and config : - id: greeter # stable identity for this entry name: './greeter.ts' - id: consumer name…",
         "indexability": "index",
         "search": {
-          "title": "Compose Cordis plugins and enable hot reload",
-          "description": "Give entries stable IDs, group plugins and isolate services in cordis.yml. Try hot module replacement and diagnose a plugin that never loads."
+          "title": "Cordis plugin groups, service isolation and HMR",
+          "description": "Assign stable entry IDs and group plugins in cordis.yml. Test hot module replacement and diagnose a plugin that stays inactive."
         }
       }
     },
@@ -482,15 +598,19 @@
       "zh-CN": {
         "title": "7. 进入 harness",
         "description": "创建 greet-tool.ts ，将它放在 tmp/cordis-tutorial 中： import type { Context } from '@deepseek-ai/cordis' import { brandString } from '@deepseek-ai/dsh-brand'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "在 Cordis 中运行 Harness 工具与观察插件",
+          "description": "注册问候工具和观察插件，在同一个 Cordis 应用中运行它们，并了解完整的智能体还会提供哪些能力。"
+        }
       },
       "en-US": {
         "title": "7. Into the harness",
         "description": "Create greet-tool.ts in tmp/cordis-tutorial : import type { Context } from '@deepseek-ai/cordis' import { brandString } from '@deepseek-ai/dsh-brand'…",
         "indexability": "index",
         "search": {
-          "title": "Run a Harness tool and observer in Cordis",
-          "description": "Register a greeting tool and an observer plugin, then run them together in a Cordis app. See what a full agent adds to this setup."
+          "title": "A Harness tool and observer in a Cordis app",
+          "description": "Register a greeting tool alongside an observer plugin, run them together and identify what a full agent would add to the application."
         }
       }
     },
@@ -498,15 +618,19 @@
       "zh-CN": {
         "title": "Cordis 入门",
         "description": "插件是实现 Service 的对象。 它可以是一个带有可选 inject 和 apply(ctx) 字段的函数，也可以是一个 Service 子类，其生命周期由 Cordis 挂载到当前上下文中。 上下文是服务的容器。 一个服务占据一个稳定的 ctx.<key> （如 ctx.tools 、…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 基础概念与事件分发",
+          "description": "了解插件如何使用上下文、服务和副作用，比较事件分发模式，跟踪瀑布式调用并读懂加载器配置。"
+        }
       },
       "en-US": {
         "title": "Cordis Primer",
         "description": "A plugin is a object that implements Service. It can be a function with optional inject and apply(ctx) fields, or a Service subclass whose lifecycle…",
         "indexability": "index",
         "search": {
-          "title": "Cordis concepts for Harness developers",
-          "description": "Review how plugins use contexts, services and effects. Choose a dispatch mode, follow a waterfall call and read loader configuration."
+          "title": "Cordis contexts, services and event dispatch",
+          "description": "Review the roles of plugins, contexts and effects. Trace a waterfall call, choose an event dispatch mode and read a loader configuration."
         }
       }
     },
@@ -514,15 +638,19 @@
       "zh-CN": {
         "title": "核心",
         "description": "了解核心包、智能体的创建与所有权、句柄和拦截决策，以及会话、ToolDefinition 和 Cordis API。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "智能体、会话与工具的核心模块",
+          "description": "查找负责创建智能体、管理会话和注册工具的包，跟踪智能体句柄、拦截决策和回合边界。"
+        }
       },
       "en-US": {
         "title": "Core",
         "description": "Explore core packages, agent creation and ownership, agent handles, interception decisions, sessions, ToolDefinition, and the Cordis API.",
         "indexability": "index",
         "search": {
-          "title": "Core packages and agent ownership",
-          "description": "Identify which packages create agents, own sessions and register tools. Trace an agent handle through interception decisions and turn boundaries."
+          "title": "Core packages for agents, sessions and tools",
+          "description": "Find the package responsible for agent creation, session ownership or tool registration. Trace how agent handles and interceptors behave at turn boundaries."
         }
       }
     },
@@ -530,15 +658,19 @@
       "zh-CN": {
         "title": "作用域注册",
         "description": "<a id=\"identity-and-dispatch-carrier\"> </a> ScopeKey 是一个不透明的对象身份标识。已交付的 agent loop（智能体循环）使用活跃的 Agent 对象作为自身的 key，但该原语从不检视该对象。 /** An opaque…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "按作用域注册对象与路由事件",
+          "description": "使用 ScopeKey 和 scopeTarget 按对象身份路由事件，了解注册项归属哪个作用域，以及注册表如何合并各层。"
+        }
       },
       "en-US": {
         "title": "Scoped Registration",
         "description": "ScopeKey is an opaque object identity. The shipped loop uses the live Agent object as its own key, but the primitive never inspects the object. /** An…",
         "indexability": "index",
         "search": {
-          "title": "Scoped registration and event routing",
-          "description": "Use ScopeKey and scopeTarget to route events by object identity. See how each scope owns registrations and how the registry combines layers."
+          "title": "ScopeKey registration and event routing",
+          "description": "Route events by object identity using ScopeKey and scopeTarget. Check which scope owns a registration and how the registry combines layers."
         }
       }
     },
@@ -546,15 +678,19 @@
       "zh-CN": {
         "title": "会话",
         "description": "仅追加的事件类型。可通过声明合并扩展：插件通过 declaration merging 声明额外的事件类型。例如 压缩（compaction） seam 添加了 compaction/start / compaction/summary / compaction/end…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话事件日志、消息历史与分支",
+          "description": "了解如何从只追加的会话日志生成模型消息，跟踪会话分支，并查找记录回合结束原因的事件。"
+        }
       },
       "en-US": {
         "title": "Sessions",
         "description": "The append-only event types. Merge-extensible: a plugin declares extra event types via declaration merging — e.g. the compaction seam adds…",
         "indexability": "index",
         "search": {
-          "title": "Session events, message history and forks",
-          "description": "Follow the append-only session log, derive model messages from recorded events and inspect how a session forks or records why a turn ended."
+          "title": "Session logs, model messages and forks",
+          "description": "See how the runtime derives model messages from an append-only event log. Trace a fork and locate the record that explains why a turn ended."
         }
       }
     },
@@ -562,15 +698,19 @@
       "zh-CN": {
         "title": "会话查询",
         "description": "SessionRecord 由全语料库列表返回。它除了克隆的、优先取自 live 源的 header 外，还单独公开各源的可用性。 SessionEventRecord 是轻量的原始日志投影；分类使用与模型历史推导相同的 foldSurface() 状态转换。 /** Whether an event…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "搜索会话与查询事件历史",
+          "description": "按条件筛选会话，分页读取全文检索结果，追溯会话分支关系，并查看指定范围的事件或当前模型上下文。"
+        }
       },
       "en-US": {
         "title": "Session Query",
         "description": "SessionRecord is returned by the cross-corpus list. It exposes source availability independently from the cloned live-preferred header.…",
         "indexability": "index",
         "search": {
-          "title": "Search sessions and read event history",
-          "description": "Filter session records, page through full-text results and trace session lineage. Read a range of events or inspect the current model context."
+          "title": "Session search, lineage and event queries",
+          "description": "Filter sessions, page through full-text matches and trace parent sessions. Retrieve an event range or inspect the context available to the model."
         }
       }
     },
@@ -578,15 +718,19 @@
       "zh-CN": {
         "title": "会话引用",
         "description": "FileReferenceCandidate 是仅含路径的发现结果。被寻址的 agent 提供工作目录范围；提供方负责排序和命名空间访问，但不会读取文件内容。 /** One path-only completion candidate inside the target session cwd. */…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "解析提示词中的文件和会话引用",
+          "description": "在工作目录中查找候选文件，解析对其他会话的引用，了解解析器如何准备消息和报告错误。"
+        }
       },
       "en-US": {
         "title": "Session References",
         "description": "FileReferenceCandidate is the path-only discovery result. The addressed agent supplies the working-directory scope; providers decide ranking and…",
         "indexability": "index",
         "search": {
-          "title": "File and session references in prompts",
-          "description": "Find file candidates within a working directory and resolve references to other sessions. Check how the resolver prepares messages and reports errors."
+          "title": "Resolve file and session references in prompts",
+          "description": "Look up candidate files in a working directory and reference other sessions. Follow message preparation and error reporting in the resolver."
         }
       }
     },
@@ -594,15 +738,19 @@
       "zh-CN": {
         "title": "会话标题",
         "description": "提供方生成修订时会记录 SessionTitleProviderId 。 SessionTitleEventData 列出生成标题时使用的精确人类消息 seq， SessionTitleSnapshot 则加入 ctx.sessionTitle.get() 与 foldSessionTitle()…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "生成、保存与读取会话标题",
+          "description": "根据标题修订记录追溯用户消息、模型提供商和请求，并从会话日志或投影中读取最新标题。"
+        }
       },
       "en-US": {
         "title": "Session Titles",
         "description": "SessionTitleProviderId is recorded for provider-produced revisions. SessionTitleEventData lists the exact human-message seqs used for the title, while…",
         "indexability": "index",
         "search": {
-          "title": "How session titles are generated and stored",
-          "description": "Trace a title revision back to its human messages, provider and model request. Read the latest title from the session log or its projection."
+          "title": "Session title generation and revision history",
+          "description": "Find the user messages and model request behind a title revision. Read the current title from the event log or a session projection."
         }
       }
     },
@@ -610,15 +758,19 @@
       "zh-CN": {
         "title": "会话投影",
         "description": "ProjectionDefinition<K, S> 在各单元内部携带宿主状态类型；注册从 stateSchema 推导 S ，并返回 ProjectionHandle<S> 。只有客户端可见的 key 合并到 SessionProjectionMap ，由它约束对应的全量值。 wire…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话投影、快照与变更订阅",
+          "description": "注册投影并根据会话事件重建状态，读取快照或摘要，通过变更流跟踪后续更新。"
+        }
       },
       "en-US": {
         "title": "Session Projections",
         "description": "ProjectionDefinition<K, S> carries each unit's host state type locally; registration infers S from stateSchema and returns ProjectionHandle<S> . Only…",
         "indexability": "index",
         "search": {
-          "title": "Session projections and change feeds",
-          "description": "Register a projection, rebuild its state from session events and read snapshots or summaries. Follow updates through the change feed."
+          "title": "Session projections, snapshots and change feeds",
+          "description": "Build projection state from recorded session events, read snapshots or summaries and subscribe to subsequent changes."
         }
       }
     },
@@ -626,15 +778,19 @@
       "zh-CN": {
         "title": "会话持久化",
         "description": "每一次日志读写都经由句柄流动，绝不经由按 id 寻址的服务方法：句柄是跨进程写租约把守的唯一入口。读取会返回调用方独占的外层 slice，以及由生产者建立的 event value 别名状态。一种句柄类型同时服务两种访问——在 read 句柄上执行修改是运行时的 SessionReadOnlyError…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话持久化、写入租约与中断恢复",
+          "description": "通过 SessionHandle 读写已保存的会话，检查写入检查点、回合中断后的恢复流程以及日志格式兼容性。"
+        }
       },
       "en-US": {
         "title": "Session Persistence",
         "description": "Every log read and write flows through a handle, never through id-addressed service methods: the handle is the single door the cross-process write lease…",
         "indexability": "index",
         "search": {
-          "title": "Session storage, write leases and recovery",
-          "description": "Use a SessionHandle to read and write a stored session. Check flush checkpoints, recovery of interrupted turns and log format compatibility."
+          "title": "Persistent sessions, write leases and turn recovery",
+          "description": "Read and write a stored session with SessionHandle. Inspect flush checkpoints, recover interrupted turns and check log format compatibility."
         }
       }
     },
@@ -642,15 +798,19 @@
       "zh-CN": {
         "title": "spill 存储",
         "description": "saveText 是唯一的服务操作：原样持久保存 content ，并返回不透明的定位符、后端提供的检索提示和精确字节数。请求携带保存时的存储命名空间（ owner ）、描述性的生产者来源信息（ source ，绝非访问控制）以及后端可用作命名提示而非路径的 suggestedName…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "使用 spill 存储工具输出与会话文本",
+          "description": "调用 saveText 保存文本，读取返回的位置标识、取回提示和字节数，区分内容归属与生产方信息。"
+        }
       },
       "en-US": {
         "title": "Spill Storage",
         "description": "saveText is the sole service operation: persist content verbatim, return an opaque locator, a backend-supplied retrieval hint, and the exact byte count.…",
         "indexability": "index",
         "search": {
-          "title": "Spill storage for tool output and session text",
-          "description": "Save text with saveText and interpret the returned locator, retrieval hint and byte count. See how ownership and producer details differ."
+          "title": "Spill storage, saveText and retrieval hints",
+          "description": "Store tool output or session text and interpret the returned locator, byte count and retrieval hint. Compare owner and producer metadata."
         }
       }
     },
@@ -658,15 +818,19 @@
       "zh-CN": {
         "title": "遥测（telemetry）",
         "description": "/** * Severity of a telemetry record, pre-mapped at capture so a receiver can * alert with zero configuration: `error` for events whose own outcome flag…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话遥测采集、共享与脱敏",
+          "description": "比较实时采集与按需采集，检查后端报告的共享模式，并跟踪遥测记录在 session-telemetry/record 中的处理过程。"
+        }
       },
       "en-US": {
         "title": "SessionTelemetryBackend",
         "description": "/** * Severity of a telemetry record, pre-mapped at capture so a receiver can * alert with zero configuration: `error` for events whose own outcome flag…",
         "indexability": "index",
         "search": {
-          "title": "Session telemetry, sharing and redaction",
-          "description": "Compare live and on-demand capture, check the sharing mode a backend reports and follow records through the session-telemetry/record waterfall."
+          "title": "Session telemetry capture, sharing and redaction",
+          "description": "Check the sharing mode reported by a backend, compare live and on-demand capture and trace the session-telemetry/record waterfall."
         }
       }
     },
@@ -674,15 +838,19 @@
       "zh-CN": {
         "title": "LLM（大语言模型）流式输出",
         "description": "<a id=\"content-blocks-and-messages\"> </a> 一段对话由 Message 组成；一条消息是一个类型化 内容块 的数组。块的联合类型从 ContentBlockMap 派生。 源码： packages/llm/llm/src/types.ts /** *…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "LLM 流式响应、消息块与重试",
+          "description": "跟踪 StreamChunk 事件如何组成助手消息，了解适配器如何报告错误和 Token 用量，以及单次请求失败后智能体如何恢复。"
+        }
       },
       "en-US": {
         "title": "LLM Streaming",
         "description": "<a id=\"content-blocks-and-messages\"> </a> A conversation is Message s; a message is an array of typed content blocks . The block union derives from…",
         "indexability": "index",
         "search": {
-          "title": "LLM streaming, message blocks and retries",
-          "description": "Follow typed StreamChunk events into an assistant message. Look up adapter behavior, retry policies, failure types and token usage."
+          "title": "LLM response streaming, errors and retry policies",
+          "description": "Trace StreamChunk events into a message. See how adapters report token usage and failures, and how the agent handles recovery after a single attempt."
         }
       }
     },
@@ -690,15 +858,19 @@
       "zh-CN": {
         "title": "Token 计量",
         "description": "/** Detached immutable request-pressure and surface snapshot at one consumed log revision. */ interface TokenMeasurement { /** Number of durable events…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Token 用量计量与上下文压力",
+          "description": "读取指定日志版本的 TokenMeasurement，检查计量基准、各部分的 Token 数量及上下文压力投影。"
+        }
       },
       "en-US": {
         "title": "Token Meter",
         "description": "/** Detached immutable request-pressure and surface snapshot at one consumed log revision. */ interface TokenMeasurement { /** Number of durable events…",
         "indexability": "index",
         "search": {
-          "title": "Token measurements and context pressure",
-          "description": "Read a TokenMeasurement at a specific log revision. Inspect the measurement baseline, token counts by surface and the context pressure projection."
+          "title": "Token counts, measurement baselines and context pressure",
+          "description": "Read TokenMeasurement for a log revision, compare counts across surfaces and inspect the projection that tracks context pressure."
         }
       }
     },
@@ -706,15 +878,19 @@
       "zh-CN": {
         "title": "系统提示词组装",
         "description": "AssembleContext 标识一次组装的作用域及可选接收 Session。传入 Session 时，组装结果的 systemUpdates() 在调用时将捕获的段与该 Session 的已提交状态比较；未传入时，它不返回写入。该上下文可合并扩展： dsh-agent 添加可选字段 agent 和…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "系统提示词组装与工具定义",
+          "description": "查看智能体在特定作用域中可用的提示词片段和工具结构，了解会话如何检测系统指令的变化。"
+        }
       },
       "en-US": {
         "title": "System Prompt Assembly",
         "description": "AssembleContext identifies the scope and optional Session receiving one assembly. With a Session, the assembly’s systemUpdates() compares the captured…",
         "indexability": "index",
         "search": {
-          "title": "How the runtime assembles system prompts",
-          "description": "Trace the prompt sections and tool schemas available to an agent in a given scope. See how a session detects changes to system instructions."
+          "title": "System prompt assembly and tool schemas",
+          "description": "Inspect the prompt sections and tool schemas visible to an agent in a particular scope. See how a session tracks changes to system instructions."
         }
       }
     },
@@ -722,15 +898,19 @@
       "zh-CN": {
         "title": "压缩（compaction）",
         "description": "压缩通过声明合并为 SessionEventMap 扩展三种事件类型。三者都 仅写入日志 ——它们记录锁、摘要、选中范围、被遮蔽事件 seq、token 数以及模型调用，绝不进入 surface。这里有意不扩展 SurfaceEventType…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话上下文压缩与工具结果裁剪",
+          "description": "沿会话日志跟踪压缩过程，了解摘要如何传给模型、图片如何转存，以及工具结果裁剪可能产生哪些结果。"
+        }
       },
       "en-US": {
         "title": "Compaction",
         "description": "Compaction extends SessionEventMap with three event types via declaration merging. All three are log-only — they record the lock, summary, selected…",
         "indexability": "index",
         "search": {
-          "title": "Session compaction and tool result pruning",
-          "description": "Follow a compaction through the session log and see how its summary reaches the model. Check image offload and the outcomes of tool result pruning."
+          "title": "Context compaction, image offload and tool pruning",
+          "description": "Trace a compaction summary from the session log to the model. Check how images are offloaded and what happens when tool results are pruned."
         }
       }
     },
@@ -738,15 +918,19 @@
       "zh-CN": {
         "title": "工具",
         "description": "由一个 ToolSchema （面向模型的字段）、必需的规范输出声明、 execute 函数、仅供宿主使用的调度器元数据、可选的最终内容回调和可选 UI 展示函数组成。注册表持有这些定义，循环通过它们分派调用。 projectToolSchema() 通过显式允许列表构建每个面向模型的…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "工具注册、参数结构与执行策略",
+          "description": "定义工具的输入和输出，注册 ToolDefinition，按作用域限制继承的工具，并跟踪一次调用的执行和结果展示。"
+        }
       },
       "en-US": {
         "title": "Tools",
         "description": "A ToolSchema (the model-facing fields) plus a mandatory canonical output declaration, the execute function, host-only scheduler metadata, an optional…",
         "indexability": "index",
         "search": {
-          "title": "Tool registration, schemas and execution",
-          "description": "Define tool inputs and outputs, register a ToolDefinition and restrict inherited tools by scope. Follow a call through execution policy and presentation."
+          "title": "Tool definitions, scoped registration and execution",
+          "description": "Register a ToolDefinition with input and output schemas. Limit inherited tools by scope and trace an invocation through policy checks and result presentation."
         }
       }
     },
@@ -754,15 +938,19 @@
       "zh-CN": {
         "title": "Bash 执行器",
         "description": "DSH_* 变量是归 Harness 所有的子进程事实。面向模型的 bash 工具通过 ctx.shellEnv 收集它们，再经由 ShellExecRequest.dshEnv 传递；子进程服务在合并当前快照之前会移除继承而来的 DSH_* 名称。 DshEnvironmentKey ／…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Bash 命令执行与 Shell 环境",
+          "description": "从环境设置追踪到 Bash 执行参数的解析，检查前台执行结果、后台进程及沙箱信息。"
+        }
       },
       "en-US": {
         "title": "Bash Executor",
         "description": "DSH_* variables are Harness-owned child-process facts. The model-facing bash tool collects them through ctx.shellEnv and passes them through…",
         "indexability": "index",
         "search": {
-          "title": "Bash execution and shell environments",
-          "description": "Follow a Bash request from environment setup to a resolved execution spec. Inspect foreground results, background processes and sandbox details."
+          "title": "Bash command execution and shell environment setup",
+          "description": "Follow a Bash request from environment preparation to the resolved execution spec. Inspect sandbox details and compare foreground and background runs."
         }
       }
     },
@@ -770,15 +958,19 @@
       "zh-CN": {
         "title": "子进程",
         "description": "一个提供方的 spawn 工作目录、可执行文件路径、普通进程与终端会话，和挂载的文件系统提供方处于同一路径与进程命名空间。 resolveExecutable(command, env?, signal?) 验证绝对可执行文件路径，或通过提供方清理后的 PATH 加有意覆盖来解析裸名称。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "启动子进程、读取输出与终止进程",
+          "description": "解析可执行文件路径，配置标准流并捕获输出。查看进程句柄如何报告退出信息，以及能停止哪些进程。"
+        }
       },
       "en-US": {
         "title": "Subprocess",
         "description": "One provider's spawn working directories, executable paths, ordinary processes, and terminal sessions inhabit the same path and process namespace as the…",
         "indexability": "index",
         "search": {
-          "title": "Subprocess launch, streams and termination",
-          "description": "Resolve executables, configure standard streams and capture output. Check how process handles report exit facts and which processes they can stop."
+          "title": "Subprocess handles, standard streams and exit status",
+          "description": "Resolve an executable, set up standard streams and capture process output. Check which processes a handle can stop and how it reports an exit."
         }
       }
     },
@@ -786,15 +978,19 @@
       "zh-CN": {
         "title": "持久 PTY 会话",
         "description": "TerminalSessionId 是由服务铸造的branded id。可选名称是拥有者本地的显示元数据；授权比较的是拥有该会话的确切 Agent ，而不是名称或猜测的 id。 TerminalWaitReason 说明一次发送为何返回。它与 TerminalSessionStatus…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "持久终端会话与 PTY 输入输出",
+          "description": "向持久终端发送输入并读取保留的输出，区分等待超时与进程退出，确认终端会话所属的智能体。"
+        }
       },
       "en-US": {
         "title": "Persistent PTY Sessions",
         "description": "TerminalSessionId is a service-minted branded id. Optional names are owner-local display metadata; authorization compares the exact owning Agent , not a…",
         "indexability": "index",
         "search": {
-          "title": "Persistent terminal sessions and PTY output",
-          "description": "Send input to a persistent terminal, read retained output and tell a wait timeout from a process exit. Check which agent owns the session."
+          "title": "Persistent PTY sessions, input and retained output",
+          "description": "Send terminal input and read buffered output. Identify the agent that owns a PTY session and distinguish a wait timeout from a process exit."
         }
       }
     },
@@ -802,15 +998,19 @@
       "zh-CN": {
         "title": "后台任务运行时",
         "description": "JobId 是按 <kind>-<short-uuid> 生成的 品牌化 id ，kind 后是 UUID 的 16 位小写十六进制字符。访问控制依赖拥有者授权，而非 id 的保密性。 JobKind 派生自可合并扩展的 map；注册表将各个 kind 视为不透明的 id 命名空间。 /** *…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "后台任务状态、进度与输出",
+          "description": "通过会话事件跟踪后台任务从注册到完成的过程，查看进度和缓冲输出，并确认哪些智能体有权访问任务。"
+        }
       },
       "en-US": {
         "title": "Background Task Runtime",
         "description": "JobId is a branded id generated as <kind>-<short-uuid> with 16 lowercase UUID hex characters after the kind. Access control relies on owner…",
         "indexability": "index",
         "search": {
-          "title": "Background job status, output and events",
-          "description": "Track a job from registration to completion through session events. Inspect progress, read buffered output and check which agent can access the job."
+          "title": "Background jobs, progress events and buffered output",
+          "description": "Follow job registration and completion in the session log. Read progress and retained output, and check which agent has access to the job."
         }
       }
     },
@@ -818,15 +1018,19 @@
       "zh-CN": {
         "title": "文件系统",
         "description": "每个操作首先将用户提供的路径解析为不透明的后端目标。消费方可以显示 displayPath ，但禁止解析 targetKey （一个品牌化的不透明 id），也不得假设它是本地绝对路径。 与文件系统共享执行世界的消费方通过提供方获取跨能力坐标，而不是解释该身份： processPath(target)…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "文件路径解析、补丁与写入保护",
+          "description": "了解文件系统提供方如何解析路径、检测过期版本并应用补丁，通过策略事件追踪文件访问。"
+        }
       },
       "en-US": {
         "title": "Filesystem",
         "description": "Every operation resolves a user-supplied path to an opaque backend target first. Consumers may display displayPath , but must not parse targetKey (a…",
         "indexability": "index",
         "search": {
-          "title": "Filesystem operations, patches and write guards",
-          "description": "See how providers resolve paths to file targets, guard edits against stale versions and apply patches. Trace file access through policy events."
+          "title": "File operations, patch application and write guards",
+          "description": "Trace a path to its file target and see how a provider checks for stale edits before applying a patch. Review the policy events for file access."
         }
       }
     },
@@ -834,15 +1038,19 @@
       "zh-CN": {
         "title": "LSP 导航",
         "description": "seam 与模型恰好公开 4 项语义查询；该联合是闭合的，因此新增一项查询会通过编译强制要求同步修改 seam、提供方和工具。位置与范围采用从零开始的 UTF-16 坐标，与协议一致；面向模型的工具采用从 1 开始的光标约定，并在输入和输出时进行转换。 /** * The four semantic…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 LSP 查询代码定义、引用与实现",
+          "description": "查看定义、引用、实现及悬停提示，比较工具中的光标位置与 LSP 从零开始的 UTF-16 坐标。"
+        }
       },
       "en-US": {
         "title": "LSP navigation",
         "description": "The seam and model expose exactly four semantic queries; the union is closed, so adding one is a compile-enforced change across the seam, providers, and…",
         "indexability": "index",
         "search": {
-          "title": "Code navigation with the Language Server Protocol",
-          "description": "Look up definitions, references, implementations and hover results. Compare the tool’s cursor positions with the zero-based UTF-16 coordinates LSP uses."
+          "title": "LSP definitions, references and cursor positions",
+          "description": "Find definitions, implementations, references and hover information. Compare tool cursor positions with the zero-based UTF-16 coordinates used by LSP."
         }
       }
     },
@@ -850,15 +1058,19 @@
       "zh-CN": {
         "title": "Web 访问",
         "description": "搜索与抓取既不共享请求 schema，也不共享业务逻辑，但它们被有意设计为同一个 ctx.web 中间层：一个提供方选择策略的所有者、一套中止与错误词汇，以及一个面向产品的「此 harness 如何访问 Web」配置界面。代价是服务上并行的 searchX ／ fetchX…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web 搜索、网页抓取与服务选择",
+          "description": "比较搜索和抓取请求，了解 ctx.web 如何选择可用服务，以及获取指定网址时应用哪些网络策略。"
+        }
       },
       "en-US": {
         "title": "Web Access",
         "description": "Search and fetch share no request schema and no business logic, but they are deliberately one ctx.web middle layer: one provider-selection policy owner…",
         "indexability": "index",
         "search": {
-          "title": "Web search, page fetching and provider selection",
-          "description": "Compare search and fetch requests, see how ctx.web selects an available provider and check which network policies apply when fetching a URL."
+          "title": "Web search, URL fetching and network policy",
+          "description": "Compare search requests with page fetches. See how ctx.web chooses a provider and which network rules apply to a requested URL."
         }
       }
     },
@@ -866,15 +1078,19 @@
       "zh-CN": {
         "title": "Skills",
         "description": "ctx.skills 组合本地、内嵌、远程或其他提供方。注册是同步的；远程初始化与发现属于 list() 的 await 阶段。提供方对象、选项与候选项以只读方式借用，语义字段会被校验。 注册表采用宿主 + 按 scope 的分层结构，即 工具注册表 在 dsh-scope…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "技能发现、加载与同名冲突处理",
+          "description": "查看本地技能的发现顺序，了解 ctx.skills 如何处理多个提供方的同名技能，以及会话如何列出和加载技能。"
+        }
       },
       "en-US": {
         "title": "Skills",
         "description": "ctx.skills combines local, embedded, remote, or other providers. Registration is synchronous; remote initialization and discovery belong in awaited…",
         "indexability": "index",
         "search": {
-          "title": "Skill discovery, provider priority and loading",
-          "description": "See how ctx.skills resolves duplicate names across providers. Check local discovery order and how a session lists available skills and loads their definitions."
+          "title": "Skill discovery, name conflicts and loading order",
+          "description": "Check local discovery order and see how ctx.skills chooses between providers with the same skill name. Trace how a session loads a skill definition."
         }
       }
     },
@@ -882,15 +1098,19 @@
       "zh-CN": {
         "title": "子智能体",
         "description": "查看子智能体的激活请求、消息、中断和模型选择，了解结果、后端句柄、SubagentProvider 约定和持久化枚举。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "启动子智能体、传递消息与获取结果",
+          "description": "为子智能体选择模型并交换消息，查看中断行为、后代智能体记录和 SubagentProvider 接口约定。"
+        }
       },
       "en-US": {
         "title": "Subagent",
         "description": "Review subagent activation requests, messages, interruption, model selection, results, backend handles, and the SubagentProvider contract.",
         "indexability": "index",
         "search": {
-          "title": "Subagent activation, messaging and results",
-          "description": "Start a child agent, choose a model and exchange messages. Look up interruption behavior, descendant records and the SubagentProvider contract."
+          "title": "Subagent startup, message exchange and interruption",
+          "description": "Start a child agent with a chosen model, exchange messages and retrieve its results. Check descendant records and the SubagentProvider contract."
         }
       }
     },
@@ -898,15 +1118,19 @@
       "zh-CN": {
         "title": "用户审批",
         "description": "每个请求都会获得一个全新的 ApprovalRequestId 。该品牌类型将 approval/asked 与 approval/decided 审计事件配对，同时不会让审批 id 与工具调用 id 或 agent/会话 id 互换。 /** * Pairs one `approval/asked`…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用户审批流程与审计事件",
+          "description": "跟踪会话策略如何触发审批请求，按请求 ID 关联审计事件，查看调用方如何处理不同的审批结果。"
+        }
       },
       "en-US": {
         "title": "User Approval",
         "description": "Every request receives a fresh ApprovalRequestId . The brand pairs the approval/asked and approval/decided audit events without making approval ids…",
         "indexability": "index",
         "search": {
-          "title": "User approval requests and audit events",
-          "description": "Follow an approval request from session policy to a decision. Match audit events by request ID and check how callers handle each outcome."
+          "title": "Approval requests, decisions and audit records",
+          "description": "Trace an approval from session policy to the caller. Match audit events by request ID and inspect how the caller handles each decision."
         }
       }
     },
@@ -914,15 +1138,19 @@
       "zh-CN": {
         "title": "权限预设",
         "description": "预设把一个稳定 key 映射到一组沙箱／审批组合，外加可选的客户端展示信息。默认配置表自带 workspace-write （ workspace-write + ask ）和 danger-full-access （ danger-full-access + never ）； custom 与 auto…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "沙箱与审批权限预设",
+          "description": "比较 workspace-write 和 danger-full-access，查看预设何时变为自定义状态，以及会话如何记录权限变更。"
+        }
       },
       "en-US": {
         "title": "Permission Presets",
         "description": "A preset maps one stable key to a sandbox/approval bundle plus optional client presentation. The default configured table ships workspace-write (…",
         "indexability": "index",
         "search": {
-          "title": "Permission presets for sandboxing and approval",
-          "description": "Compare workspace-write and danger-full-access, check when the current preset becomes custom and see how a session records a preset change."
+          "title": "Permission presets for sandbox and approval policies",
+          "description": "Compare workspace-write with danger-full-access. Check when a preset becomes custom and where the session records the change."
         }
       }
     },
@@ -930,15 +1158,19 @@
       "zh-CN": {
         "title": "进程沙箱",
         "description": "SandboxMode 仅管控文件系统效果。 read-only 要求后端拒绝写入——POSIX runner 还会授予其 shell 所需的 /dev/null 接收器，而 Windows ACL runner 不授予任何显式可写根目录，并因环境 ACL 缺口报告部分强制执行…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "进程沙箱模式与策略执行",
+          "description": "比较文件系统限制，检查单次调用的策略，了解沙箱后端如何封装命令并报告策略执行失败。"
+        }
       },
       "en-US": {
         "title": "Process Sandbox",
         "description": "SandboxMode governs filesystem effects only. read-only asks the backend to deny writes — the POSIX runners additionally grant the /dev/null sink their…",
         "indexability": "index",
         "search": {
-          "title": "Process sandbox modes and enforcement",
-          "description": "Compare filesystem restrictions, inspect the policy for a single call and see how the selected backend wraps commands or reports enforcement failures."
+          "title": "Process sandbox settings and filesystem restrictions",
+          "description": "Inspect the policy for one command and compare filesystem limits. See how a sandbox backend wraps a process and reports enforcement failures."
         }
       }
     },
@@ -946,15 +1178,19 @@
       "zh-CN": {
         "title": "计划模式",
         "description": "plan/mode （ { active: boolean } ）是仅记日志、整值替换的 会话事件 ：持久且可回放，绝不进入模型 transcript（文本记录）。 plan 单元折叠已提交模式、命令结算结果和最近一次请求头记录的模式。 ctx.planMode 要求注册表存在，并在激活期间等待 plan…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "计划模式的选择、生效与状态恢复",
+          "description": "跟踪 /plan 选择如何在下一次被接受的智能体步骤中生效，了解会话日志如何保留计划模式及智能体如何退出。"
+        }
       },
       "en-US": {
         "title": "Plan Mode",
         "description": "plan/mode ( { active: boolean } ) is a log-only, whole-value-replace session event : durable and replayable, never in the model transcript. The plan unit…",
         "indexability": "index",
         "search": {
-          "title": "Plan mode, pending selections and recovery",
-          "description": "Follow a /plan selection to the next accepted agent step. See how the session log preserves plan mode and how the agent exits it."
+          "title": "Plan mode selection, persistence and exit",
+          "description": "Follow a /plan selection through the next accepted agent step. Check how the log preserves plan mode and how the agent leaves it."
         }
       }
     },
@@ -962,15 +1198,19 @@
       "zh-CN": {
         "title": "用户交互",
         "description": "AskUserQuestionOption 包含一个可供选择的选项。 label 是面向用户的选项文字，同时也是面向模型的选中值； description 是可选的 UI 帮助文本。 /** One selectable answer offered to the user. */ interface…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "智能体提问、选项与回答超时",
+          "description": "为用户问题设置可选答案，查看回答格式，了解服务如何处理超时、迟到的回复和错误。"
+        }
       },
       "en-US": {
         "title": "User Interaction",
         "description": "AskUserQuestionOption contains one selectable choice. label is the user-facing option text and also the model-facing selected value; description is…",
         "indexability": "index",
         "search": {
-          "title": "Agent questions, answer choices and timeouts",
-          "description": "Build a question with selectable options, inspect the answer format and check how the service handles timeouts, late replies and errors."
+          "title": "User questions, answer formats and timeouts",
+          "description": "Create a question with selectable answers. Inspect the reply format and see how the service handles late responses, timeouts and errors."
         }
       }
     },
@@ -978,15 +1218,19 @@
       "zh-CN": {
         "title": "用户命令",
         "description": "该服务公开一个可选的非结构化输入描述符：提示文本加附件接受标志。命令的可用性由插件组合决定：每个消费注册表的适配器都会看到全部生效定义。 /** Immutable metadata for a command's optional unstructured input. */ interface…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "注册、解析与执行用户命令",
+          "description": "为命令声明输入提示和附件策略，跟踪命令发现、参数解析、调用和结果返回的过程。"
+        }
       },
       "en-US": {
         "title": "Human Commands",
         "description": "The service exposes one optional unstructured-input descriptor: a hint plus an attachment-acceptance flag. Command availability follows plugin…",
         "indexability": "index",
         "search": {
-          "title": "User command registration and parsing",
-          "description": "Register a command with its input hints and attachment policy. Follow discovery and parsing through to the invocation and its result."
+          "title": "User command discovery, parsing and invocation",
+          "description": "Register a command with input hints and an attachment policy. Follow it from discovery and parsing to the result returned to the caller."
         }
       }
     },
@@ -994,15 +1238,19 @@
       "zh-CN": {
         "title": "同会话目标",
         "description": "GoalId 是 品牌化 id 。调用方通过 GoalRef 修改一个确切修订版本；每次获准的持久变更都会递增修订号。 /** Compare-and-set identity for one exact goal revision. */ interface GoalRef { /** Stable…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话目标、版本与继续执行条件",
+          "description": "按 ID 和版本跟踪会话目标，了解运行时如何记录变更、报告目标阶段并判断何时可以继续执行。"
+        }
       },
       "en-US": {
         "title": "Same-session goals",
         "description": "GoalId is a branded id . A caller mutates one exact revision through GoalRef ; every accepted durable mutation increments the revision. /**…",
         "indexability": "index",
         "search": {
-          "title": "Session goals, revisions and continuation",
-          "description": "Track a goal by ID and revision. See how the runtime records changes, reports the goal’s phase and decides when work can resume."
+          "title": "Session goal tracking, revisions and resumption",
+          "description": "Look up a goal by ID and revision. See how the runtime reports its phase, records changes and decides when to continue working."
         }
       }
     },
@@ -1010,15 +1258,19 @@
       "zh-CN": {
         "title": "仅限 Session 内的 Schedule",
         "description": "<a id=\"source-instances\"> </a> Source 是拥有观测和条件状态、接收提交回调的普通 class。多个独立实例通过 ctx.schedule.submit(id, candidate): Promise<void> 提交最终的 AutomationCandidate…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话内定时提醒与重复规则",
+          "description": "查看调度器如何保存任务、处理错过的执行时间并发送提醒，比较固定间隔、日历规则、cron 和 RRULE。"
+        }
       },
       "en-US": {
         "title": "Session-local Schedule",
         "description": "<a id=\"source-instances\"> </a> A Source is an ordinary class that owns observation and condition state and receives a submission callback. Multiple…",
         "indexability": "index",
         "search": {
-          "title": "Session reminders, recurrence and delivery",
-          "description": "Check how the scheduler stores tasks, handles missed runs and delivers reminders. Compare fixed intervals, calendar rules, cron and RRULE inputs."
+          "title": "Session scheduling, recurring reminders and missed runs",
+          "description": "Compare intervals, calendar rules, cron and RRULE schedules. Check how the scheduler stores tasks, handles missed runs and delivers reminders."
         }
       }
     },
@@ -1026,15 +1278,19 @@
       "zh-CN": {
         "title": "HTTP 服务器",
         "description": "/** Route match kind: 'exact' matches the pathname verbatim; 'prefix' p matches p and p/<anything>. */ type WebRouteKind = 'exact' | 'prefix' /** One…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "HTTP 服务器路由与请求处理",
+          "description": "配置 HTTP 监听器，注册精确匹配或前缀匹配的路由，了解处理函数从接收请求到完成响应的职责。"
+        }
       },
       "en-US": {
         "title": "HTTP Server",
         "description": "/** Route match kind: 'exact' matches the pathname verbatim; 'prefix' p matches p and p/<anything>. */ type WebRouteKind = 'exact' | 'prefix' /** One…",
         "indexability": "index",
         "search": {
-          "title": "HTTP server routes and request handlers",
-          "description": "Register exact or prefix routes on the HTTP server, configure the listener and check how a handler owns the response through completion."
+          "title": "HTTP listener configuration and route handlers",
+          "description": "Set up an HTTP listener, register a route by exact path or prefix and follow the handler responsible for completing the response."
         }
       }
     },
@@ -1042,15 +1298,19 @@
       "zh-CN": {
         "title": "Web Client 架构",
         "description": "层 主要 owner 职责 Host 应用 业务 service 与 packages/api/*-controller Host entry 拥有权威状态、持久化、mutation 顺序、访问策略与 stream 生产。 传输与 API assembly client/connection 、…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web 客户端启动、数据流与断线重连",
+          "description": "跟踪浏览器如何从宿主提供的启动图加载 React，了解远程调用、客户端模型更新和断线重连的流程。"
+        }
       },
       "en-US": {
         "title": "Web Client architecture",
         "description": "Layer Main owners Responsibility Host application business services and packages/api/*-controller Host entries Own authoritative state, persistence…",
         "indexability": "index",
         "search": {
-          "title": "Web Client startup, data flow and reconnection",
-          "description": "Trace browser startup from the host’s boot graph to React. Follow remote calls, client model updates and reconnection through the Web Client."
+          "title": "Web Client architecture, startup and reconnection",
+          "description": "Follow the host boot graph into the React application. Trace a remote call, a client model update and a reconnect in the browser."
         }
       }
     },
@@ -1058,15 +1318,19 @@
       "zh-CN": {
         "title": "Client 模块",
         "description": "图是 Node 半与浏览器半之间协议层的唯一真源。宿主从扫描到的包组合出 WebBootEntry 行与 WebBootBatch 描述，随后在 Vite entry 之前向结构化 index 注入表贡献 registration facade、application preload、bootstrap…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "客户端模块发现与浏览器加载",
+          "description": "查看宿主如何扫描客户端模块、构建 WebBootGraph 并提供打包文件，跟踪启动入口从 Node 进程到浏览器的路径。"
+        }
       },
       "en-US": {
         "title": "Client Modules",
         "description": "The graph is the wire single source between the Node and browser halves. The host composes WebBootEntry rows and WebBootBatch descriptors from scanned…",
         "indexability": "index",
         "search": {
-          "title": "Client module discovery and browser loading",
-          "description": "See how the host scans client modules, builds the WebBootGraph and serves bundles. Follow boot entries from the Node process to the browser."
+          "title": "Client module discovery and WebBootGraph",
+          "description": "See how the Node host scans modules, constructs the boot graph and serves bundles. Follow a client entry as it loads in the browser."
         }
       }
     },
@@ -1074,15 +1338,19 @@
       "zh-CN": {
         "title": "Web Client Slots",
         "description": "SlotMap 是编译期注册表。包通过声明合并写入 key、cardinality（基数）、scope、owner props、keyed props 与可选的 slot 级 inject face。运行时声明则是拥有该渲染位置的组件在 children 中给出的对应条目。 声明一个 child…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 Web 客户端插槽扩展界面",
+          "description": "声明插槽的作用域、输入属性和允许的条目数，了解父条目如何渲染子插槽，以及 Cordis 如何移除已释放的扩展。"
+        }
       },
       "en-US": {
         "title": "Web Client Slots",
         "description": "SlotMap is the compile-time registry. A package declaration-merges the key, cardinality, scope, owner props, keyed props, and optional slot-level inject…",
         "indexability": "index",
         "search": {
-          "title": "Web Client slots and UI extensions",
-          "description": "Declare a slot with its scope, input props and cardinality. See how parent entries render child slots and how Cordis removes disposed contributions."
+          "title": "Web Client slots, scope and component extensions",
+          "description": "Define slot props and cardinality, render a child slot from its parent and see how Cordis removes contributions when a plugin is disposed."
         }
       }
     },
@@ -1090,15 +1358,19 @@
       "zh-CN": {
         "title": "Conversation 组装",
         "description": "Session Controller 拥有连续的已加载逻辑 event window。每个 SessionEventLikeEntry 要么是表示一个持久事件的 { type: 'event', event: SessionEvent } ，要么是表示一个 Client-only…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "从会话事件组装对话与回放消息",
+          "description": "跟踪一段会话事件如何组成对话分组和聊天数据，了解事件回放和更早的记录如何影响 Web 客户端的显示。"
+        }
       },
       "en-US": {
         "title": "Conversation assembly",
         "description": "The Session Controller owns the contiguous loaded logical-event window. Each SessionEventLikeEntry is either { type: 'event', event: SessionEvent } for…",
         "indexability": "index",
         "search": {
-          "title": "Conversation assembly and event replay",
-          "description": "Follow a window of session events into conversation groups and chat payloads. Check how replay and earlier events affect what the Web Client shows."
+          "title": "Conversation grouping and session event replay",
+          "description": "Follow a window of events into chat payloads and conversation groups. Check how the Web Client displays a replay when earlier events are available."
         }
       }
     },
@@ -1106,15 +1378,19 @@
       "zh-CN": {
         "title": "Typert 远程调用",
         "description": "业务对象包通过声明合并扩展两个空 map。lookup 将一种 Host 对象类型与其 wire identity 关联；上下文声明将一种作用域上下文类别与其 wire identity 关联。生成的 descriptor 引用这些 key，运行时提供方则提供活对象解析行为。 /**…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Typert 远程方法与宿主网关",
+          "description": "了解宿主对象与传输标识之间的对应关系，声明远程方法，并跟踪调用方如何通过 Typert 网关发起调用。"
+        }
       },
       "en-US": {
         "title": "Typert remote calls",
         "description": "Business-object packages extend two empty maps through declaration merging. A lookup associates one Host object type with its wire identity; a Context…",
         "indexability": "index",
         "search": {
-          "title": "Typert remote calls and the host gateway",
-          "description": "Map a host object to its wire identity, declare a remote method and follow its invocation from a consumer through the Typert gateway."
+          "title": "Typert gateway and remote method invocation",
+          "description": "Map an object on the host to its wire identity. Declare a method and trace a consumer request through the gateway to the host."
         }
       }
     },
@@ -1122,15 +1398,19 @@
       "zh-CN": {
         "title": "存储",
         "description": "Storage （ 签名 ）是汇合点，不是存储本体。 ctx.storage.backend 是一张名称 → 后端的表：多个后端并排保持挂载，哪个后端服务哪个消费方由该消费方自己的配置决定（即领域层的路由表），绝不是枢纽全局的选择。 register(name, backend) 返回…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "存储后端与带版本的存储域",
+          "description": "注册存储后端，声明并打开带版本的存储域，监听域内变更，了解 ctx.storage 和 ctx.storageDomain 如何协作。"
+        }
       },
       "en-US": {
         "title": "Storage",
         "description": "Storage ( signatures ) is a meeting point, not a store. ctx.storage.backend is a name → backend table: multiple backends stay mounted side by side, and…",
         "indexability": "index",
         "search": {
-          "title": "Storage backends and versioned domains",
-          "description": "Register a storage backend, declare and open a versioned domain and listen for domain changes. See how ctx.storage and ctx.storageDomain work together."
+          "title": "Storage providers and versioned data domains",
+          "description": "Register a backend with ctx.storage, open a versioned domain with ctx.storageDomain and listen for changes to its data."
         }
       }
     },
@@ -1138,15 +1418,19 @@
       "zh-CN": {
         "title": "工作区",
         "description": "/** * Identifies one workspace record. A generated uuid, never the path: path * normalization rewrites paths, and a reference anchor must stay stable. */…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "工作区 ID、目录映射与会话固定",
+          "description": "了解注册表如何根据目录定位工作区，查看控制器如何初始化默认工作区，以及如何处理固定的会话。"
+        }
       },
       "en-US": {
         "title": "Workspaces",
         "description": "/** * Identifies one workspace record. A generated uuid, never the path: path * normalization rewrites paths, and a reference anchor must stay stable. */…",
         "indexability": "index",
         "search": {
-          "title": "Workspace IDs, directories and session pinning",
-          "description": "See how the registry resolves a directory to a workspace. Check how the controller initializes the default workspace and handles pinned sessions."
+          "title": "Workspace directory lookup, IDs and pinned sessions",
+          "description": "Trace a directory lookup in the workspace registry. See how the controller sets up the default workspace and manages pinned sessions."
         }
       }
     },
@@ -1154,15 +1438,19 @@
       "zh-CN": {
         "title": "用户设置",
         "description": "表单命名空间是当前 profile 中可唯一定位条目的本地 id。多个插件实例在条目 id 不同时拥有独立表单。普通字段被排除。描述符包含实际值、继承值、显式 profile 覆盖值和乐观修订号。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用户设置表单、实时更新与模型目录",
+          "description": "查找插件实例对应的设置表单，比较 update、replace 和 mutate 操作，按提供商读取可用模型。"
+        }
       },
       "en-US": {
         "title": "User Settings",
         "description": "A form namespace is the local id of a uniquely addressed entry in the active profile. Multiple plugin instances have separate forms when their entry ids…",
         "indexability": "index",
         "search": {
-          "title": "Settings forms, live edits and the model catalog",
-          "description": "Identify the settings form for a plugin instance, compare update, replace and mutate operations, and read the available models by provider."
+          "title": "Plugin settings, live updates and model lists",
+          "description": "Find the form for a plugin instance, compare update, replace and mutate operations, and list the models available from each provider."
         }
       }
     },
@@ -1170,15 +1458,19 @@
       "zh-CN": {
         "title": "用户凭据",
         "description": "引用以 POSIX 风格环境变量名命名一条凭据。brand 防止调用方将凭据引用与在包或进程之间传递的其他字符串混用；构造时校验 shell 标识符语法。 /** Nominal reference to one credential: a POSIX-style environment-variable…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用户凭据引用、解析与更新通知",
+          "description": "按名称解析凭据，在不暴露凭据值的情况下查看来源，并监听提供方提交更新后的变更通知。"
+        }
       },
       "en-US": {
         "title": "User Credentials",
         "description": "A reference names one credential as a POSIX-style environment-variable name. The brand prevents callers from mixing credential references with other…",
         "indexability": "index",
         "search": {
-          "title": "Credential references, resolution and updates",
-          "description": "Resolve a credential by name, inspect its source without exposing its value and listen for changes after a provider commits an update."
+          "title": "Credential lookup, sources and change notifications",
+          "description": "Resolve a named credential and check its origin without exposing its value. Listen for changes after the provider commits an update."
         }
       }
     },
@@ -1186,15 +1478,19 @@
       "zh-CN": {
         "title": "DeepSeek Harness 架构",
         "description": "Cordis 是 dsh 底层的框架：插件向共享上下文贡献服务、类型化事件和可逆的副作用。产品的每一部分都是插件，包括模型适配器、工具注册表、会话日志，以及 agent loop（智能体循环）本身，因此每个都可以从配置替换。 不存在需要打补丁的特权内核：扩展 dsh…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "DeepSeek Harness 架构与启动流程",
+          "description": "从 Cordis 配置方案和插件包追踪到一次模型回合，了解工具、会话事件和扩展能力在架构中的位置。"
+        }
       },
       "en-US": {
         "title": "DeepSeek Harness Architecture",
         "description": "Cordis is the framework under dsh: plugins contribute services, typed events, and reversible effects to a shared context. Every part of the product is a…",
         "indexability": "index",
         "search": {
-          "title": "Agent architecture and application startup",
-          "description": "Trace application startup from Cordis profiles and bundles to a model turn. See where tools, session events and new capabilities fit in the architecture."
+          "title": "Harness architecture from startup to a model turn",
+          "description": "Trace how Cordis profiles and bundles start the application. Locate the components responsible for tools, session events and new capabilities."
         }
       }
     },
@@ -1202,15 +1498,19 @@
       "zh-CN": {
         "title": "API Gateway",
         "description": "<a id=\"programming-model\"> </a> 业务服务通过 @Remote 或 @RemoteScope 选择对 Client 开放的方法。未标记的方法不会进入生成的 Client 类型或运行时贡献，也不能通过 ctx.remote 调用。 @Remote 表示调用根 Host…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "API 网关与远程方法调用",
+          "description": "查看 Remote 和 RemoteScope 如何选择向客户端开放的宿主方法，跟踪类型生成、运行时调用及开发环境中的回退逻辑。"
+        }
       },
       "en-US": {
         "title": "API Gateway",
         "description": "Business services use @Remote or @RemoteScope to select the methods exposed to the Client. Unmarked methods do not enter the generated Client types or…",
         "indexability": "index",
         "search": {
-          "title": "How the API gateway exposes remote methods",
-          "description": "See how Remote and RemoteScope select host methods for the client. Follow type generation, runtime invocation and the development fallback."
+          "title": "API gateway, RemoteScope and generated client types",
+          "description": "See which host methods Remote and RemoteScope expose. Trace type generation and runtime calls, including the fallback used during development."
         }
       }
     },
@@ -1218,15 +1518,19 @@
       "zh-CN": {
         "title": "插件配置目录",
         "description": "按插件包查阅配置及服务依赖，涵盖计算机操作、设备中心、执行主机、工具注册表和工作区。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "按包查找插件配置字段与依赖服务",
+          "description": "查阅各插件在 cordis.yml 中接受的配置类型、注入的服务，以及配置字段引用的类型定义。"
+        }
       },
       "en-US": {
         "title": "Plugin Config Catalog",
         "description": "Look up plugin configuration and service dependencies by package for computer use, the device hub, execution hosts, the tool registry, and workspaces.",
         "indexability": "index",
         "search": {
-          "title": "Plugin configuration fields by package",
-          "description": "Find the configuration type a package accepts in cordis.yml, the services it injects and the definitions of types its configuration references."
+          "title": "Plugin configuration types and injected services",
+          "description": "Look up a package in the cordis.yml configuration catalog. Check its accepted fields, service dependencies and referenced type definitions."
         }
       }
     },
@@ -1234,15 +1538,19 @@
       "zh-CN": {
         "title": "工具 Schema 目录",
         "description": "查看模型可见工具名称与插件包的映射，核对工具依赖、写入影响、别名和各包的 JSON Schema。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "工具名称、参数与 JSON Schema 目录",
+          "description": "按工具名称查找提供该工具的插件包，核对输入结构、依赖项、别名以及声明的写入影响。"
+        }
       },
       "en-US": {
         "title": "Tool Schema Catalog",
         "description": "Match model-visible tool names to plugin packages and review dependencies, write effects, aliases, and the JSON Schemas for each package.",
         "indexability": "index",
         "search": {
-          "title": "Tool names, packages and JSON schemas",
-          "description": "Match a tool name to the plugin that exposes it. Look up its input schema, dependencies, aliases and declared write effects."
+          "title": "Tool catalog with JSON schemas and package names",
+          "description": "Find the plugin behind a tool name and inspect its input schema, aliases and dependencies. Check which write effects the tool declares."
         }
       }
     },
@@ -1250,15 +1558,19 @@
       "zh-CN": {
         "title": "会话持久化事件目录",
         "description": "机器可读目录 包含所有可达的规范化类型及其 SHA-256 摘要。根类型的摘要涵盖引用类型。注释、源码位置、别名、擦除的品牌标记、readonly 标记以及无语义变化的字段、联合类型或交叉类型重排不影响摘要；元组顺序、属性名称、值类型和可选性会影响摘要。摘要不变时，目录文本和源码位置仍可能产生 diff。…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "会话持久化事件与数据结构目录",
+          "description": "按事件类别查找解析后的类型，检查持久化记录的事件外层结构、载荷类型和结构指纹。"
+        }
       },
       "en-US": {
         "title": "Session Persistence Event Catalog",
         "description": "The machine inventory contains every reachable normalized type and its SHA-256 digest. Root digests include referenced types. Comments, source locations…",
         "indexability": "index",
         "search": {
-          "title": "Session event types and persistence schemas",
-          "description": "Inspect the event envelope, payload types and schema fingerprints used for session persistence. Look up resolved types by event family."
+          "title": "Session persistence event catalog and payload types",
+          "description": "Browse stored events by family and look up their resolved types. Inspect the event envelope, payload definitions and schema fingerprints."
         }
       }
     },
@@ -1266,15 +1578,19 @@
       "zh-CN": {
         "title": "上下文",
         "description": "Context.root /** Symbol key of the root context: `ctx[Context.root]` is the application's root context, shared by every child context. */ static readonly…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Context API 与服务访问",
+          "description": "查找根上下文、副作用诊断、监听器过滤和服务隔离所用的符号，查看服务存储与混入接口。"
+        }
       },
       "en-US": {
         "title": "Context",
         "description": "Context.root /** Symbol key of the root context: `ctx[Context.root]` is the application's root context, shared by every child context. */ static readonly…",
         "indexability": "index",
         "search": {
-          "title": "Cordis Context symbols and service access",
-          "description": "Look up the symbols for root context, effect diagnostics, listener filtering and isolation. Check the service store and mixin APIs."
+          "title": "Cordis Context API, symbols and service access",
+          "description": "Find context symbols for the root, effect diagnostics, listener filtering and isolation. Browse the service store and mixin interfaces."
         }
       }
     },
@@ -1282,15 +1598,19 @@
       "zh-CN": {
         "title": "事件",
         "description": "ctx.on() 和 ctx.once() 接受的选项。 /** Options accepted by `ctx.on()` and `ctx.once()`. */ interface EventOptions { /** Add the listener before existing…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 事件选项与分发模式对照",
+          "description": "查阅 ctx.on() 和 ctx.once() 的监听选项，比较 emit、parallel、serial、bail 和 waterfall 何时等待或停止分发。"
+        }
       },
       "en-US": {
         "title": "Events",
         "description": "Options accepted by ctx.on() and ctx.once() . /** Options accepted by `ctx.on()` and `ctx.once()`. */ interface EventOptions { /** Add the listener…",
         "indexability": "index",
         "search": {
-          "title": "Cordis EventOptions and DispatchMode",
-          "description": "Check the listener options for ctx.on() and ctx.once(). Compare when emit, parallel, serial, bail and waterfall dispatch wait for listeners or stop."
+          "title": "Cordis EventOptions and DispatchMode reference",
+          "description": "Look up options for ctx.on() and ctx.once(). Compare listener ordering, waiting and early termination across the five dispatch modes."
         }
       }
     },
@@ -1298,15 +1618,19 @@
       "zh-CN": {
         "title": "Fiber",
         "description": "单次插件应用的运行时实例。 fiber 会跟踪 ctx.plugin() 返回的插件上下文所对应的依赖状态、原始配置与有效配置、生命周期作用和清理操作。 源码 fiber.uid /** Unique id within the registry; 0 for the root fiber, `null`…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Fiber API、依赖与生命周期",
+          "description": "查看运行中插件的 Fiber 实例、上下文、配置和依赖，查找副作用元数据、清理函数和校验错误。"
+        }
       },
       "en-US": {
         "title": "Fiber",
         "description": "Runtime instance of one plugin application. A fiber tracks dependency state, raw and effective config, lifecycle effects, and cleanup for the plugin…",
         "indexability": "index",
         "search": {
-          "title": "Cordis Fiber API and lifecycle effects",
-          "description": "Inspect the Fiber instance for a running plugin, its context, configuration and dependencies. Look up effect metadata, disposers and validation errors."
+          "title": "Cordis Fiber API, effects and plugin dependencies",
+          "description": "Inspect a plugin’s Fiber, its context and its configuration. Find effect metadata, resource disposers and the errors reported by validation."
         }
       }
     },
@@ -1314,15 +1638,19 @@
       "zh-CN": {
         "title": "注册表",
         "description": "支持的插件入口点形式。 /** Supported plugin entrypoint shapes. */ type Plugin<T = any> = | Plugin.Function<T> | Plugin.Constructor<T> | Plugin.Object<T> /** Types…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 注册表与 Plugin、Inject 类型",
+          "description": "比较插件入口的不同写法、Inject 的数组与对象形式，查看如何为依赖项指定拦截配置。"
+        }
       },
       "en-US": {
         "title": "Registry",
         "description": "Supported plugin entrypoint shapes. /** Supported plugin entrypoint shapes. */ type Plugin<T = any> = | Plugin.Function<T> | Plugin.Constructor<T> |…",
         "indexability": "index",
         "search": {
-          "title": "Cordis Plugin and Inject types",
-          "description": "Compare the supported plugin entry points and the array and object forms of Inject. Look up how a dependency can specify intercept configuration."
+          "title": "Cordis registry, Plugin entry points and Inject",
+          "description": "Compare supported plugin forms and declare dependencies with an Inject array or object. Look up intercept configuration for a dependency."
         }
       }
     },
@@ -1330,15 +1658,19 @@
       "zh-CN": {
         "title": "Service",
         "description": "Service.init /** Symbol key of an instance method run after construction (class plugins). */ static readonly init: unique symbol…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Service API 与静态符号",
+          "description": "查阅 Service 在初始化、可用性检查、可调用实例和元数据访问中使用的键，了解各个键的生效时机。"
+        }
       },
       "en-US": {
         "title": "Service",
         "description": "Service.init /** Symbol key of an instance method run after construction (class plugins). */ static readonly init: unique symbol Symbol key of an…",
         "indexability": "index",
         "search": {
-          "title": "Cordis Service API and static symbols",
-          "description": "Look up the Service keys for initialization, availability checks, callable instances and metadata. See when Cordis uses each key."
+          "title": "Cordis Service symbols and availability checks",
+          "description": "Find the static keys that control service initialization, availability, callable instances and metadata, and see when Cordis reads each one."
         }
       }
     },
@@ -1346,15 +1678,19 @@
       "zh-CN": {
         "title": "从 Cordis 继承的 API",
         "description": "查阅 Cordis 核心、加载器、热模块替换和定时器提供的 ctx 成员及事件，了解各项服务的用途和事件的触发时机。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis 继承的 ctx 成员与事件",
+          "description": "按名称查找插件可用的事件监听、服务绑定和定时器方法，核对插件生命周期、配置更新与热重载事件的触发时机。"
+        }
       },
       "en-US": {
         "title": "Inherited Cordis API",
         "description": "Look up the context members and events inherited from Cordis core, the loader, hot module replacement, and the timer.",
         "indexability": "index",
         "search": {
-          "title": "Inherited Cordis context members and events",
-          "description": "Look up what the Cordis context inherits from core, the loader, hot module replacement and the timer. Check when each event fires."
+          "title": "Inherited Cordis API for ctx members and events",
+          "description": "Find inherited listener, service and timer helpers on ctx. Check when Cordis fires plugin lifecycle, configuration and loader events."
         }
       }
     },
@@ -1362,15 +1698,19 @@
       "zh-CN": {
         "title": "实操手册：添加 workspace 包",
         "description": "packages/<group>/<pkg>/ package.json # copy from packages/core/tools, adjust name/description/deps tsconfig.json # extends ../../../tsconfig.base.json…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "在仓库中新增工作区包",
+          "description": "选择包的目录结构，创建必要文件并在根配置中注册。核对 README、插件元数据和验证步骤。"
+        }
       },
       "en-US": {
         "title": "Cookbook: adding a workspace package",
         "description": "packages/<group>/<pkg>/ package.json # copy from packages/core/tools, adjust name/description/deps tsconfig.json # extends ../../../tsconfig.base.json…",
         "indexability": "index",
         "search": {
-          "title": "Add a workspace package to the repository",
-          "description": "Create the package files, register them in root configuration and choose a package layout. Check README requirements, plugin metadata and verification steps."
+          "title": "Create and register a workspace package",
+          "description": "Choose a layout, create the package files and update the root configuration. Check README and plugin metadata requirements before verification."
         }
       }
     },
@@ -1378,15 +1718,19 @@
       "zh-CN": {
         "title": "工具编写参考",
         "description": "import { readFile } from 'node:fs/promises' import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools' export…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "编写工具执行逻辑与验证返回结果",
+          "description": "实现 execute()，处理长时间运行的任务并定义客户端如何展示结果，检查执行策略并测试工具。"
+        }
       },
       "en-US": {
         "title": "Tool authoring reference",
         "description": "import { readFile } from 'node:fs/promises' import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools' export…",
         "indexability": "index",
         "search": {
-          "title": "Author a tool and verify its execution contract",
-          "description": "Implement execute(), handle long-running work and define how clients display results. Check execution policy and test the finished tool."
+          "title": "Implement and test a tool’s execute method",
+          "description": "Handle long-running calls in execute() and define how clients present results. Review the execution policy and test the complete tool."
         }
       }
     },
@@ -1394,15 +1738,19 @@
       "zh-CN": {
         "title": "实操手册：添加 LLM（大语言模型）适配器",
         "description": "class MyAdapter extends LlmAdapter { async * stream(options: GenerateOptions): AsyncIterable<StreamChunk> { … } } export const name = 'llm-myprovider'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "注册并验证 LLM 提供商适配器",
+          "description": "通过 TypeScript 示例注册适配器，核对流式协议和模型元数据要求，区分数据解析与传输的职责。"
+        }
       },
       "en-US": {
         "title": "Cookbook: adding an LLM adapter",
         "description": "class MyAdapter extends LlmAdapter { async * stream(options: GenerateOptions): AsyncIterable<StreamChunk> { … } } export const name = 'llm-myprovider'…",
         "indexability": "index",
         "search": {
-          "title": "Register and verify an LLM provider adapter",
-          "description": "Follow a TypeScript example for registering an adapter. Check streaming protocol requirements, model metadata and the boundary between parsing and transport."
+          "title": "LLM provider adapter registration in TypeScript",
+          "description": "Register an adapter and verify streaming behavior and model metadata. See which responsibilities belong to the parser and which belong to transport."
         }
       }
     },
@@ -1410,15 +1758,19 @@
       "zh-CN": {
         "title": "Cookbook: 新增设置卡片",
         "description": "import type { Context, Volatile } from '@deepseek-ai/cordis' import z from '@deepseek-ai/schemastery' export interface Config { endpoint: Volatile<string…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "向插件页面添加可编辑的设置卡片",
+          "description": "声明可实时更新的字段，组合插件并检查重启后能否保留设置，了解如何向其他插件的页面添加控件。"
+        }
       },
       "en-US": {
         "title": "Cookbook: adding a settings card",
         "description": "import type { Context, Volatile } from '@deepseek-ai/cordis' import z from '@deepseek-ai/schemastery' export interface Config { endpoint: Volatile<string…",
         "indexability": "index",
         "search": {
-          "title": "Add editable settings to a plugin page",
-          "description": "Declare live fields, compose a plugin and verify that saved settings survive a restart. Add a control to another plugin’s page."
+          "title": "Add a settings card to a plugin page",
+          "description": "Declare live settings, compose a plugin and check that saved edits survive a restart. Contribute a control to a different plugin’s page."
         }
       }
     },
@@ -1426,15 +1778,19 @@
       "zh-CN": {
         "title": "实操手册：扩展插件形态",
         "description": "工具在 ctx.tools 上注册。带注解的 defineTool 示例（类型化的 execute 参数、结果构造、 run_in_background 模式）见 adding-a-tool.md ——该指南是工具定义的真源。 ctx.tools.register() 也直接接受原始 JSON…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "为扩展功能选择插件实现方式",
+          "description": "对照工具、权限钩子、界面扩展、外部协议驱动和评审扩展的示例，为具体功能选择合适的插件机制。"
+        }
       },
       "en-US": {
         "title": "Cookbook: extension plugin shapes",
         "description": "A tool registers on ctx.tools . The annotated defineTool example (typed execute arguments, result construction, the run_in_background pattern) lives in…",
         "indexability": "index",
         "search": {
-          "title": "Choose a plugin pattern for an extension",
-          "description": "Compare examples for tools, permission hooks, UI contributions, external protocol drivers and review extensions. Match a feature to a plugin mechanism."
+          "title": "Plugin patterns for tools, hooks and UI extensions",
+          "description": "Compare examples of permission hooks, tool plugins, UI contributions, protocol drivers and review extensions to choose an approach for a feature."
         }
       }
     },
@@ -1442,15 +1798,19 @@
       "zh-CN": {
         "title": "公开部署",
         "description": "--public-url 接受可带挂载前缀的 http:// 或 https:// 根，并把它归一化为以 / 结尾。它提供打印与打开的启动 URL、 DSH_WEB_URL ，以及 agent 运行时上下文中的 Web GUI URL。webserver 继续提供 origin-root…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "通过反向代理公开部署 Web UI",
+          "description": "设置公开访问地址和受信任的主机，核对挂载路径、WebSocket 升级、Cookie 和 TLS 的代理配置。"
+        }
       },
       "en-US": {
         "title": "Public deployments",
         "description": "--public-url accepts an http:// or https:// root with an optional mount prefix and normalizes it to end in / . It supplies the printed and opened startup…",
         "indexability": "index",
         "search": {
-          "title": "Publish the Web UI behind a reverse proxy",
-          "description": "Configure the public URL and trusted hosts. Check how the proxy handles mount paths, WebSocket upgrades, cookies and TLS for browser access."
+          "title": "Web UI deployment behind a reverse proxy",
+          "description": "Set the public URL and trusted hosts for browser access. Verify mount paths, WebSocket upgrades, cookie handling and TLS at the proxy."
         }
       }
     },
@@ -1458,15 +1818,19 @@
       "zh-CN": {
         "title": "卸载 DSH 桌面端",
         "description": "先结束使用桌面端内置 CLI（命令行界面）的命令。如果曾通过 Desktop 安装 dsh 命令，请先在应用菜单中选择 管理 dsh 命令… → 移除 。此操作移除桌面端的命令注册，不卸载独立安装的 CLI 程序。 退出 DeepSeek Harness，然后按所在平台的方式卸载： macOS： 在…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "卸载桌面版与清理本地数据",
+          "description": "在 macOS 或 Windows 上移除桌面应用和 dsh 命令注册，运行可选清理脚本前先确认哪些本地数据会被永久删除。"
+        }
       },
       "en-US": {
         "title": "Uninstall DSH Desktop",
         "description": "Finish any commands using Desktop's bundled CLI. If you installed the dsh command through Desktop, first select Manage dsh Command… → Remove in the…",
         "indexability": "index",
         "search": {
-          "title": "Uninstall Desktop on macOS or Windows",
-          "description": "Remove the desktop app and its dsh command registration. Check which local data the optional cleanup scripts permanently delete before running them."
+          "title": "Uninstall the desktop app and review data cleanup",
+          "description": "Remove the app and its dsh command registration on macOS or Windows. Check what the optional cleanup scripts permanently erase before running them."
         }
       }
     },
@@ -1474,15 +1838,19 @@
       "zh-CN": {
         "title": "跨会话消息",
         "description": "当 Agent 需要向另一个普通 Session 发送指令或发现时，在 Web profile 中启用 session_send_message 。接收方可以属于其他 Workspace 或目录。你需要一个包含 @deepseek-ai/dsh-web-app bundle 的 profile（例如…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "在智能体会话之间发送消息",
+          "description": "在 Web 配置方案中启用 session_send_message，按 ID 指定目标会话。了解如何确认消息已写入收件箱，以及跨会话消息有哪些限制。"
+        }
       },
       "en-US": {
         "title": "Cross-Session messages",
         "description": "Enable session_send_message in a Web profile when an Agent needs to send instructions or findings to another ordinary Session. The recipient can belong…",
         "indexability": "index",
         "search": {
-          "title": "Send messages between agent sessions",
-          "description": "Enable session_send_message in a Web profile, address another session by ID and check the delivery receipt. Review the limits on cross-session messages."
+          "title": "Cross-session messaging with session_send_message",
+          "description": "Select a target session by ID in a Web profile. See what message_id confirms about inbox insertion and which limits apply to cross-session messages."
         }
       }
     },
@@ -1490,15 +1858,19 @@
       "zh-CN": {
         "title": "插件索引",
         "description": "插件索引是一个 JSON 文件，列出可安装的 DSH 组合包（bundle）及其标题、图标、作者和版本。打开实验性的 自定义插件索引 组合包后，可以在插件页的 发现 标签页中浏览索引，并在确认后安装列出的版本。要发布索引，编写或生成一个索引文件，并把它和图标文件一起放到任意静态主机上。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "从索引安装插件与发布 JSON 索引",
+          "description": "启用 Discover，浏览并安装插件包，使用参考生成器创建 JSON 索引，再将索引和图标发布到静态站点。"
+        }
       },
       "en-US": {
         "title": "Plugin indexes",
         "description": "A plugin index is one JSON file that lists installable DSH bundles with their titles, icons, authors, and versions. Turn on the experimental Custom…",
         "indexability": "index",
         "search": {
-          "title": "Discover and install plugins from an index",
-          "description": "Enable Discover, browse plugin bundles and install one from an index. Create a JSON index with the reference generator and publish it."
+          "title": "Plugin discovery, installation and JSON indexes",
+          "description": "Turn on Discover, browse an index and install a plugin bundle. Use the reference generator to build a JSON index for publication."
         }
       }
     },
@@ -1506,15 +1878,19 @@
       "zh-CN": {
         "title": "PTC 运行时",
         "description": "PtcRunRequest 包含程序、绑定、取消和可选执行选择。提供方的 resolve 验证支持的选择并应用部署默认值； run 接收目录与截止选择明确的 PtcRunSpec 。省略 timeout 使用提供方默认值，数值请求封顶的经过时间预算， null…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "PTC 程序执行与宿主函数绑定",
+          "description": "跟踪 PTC 请求如何选择提供方并执行程序，了解宿主函数如何成为全局变量，以及运行时如何返回输出和错误。"
+        }
       },
       "en-US": {
         "title": "PTC runtime",
         "description": "PtcRunRequest contains the program, bindings, cancellation and optional execution choices. The provider's resolve validates supported choices and applies…",
         "indexability": "index",
         "search": {
-          "title": "PTC program execution and host bindings",
-          "description": "Follow a PTC request through provider resolution and execution. Check how host functions become program globals and how the runtime reports output and errors."
+          "title": "PTC execution, host functions and program output",
+          "description": "Trace a PTC request from provider selection to execution. Inspect how host functions become globals and how the runtime reports results and errors."
         }
       }
     },
@@ -1522,15 +1898,19 @@
       "zh-CN": {
         "title": "客户端资源",
         "description": "资源地址是 dsh-resource://<type>/… 形式的 URL。host 命名协议，必须是 ResourceProtocolMap 的键；路径归协议自己，由其拥有者逐段做百分号编码。需要作用域的协议把作用域放进路径： file 协议的地址形如…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web 客户端资源地址与 useResource",
+          "description": "为资源协议注册提供方，在插槽组件中用 useResource 读取数据，并查看客户端如何持有和释放资源。"
+        }
       },
       "en-US": {
         "title": "Client resources",
         "description": "A resource address is a dsh-resource://<type>/… URL. The host names the protocol and must be a key of ResourceProtocolMap ; the path is the protocol's…",
         "indexability": "index",
         "search": {
-          "title": "Web Client resource addresses and providers",
-          "description": "Register a provider for a resource protocol and read its values in a slot component with useResource. See how clients hold and release resources."
+          "title": "Web Client resource providers and useResource",
+          "description": "Register a resource protocol provider and access its values from a slot component. Check how clients retain resources and release them."
         }
       }
     },
@@ -1538,15 +1918,19 @@
       "zh-CN": {
         "title": "右侧 Sidebar",
         "description": "每个会话恰有一个停靠面，保存在会话作用域的 slot store 里、由 rightbar.session 绘制。root 作用域的 rightbar 控制器为选中 Session 和拥有已初始化 keepMounted 正文的后台 Session 保留独立席位；只有前台 Conversation…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "右侧边栏标签页与工作区文件导航",
+          "description": "注册标签页类型，按地址打开页面或资源，在会话右侧显示文档，查看工作区文件如何复用该区域。"
+        }
       },
       "en-US": {
         "title": "Right Sidebar",
         "description": "One docking surface exists per Session, held in a session-scoped slot store and drawn by rightbar.session . The root-scoped rightbar controller retains…",
         "indexability": "index",
         "search": {
-          "title": "Right sidebar tabs and resource navigation",
-          "description": "Register a tab type, open a page or resource by address and render documents in a session’s right sidebar. See how Workspace Files uses the same surface."
+          "title": "Right sidebar tabs, documents and Workspace Files",
+          "description": "Register a tab type and open a resource by address. Render a document in the session sidebar and see how Workspace Files shares that space."
         }
       }
     },
@@ -1554,15 +1938,19 @@
       "zh-CN": {
         "title": "实验性持久化记录",
         "description": "这些当前源码中的 PluginRecordMap 声明描述实验性包拥有的 ignorable、仅日志记录。载荷类型注解链接到所属源码，不展开引用类型。记录不进入已知事件集合、持久化 schema 指纹或兼容性历史；格式迁移以尽力而为的方式保留它们。 运行 pnpm run…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "实验性插件的会话持久化记录",
+          "description": "查阅实验性包中的 PluginRecordMap 声明，了解这些记录与格式迁移和持久化结构指纹之间的关系。"
+        }
       },
       "en-US": {
         "title": "Experimental persistence",
         "description": "These current-source PluginRecordMap declarations describe ignorable, log-only records owned by experimental packages. Payload annotations link to their…",
         "indexability": "index",
         "search": {
-          "title": "Experimental plugin records in session logs",
-          "description": "Look up PluginRecordMap declarations for experimental packages. See how these records relate to format migrations and persistence schema fingerprints."
+          "title": "Experimental session records and PluginRecordMap",
+          "description": "Find the records declared by experimental packages and check how their definitions relate to format migrations and persistence schema fingerprints."
         }
       }
     },
@@ -1570,15 +1958,19 @@
       "zh-CN": {
         "title": "贡献系统消息",
         "description": "通过 ctx.systemPrompt.section() 注册具名指令，已接受的 agent（智能体）步骤会首次引入指令、发送变化后的文本，并在其拥有者卸载后撤回指令。本教程假定你已有一个挂载在 dsh 配置中的 Cordis 插件，且配置提供 systemPrompt ；创建插件的步骤见 包检查清单 。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "通过插件添加系统消息",
+          "description": "使用 ctx.systemPrompt.section() 注册具名指令，指定作用域并更新文本，了解各个智能体步骤何时采用或移除这些指令。"
+        }
       },
       "en-US": {
         "title": "Contributing system messages",
         "description": "Register named instructions with ctx.systemPrompt.section() so accepted agent steps introduce them, send changed text, and retire them after their owner…",
         "indexability": "index",
         "search": {
-          "title": "Add system instructions from a plugin",
-          "description": "Register named instructions with ctx.systemPrompt.section(), choose their scope and update the text. Check when agent steps include or retire each section."
+          "title": "Contribute system prompt sections from a plugin",
+          "description": "Register instructions with ctx.systemPrompt.section(), select a scope and edit the text. Check which sections an agent step includes or retires."
         }
       }
     },
@@ -1586,15 +1978,19 @@
       "zh-CN": {
         "title": "导入 DeepSeek 对话",
         "description": "从 DeepSeek 账号或 ZIP 文件导入对话，查看导入范围、聊天模式和常见提示，并继续已导入的对话。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "从 DeepSeek 账号或 ZIP 文件导入对话",
+          "description": "在通用设置中选择导入方式，查看哪些消息可以迁移，以及如何在聊天模式下继续导入的对话。"
+        }
       },
       "en-US": {
         "title": "Import DeepSeek chats",
         "description": "Import DeepSeek chats from your account or a ZIP file, check what gets imported, and continue a conversation in chat mode.",
         "indexability": "index",
         "search": {
-          "title": "Import chats from a DeepSeek account or ZIP file",
-          "description": "Choose an import method in General settings, check which messages transfer and continue an imported conversation in chat mode."
+          "title": "Import DeepSeek chats from an account or ZIP archive",
+          "description": "Compare the import options in General settings, check which messages are included and reopen the conversation in chat mode."
         }
       }
     },
@@ -1602,15 +1998,19 @@
       "zh-CN": {
         "title": "自动电脑操作",
         "description": "开启或关闭自动电脑操作，让智能体执行任务，并查看偏好设置、从源码构建时的权限要求和使用限制。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "启用电脑操作并调整桌面任务偏好",
+          "description": "打开或关闭电脑操作功能，向智能体分配任务并调整偏好。查看从源码构建时的权限要求和当前限制。"
+        }
       },
       "en-US": {
         "title": "Computer use",
         "description": "Turn computer use on or off, give the agent a task, and review preferences, permissions for source builds, and usage limits.",
         "indexability": "index",
         "search": {
-          "title": "Enable computer use for desktop tasks",
-          "description": "Turn computer use on or off, give the agent a task and adjust preferences. Check permissions for source builds and review current limitations."
+          "title": "Computer use setup, permissions and preferences",
+          "description": "Enable desktop control, give the agent a task and adjust computer use settings. Review current limitations and permissions for source builds."
         }
       }
     },
@@ -1618,15 +2018,19 @@
       "zh-CN": {
         "title": "自动电脑操作 MCP",
         "description": "安装 dsh 命令、授予系统权限并接入 MCP 客户端，查看自动电脑操作提供的工具和环境变量。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "用 MCP 客户端接入电脑操作工具",
+          "description": "安装 dsh 命令，授予系统权限并配置 MCP 客户端。查看可调用的桌面工具和影响运行方式的环境变量。"
+        }
       },
       "en-US": {
         "title": "Computer use MCP",
         "description": "Install the dsh command, grant system permissions, and connect an MCP client. Check the available computer use tools and environment variables.",
         "indexability": "index",
         "search": {
-          "title": "Connect an MCP client to computer use",
-          "description": "Install the dsh command, grant system permissions and configure an MCP client to use desktop tools. Check the available tools and environment variables."
+          "title": "Computer use tools for MCP clients",
+          "description": "Install dsh, grant the required system permissions and connect an MCP client. Review the desktop tools and the environment variables they use."
         }
       }
     },
@@ -1634,15 +2038,19 @@
       "zh-CN": {
         "title": "计算机操作子系统",
         "description": "为其他 harness 提供计算机操作服务，了解提供方选择、生命周期、桌面共享、结果、平台要求和 Cordis API。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "电脑操作服务与桌面工具共享",
+          "description": "比较电脑操作服务的生命周期和平台要求，了解如何通过 MCP 将桌面工具提供给其他客户端。"
+        }
       },
       "en-US": {
         "title": "Computer use subsystem",
         "description": "Serve computer use to another harness and choose a provider. Review desktop sharing, provider lifetime, results, platform requirements, and the Cordis API.",
         "indexability": "index",
         "search": {
-          "title": "Computer use providers and desktop sharing",
-          "description": "Compare computer use providers, their lifetimes and platform requirements. See how a harness can serve desktop tools to another MCP client."
+          "title": "Computer use providers and MCP desktop tools",
+          "description": "Compare provider lifetimes and platform requirements for computer use. See how a Harness instance exposes desktop tools to another MCP client."
         }
       }
     },
@@ -1650,15 +2058,19 @@
       "zh-CN": {
         "title": "DeepSeek Harness 桌面端下载",
         "description": "下载适用于 macOS 或 Windows 的桌面预览版，处理文件、编写代码，还可以通过插件扩展工作区功能。",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "DeepSeek Harness 桌面版下载（macOS 和 Windows）",
+          "description": "下载适用于 Apple 芯片 Mac 或 64 位 Windows 的桌面预览版，查看插件管理界面和运行记录中的工具调用时间线。"
+        }
       },
       "en-US": {
         "title": "Download DeepSeek Harness Desktop",
         "description": "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.",
         "indexability": "index",
         "search": {
-          "title": "Download DeepSeek Harness Desktop for macOS or Windows",
-          "description": "Get the desktop preview for Apple silicon Macs or 64-bit Windows. See the plugin manager and inspect a timeline of tool calls in the run trace."
+          "title": "DeepSeek Harness Desktop downloads for Mac and Windows",
+          "description": "Download the preview for Macs with Apple silicon or 64-bit Windows. Explore the plugin manager and the tool call timeline in the run trace."
         }
       }
     }

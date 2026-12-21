@@ -59,6 +59,7 @@ byte length；`config/docs-manifest.json` 维护上游 page identity 与中英�
 - `config/navigation.json`：七组菜单和顺序。
 - `config/seo-metadata.json` 保存基础标题与描述、收录设置和英文搜索专用的 `search` 字段。调整搜索文案时保留导航和翻译使用的基础字段。
 - `config/content-map.json` 的 `related_page_ids` 通过页面标识关联读者可继续访问的主题，显示时使用当前语言的导航标签。
+- 英文派生语言的搜索标题和摘要单独存放在 `translations/search/<locale>.json`，按页面 ID 关联。繁中搜索文案从已审核的简中 `search` 经 OpenCC 和搜索术语表生成。更新原文或页面时复核 13 种语言的对应搜索文案。同步更新 `projection-lock.json` 中的 `seo_metadata` 及 `search_translations`，后者按配置顺序对语言与文案组成的对象计算哈希。
 - `config/page-modifications.json` 按语言和路径记录内容指纹与实际修改日期。
 - `config/redirects.json`：旧 URL 迁移。
 - `config/projection-lock.json`：projector/framework 版本和输入 hash。

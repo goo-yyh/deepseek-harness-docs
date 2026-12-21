@@ -51,12 +51,12 @@
     },
     {
       "path": "scripts/project-astro-docs.ts",
-      "sha256": "3266f31fa742c41d0dc2dfafe34af4fa447aa8b58267cf53603581f6cf481e29",
+      "sha256": "8ebb55a8c0411d518807121792b5083d451bd89f6007f2ffa7f1efe4198d7779",
       "reason": "Projects one-owner source segments into generated Astro content while keeping upstream provenance out of public page output."
     },
     {
       "path": "scripts/audit-content-projection.ts",
-      "sha256": "91aaf9d24d34227486d2eac1194955bcaf4f0b0b8a2475eca650600b52e8a979",
+      "sha256": "b8b71c4e318068acc98dc9c57b7ca851d487fef68ef3df76a82d1dc65a543144",
       "reason": "Fails closed on missing or duplicate ownership, exact source-page reproduction, public source attribution, or receipt drift."
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "path": "scripts/audit-seo.ts",
-      "sha256": "7eee5155e5d655f1adb8cc5edbf9927927d3927d8e3268acf84130333c818435",
+      "sha256": "9a732c56ff7669dcadbad0c5c9590a6a65cc5ae66bd4131fc9a9ca15c833385e",
       "reason": "Checks canonical URLs and native language alternates in HTML and the sitemap."
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "path": "scripts/locales.ts",
-      "sha256": "8a9233dff1dd49735c3284065b0035f66efa770c4931ef7c4af74fbaa4849e96",
+      "sha256": "dc4b3db0821e7df8795f28169a909b1fb9f5674e4d3650bffa66507c47565538",
       "reason": "Multilingual projection, routing and validation."
     },
     {
@@ -316,7 +316,7 @@
     },
     {
       "path": "scripts/search-metadata.ts",
-      "sha256": "bbe41e47e53ec2c268b9dc58ba455db67b3c8b46a6b89f7959d9f2fd23675a2c",
+      "sha256": "9075210dd0c588572bc6de24529a34e890a74612503da1aa04553734b88fdc1e",
       "reason": "Use reviewed titles and descriptions without changing navigation or translation keys."
     },
     {

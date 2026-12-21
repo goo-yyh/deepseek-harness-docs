@@ -1,4 +1,4 @@
-import { searchMetadata } from './search-metadata.ts'
+import { reviewedSearch, searchMetadata } from './search-metadata.ts'
 import { expectedSitemaps, readSitemaps } from './sitemaps.ts'
 import { publicLocales, publicPages } from './public-pages.ts'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
@@ -54,6 +54,7 @@ const descriptions = new Set<string>()
 for (const { locale, route, metadata: source, ogLocale, kind } of publicPages(contentMap, seo)) {
   const metadata = searchMetadata(source)
   if (metadata.indexability === 'index') {
+    reviewedSearch(source.search, route)
     const titleKey = locale + ':' + metadata.title.trim().toLocaleLowerCase(locale)
     if (titles.has(titleKey)) errors.push(`${route} has a duplicate title`)
     titles.add(titleKey)
@@ -71,6 +72,9 @@ for (const { locale, route, metadata: source, ogLocale, kind } of publicPages(co
   const canonical = `${SITE_ORIGIN}${route}`
   if (!new RegExp(`<html[^>]+lang=["']${locale}["']`, 'i').test(html)) errors.push(`${route} has wrong html lang`)
   if (decodeHtml(html.match(/<title>(.*?)<\/title>/)?.[1] ?? '') !== `${metadata.title} | DeepSeek Harness Docs`) errors.push(`${route} has wrong title`)
+  if ((html.match(/<title>/g) ?? []).length !== 1 || (html.match(/<meta name="description"/g) ?? []).length !== 1) {
+    errors.push(route + ' must have exactly one title and description')
+  }
   if (!hasMeta(html, 'name', 'description', metadata.description)) errors.push(`${route} has wrong description`)
   const linkTags = html.match(/<link\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi) ?? []
   const canonicals = linkTags.filter(tag => attr(tag, 'rel') === 'canonical')

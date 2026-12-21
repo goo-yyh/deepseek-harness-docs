@@ -1,0 +1,414 @@
+{
+  "menu.start": {
+    "title": "Bắt đầu với giao diện web và SDK của DeepSeek Harness",
+    "description": "Thiết lập mô hình và không gian làm việc, nhập cuộc trò chuyện hoặc đặt lịch nhắc việc. Xem hướng dẫn dùng Python SDK và đánh giá mã trên GitHub."
+  },
+  "menu.concepts": {
+    "title": "Plugin Cordis và vòng đời của tác nhân",
+    "description": "Theo dõi một lượt của tác nhân từ khi gọi mô hình đến khi chạy công cụ. Tìm hiểu cách các plugin Cordis tương tác qua dịch vụ và sự kiện."
+  },
+  "menu.build": {
+    "title": "Phát triển plugin, công cụ và bộ điều hợp LLM",
+    "description": "Tạo plugin cục bộ, thêm công cụ và kiểm tra cấu hình. Học cách đóng gói plugin và kết nối với nhà cung cấp mô hình ngôn ngữ."
+  },
+  "menu.runtime": {
+    "title": "Cách hoạt động của môi trường thực thi tác nhân",
+    "description": "Theo dõi yêu cầu gửi tới mô hình và lệnh gọi công cụ trong nhật ký phiên. Tra cứu API cho không gian làm việc, kỹ năng, quyền và ứng dụng khách web."
+  },
+  "menu.api": {
+    "title": "Tra cứu API Cordis và kiểu dữ liệu của Harness",
+    "description": "Xem các giao diện Cordis, trường cấu hình của từng plugin, lược đồ công cụ gửi cho mô hình và kiểu sự kiện trong nhật ký phiên."
+  },
+  "menu.examples": {
+    "title": "Ví dụ về plugin và cách mở rộng chức năng",
+    "description": "Xem ví dụ thêm công cụ, bộ điều hợp LLM, thẻ cài đặt hoặc thông điệp hệ thống và các bước đăng ký gói mới trong không gian làm việc."
+  },
+  "desktop-download": {
+    "title": "Tải DeepSeek Harness cho macOS và Windows",
+    "description": "Tải bản xem trước cho máy Mac dùng chip Apple hoặc Windows 64 bit. Xem trình quản lý plugin và dòng thời gian ghi lại các lần gọi công cụ."
+  },
+  "quickstart": {
+    "title": "Chạy tác vụ đầu tiên trên giao diện web",
+    "description": "Nhập API key của DeepSeek, chọn thư mục dự án làm không gian làm việc rồi bắt đầu phiên mới. Xem khi nào tác nhân yêu cầu bạn phê duyệt."
+  },
+  "providers": {
+    "title": "Cấu hình nhà cung cấp mô hình và API key",
+    "description": "Thiết lập DeepSeek hoặc nhà cung cấp khác, thêm điểm cuối API tùy chỉnh và chọn mô hình. Xem cách xử lý lỗi kết nối và cấu hình."
+  },
+  "deepseek-chat-import": {
+    "title": "Nhập cuộc trò chuyện từ tài khoản DeepSeek hoặc tệp ZIP",
+    "description": "Chọn cách nhập trong phần cài đặt Chung, xem những tin nhắn nào được chuyển sang và tiếp tục trao đổi ở chế độ trò chuyện."
+  },
+  "network-proxy": {
+    "title": "Cấu hình proxy cho lệnh dsh",
+    "description": "Đặt HTTP_PROXY và HTTPS_PROXY trong shell hoặc thư mục chính của Harness. Dùng NO_PROXY để chỉ định các máy chủ cần kết nối trực tiếp."
+  },
+  "python-sdk": {
+    "title": "Cài Python SDK và chạy tác nhân",
+    "description": "Cài deepseek-harness-sdk trong môi trường Python riêng, chạy ví dụ và chọn các plugin cần nạp cho một hồ sơ tối giản."
+  },
+  "github-review": {
+    "title": "Dùng webhook GitHub để mở phiên đánh giá mã",
+    "description": "Dùng plugin webhook thử nghiệm để liên kết sự kiện pull request trên GitHub với không gian làm việc cục bộ. Cấu hình quy tắc đánh giá và điểm cuối riêng."
+  },
+  "mcp-memory": {
+    "title": "Kết nối MCP server để lưu bộ nhớ cho tác nhân",
+    "description": "Cấu hình nhà cung cấp bộ nhớ qua stdio hoặc Streamable HTTP. Kiểm tra xem tác nhân có thể lưu thông tin rồi truy xuất lại trong phiên mới hay không."
+  },
+  "computer-use-mcp": {
+    "title": "Điều khiển máy tính từ trình khách MCP",
+    "description": "Cài lệnh dsh, cấp quyền hệ thống và cấu hình trình khách MCP để sử dụng các công cụ trên máy tính. Tra cứu danh sách công cụ và biến môi trường."
+  },
+  "basic": {
+    "title": "Tạo và nạp plugin Harness",
+    "description": "Viết plugin cục bộ, đăng ký trong cordis.yml và khai báo những dịch vụ plugin cần dùng. So sánh ba dạng plugin và tìm hiểu cách Cordis tự động dọn dẹp tài nguyên."
+  },
+  "basic.tool": {
+    "title": "Tạo và gọi công cụ bằng defineTool",
+    "description": "Viết công cụ chào hỏi trong plugin TypeScript, khai báo đầu vào bắt buộc rồi đăng ký với ctx.tools. Chạy plugin và gọi công cụ vừa tạo."
+  },
+  "basic.config": {
+    "title": "Kiểm tra cấu hình plugin bằng Schemastery",
+    "description": "Định nghĩa kiểu Config và lược đồ, đặt giá trị mặc định rồi thử dữ liệu không hợp lệ. Xem tác động của việc đổi cấu hình đến quá trình thay nóng mô-đun."
+  },
+  "basic.publish": {
+    "title": "Đóng gói plugin và cài vào hồ sơ",
+    "description": "So sánh bản kê khai của bundle và hồ sơ, xem thứ tự nạp plugin và những điều cần lưu ý về tập lệnh dựng khi cài từ GitHub."
+  },
+  "framework": {
+    "title": "Trạng thái và cách giải phóng plugin Cordis",
+    "description": "Theo dõi plugin từ lúc chờ các thành phần phụ thuộc đến khi kích hoạt và giải phóng. Xem cách Cordis quản lý ngữ cảnh lồng nhau, hiệu ứng và thay nóng mô-đun."
+  },
+  "framework.service": {
+    "title": "Cung cấp và sử dụng dịch vụ Cordis",
+    "description": "Đăng ký dịch vụ có tên trong ngữ cảnh, khai báo plugin nào cần dịch vụ đó và tách riêng các phiên bản dịch vụ cho từng bên sử dụng."
+  },
+  "framework.events": {
+    "title": "Phát và lắng nghe sự kiện Cordis",
+    "description": "Chọn chế độ phân phối sự kiện, khai báo trình lắng nghe có kiểu và tạo plugin ghi nhật ký. Phân biệt sự kiện Cordis với bản ghi phiên."
+  },
+  "practice": {
+    "title": "Thiết kế chức năng có thể thay nhà cung cấp",
+    "description": "Dùng ví dụ Bash để tách ba vai trò định nghĩa, cung cấp và sử dụng dịch vụ. Xác định khi nào nên tách gói và khi nào có thể dùng chung một gói."
+  },
+  "practice.llm-adapter": {
+    "title": "Viết bộ điều hợp LLM truyền dữ liệu theo luồng",
+    "description": "Mở rộng LlmAdapter, chuyển GenerateOptions thành yêu cầu gửi tới nhà cung cấp và trả về sự kiện StreamChunk. Đăng ký bộ điều hợp và cấu hình trong cordis.yml."
+  },
+  "practice.dynamic-cordis": {
+    "title": "Thêm công cụ MCP cho tác nhân đang chạy",
+    "description": "Cài bundle trình khách MCP ở chế độ Creator, kiểm tra xem các công cụ đã hoạt động trong phiên hiện tại chưa rồi thử kết nối bằng ping."
+  },
+  "cordis-tutorial": {
+    "title": "Học cách viết plugin Cordis bằng TypeScript",
+    "description": "Chuẩn bị dự án Cordis cục bộ và thực hành qua 7 chương, từ plugin đầu tiên đến công cụ Harness. Bạn có thể làm theo mà không cần API key của mô hình."
+  },
+  "cordis-tutorial.01-first-plugin": {
+    "title": "Viết và chạy plugin Cordis đầu tiên",
+    "description": "Tạo plugin TypeScript in lời chào rồi nạp vào ứng dụng Cordis. So sánh ba cách xuất plugin để chọn dạng phù hợp."
+  },
+  "cordis-tutorial.02-lifecycle-and-effects": {
+    "title": "Quản lý hiệu ứng và giải phóng tài nguyên trong Cordis",
+    "description": "Đăng ký bộ hẹn giờ bằng ctx.effect() và trả về hàm dọn dẹp. Theo dõi trạng thái fiber và xác định những hiệu ứng Cordis tự quản lý."
+  },
+  "cordis-tutorial.03-services": {
+    "title": "Chèn dịch vụ có kiểu vào plugin Cordis",
+    "description": "Tạo dịch vụ chào hỏi, bổ sung kiểu cho Context rồi dùng inject để truy cập dịch vụ. Xem cách các phụ thuộc bắt buộc và tùy chọn ảnh hưởng đến việc nạp plugin."
+  },
+  "cordis-tutorial.04-events": {
+    "title": "Viết trình lắng nghe sự kiện Cordis bằng TypeScript",
+    "description": "Tạo dịch vụ đếm số lần thay đổi và thông báo cho trình lắng nghe. So sánh các chế độ phân phối và dùng waterfall để biến đổi kết quả hoặc dừng chuỗi gọi."
+  },
+  "cordis-tutorial.05-config": {
+    "title": "Thêm lược đồ cấu hình cho plugin Cordis",
+    "description": "Dùng Schemastery để đặt lời chào và danh sách đối tượng nhận, rồi thử các giá trị không hợp lệ. Xem cách xử lý trường tạm thời và giá trị được tính toán."
+  },
+  "cordis-tutorial.06-composition-and-hmr": {
+    "title": "Kết hợp plugin Cordis và bật nạp lại nóng",
+    "description": "Gán ID ổn định, nhóm plugin và tách dịch vụ trong cordis.yml. Thử thay nóng mô-đun và chẩn đoán nguyên nhân khiến plugin không được nạp."
+  },
+  "cordis-tutorial.07-into-the-harness": {
+    "title": "Chạy công cụ Harness và plugin quan sát trong Cordis",
+    "description": "Đăng ký công cụ chào hỏi cùng plugin quan sát, rồi chạy cả hai trong một ứng dụng Cordis. Xem những chức năng được bổ sung khi dùng tác nhân đầy đủ."
+  },
+  "cordis-primer": {
+    "title": "Kiến thức cơ bản về Cordis cho lập trình viên Harness",
+    "description": "Tìm hiểu cách plugin dùng ngữ cảnh, dịch vụ và hiệu ứng. Chọn chế độ phân phối sự kiện, theo dõi lệnh gọi waterfall và đọc cấu hình trình nạp."
+  },
+  "subsystems.core": {
+    "title": "Các gói lõi và cách quản lý tác nhân",
+    "description": "Xác định gói nào tạo tác nhân, quản lý phiên và đăng ký công cụ. Theo dõi cách xử lý yêu cầu can thiệp và ranh giới giữa các lượt qua handle của tác nhân."
+  },
+  "subsystems.scope": {
+    "title": "Đăng ký và định tuyến sự kiện theo phạm vi",
+    "description": "Dùng ScopeKey và scopeTarget để chuyển sự kiện theo định danh đối tượng. Xem cách quản lý các mục theo phạm vi và cách sổ đăng ký kết hợp các lớp."
+  },
+  "subsystems.session": {
+    "title": "Sự kiện, lịch sử tin nhắn và cách phân nhánh phiên",
+    "description": "Tìm hiểu cách tạo tin nhắn cho mô hình từ sự kiện trong nhật ký chỉ cho phép ghi thêm, phân nhánh phiên và ghi lại lý do kết thúc lượt."
+  },
+  "subsystems.session-query": {
+    "title": "Tìm kiếm phiên và đọc lịch sử sự kiện",
+    "description": "Lọc bản ghi phiên, phân trang kết quả tìm kiếm toàn văn và truy vết nguồn gốc phiên. Đọc một dải sự kiện hoặc xem ngữ cảnh hiện tại của mô hình."
+  },
+  "subsystems.session-reference": {
+    "title": "Tham chiếu tệp và phiên trong prompt",
+    "description": "Tìm tệp phù hợp trong thư mục làm việc và phân giải tham chiếu đến phiên khác. Xem cách trình phân giải chuẩn bị tin nhắn và báo lỗi."
+  },
+  "subsystems.session-title": {
+    "title": "Cách tạo và lưu tiêu đề phiên",
+    "description": "Truy lại tin nhắn của người dùng, nhà cung cấp và yêu cầu gửi tới mô hình cho từng lần sửa tiêu đề. Đọc tiêu đề mới nhất từ nhật ký hoặc phép chiếu của phiên."
+  },
+  "subsystems.session-projection": {
+    "title": "Phép chiếu phiên và luồng cập nhật",
+    "description": "Đăng ký phép chiếu, dựng lại trạng thái từ các sự kiện trong phiên rồi đọc ảnh chụp trạng thái hoặc bản tóm tắt. Theo dõi thay đổi qua luồng cập nhật."
+  },
+  "subsystems.persistence": {
+    "title": "Lưu phiên, cấp quyền ghi có thời hạn và khôi phục",
+    "description": "Dùng SessionHandle để đọc và ghi phiên đã lưu. Kiểm tra các mốc ghi dữ liệu, cách khôi phục lượt bị gián đoạn và khả năng tương thích của định dạng nhật ký."
+  },
+  "subsystems.spill": {
+    "title": "Lưu dữ liệu tràn cho đầu ra công cụ và văn bản phiên",
+    "description": "Lưu văn bản bằng saveText, đọc thông tin định vị, gợi ý truy xuất và số byte trả về. Phân biệt chủ sở hữu dữ liệu với bên tạo dữ liệu."
+  },
+  "subsystems.session-telemetry": {
+    "title": "Thu thập, chia sẻ và che dữ liệu đo từ xa của phiên",
+    "description": "So sánh cách thu thập trực tiếp và theo yêu cầu, kiểm tra chế độ chia sẻ và theo dõi bản ghi qua chuỗi xử lý session-telemetry/record."
+  },
+  "subsystems.llm-streaming": {
+    "title": "Luồng dữ liệu LLM, khối tin nhắn và chính sách thử lại",
+    "description": "Xem cách các sự kiện StreamChunk tạo thành tin nhắn của trợ lý. Tra cứu hoạt động của bộ điều hợp, loại lỗi, điều kiện thử lại và số token đã dùng."
+  },
+  "subsystems.token-meter": {
+    "title": "Đo số token và mức sử dụng ngữ cảnh",
+    "description": "Đọc TokenMeasurement ở một bản sửa đổi cụ thể của nhật ký. Kiểm tra mốc đo, số token theo từng thành phần và cách tính mức sử dụng ngữ cảnh."
+  },
+  "subsystems.system-prompt": {
+    "title": "Cách ghép prompt hệ thống và phát hiện thay đổi",
+    "description": "Xem các phần của prompt và lược đồ công cụ mà tác nhân có thể dùng trong từng phạm vi. Tìm hiểu cách phiên phát hiện thay đổi trong chỉ dẫn hệ thống."
+  },
+  "subsystems.compaction": {
+    "title": "Nén ngữ cảnh phiên và cắt gọn kết quả công cụ",
+    "description": "Theo dõi quá trình nén trong nhật ký phiên và cách chuyển bản tóm tắt tới mô hình. Xem kết quả khi lưu ảnh riêng và cắt gọn đầu ra của công cụ."
+  },
+  "subsystems.tools": {
+    "title": "Đăng ký công cụ, định nghĩa lược đồ và thực thi",
+    "description": "Khai báo đầu vào và đầu ra, đăng ký ToolDefinition rồi giới hạn công cụ kế thừa theo phạm vi. Theo dõi cách áp dụng chính sách thực thi và hiển thị kết quả."
+  },
+  "subsystems.shell": {
+    "title": "Thực thi lệnh Bash và thiết lập môi trường shell",
+    "description": "Theo dõi yêu cầu Bash từ lúc chuẩn bị môi trường đến khi xác định cách chạy. Xem kết quả chạy ở tiền cảnh, tiến trình nền và thông tin về môi trường cô lập."
+  },
+  "subsystems.subprocess": {
+    "title": "Khởi chạy, đọc luồng dữ liệu và dừng tiến trình con",
+    "description": "Tìm tệp thực thi, cấu hình các luồng chuẩn và thu đầu ra. Xem cách handle báo trạng thái thoát và những tiến trình mà handle có thể dừng."
+  },
+  "subsystems.terminal": {
+    "title": "Phiên terminal duy trì liên tục và dữ liệu PTY",
+    "description": "Gửi dữ liệu vào terminal, đọc đầu ra đã lưu và xác định tác nhân sở hữu phiên. Phân biệt trường hợp hết thời gian chờ với tiến trình đã thoát."
+  },
+  "subsystems.jobs": {
+    "title": "Trạng thái, đầu ra và sự kiện của tác vụ nền",
+    "description": "Dựa vào sự kiện phiên để theo dõi tác vụ từ lúc đăng ký đến khi hoàn thành. Xem tiến độ, đọc đầu ra trong bộ đệm và xác định tác nhân được phép truy cập."
+  },
+  "subsystems.filesystem": {
+    "title": "Thao tác với tệp, áp dụng bản vá và kiểm soát ghi",
+    "description": "Xem cách xác định tệp đích từ đường dẫn, ngăn chỉnh sửa dựa trên phiên bản cũ và áp dụng bản vá. Theo dõi hoạt động truy cập tệp qua sự kiện chính sách."
+  },
+  "subsystems.lsp": {
+    "title": "Tra cứu định nghĩa và tham chiếu trong mã bằng LSP",
+    "description": "Tìm định nghĩa, tham chiếu, nơi triển khai và thông tin khi di chuột. Đối chiếu vị trí con trỏ trong công cụ với tọa độ UTF-16 tính từ 0 của LSP."
+  },
+  "subsystems.web": {
+    "title": "Tìm kiếm trên web, tải trang và chọn nhà cung cấp",
+    "description": "So sánh yêu cầu tìm kiếm và tải trang, xem cách ctx.web chọn nhà cung cấp khả dụng và kiểm tra chính sách mạng áp dụng khi truy cập URL."
+  },
+  "subsystems.computer-use": {
+    "title": "Nhà cung cấp tính năng điều khiển và chia sẻ máy tính",
+    "description": "So sánh thời hạn đăng ký và yêu cầu nền tảng của từng nhà cung cấp. Xem cách cung cấp công cụ điều khiển máy tính cho trình khách MCP khác."
+  },
+  "subsystems.skills": {
+    "title": "Khám phá kỹ năng, chọn nhà cung cấp và nạp định nghĩa",
+    "description": "Xem cách ctx.skills xử lý kỹ năng trùng tên, thứ tự tìm kiếm cục bộ và cách phiên liệt kê kỹ năng khả dụng rồi nạp định nghĩa."
+  },
+  "subsystems.subagent": {
+    "title": "Kích hoạt tác nhân phụ, trao đổi tin nhắn và nhận kết quả",
+    "description": "Khởi động tác nhân phụ và chọn mô hình. Xem cách xử lý gián đoạn, tra cứu bản ghi các cấp tác nhân và tìm hiểu đặc tả SubagentProvider."
+  },
+  "subsystems.approval": {
+    "title": "Yêu cầu người dùng phê duyệt và sự kiện kiểm toán",
+    "description": "Theo dõi yêu cầu từ chính sách phiên đến quyết định phê duyệt. Đối chiếu sự kiện kiểm toán theo ID yêu cầu và xem cách bên gọi xử lý từng kết quả."
+  },
+  "subsystems.permission-presets": {
+    "title": "Bộ quyền đặt sẵn cho môi trường cô lập và phê duyệt",
+    "description": "So sánh workspace-write với danger-full-access, xem khi nào bộ quyền được xác định là custom và cách phiên ghi lại thay đổi."
+  },
+  "subsystems.sandbox": {
+    "title": "Chế độ cô lập tiến trình và cách thực thi giới hạn",
+    "description": "So sánh giới hạn hệ thống tệp và kiểm tra chính sách cho từng lần gọi. Xem cách backend bao lệnh thực thi và báo lỗi khi không áp dụng được giới hạn."
+  },
+  "subsystems.plan": {
+    "title": "Chọn và khôi phục chế độ lập kế hoạch",
+    "description": "Theo dõi lựa chọn trong /plan đến bước tiếp theo được chấp nhận. Xem cách nhật ký phiên lưu trạng thái và cách tác nhân thoát chế độ lập kế hoạch."
+  },
+  "subsystems.user-questions": {
+    "title": "Câu hỏi của tác nhân, lựa chọn trả lời và thời gian chờ",
+    "description": "Tạo câu hỏi có sẵn lựa chọn, kiểm tra định dạng câu trả lời và xem cách dịch vụ xử lý lỗi, trường hợp hết thời gian chờ hoặc phản hồi muộn."
+  },
+  "subsystems.commands": {
+    "title": "Đăng ký và phân tích lệnh của người dùng",
+    "description": "Đăng ký lệnh kèm gợi ý đầu vào và chính sách tệp đính kèm. Theo dõi quá trình tìm lệnh, phân tích đầu vào, gọi lệnh và trả về kết quả."
+  },
+  "subsystems.goal": {
+    "title": "Mục tiêu trong phiên và điều kiện tiếp tục công việc",
+    "description": "Theo dõi mục tiêu theo ID và bản sửa đổi. Xem cách môi trường thực thi ghi nhận thay đổi, báo giai đoạn hiện tại và xác định khi nào có thể tiếp tục."
+  },
+  "subsystems.schedule": {
+    "title": "Lịch nhắc việc, quy tắc lặp và cách gửi lời nhắc trong phiên",
+    "description": "So sánh lịch theo khoảng thời gian cố định, lịch theo ngày, cron và RRULE. Xem cách bộ lập lịch lưu tác vụ, xử lý các lần chạy bị bỏ lỡ và gửi lời nhắc."
+  },
+  "subsystems.web-server": {
+    "title": "Định tuyến và xử lý yêu cầu trên máy chủ HTTP",
+    "description": "Đăng ký tuyến khớp chính xác hoặc theo tiền tố, cấu hình trình lắng nghe và xem cách trình xử lý chịu trách nhiệm về phản hồi cho đến khi hoàn tất."
+  },
+  "subsystems.web-client": {
+    "title": "Khởi động, luồng dữ liệu và kết nối lại của ứng dụng khách web",
+    "description": "Theo dõi quá trình khởi động từ đồ thị trên máy chủ đến React. Xem cách ứng dụng gọi từ xa, cập nhật mô hình phía máy khách và kết nối lại."
+  },
+  "subsystems.client-modules": {
+    "title": "Tìm và nạp mô-đun ứng dụng khách vào trình duyệt",
+    "description": "Xem cách máy chủ quét mô-đun, tạo WebBootGraph và phân phối bundle. Theo dõi các mục khởi động từ tiến trình Node đến trình duyệt."
+  },
+  "subsystems.slots": {
+    "title": "Mở rộng giao diện web bằng vị trí chèn",
+    "description": "Khai báo phạm vi, thuộc tính đầu vào và số mục của vị trí chèn. Xem cách mục cha hiển thị vị trí chèn con và cách Cordis gỡ các mục đã giải phóng."
+  },
+  "subsystems.conversation": {
+    "title": "Ghép nội dung hội thoại và phát lại sự kiện phiên",
+    "description": "Xem cách nhóm một dải sự kiện thành hội thoại và tạo dữ liệu trò chuyện. Tìm hiểu tác động của các sự kiện trước đó và việc phát lại đối với giao diện web."
+  },
+  "subsystems.typert": {
+    "title": "Lời gọi từ xa qua Typert và cổng trên máy chủ",
+    "description": "Ánh xạ đối tượng trên máy chủ sang định danh truyền qua mạng, khai báo phương thức từ xa rồi theo dõi lời gọi từ bên sử dụng qua cổng Typert."
+  },
+  "subsystems.storage": {
+    "title": "Backend lưu trữ và quản lý phiên bản miền dữ liệu",
+    "description": "Đăng ký backend, khai báo và mở miền có phiên bản rồi theo dõi thay đổi. Xem cách ctx.storage phối hợp với ctx.storageDomain."
+  },
+  "subsystems.workspace": {
+    "title": "Không gian làm việc theo ID, thư mục và cách ghim phiên",
+    "description": "Xem cách bộ đăng ký xác định không gian làm việc từ thư mục và cách bộ điều khiển khởi tạo không gian mặc định, xử lý các phiên đã ghim."
+  },
+  "subsystems.settings": {
+    "title": "Chỉnh sửa trực tiếp biểu mẫu cài đặt và tra cứu mô hình",
+    "description": "Xác định biểu mẫu của từng thực thể plugin, so sánh update, replace và mutate rồi xem danh sách mô hình theo nhà cung cấp."
+  },
+  "subsystems.credentials": {
+    "title": "Phân giải tham chiếu và cập nhật thông tin xác thực",
+    "description": "Tra cứu thông tin xác thực theo tên, kiểm tra nguồn mà không để lộ giá trị và nhận thông báo sau khi nhà cung cấp xác nhận thay đổi."
+  },
+  "reference": {
+    "title": "Kiến trúc tác nhân và quá trình khởi động DeepSeek Harness",
+    "description": "Theo dõi quá trình khởi động từ hồ sơ và gói Cordis đến lượt chạy mô hình. Xác định vị trí của công cụ, sự kiện phiên và chức năng mới trong kiến trúc."
+  },
+  "api-gateway": {
+    "title": "Cách cổng API cung cấp phương thức từ xa",
+    "description": "Xem Remote và RemoteScope chọn phương thức nào của máy chủ cho ứng dụng khách. Theo dõi cách sinh kiểu, gọi phương thức khi chạy và xử lý dự phòng khi phát triển."
+  },
+  "config-catalog": {
+    "title": "Các trường cấu hình plugin theo từng gói",
+    "description": "Tra cứu kiểu cấu hình mỗi gói chấp nhận trong cordis.yml, các dịch vụ được chèn và định nghĩa những kiểu mà cấu hình tham chiếu."
+  },
+  "tool-catalog": {
+    "title": "Tên công cụ, gói cung cấp và lược đồ JSON",
+    "description": "Tìm plugin cung cấp công cụ theo tên. Tra cứu lược đồ đầu vào, các thành phần phụ thuộc, bí danh và tác động đã khai báo của thao tác ghi."
+  },
+  "persistence-catalog": {
+    "title": "Kiểu sự kiện và lược đồ lưu trữ phiên",
+    "description": "Xem cấu trúc chung của sự kiện, kiểu dữ liệu của phần nội dung và dấu vân tay lược đồ dùng khi lưu phiên. Tra cứu kiểu đã phân giải theo từng nhóm sự kiện."
+  },
+  "cordis-api.context": {
+    "title": "Các symbol của Cordis Context và cách truy cập dịch vụ",
+    "description": "Tra cứu symbol cho ngữ cảnh gốc, chẩn đoán hiệu ứng, lọc trình lắng nghe và cô lập dịch vụ. Xem API của kho dịch vụ và mixin."
+  },
+  "cordis-api.events": {
+    "title": "EventOptions và DispatchMode trong Cordis",
+    "description": "Tra cứu tùy chọn của ctx.on() và ctx.once(). So sánh khi nào emit, parallel, serial, bail và waterfall chờ trình lắng nghe hoặc dừng phân phối sự kiện."
+  },
+  "cordis-api.fiber": {
+    "title": "API Fiber trong Cordis và hiệu ứng theo vòng đời",
+    "description": "Xem ngữ cảnh, cấu hình và các phụ thuộc của plugin đang chạy qua Fiber. Tra cứu siêu dữ liệu hiệu ứng, hàm dọn dẹp và lỗi kiểm tra dữ liệu."
+  },
+  "cordis-api.registry": {
+    "title": "Kiểu Plugin và Inject trong Cordis",
+    "description": "So sánh các điểm vào của plugin và hai dạng khai báo Inject bằng mảng hoặc đối tượng. Xem cách đặt cấu hình intercept cho từng dịch vụ phụ thuộc."
+  },
+  "cordis-api.service": {
+    "title": "API Service và các symbol tĩnh trong Cordis",
+    "description": "Tra cứu khóa của Service dùng để khởi tạo, kiểm tra khả dụng, cho phép gọi đối tượng như hàm và truy cập siêu dữ liệu. Xem khi nào Cordis dùng từng khóa."
+  },
+  "cordis-api.inherited": {
+    "title": "Thành viên và sự kiện được kế thừa trong ngữ cảnh Cordis",
+    "description": "Tra cứu các thành viên ctx và sự kiện kế thừa từ lõi Cordis, bộ nạp, HMR và bộ hẹn giờ. Xem điều kiện kích hoạt từng sự kiện."
+  },
+  "cookbook.adding-a-package": {
+    "title": "Thêm gói của không gian làm việc vào kho mã",
+    "description": "Tạo tệp cho gói, đăng ký trong cấu hình gốc và chọn cấu trúc gói. Kiểm tra yêu cầu đối với README, siêu dữ liệu plugin và các bước xác minh."
+  },
+  "cookbook.adding-a-tool": {
+    "title": "Viết công cụ và kiểm tra quy tắc thực thi",
+    "description": "Triển khai execute(), xử lý tác vụ kéo dài và quy định cách ứng dụng khách hiển thị kết quả. Kiểm tra chính sách thực thi rồi chạy thử công cụ."
+  },
+  "cookbook.adding-an-llm-adapter": {
+    "title": "Đăng ký và kiểm tra bộ điều hợp cho nhà cung cấp LLM",
+    "description": "Đăng ký bộ điều hợp theo ví dụ TypeScript. Xem yêu cầu của giao thức truyền theo luồng, siêu dữ liệu mô hình và ranh giới giữa phân tích và truyền dữ liệu."
+  },
+  "cookbook.adding-a-settings-card": {
+    "title": "Thêm thẻ cài đặt có thể chỉnh sửa vào trang plugin",
+    "description": "Khai báo trường có thể cập nhật khi đang chạy, kiểm tra cài đặt sau khi khởi động lại và thêm thành phần điều khiển vào trang của plugin khác."
+  },
+  "cookbook.extension-cookbook": {
+    "title": "Chọn mẫu plugin phù hợp với chức năng mở rộng",
+    "description": "So sánh ví dụ về công cụ, hook kiểm tra quyền, thành phần giao diện, trình điều khiển giao thức bên ngoài và tiện ích mở rộng đánh giá mã."
+  },
+  "public-deployments": {
+    "title": "Triển khai giao diện web qua proxy ngược",
+    "description": "Cấu hình URL công khai và máy chủ tin cậy. Kiểm tra cách proxy xử lý đường dẫn gắn kết, nâng cấp kết nối WebSocket, cookie và TLS để truy cập từ trình duyệt."
+  },
+  "desktop-uninstall-cleanup": {
+    "title": "Gỡ DSH Desktop trên macOS và Windows",
+    "description": "Gỡ ứng dụng máy tính và hủy đăng ký lệnh dsh. Trước khi chạy tập lệnh dọn dẹp tùy chọn, hãy kiểm tra dữ liệu cục bộ nào sẽ bị xóa vĩnh viễn."
+  },
+  "session-control": {
+    "title": "Gửi tin nhắn giữa các phiên của tác nhân",
+    "description": "Bật session_send_message trong hồ sơ web, chọn phiên đích theo ID và kiểm tra xác nhận tiếp nhận. Xem các giới hạn khi nhắn tin giữa các phiên."
+  },
+  "computer-use": {
+    "title": "Bật tính năng điều khiển máy tính cho tác nhân",
+    "description": "Bật hoặc tắt tính năng, giao tác vụ và điều chỉnh tùy chọn. Xem các giới hạn hiện tại và những quyền cần cấp khi dựng ứng dụng từ mã nguồn."
+  },
+  "plugin-market": {
+    "title": "Tìm và cài đặt plugin từ chỉ mục",
+    "description": "Bật Discover, duyệt các bundle plugin và chọn một bundle để cài đặt. Dùng trình tạo tham khảo để tạo và công bố chỉ mục JSON."
+  },
+  "subsystems.ptc-runtime": {
+    "title": "Chạy chương trình PTC và liên kết hàm của máy chủ",
+    "description": "Theo dõi cách chọn nhà cung cấp và thực thi yêu cầu PTC. Xem cách đưa hàm của máy chủ vào phạm vi toàn cục, nhận đầu ra và lỗi khi chạy."
+  },
+  "subsystems.client-resources": {
+    "title": "Địa chỉ và trình cung cấp tài nguyên trong ứng dụng khách web",
+    "description": "Đăng ký trình cung cấp cho giao thức tài nguyên, đọc giá trị bằng useResource trong thành phần của vị trí chèn và xem cách giữ hoặc giải phóng tài nguyên."
+  },
+  "subsystems.sidebar-right": {
+    "title": "Thẻ và cách mở tài nguyên ở thanh bên phải",
+    "description": "Đăng ký loại thẻ, mở trang hoặc tài nguyên theo địa chỉ và hiển thị tài liệu trong thanh bên phải của phiên. Xem cách Workspace Files dùng cùng khu vực này."
+  },
+  "experimental-persistence-catalog": {
+    "title": "Bản ghi của plugin thử nghiệm trong nhật ký phiên",
+    "description": "Tra cứu khai báo PluginRecordMap của các gói thử nghiệm. Tìm hiểu mối liên hệ giữa các bản ghi này, việc chuyển đổi định dạng và dấu vân tay của lược đồ lưu trữ."
+  },
+  "cookbook.contributing-system-messages": {
+    "title": "Thêm chỉ dẫn hệ thống từ plugin",
+    "description": "Đăng ký chỉ dẫn có tên bằng ctx.systemPrompt.section(), chọn phạm vi và cập nhật nội dung. Xem khi nào từng phần được đưa vào hoặc loại khỏi bước chạy của tác nhân."
+  }
+}

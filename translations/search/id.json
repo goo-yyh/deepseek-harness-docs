@@ -1,0 +1,414 @@
+{
+  "menu.start": {
+    "title": "Mulai menggunakan antarmuka web dan SDK Python",
+    "description": "Siapkan model dan ruang kerja, impor percakapan, atau jadwalkan pengingat. Temukan panduan penyedia memori dan tinjauan kode di GitHub."
+  },
+  "menu.concepts": {
+    "title": "Plugin Cordis dan siklus hidup agen",
+    "description": "Ikuti satu giliran agen dari pemanggilan model hingga eksekusi alat. Pelajari cara plugin, layanan, dan peristiwa Cordis menghubungkan komponen runtime."
+  },
+  "menu.build": {
+    "title": "Membuat plugin, alat, dan adaptor LLM",
+    "description": "Mulai dengan plugin lokal, tambahkan alat, lalu validasi konfigurasinya. Pelajari cara mengemas plugin dan menghubungkan penyedia LLM."
+  },
+  "menu.runtime": {
+    "title": "Cara kerja runtime agen",
+    "description": "Telusuri sesi melalui log peristiwa, permintaan ke model, dan panggilan alat. Temukan API untuk ruang kerja, keterampilan, izin, dan klien web."
+  },
+  "menu.api": {
+    "title": "Referensi API Cordis dan katalog tipe Harness",
+    "description": "Cari antarmuka Cordis, kolom konfigurasi tiap plugin, skema alat yang diterima model, serta tipe peristiwa dalam log sesi."
+  },
+  "menu.examples": {
+    "title": "Contoh plugin dan pola ekstensi Harness",
+    "description": "Lihat contoh penambahan alat, adaptor LLM, kartu pengaturan, dan pesan sistem. Ikuti langkah untuk mendaftarkan paket baru di ruang kerja."
+  },
+  "quickstart": {
+    "title": "Menjalankan tugas pertama di antarmuka web",
+    "description": "Masukkan DeepSeek API key, pilih direktori proyek sebagai ruang kerja, lalu mulai tugas dalam sesi baru. Ketahui kapan agen meminta persetujuan."
+  },
+  "providers": {
+    "title": "Mengatur penyedia model dan API key",
+    "description": "Hubungkan DeepSeek atau penyedia pihak ketiga, tambahkan endpoint API kustom, lalu pilih model. Periksa penyebab masalah koneksi dan konfigurasi."
+  },
+  "network-proxy": {
+    "title": "Mengatur proksi jaringan untuk perintah dsh",
+    "description": "Tetapkan HTTP_PROXY dan HTTPS_PROXY di shell atau direktori utama Harness. Gunakan NO_PROXY untuk akses langsung ke host tertentu dan periksa rute permintaan."
+  },
+  "python-sdk": {
+    "title": "Menginstal SDK Python dan menjalankan agen",
+    "description": "Instal deepseek-harness-sdk di lingkungan Python terisolasi, jalankan contoh, lalu pilih plugin yang akan dimuat dalam profil minimal."
+  },
+  "github-review": {
+    "title": "Memulai tinjauan kode melalui webhook GitHub",
+    "description": "Hubungkan peristiwa pull request GitHub ke ruang kerja lokal dengan plugin webhook eksperimental. Siapkan aturan tinjauan dan endpoint khusus."
+  },
+  "mcp-memory": {
+    "title": "Menghubungkan MCP server untuk memori agen",
+    "description": "Siapkan penyedia memori melalui stdio atau Streamable HTTP. Pastikan agen dapat menyimpan informasi dan mengingatnya kembali dalam sesi baru."
+  },
+  "basic": {
+    "title": "Membuat dan memuat plugin Harness",
+    "description": "Tulis plugin lokal, daftarkan di cordis.yml, lalu nyatakan dependensi layanannya. Bandingkan tiga bentuk plugin dan cara Cordis membersihkan sumber dayanya."
+  },
+  "basic.tool": {
+    "title": "Membuat dan memanggil alat dengan defineTool",
+    "description": "Buat alat sapaan di plugin TypeScript, tentukan input wajib, lalu daftarkan alat melalui ctx.tools. Jalankan plugin dan panggil alat tersebut."
+  },
+  "basic.config": {
+    "title": "Memvalidasi konfigurasi plugin dengan Schemastery",
+    "description": "Tentukan tipe Config, skema, dan nilai bawaan. Uji input yang tidak valid dan periksa kaitan perubahan konfigurasi dengan penggantian modul saat runtime."
+  },
+  "basic.publish": {
+    "title": "Mengemas dan menginstal plugin dalam profil",
+    "description": "Bandingkan manifes bundel dan profil, telusuri urutan pemuatan plugin, lalu periksa pengaruh skrip build terhadap instalasi dari GitHub."
+  },
+  "framework": {
+    "title": "Siklus hidup dan pelepasan plugin Cordis",
+    "description": "Ikuti tahapan plugin dari menunggu dependensi hingga pelepasan. Pelajari penanganan konteks bertingkat, efek, dan penggantian saat runtime di Cordis."
+  },
+  "framework.service": {
+    "title": "Menyediakan dan menggunakan layanan Cordis",
+    "description": "Daftarkan layanan bernama pada konteks, nyatakan plugin yang bergantung padanya, lalu pisahkan instans layanan untuk setiap konsumen."
+  },
+  "framework.events": {
+    "title": "Mendengarkan dan mengirim peristiwa Cordis",
+    "description": "Pilih mode pengiriman peristiwa, deklarasikan listener bertipe, lalu buat plugin pencatatan log. Bandingkan peristiwa Cordis dengan catatan sesi."
+  },
+  "practice": {
+    "title": "Merancang layanan dengan penyedia yang dapat diganti",
+    "description": "Gunakan contoh Bash untuk memisahkan definisi layanan, penyedia, dan konsumen. Tentukan peran yang perlu paket tersendiri dan yang dapat berbagi paket."
+  },
+  "practice.llm-adapter": {
+    "title": "Membuat adaptor LLM untuk respons streaming",
+    "description": "Perluas LlmAdapter, petakan GenerateOptions ke permintaan penyedia, lalu kembalikan peristiwa StreamChunk. Daftarkan adaptor dan konfigurasikan di cordis.yml."
+  },
+  "practice.dynamic-cordis": {
+    "title": "Menambahkan alat MCP ke agen yang sedang berjalan",
+    "description": "Instal bundel klien MCP dalam mode Creator. Periksa apakah alat aktif di sesi saat ini dan uji koneksi dengan ping."
+  },
+  "cordis-tutorial": {
+    "title": "Tutorial Cordis untuk plugin TypeScript",
+    "description": "Siapkan proyek Cordis lokal dan ikuti tujuh bab dari plugin pertama hingga alat Harness yang berfungsi. Tutorial ini dapat dijalankan tanpa API key model."
+  },
+  "cordis-tutorial.01-first-plugin": {
+    "title": "Menulis dan menjalankan plugin Cordis pertama",
+    "description": "Buat plugin TypeScript yang mencetak sapaan, lalu muat di aplikasi Cordis. Bandingkan tiga cara mengekspor plugin."
+  },
+  "cordis-tutorial.02-lifecycle-and-effects": {
+    "title": "Mengelola efek dan sumber daya di Cordis",
+    "description": "Daftarkan pewaktu lewat ctx.effect(), kembalikan fungsi pembersih, lalu telusuri status fiber plugin. Periksa efek mana yang sudah dikelola Cordis."
+  },
+  "cordis-tutorial.03-services": {
+    "title": "Menyuntikkan layanan bertipe ke plugin Cordis",
+    "description": "Buat layanan sapaan, tambahkan tipenya ke Context, lalu gunakan melalui inject. Periksa pengaruh dependensi wajib dan opsional terhadap pemuatan plugin."
+  },
+  "cordis-tutorial.04-events": {
+    "title": "Membuat listener peristiwa Cordis dengan TypeScript",
+    "description": "Buat layanan penghitung yang melaporkan perubahan ke listener. Bandingkan mode pengiriman dan gunakan waterfall untuk mengubah atau menghentikan panggilan."
+  },
+  "cordis-tutorial.05-config": {
+    "title": "Menambahkan skema konfigurasi ke plugin Cordis",
+    "description": "Atur sapaan dan daftar penerima dengan Schemastery. Uji nilai yang tidak valid dan pelajari cara kerja kolom volatil serta pengaturan yang dihitung."
+  },
+  "cordis-tutorial.06-composition-and-hmr": {
+    "title": "Menggabungkan plugin Cordis dan mengaktifkan HMR",
+    "description": "Beri entri ID tetap, kelompokkan plugin, dan pisahkan layanan di cordis.yml. Coba penggantian modul saat runtime dan telusuri penyebab plugin gagal dimuat."
+  },
+  "cordis-tutorial.07-into-the-harness": {
+    "title": "Menjalankan alat Harness dan pengamat di Cordis",
+    "description": "Daftarkan alat sapaan dan plugin pengamat, lalu jalankan keduanya dalam satu aplikasi Cordis. Pelajari fungsi tambahan yang diberikan oleh agen lengkap."
+  },
+  "cordis-primer": {
+    "title": "Dasar Cordis bagi pengembang Harness",
+    "description": "Pelajari cara plugin menggunakan konteks, layanan, dan efek. Pilih mode pengiriman peristiwa, telusuri panggilan waterfall, dan baca konfigurasi pemuat."
+  },
+  "subsystems.core": {
+    "title": "Paket inti dan pengelolaan agen",
+    "description": "Temukan paket yang membuat agen, mengelola sesi, dan mendaftarkan alat. Telusuri penggunaan handle agen dalam keputusan intersepsi dan pada batas giliran."
+  },
+  "subsystems.scope": {
+    "title": "Registrasi dan perutean peristiwa menurut cakupan",
+    "description": "Rutekan peristiwa menurut identitas objek dengan ScopeKey dan scopeTarget. Periksa pemilik registrasi tiap cakupan dan cara registri menggabungkan lapisan."
+  },
+  "subsystems.session": {
+    "title": "Peristiwa sesi, riwayat pesan, dan percabangan",
+    "description": "Pelajari cara menyusun pesan model dari log yang hanya menerima penambahan, membuat cabang sesi, dan mencatat alasan berakhirnya giliran."
+  },
+  "subsystems.session-query": {
+    "title": "Mencari sesi dan membaca riwayat peristiwa",
+    "description": "Filter sesi, telusuri halaman hasil pencarian teks lengkap, lalu lacak asal sesi. Baca rentang peristiwa atau periksa konteks model saat ini."
+  },
+  "subsystems.session-reference": {
+    "title": "Referensi berkas dan sesi dalam prompt",
+    "description": "Cari kandidat berkas dalam direktori kerja dan uraikan referensi ke sesi lain. Pelajari cara komponen pengurai menyiapkan pesan dan melaporkan kesalahan."
+  },
+  "subsystems.session-title": {
+    "title": "Cara membuat dan menyimpan judul sesi",
+    "description": "Telusuri pesan pengguna, penyedia, dan permintaan model di balik revisi judul. Baca judul terbaru dari log sesi atau proyeksinya."
+  },
+  "subsystems.session-projection": {
+    "title": "Proyeksi sesi dan aliran perubahan",
+    "description": "Daftarkan proyeksi, bangun ulang statusnya dari peristiwa sesi, lalu baca snapshot atau ringkasan. Pantau pembaruan melalui aliran perubahan."
+  },
+  "subsystems.persistence": {
+    "title": "Penyimpanan sesi, hak tulis, dan pemulihan",
+    "description": "Gunakan SessionHandle untuk membaca dan menulis sesi tersimpan. Periksa checkpoint flush, pemulihan giliran yang terputus, dan kompatibilitas format log."
+  },
+  "subsystems.spill": {
+    "title": "Penyimpanan limpahan teks sesi dan keluaran alat",
+    "description": "Simpan teks dengan saveText, lalu periksa penunjuk lokasi, petunjuk pengambilan, dan jumlah byte yang dikembalikan. Bedakan pemilik data dari penghasilnya."
+  },
+  "subsystems.session-telemetry": {
+    "title": "Perekaman, berbagi, dan penyamaran telemetri sesi",
+    "description": "Bandingkan perekaman langsung dan sesuai permintaan. Periksa mode berbagi dari backend dan telusuri catatan lewat waterfall session-telemetry/record."
+  },
+  "subsystems.llm-streaming": {
+    "title": "Streaming LLM, blok pesan, dan percobaan ulang",
+    "description": "Telusuri cara peristiwa StreamChunk membentuk pesan asisten. Periksa perilaku adaptor, kebijakan percobaan ulang, jenis kegagalan, dan penggunaan token."
+  },
+  "subsystems.token-meter": {
+    "title": "Pengukuran token dan tingkat keterisian konteks",
+    "description": "Baca TokenMeasurement pada revisi log tertentu. Tinjau acuan pengukuran, jumlah token per bagian permintaan, dan data ContextPressureProjection."
+  },
+  "subsystems.system-prompt": {
+    "title": "Cara runtime menyusun prompt sistem",
+    "description": "Telusuri bagian prompt dan skema alat yang tersedia bagi agen dalam cakupan tertentu. Pelajari cara sesi mendeteksi perubahan instruksi sistem."
+  },
+  "subsystems.compaction": {
+    "title": "Pemadatan konteks dan pemangkasan hasil alat",
+    "description": "Telusuri pemadatan di log sesi dan cara ringkasannya sampai ke model. Periksa pemindahan gambar dan hasil pemangkasan keluaran alat."
+  },
+  "subsystems.tools": {
+    "title": "Registrasi, skema, dan eksekusi alat",
+    "description": "Tentukan input dan output, daftarkan ToolDefinition, lalu batasi alat yang diwarisi menurut cakupan. Telusuri penerapan kebijakan eksekusi dan penyajian hasil."
+  },
+  "subsystems.shell": {
+    "title": "Eksekusi Bash dan lingkungan shell",
+    "description": "Ikuti permintaan Bash dari penyiapan lingkungan hingga spesifikasi eksekusi. Periksa hasil di latar depan, proses latar belakang, dan lingkungan terisolasi."
+  },
+  "subsystems.subprocess": {
+    "title": "Peluncuran, aliran data, dan penghentian subproses",
+    "description": "Cari berkas program, atur aliran standar, dan tangkap keluaran. Periksa cara handle melaporkan akhir proses serta proses mana yang dapat dihentikannya."
+  },
+  "subsystems.terminal": {
+    "title": "Sesi terminal persisten dan keluaran PTY",
+    "description": "Kirim input ke terminal, baca keluaran tersimpan, dan periksa agen pemilik sesi. Bedakan habisnya waktu tunggu dari berakhirnya proses."
+  },
+  "subsystems.jobs": {
+    "title": "Status, keluaran, dan peristiwa tugas latar belakang",
+    "description": "Ikuti tugas dari pendaftaran hingga selesai melalui peristiwa sesi. Pantau kemajuan, baca keluaran dari buffer, dan periksa agen yang dapat mengakses tugas."
+  },
+  "subsystems.filesystem": {
+    "title": "Operasi berkas, patch, dan perlindungan penulisan",
+    "description": "Pelajari cara penyedia menentukan berkas dari path, mencegah edit pada versi usang, dan menerapkan patch. Telusuri akses berkas melalui peristiwa kebijakan."
+  },
+  "subsystems.lsp": {
+    "title": "Navigasi kode dengan Language Server Protocol",
+    "description": "Cari definisi, referensi, implementasi, dan petunjuk saat kursor diarahkan ke simbol. Bandingkan posisi kursor dengan koordinat UTF-16 LSP berbasis nol."
+  },
+  "subsystems.web": {
+    "title": "Pencarian web dan pengambilan halaman via ctx.web",
+    "description": "Bandingkan permintaan pencarian dan pengambilan halaman. Periksa cara ctx.web memilih penyedia dan kebijakan jaringan yang berlaku untuk akses URL."
+  },
+  "subsystems.skills": {
+    "title": "Penemuan, prioritas, dan pemuatan keterampilan",
+    "description": "Tinjau cara ctx.skills memilih keterampilan bernama sama dari penyedia berbeda. Periksa urutan pencarian lokal, daftar keterampilan, dan pemuatan definisi."
+  },
+  "subsystems.subagent": {
+    "title": "Menjalankan subagen dan memeriksa hasilnya",
+    "description": "Mulai subagen, pilih model, dan bertukar pesan. Periksa perilaku saat interupsi, catatan agen turunan, serta kontrak SubagentProvider."
+  },
+  "subsystems.approval": {
+    "title": "Permintaan persetujuan pengguna dan peristiwa audit",
+    "description": "Ikuti permintaan dari kebijakan sesi hingga keputusan pengguna. Cocokkan peristiwa audit lewat ID permintaan dan periksa penanganan tiap hasil oleh pemanggil."
+  },
+  "subsystems.permission-presets": {
+    "title": "Prasetel izin untuk isolasi dan persetujuan",
+    "description": "Bandingkan workspace-write dan danger-full-access. Periksa kapan prasetel saat ini menjadi custom dan cara sesi mencatat perubahannya."
+  },
+  "subsystems.sandbox": {
+    "title": "Mode isolasi proses dan penerapan kebijakan",
+    "description": "Bandingkan batas sistem berkas dan periksa kebijakan panggilan. Pelajari cara backend membungkus perintah dan melaporkan kegagalan penerapan kebijakan."
+  },
+  "subsystems.plan": {
+    "title": "Mode perencanaan, pilihan tertunda, dan pemulihan",
+    "description": "Ikuti pilihan /plan hingga langkah agen berikutnya yang diterima. Pelajari cara log sesi menyimpan mode perencanaan dan cara agen keluar dari mode ini."
+  },
+  "subsystems.user-questions": {
+    "title": "Pertanyaan agen, pilihan jawaban, dan batas waktu",
+    "description": "Susun pertanyaan dengan pilihan jawaban, periksa format jawaban, dan pelajari cara layanan menangani batas waktu, balasan terlambat, serta kesalahan."
+  },
+  "subsystems.commands": {
+    "title": "Registrasi dan penguraian perintah pengguna",
+    "description": "Daftarkan perintah beserta petunjuk input dan kebijakan lampiran. Ikuti proses penemuan dan penguraian perintah hingga pemanggilan dan hasilnya."
+  },
+  "subsystems.goal": {
+    "title": "Tujuan sesi, revisi, dan kelanjutan pekerjaan",
+    "description": "Lacak tujuan berdasarkan ID dan revisi. Pelajari cara runtime mencatat perubahan, melaporkan tahap tujuan, dan menentukan kapan pekerjaan dapat dilanjutkan."
+  },
+  "subsystems.schedule": {
+    "title": "Jadwal pengingat sesi dan aturan pengulangan",
+    "description": "Tinjau cara penjadwal menyimpan tugas, menangani jadwal yang terlewat, dan mengirim pengingat. Bandingkan interval tetap, aturan kalender, cron, dan RRULE."
+  },
+  "subsystems.web-server": {
+    "title": "Rute server HTTP dan penangan permintaan",
+    "description": "Daftarkan rute HTTP berdasarkan kecocokan penuh atau awalan, konfigurasikan listener, lalu periksa cara penangan mengelola respons hingga selesai."
+  },
+  "subsystems.web-client": {
+    "title": "Inisialisasi klien web dan koneksi ulang",
+    "description": "Ikuti proses inisialisasi di peramban dari graf awal host hingga React. Telusuri panggilan jarak jauh, pembaruan model klien, dan penyambungan kembali."
+  },
+  "subsystems.client-modules": {
+    "title": "Penemuan modul klien dan pemuatan di peramban",
+    "description": "Pelajari cara host memindai modul klien, menyusun WebBootGraph, dan menyajikan bundel. Telusuri entri awal dari proses Node hingga peramban."
+  },
+  "subsystems.slots": {
+    "title": "Slot klien web dan ekstensi antarmuka",
+    "description": "Deklarasikan cakupan, input, dan kardinalitas slot. Periksa cara entri induk merender slot anak dan cara Cordis membersihkan kontribusi yang dilepas."
+  },
+  "subsystems.conversation": {
+    "title": "Penyusunan percakapan dan pemutaran ulang peristiwa",
+    "description": "Ikuti pembentukan grup percakapan dan data obrolan dari peristiwa sesi. Periksa efek pemutaran ulang serta peristiwa terdahulu pada tampilan klien web."
+  },
+  "subsystems.typert": {
+    "title": "Panggilan jarak jauh Typert dan gerbang host",
+    "description": "Petakan objek host ke identitasnya dalam protokol, deklarasikan metode jarak jauh, lalu telusuri panggilan dari konsumen melalui gerbang Typert."
+  },
+  "subsystems.storage": {
+    "title": "Backend penyimpanan dan domain berversi",
+    "description": "Daftarkan backend, deklarasikan dan buka domain berversi, lalu pantau perubahannya. Pelajari cara ctx.storage dan ctx.storageDomain bekerja bersama."
+  },
+  "subsystems.workspace": {
+    "title": "ID ruang kerja, direktori, dan penyematan sesi",
+    "description": "Pelajari cara registri menemukan ruang kerja dari direktori serta cara pengontrol menyiapkan ruang kerja bawaan dan menangani sesi yang disematkan."
+  },
+  "subsystems.settings": {
+    "title": "Formulir pengaturan plugin dan katalog model",
+    "description": "Temukan formulir pengaturan untuk instans plugin, bandingkan operasi update, replace, dan mutate, lalu lihat model yang tersedia menurut penyedia."
+  },
+  "subsystems.credentials": {
+    "title": "Resolusi referensi dan pembaruan kredensial",
+    "description": "Cari kredensial berdasarkan nama, periksa sumbernya tanpa mengungkapkan nilai, dan pantau perubahan setelah penyedia menyimpan pembaruan."
+  },
+  "reference": {
+    "title": "Arsitektur agen dan proses awal DeepSeek Harness",
+    "description": "Ikuti proses awal aplikasi dari profil dan bundel Cordis hingga giliran model. Tinjau peran alat, peristiwa sesi, dan kapabilitas baru dalam arsitektur."
+  },
+  "api-gateway": {
+    "title": "Akses metode jarak jauh melalui gerbang API",
+    "description": "Periksa cara Remote dan RemoteScope memilih metode host untuk klien. Telusuri pembuatan tipe, pemanggilan saat runtime, dan jalur cadangan saat pengembangan."
+  },
+  "config-catalog": {
+    "title": "Kolom konfigurasi plugin menurut paket",
+    "description": "Cari tipe konfigurasi yang diterima paket di cordis.yml, layanan yang disuntikkan, dan definisi tipe yang dirujuk dalam konfigurasi tersebut."
+  },
+  "tool-catalog": {
+    "title": "Katalog nama alat, paket, dan skema JSON",
+    "description": "Cocokkan nama alat dengan plugin yang menyediakannya. Periksa skema input, dependensi, alias, dan efek penulisan yang dideklarasikan."
+  },
+  "persistence-catalog": {
+    "title": "Tipe peristiwa sesi dan skema persistensi",
+    "description": "Periksa pembungkus peristiwa, tipe muatan, dan sidik jari skema penyimpanan sesi. Cari tipe yang telah diresolusi berdasarkan kelompok peristiwa."
+  },
+  "cordis-api.context": {
+    "title": "Simbol Context di Cordis dan akses layanan",
+    "description": "Cari simbol untuk konteks akar, diagnostik efek, penyaringan listener, dan isolasi. Tinjau penyimpanan layanan serta API mixin."
+  },
+  "cordis-api.events": {
+    "title": "EventOptions dan DispatchMode untuk peristiwa Cordis",
+    "description": "Periksa opsi listener ctx.on() dan ctx.once(). Bandingkan kapan emit, parallel, serial, bail, dan waterfall menunggu listener atau menghentikan pengiriman."
+  },
+  "cordis-api.fiber": {
+    "title": "API Fiber Cordis dan efek siklus hidup",
+    "description": "Periksa instans Fiber plugin yang berjalan beserta konteks, konfigurasi, dan dependensinya. Cari metadata efek, fungsi pembersih, dan kesalahan validasi."
+  },
+  "cordis-api.registry": {
+    "title": "Tipe Plugin dan Inject di Cordis",
+    "description": "Bandingkan titik masuk plugin yang didukung serta bentuk array dan objek untuk Inject. Periksa cara menentukan konfigurasi intersepsi pada dependensi."
+  },
+  "cordis-api.service": {
+    "title": "API Service dan simbol statis Cordis",
+    "description": "Cari kunci Service untuk inisialisasi, pemeriksaan ketersediaan, instans yang dapat dipanggil, dan metadata. Lihat kapan Cordis memakai tiap kunci."
+  },
+  "cordis-api.inherited": {
+    "title": "Anggota konteks dan peristiwa bawaan Cordis",
+    "description": "Periksa apa yang diwarisi konteks Cordis dari inti, pemuat, mekanisme penggantian modul saat runtime, dan pewaktu. Cari tahu kapan tiap peristiwa dipicu."
+  },
+  "cookbook.adding-a-package": {
+    "title": "Menambahkan paket ruang kerja ke repositori",
+    "description": "Pilih struktur paket, buat berkasnya, dan daftarkan paket di konfigurasi akar. Periksa persyaratan README, metadata plugin, serta langkah verifikasi."
+  },
+  "cookbook.adding-a-tool": {
+    "title": "Membuat alat dan memverifikasi kontrak eksekusinya",
+    "description": "Implementasikan execute(), tangani pekerjaan berdurasi panjang, lalu atur tampilan hasil di klien. Periksa kebijakan eksekusi dan uji alat yang sudah jadi."
+  },
+  "cookbook.adding-an-llm-adapter": {
+    "title": "Mendaftarkan dan memverifikasi adaptor penyedia LLM",
+    "description": "Ikuti contoh registrasi adaptor dalam TypeScript. Periksa persyaratan protokol streaming, metadata model, serta batas antara penguraian dan pengiriman data."
+  },
+  "cookbook.adding-a-settings-card": {
+    "title": "Kartu pengaturan yang dapat diedit di halaman plugin",
+    "description": "Deklarasikan kolom yang bisa diperbarui langsung, susun plugin, dan pastikan pengaturan bertahan setelah mulai ulang. Tambahkan kontrol ke halaman plugin lain."
+  },
+  "cookbook.extension-cookbook": {
+    "title": "Memilih pola plugin untuk ekstensi Harness",
+    "description": "Bandingkan alat, hook izin, komponen antarmuka, driver protokol eksternal, dan ekstensi tinjauan kode. Pilih mekanisme plugin sesuai kebutuhan fitur Anda."
+  },
+  "public-deployments": {
+    "title": "Menayangkan antarmuka web melalui proksi balik",
+    "description": "Atur URL publik dan host tepercaya. Periksa cara proksi menangani prefiks jalur, peningkatan koneksi ke WebSocket, cookie, dan TLS untuk akses peramban."
+  },
+  "desktop-uninstall-cleanup": {
+    "title": "Menghapus DSH Desktop di macOS atau Windows",
+    "description": "Hapus aplikasi dan registrasi perintah dsh. Sebelum menjalankan skrip pembersihan opsional, periksa data lokal yang akan dihapus secara permanen."
+  },
+  "session-control": {
+    "title": "Mengirim pesan antarsesi agen",
+    "description": "Aktifkan session_send_message di profil Web, tentukan ID sesi tujuan, lalu periksa message_id untuk memastikan pesan masuk ke kotak masuk sesi."
+  },
+  "plugin-market": {
+    "title": "Menemukan dan menginstal plugin dari indeks",
+    "description": "Aktifkan tab Discover, lihat daftar bundel plugin, lalu instal salah satunya dari indeks. Buat indeks JSON dengan generator referensi dan terbitkan."
+  },
+  "subsystems.ptc-runtime": {
+    "title": "Eksekusi program PTC dan pengikatan fungsi host",
+    "description": "Ikuti permintaan PTC dari pemilihan penyedia hingga eksekusi. Periksa cara fungsi host menjadi fungsi global serta pelaporan keluaran dan kesalahan."
+  },
+  "subsystems.client-resources": {
+    "title": "Alamat dan penyedia sumber daya klien web",
+    "description": "Daftarkan penyedia protokol dan baca nilainya di komponen slot dengan useResource. Pelajari cara klien mempertahankan dan melepas sumber daya."
+  },
+  "subsystems.sidebar-right": {
+    "title": "Tab dan navigasi sumber daya di bilah samping kanan",
+    "description": "Daftarkan tipe tab, buka sumber daya berdasarkan alamat, dan tampilkan dokumen di bilah kanan sesi. Lihat cara Workspace Files memakai area yang sama."
+  },
+  "experimental-persistence-catalog": {
+    "title": "Catatan plugin eksperimental dalam log sesi",
+    "description": "Cari deklarasi PluginRecordMap untuk paket eksperimental. Periksa kaitan catatan tersebut dengan migrasi format dan sidik jari skema persistensi."
+  },
+  "cookbook.contributing-system-messages": {
+    "title": "Menambahkan instruksi sistem dari plugin",
+    "description": "Daftarkan instruksi bernama melalui ctx.systemPrompt.section(), pilih cakupan, dan perbarui teksnya. Periksa kapan agen menyertakan atau menghapus tiap bagian."
+  },
+  "deepseek-chat-import": {
+    "title": "Impor obrolan dari akun DeepSeek atau berkas ZIP",
+    "description": "Pilih metode impor di pengaturan Umum, periksa pesan yang dapat dipindahkan, lalu lanjutkan percakapan yang diimpor dalam mode obrolan."
+  },
+  "computer-use": {
+    "title": "Mengaktifkan penggunaan komputer untuk tugas desktop",
+    "description": "Aktifkan atau nonaktifkan penggunaan komputer, beri agen tugas, dan sesuaikan preferensi. Periksa izin untuk build dari kode sumber serta batasan saat ini."
+  },
+  "computer-use-mcp": {
+    "title": "Menghubungkan klien MCP ke fitur penggunaan komputer",
+    "description": "Instal perintah dsh, berikan izin sistem, lalu siapkan klien MCP untuk menggunakan alat desktop. Tinjau alat yang tersedia dan variabel lingkungan."
+  },
+  "subsystems.computer-use": {
+    "title": "Penyedia akses komputer dan berbagi desktop via MCP",
+    "description": "Bandingkan penyedia, masa aktif, dan persyaratan platform. Pelajari cara Harness menyediakan alat desktop untuk klien MCP lain."
+  },
+  "desktop-download": {
+    "title": "Unduh DeepSeek Harness Desktop untuk macOS atau Windows",
+    "description": "Unduh versi pratinjau untuk Mac dengan Apple silicon atau Windows 64 bit. Lihat pengelola plugin dan urutan waktu pemanggilan alat dalam jejak eksekusi."
+  }
+}

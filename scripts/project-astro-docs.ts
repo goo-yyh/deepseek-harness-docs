@@ -8,7 +8,7 @@ import type { DerivedLocale } from './locales.ts'
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { rewriteMarkdown } from './markdown-projector.ts'
-import { searchMetadata } from './search-metadata.ts'
+import { searchMetadata, reviewedSearch, readSearchCopy } from './search-metadata.ts'
 import {
   LOCALES,
   SITE_ORIGIN,
@@ -207,6 +207,7 @@ for (const target of contentMap.target_pages) {
     const metadata = seo.pages[target.page_id]?.[locale]
     if (metadata === null || metadata === undefined) continue
     const indexable = metadata.indexability === 'index'
+    if (indexable) reviewedSearch(metadata.search, localizedRoute(target.neutral_route, locale))
     // The download screen uses its reviewed description as the lead. Its controls are rendered by Astro.
     const body = target.kind === 'desktop-download' ? metadata.description : renderBody(target, locale)
     const frontmatter = [
@@ -273,12 +274,32 @@ const taiwanTerms: Record<string,string> = {
   实例:'實例', 适配器:'轉接器', 响应:'回應', 凭据:'認證資訊', 获取可用模型:'取得可用模型',
   'settings 只保留它的凭据引用':'settings 中只保留指向該認證資訊的參照',
 }
-const termPattern = new RegExp(Object.keys(taiwanTerms).sort((a,b)=>b.length-a.length).join('|'),'g')
-function traditional(text:string) {
-  const terms:string[] = []
-  const masked=text.replace(termPattern,key=>'\uE000'+(terms.push(taiwanTerms[key])-1)+'\uE001')
-  return converter.convertSync(masked).replace(/\uE000(\d+)\uE001/g,(_,id)=>terms[Number(id)])
+function taiwanConverter(glossary: Record<string, string>) {
+  const termPattern = new RegExp(Object.keys(glossary).sort((a,b)=>b.length-a.length).join('|'),'g')
+  return (text: string) => {
+    const terms: string[] = []
+    const masked = text.replace(termPattern, key => '\uE000' + (terms.push(glossary[key]) - 1) + '\uE001')
+    return converter.convertSync(masked).replace(/\uE000(\d+)\uE001/g, (_, id) => terms[Number(id)])
+  }
 }
+const traditional = taiwanConverter(taiwanTerms)
+// Search copy has its own terminology. Preserve the reviewed body and navigation.
+const traditionalSearch = taiwanConverter({
+  ...taiwanTerms,
+  前台:'前景', 后台:'背景', 会话日志中记录的:'工作階段記錄中的', 包的目录结构:'套件的目錄結構',
+  实验性包:'實驗性套件', 独立成包:'獨立封裝成套件', 计划模式:'計畫模式', 会话固定:'工作階段釘選',
+  固定的会话:'釘選的工作階段', 图标:'圖示', 排查:'排解',
+  智能体:'智能體', 会话:'工作階段', 运行时:'執行階段', 上下文:'上下文', 跟踪:'追蹤', 通过:'透過',
+  评审:'審查', 接入:'串接', 并为:'並為', 参数:'參數', 校验:'驗證', 代理:'代理伺服器',
+  终端:'終端機', 插件包:'外掛套件', 工作区包:'工作區套件',
+  的包:'的套件', 按包:'依套件', 扩展功能:'擴充功能', 扩展:'擴充', 实现:'實作', 当前:'目前',
+  流式:'串流', 返回:'回傳', 热重载:'熱重新載入', 注册表:'登錄表', 文本:'文字', 脱敏:'遮蔽敏感資訊',
+  消息块:'訊息區塊', 提示词:'提示詞', 组装:'組合', 标识:'識別碼', 进程:'處理程序', 进程句柄:'處理程序控制代碼',
+  超时:'逾時', 补丁:'修補檔', 审批:'核准', 审计:'稽核', 内存:'記憶體', 获取:'取得',
+  客户端:'用戶端', 协议:'通訊協定', 地址:'位址', 右侧边栏:'右側邊欄', 标签页:'分頁', 复用:'重複使用',
+  反向代理:'反向代理伺服器', 首个:'第一個', 编写:'撰寫', 句柄:'控制代碼', 编排:'協調',
+  日志:'記錄', 会话日志:'工作階段記錄', 查找:'尋找', 提供方:'提供者', 宿主:'主機端',
+})
 const active: DerivedLocale[] = []
 const labels = navigationLabels()
 const fragments = new Map<string, Set<string>>()
@@ -297,6 +318,7 @@ for (const config of locales) {
     }
   }
   const translate = (text:string) => source === 'zh-CN' ? traditional(text) : dictionary[text]
+  const searchCopy = source === 'en-US' ? readSearchCopy(locale) : undefined
   const item:DerivedLocale = {...config,source,pages:{},labels:Object.fromEntries(
     [...labels].map(([en,zh])=>[en,translate(source === 'zh-CN'?zh:en)])
   )}
@@ -311,8 +333,13 @@ for (const config of locales) {
     const title=translate(meta.title)
     // Some source excerpts begin with an empty Markdown heading anchor.
     const description=translate(meta.description).replace(/^<a id="[^"]+">\s*<\/a>\s*/, '')
-    item.pages[target.page_id]={title,description,indexability}
     const route=route_prefix+target.neutral_route
+    const search = indexability === 'index' ? reviewedSearch(
+      searchCopy ? searchCopy[target.page_id] : meta.search && {
+        title: traditionalSearch(meta.search.title),
+        description: traditionalSearch(meta.search.description),
+      }, route) : undefined
+    item.pages[target.page_id]={title,description,indexability,search}
     const original=readFileSync(outputMarkdownPath(repoRoot,target.neutral_route,source),'utf8')
     const transform = source === 'en-US' ? transformEnglishBody : transformBody
     const sourceBody = original.slice(original.indexOf('\n---\n') + 5)
@@ -325,7 +352,7 @@ for (const config of locales) {
       '---', 'title: '+yamlString(title), 'description: '+yamlString(description),
       ...(target.kind === 'desktop-download' ? ['tableOfContents: false'] : []),
       'editUrl: false','pagefind: '+(indexability==='index'),'lastUpdated: false','head:',
-      pageHead(SITE_ORIGIN+route,locale,og_locale,{title,description,indexability},target.kind,item.labels),'---',body,
+      pageHead(SITE_ORIGIN+route,locale,og_locale,item.pages[target.page_id],target.kind,item.labels),'---',body,
     ].join('\n')
     const output=resolve(generatedRoot,route.slice(1)+'.md')
     mkdirSync(dirname(output),{recursive:true})

@@ -1,3 +1,4 @@
+import type { LocaleMetadata } from './projection-model.ts'
 import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
@@ -8,7 +9,7 @@ export interface DerivedLocale {
   og_locale:string
   source:'zh-CN'|'en-US'
   labels: Record<string,string>
-  pages: Record<string,{title:string,description:string,indexability:string}>
+  pages: Record<string, LocaleMetadata>
 }
 
 // Frozen with the Markdown projection so in-progress translations never affect a build.
