@@ -1,0 +1,5350 @@
+{
+  "/api": {
+    "date": "2026-12-18",
+    "sha256": "2ede214991990b9f713cce636e3b4d5fceb839fc6fb998e9a86be0aba4dd016a"
+  },
+  "/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "c66bf347972756ed75fb5d6ef7e2ef97052d45cc23ea837df12db34a33fac257"
+  },
+  "/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "ce2cd1cef061d9ae115b33038e03c2019b1918df0ecbe453b4060e6abf1a74a0"
+  },
+  "/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "2e79cf70e8fa12f8616e3b3b996e044a4f1046606e74bae04464b3152bc6b3ac"
+  },
+  "/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "9aabaddc57f644129cde970e20d10422b47aecc294183e80cf0a22d65e128a6c"
+  },
+  "/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "f1e35569e26de32b7396218c490cc25c826a542e1e1eec4a38c4d1f083f1d9c0"
+  },
+  "/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "4da04e446cbfe5034d24fafd0248eec9ab88c5bc6eda312caa6f86d79d73ecd7"
+  },
+  "/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "31ef5570acdf9f3d498c6870449d44e8ed755e1324230997b2ae4efdc2286adb"
+  },
+  "/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "067717b3475c805c73ccded38e7d13445a420c44d46c96c7b3a8ba2926744c90"
+  },
+  "/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "1b0293c31143ab79332f633c08d7711d3655e7e4f6697eaaf7d1db42f54283d4"
+  },
+  "/build": {
+    "date": "2026-12-04",
+    "sha256": "42a9b12771d68ea8dd000a56bece2928f558ebe2a62b4df36b566976f6304e8c"
+  },
+  "/build/capability-layering": {
+    "date": "2026-09-04",
+    "sha256": "50ed22aa1aad5adf2d619c39ebc6697f09ba5b79a99b114f0fa0bf810ce5a796"
+  },
+  "/build/config": {
+    "date": "2026-09-04",
+    "sha256": "1d375ccd900e936c551fe0013689c5b7fe6f2f002eafc7c884cee660938e11ce"
+  },
+  "/build/dynamic-cordis": {
+    "date": "2026-12-04",
+    "sha256": "1c1093201647b8aeabbeb5527fc85b6cd8cff80573dcf904ce3e112b9fc71e0b"
+  },
+  "/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "95902e69ad97f0ee63e9f2e68964644774dd5b316a64c526cdef22d4f99f51b8"
+  },
+  "/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "2d2ffd7155d00b929694d0c6944513903783b4e6fc9e9334790b318c9f34d374"
+  },
+  "/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "38cace05967ca67a834a307cc2b38c640141d60e941bb676892e4b80dffd6d51"
+  },
+  "/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "bb88574809c89c5a298753bee29ec5aa2b89569abf20774ef9a5ef77cb1538e8"
+  },
+  "/concepts": {
+    "date": "2026-12-18",
+    "sha256": "fed83ef3e7791c190ac918f77101e24ce737ac74b5d067f0d775e1cbc4dba2fb"
+  },
+  "/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "67e5e4ffafbc4d25ab6f2405d333c548982d67a33feb2862f09de7b0ba24928b"
+  },
+  "/concepts/cordis/primer": {
+    "date": "2026-09-04",
+    "sha256": "6b0ac2d5f95de43b8086665c26dadd71b0bf7f2d015b6726d8417409239a9d04"
+  },
+  "/concepts/cordis/tutorial": {
+    "date": "2026-09-04",
+    "sha256": "3fb56de363be1175b71b345d9abeca15fcfb336e1a268149e096ebbfd97ad1ef"
+  },
+  "/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-04",
+    "sha256": "d296bf5acd8f5057f4cf9746945c74c615a452cbc34d39e057d579931fe2ec16"
+  },
+  "/concepts/cordis/tutorial/config": {
+    "date": "2026-12-04",
+    "sha256": "b405b1c29f48044549e9c78ffbd6ec6b094880c14c6b4a33027451d9fce4ceda"
+  },
+  "/concepts/cordis/tutorial/events": {
+    "date": "2026-12-04",
+    "sha256": "5723e40811ff40f7b519ede8398f6b3bef2fc5f5a24e89e2e7f0e928bc16a5ad"
+  },
+  "/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-09-04",
+    "sha256": "ac755d1db89ebf60467e09a5cac87a342299a532c21f11e133ff7e233d5457b8"
+  },
+  "/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-04",
+    "sha256": "e83f18d3b3d9e5e4d72726cf5db9df3cce58534e24f348463e024ede07c10a1e"
+  },
+  "/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-09-04",
+    "sha256": "960b46cfcff6ed5765ca7341c1cb2dddae4421aa5daa02deda9ca01ff3dfdc75"
+  },
+  "/concepts/cordis/tutorial/services": {
+    "date": "2026-09-04",
+    "sha256": "9ddf4925bf80b4594c15999d2d83c6ee2d71c8f8ea1e8a6f6811bd4e67ad5de0"
+  },
+  "/concepts/events": {
+    "date": "2026-12-04",
+    "sha256": "47c77cf29334c99477fc90bb05b398664fd8c5837eed3141ea2e65ae4e1d4aae"
+  },
+  "/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "8b23dc72935218a1ad93e183c27b9d27077d26ef2fec9fc0326ecc22d4b5ab60"
+  },
+  "/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "d666bd93abebe353d63d8d97a978fa7cb08a51815d8ade340b45c845782b0ae2"
+  },
+  "/concepts/service": {
+    "date": "2026-09-04",
+    "sha256": "f37ba6423add1486559e1cefe69c36f88b9a3565d0344942a3d017c118ddf5ec"
+  },
+  "/de/api": {
+    "date": "2026-12-18",
+    "sha256": "14bf319d66c1af640ddced095cb03fc6cd5658e96b5c6eb992fef6d060dfe0b7"
+  },
+  "/de/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "e71a91e4aff69da8c5c1a3cd6213e64677484e6832ec83675e541a6ace6d11bd"
+  },
+  "/de/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "273fef89f644eb469c6472aded7d708f81af6b77dfb9924892a4f64d451039cc"
+  },
+  "/de/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "8d4753368ee436352540d6026b1a5491f241ef9146bc2dd3070ee171ec7054db"
+  },
+  "/de/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "563601595b8f3f2747127906f1dc9bbba7de948c8da6b054fe5ac153579e5b56"
+  },
+  "/de/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "d3ee4d646d3cfe0594f23077aceb77e5c4e8597608ac74249c755d0e3d994486"
+  },
+  "/de/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "2ff78c5f942b7a3df1b09f1402a7ef0bf9db542b3c712b175c7ea5e393a3dd0d"
+  },
+  "/de/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "11d4b6da89202fc239a069037c5cd3e04f82bd6f50f73db280601c0094d7c40a"
+  },
+  "/de/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "36545e2f8dbc53a9d562aa11b5f7309b30289adfbe205507a755aa2630d80483"
+  },
+  "/de/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "eea077d114a9e6f1966de72b37fb1222a493b5b604888248b219d41ed0f26a8d"
+  },
+  "/de/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "46f145c31336e3c6c4f8a004ef6d281c4d17a6aab6b10efc53fe03cdf1990809"
+  },
+  "/de/build": {
+    "date": "2026-12-18",
+    "sha256": "fe250bba97389911073abb5eed4e9313c15e3d7d80c6f49005895ed5c670f631"
+  },
+  "/de/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "76627ec6c4193dde1928ea85bf31f6ef750c7be0b3f4b64b6552716f2931966a"
+  },
+  "/de/build/config": {
+    "date": "2026-12-18",
+    "sha256": "dc21b2efdeaa352af99e2b3d31edd1f879f3eeda06061e84072c365101e8ed2b"
+  },
+  "/de/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "2bcbffbcd68a17d5bb40e0246b37593666248ef8d08423ea702558f6ada6d232"
+  },
+  "/de/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "96d1624cb18b41a3e49a58a833162a93d0b70ee6530f9bee002855bdd55ebaf8"
+  },
+  "/de/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "69102ff1f7f69e479b84a4d96a0e073f7bc90dd28c6f80413309f3719bf9b53c"
+  },
+  "/de/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "9aec9bc27f15dc27c359369609728858a9d9702b08f4fb9b3262504f5807053c"
+  },
+  "/de/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "97b17876549eaf0ecfdf1214cb19c74cfffc540ffd11887b563620a88b1f6d7b"
+  },
+  "/de/concepts": {
+    "date": "2026-12-18",
+    "sha256": "364f157c1bd94844ad3dfa650839fad3824443a3c804c2c18b5a1cfe0224a3e9"
+  },
+  "/de/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "de97441e28f9006a76421a15e38a931543102ea21a77c9763bfed1f989b35d67"
+  },
+  "/de/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "1c907e2dc306ff9d0524f58b11040265f922514d343e4f300014e9fb2d2f8d64"
+  },
+  "/de/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "a7b22b6c02eca88452368b7d3213701853b8774909b1c26a547e0929064b4858"
+  },
+  "/de/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "8590e54a1dce8970d295a8f41292ecf40ddd34bc300843bbd233581b99115916"
+  },
+  "/de/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "d7ab3e7931fc0dddc6d22eea8564a54de5332ba1b038bf1c92049e952572e7e6"
+  },
+  "/de/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "4bdf0bb8d006fbb48cbe5336b47f5a3004346838057266cab6de1dcde494f33f"
+  },
+  "/de/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "203f262efffbbae53f566073452d9b6cad6a6555b3f98dac5e18df3efb379a5f"
+  },
+  "/de/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "04507631093de4932eb17dca7438372e30239aea0c078b5d94f9e077a2c6a733"
+  },
+  "/de/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "27b4f07edc6aa9af7081a89e45b85961883c5725343c1af683cde092603064ec"
+  },
+  "/de/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "6f726a170908682c53b9bf5600cb13c380ed45d9c4eeb6f297830540db3dfaf5"
+  },
+  "/de/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "1881ff2143a034e8bc3273d6d66364d43f276e6956395c2220fa6a263333e6dd"
+  },
+  "/de/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "115457d33a2cee0cd2e4e800f08a0d39cd25fce30b0e9a0949d54cea27c1f893"
+  },
+  "/de/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "7111bb85cfab48402a45dcd47ef7809ff3f166a06416b287449d2c2086e6eb85"
+  },
+  "/de/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "9159cb5c962a90c89ecb5ae0ad04216bd16a3b72fb1ecb75da1599c2b1d49a41"
+  },
+  "/de/examples": {
+    "date": "2026-12-18",
+    "sha256": "666aa2395780cf16ca070b4d9e6d330478f0e659e1d35e0b9fbaf2b8cabe6b35"
+  },
+  "/de/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "e74cee087b3d0a7e68559f26bc9d3d7b64337e059ca1209b9400e65d176fd843"
+  },
+  "/de/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "4bc466e712fe680bb9cda039d34cca12f9042fa16540d37f9297fe6ff5a28027"
+  },
+  "/de/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "1416281e4bf7d917897a0e4b5861397def557f143a1a74db4e274975f3d79813"
+  },
+  "/de/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "916041d1eaf1756d2388590373e6b75c1f1dd48021a287e3e54c3bdaeecf0898"
+  },
+  "/de/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "e7e64cffd764f8dd434dda4b169ff3500565c4e9e79b31f637dcd896cac9d667"
+  },
+  "/de/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "0fb2533e55ef3b3b91bc34b069c64cdc7b42a1149390dc4519b9852aae137e09"
+  },
+  "/de/runtime": {
+    "date": "2026-12-18",
+    "sha256": "1357cb1da4ee17fb0b40f2d05183d0e1ceddf36ba236fd4da10301fa98a38a29"
+  },
+  "/de/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "acdaa84583697c32af82eafc896d622747a1e0f397551b67abeb040b0cf5ee06"
+  },
+  "/de/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "b10be9b0d7d16137809d990a612672ebc1c4e5a2f1f2e605d9587d5b98181777"
+  },
+  "/de/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "eb45604b635b41ff76dd05efd58e918b3b054c4307c7ca15d702e0e893c4c46b"
+  },
+  "/de/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "4bf2165771450855dc6f0a9a37d1d93f91f00074715f60b88e28a04493b648f7"
+  },
+  "/de/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "8da3255c039a5a52eed446cdbbb155a8a80242369bbf5ccec78fd6c9267baba7"
+  },
+  "/de/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "48d2caeffaa83a0048b1b980d736733bf63f740ba83807a24246b9b7578693bb"
+  },
+  "/de/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "65cb98830a56066f437f6c23de54f07e87f1f008cd6c3321064703dc4301b83b"
+  },
+  "/de/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "925fb2240563748970b5c906e40abf265eee64263330073edc49ff4c4c740744"
+  },
+  "/de/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "b950a64bd7e85b604392d0a69f6779f1f93e9ca3b794815f070bd2ebc631326e"
+  },
+  "/de/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "6db231fa2fb762942e889873428270cd58ec191ae853bf6c3813aef5baf8c0bd"
+  },
+  "/de/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "b2eaf9c3b9145d0571c15dd71d58220480ae72651e2021bde1c95679b6d8ee06"
+  },
+  "/de/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "68989f3bac1ae7f9f87b7a805001b112e862fae0f04b305c48779f3bf5541073"
+  },
+  "/de/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "4a7c4f7faaa37676c3a1b66edd1a789d64a729925924e7ea724629cd4a9c25b1"
+  },
+  "/de/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "07e4eb9d8c5dae006b42a61822915f6c16b6fbd0836a2743a202b067d552fbbb"
+  },
+  "/de/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "012f278342a8888d042e623062b431c51b4453b498683e3149a9ad623b4853f7"
+  },
+  "/de/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "e686361a966055aac575acdfdff9c4069a2ad70a3e551a09f1db1c550f676da8"
+  },
+  "/de/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "0ed338b62b972167c12ded29e9720631705570e3ffb060a8352925f7d8deff71"
+  },
+  "/de/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "e1d36bceed9969641c5647c31a5388c4017214b71226c30eea10de9b9a70be3a"
+  },
+  "/de/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "e5bcb3241f991909895b81c8edeab032c1db7f3562f4b2ef920ef90f6086af74"
+  },
+  "/de/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "2f00ed667e57259f314bdf84e18875391393e74149205a20d20c64772c99265c"
+  },
+  "/de/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "ba6bb40a8eba93c2e60aa5e2320ccbb23ddd44fba34b087641c6319619737113"
+  },
+  "/de/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "d3a2c6febdedffa2d6ca60177162012ec78b299ad36bd18e35c3a39c8f81d10b"
+  },
+  "/de/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "18fda5d56d843da8ebf42114e6c045fba5a4cfeaf5d29936112595c5030d839d"
+  },
+  "/de/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "730a37af21b97ff8759a342f5ff25684dd3102f302fc7a83eac995feea5edc87"
+  },
+  "/de/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "a36627269df460ea7897b0f96a79f08b01fe6ecd38c603b53f524276fd9cc8fd"
+  },
+  "/de/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "8dace3c22de6ce7ab0c6f44643bf46691be816d26f8ef32ed0a911b1846acc4d"
+  },
+  "/de/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "a1d17184d9d3befa0d2893babc0a0adba1c061a8a2cb2b084c5c1f249e380b59"
+  },
+  "/de/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "c915eca9bb87128313c971f0c2fb4a4851a302635863e69950c1cae92fbc4646"
+  },
+  "/de/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "1dc790f62f0110c192264cc269ea8261ede9f11f6629130c3d38d537e341440b"
+  },
+  "/de/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "9d6b804d84ffe3ccf9907b4f4bf445fa519e412909ee098c025ee1cdfdba4cc8"
+  },
+  "/de/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "a5c07f5f64f49e3a6ebb02f0feeef0d857b3b1bd0137aeb6ed8463a7ca9a430b"
+  },
+  "/de/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "3a5de526109a66cb7af4d3727871d4bd851440dd6d4f5211ceb87fa20005d9a1"
+  },
+  "/de/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "652d1f0d557d76123fab9bfd7be1091f787fc1a165645b5aac90cfe7a00b1dbc"
+  },
+  "/de/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "618abef3ea82191298465fed6e7e22efb550bb01d5a8514abcfaf9a90bd20982"
+  },
+  "/de/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "609ed51e5b63d9bebab743fc6daacfcd348d2847ac97eb024c26979b6512ad53"
+  },
+  "/de/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "3c567a04a52064f4642b50904a3f377bf970286e8508e7439ff3d100430a2b55"
+  },
+  "/de/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "9290200fc7fa944188b8eab1881ef7df91fc1b6bb024b67ffb92705b82819484"
+  },
+  "/de/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "a7441f4b2198f12cf74d51816617163d4ce410725e69291edaed27a35a841bd7"
+  },
+  "/de/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "b38c133e7469c9ec9c37d1f1214d3abd91d7dfb9289957a9a9606bebe800a54b"
+  },
+  "/de/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "049466f964690fbe5dabf9db0b060480e0f26cb2a025ccbb06ea8789ce48177f"
+  },
+  "/de/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "4552461bec01847a492ef90b4f1c15172674b7b787849574f94ef9645f94ab87"
+  },
+  "/de/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "fdde500237979ba45c531481c33578dea3bbddfc046bf5f14cc6946d2d72ace3"
+  },
+  "/de/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "b7a74d136af91667baa84930e45f3ff4859755c47e781b2f022b8ebee12c55af"
+  },
+  "/de/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "beff9a69c660dd23de1928bb9380593f23a39835eae30d71c13c5005c1cc1f4a"
+  },
+  "/de/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "722a7cd518c018ec02d6d152badde8f3305ab7e9dac49a2088b1d9a5b25e6cb8"
+  },
+  "/de/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "0c8b01a2c397c3e393641e12a5fb9f9967bd369abae287e331cfda7cdf7bac9a"
+  },
+  "/de/start": {
+    "date": "2026-12-21",
+    "sha256": "b8527995ea54f4f0d2669f9178605fa7d0aee3c21b8cf838d2345ca6556f584f"
+  },
+  "/de/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "59377492e35fa770b48567d5237e4f5e74cb3ecba1ad49acc00a52e154e1dac4"
+  },
+  "/de/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "fb32c851628bafea1d3db9c1a05d0f38338bae456225bd0f3fa194e8d9c58eb2"
+  },
+  "/de/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "b5c1ec6cd4bfec778fbb2cf60bddb6ea9e4ac033b876c5c637346034521fb30d"
+  },
+  "/de/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "a2c3829f7b3efb504e8a8b83be5aca4aa049ea0b08c16d376adc9bd1946f915c"
+  },
+  "/de/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "7ec17925d4398f0cc95880ae3f0df4503a22bd6b1ffc811bfed7a32e43a1c4fb"
+  },
+  "/de/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "3f09765ad5592245420c594157e53e62cdebb2b144e579e08c5d21b46d682ec8"
+  },
+  "/de/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "9e2e730c231142d68f46ec1b65daee9d614dccceb1667e8e93df1cbde738b79e"
+  },
+  "/de/start/models": {
+    "date": "2026-12-21",
+    "sha256": "25e9f3d8aa76ab5ef03891cb1e2cd10d43ab32368131da717e7b3e96b943de5e"
+  },
+  "/de/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "5f56b6734913622bb27fa0691f1b6d047599fb3063ed0165c622ff58e63c422d"
+  },
+  "/de/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "48efbd39f0fed63b973521030f33f3e3905285fe7f27e04d1ae0ea5d80b1ab46"
+  },
+  "/de/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "27b39604ff02450a7dc92f705c046ff5a50b6b614811b5b05c113b07f9c6cbc3"
+  },
+  "/de/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "d05883ce47cfa0d3cc8415539d6475894055b260fa78b4821ee24dc18a21810a"
+  },
+  "/de/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "af23b6dfa6a7ca9d5dd93752965bc33f3343066fc2f9ff95b9172d4aacaae3a5"
+  },
+  "/de/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "e8e6e5d0770dea2f716340c6596d93ff273972d2344a239c9e3155d66555092b"
+  },
+  "/en/api": {
+    "date": "2026-12-21",
+    "sha256": "27370425824e78a821e0ad05268bcd3adb1a5133eee268d65927739048489d50"
+  },
+  "/en/api/catalogs/config-catalog": {
+    "date": "2026-12-21",
+    "sha256": "c9b3b31b66c6531d52114c5544aaf34edaf7f7fd52888c0993ad05e3e40c5096"
+  },
+  "/en/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-21",
+    "sha256": "507c26fe91f552e492657006e5a7ba586e9d909608c1b6d99916b3246849ef07"
+  },
+  "/en/api/catalogs/persistence-catalog": {
+    "date": "2026-12-21",
+    "sha256": "01cf3e43f846975b587d462dacb3c0c17947fe6cf8f6991ce384441a212e74f3"
+  },
+  "/en/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "8d2bffe1c840587a023bbf1bdf2c09b4ff1ba6bbdcddf24e504044db33cba16c"
+  },
+  "/en/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "c4bb85f2684965e64b14cefecb18ae2053bd18eafa642cd0f9a4c59c01e69316"
+  },
+  "/en/api/cordis/events": {
+    "date": "2026-12-21",
+    "sha256": "ec02a847a7b386575578856248799b8b090ca8212523dd74d2e7925594746e09"
+  },
+  "/en/api/cordis/fiber": {
+    "date": "2026-12-21",
+    "sha256": "9cc4524558b77bb912ed9e89980cae8a47babdbfe3eaac4316fcc5a5416c6e29"
+  },
+  "/en/api/cordis/inherited": {
+    "date": "2026-12-21",
+    "sha256": "f3713a00a32b904c092c052447a56f5ca6cf43e8668dfb16ce6cea45bc3e25a9"
+  },
+  "/en/api/cordis/registry": {
+    "date": "2026-12-21",
+    "sha256": "6f3c97e25e41eda6fcae6a8b69013c96f30c55b5a79a885d469337d023486155"
+  },
+  "/en/api/cordis/service": {
+    "date": "2026-12-21",
+    "sha256": "fe372f753e56c5319d27667f52dc4be4412afc8bfd7608eb5fbadcf528b46060"
+  },
+  "/en/build": {
+    "date": "2026-12-21",
+    "sha256": "3d575e9d7e5032eac0048fb131c661dc7db2d4013be9eb8245d051c5279a707f"
+  },
+  "/en/build/capability-layering": {
+    "date": "2026-12-21",
+    "sha256": "610fb3e0812448f0afcc3ae8725151ecab5594f4aed6e537a452f4c276fba26c"
+  },
+  "/en/build/config": {
+    "date": "2026-12-21",
+    "sha256": "5d2084a51c76cd18aff63c754dae28eb2a6886cf995067603e169492d8286ee5"
+  },
+  "/en/build/dynamic-cordis": {
+    "date": "2026-12-21",
+    "sha256": "71402445c29e4be862def06948bcb09f7e4f8d8d2605fdc9483d9e4ad048b569"
+  },
+  "/en/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "3d80e2f0dfcc563e976d2277f8f63ad432931b822e6bdb4cfc8dbacc86380d46"
+  },
+  "/en/build/llm-adapter": {
+    "date": "2026-12-21",
+    "sha256": "036995d3a9ba071c11c1bca22f3f09fe28409d2a1c43fa1496fff0d2429f5c14"
+  },
+  "/en/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "a27f48b6e82d4815736e276eabc104e88548ab12a2c09195f3e72c84372c2289"
+  },
+  "/en/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "ace4888c1534255304cb6d5ed8685ea9204f9e25857289b9b3c798a33e5a6cff"
+  },
+  "/en/concepts": {
+    "date": "2026-12-21",
+    "sha256": "b27c3bb079ca8ff1575a1655f49b0762e814cc6d517eec3fe98ea920556fb5ad"
+  },
+  "/en/concepts/api-gateway": {
+    "date": "2026-12-21",
+    "sha256": "879b6b35fb2b793735ac6a3e6fffcbac0098dc081dde7dd54519e7d5fb797020"
+  },
+  "/en/concepts/cordis/primer": {
+    "date": "2026-12-21",
+    "sha256": "07871f4acded416d185b788ed81fdbf53c8f65cbe7427c38f9d1b34b8380b071"
+  },
+  "/en/concepts/cordis/tutorial": {
+    "date": "2026-12-21",
+    "sha256": "df7e4002ccbc368dc7aa0c45c407c42bcbacfaee628a60870d10073a390064e1"
+  },
+  "/en/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-21",
+    "sha256": "4b6319c61b553f86e87208a1919e6f2a0d1c3ce71092e441bd523f24e33376d7"
+  },
+  "/en/concepts/cordis/tutorial/config": {
+    "date": "2026-12-21",
+    "sha256": "4599b43b407eee80e0aa5adc3cf2fb990318ee7fd3298e00334e0dd74493d8d7"
+  },
+  "/en/concepts/cordis/tutorial/events": {
+    "date": "2026-12-21",
+    "sha256": "a157239a3216aaa7e0697a3efa67533b27b8371f2e1850b349df8300ed53c856"
+  },
+  "/en/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "38514500cfeb54025a2fad4f25a44495c1278a63310947d2f64cfde9d46dbea0"
+  },
+  "/en/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-21",
+    "sha256": "6c76d7cbaf011bfa2708feb889baaf6129db39a752af2790b77dd3f0debcd210"
+  },
+  "/en/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-21",
+    "sha256": "136573727226973a34605525ea3d10817a25eac3384ea6425428255a1d84ee46"
+  },
+  "/en/concepts/cordis/tutorial/services": {
+    "date": "2026-12-21",
+    "sha256": "217571713513181401de4588cc7768f8b0193638ee2ae5b1291f8000c0f99488"
+  },
+  "/en/concepts/events": {
+    "date": "2026-12-21",
+    "sha256": "864c1314ee66b14d4aa24f2f6307377f2ecbf750c0776dc5a15818b2ccb549f5"
+  },
+  "/en/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "489fd80491266b3ed433b98a9b1362d586ab1ea8757197c75cbe84260b9c6c75"
+  },
+  "/en/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "d47bf0e9cdcb0dad18bef6c3a01116b26f1a9da552a7175fba7d82b2ef7690e5"
+  },
+  "/en/concepts/service": {
+    "date": "2026-12-21",
+    "sha256": "1545e9339d996bf9e5a5f8062c3c1067ffe08307f401859b40ef0e0381d62d10"
+  },
+  "/en/examples": {
+    "date": "2026-12-21",
+    "sha256": "310e197feacb834677665d613ffcab6f594be89e4865e2b5149234b69883a10c"
+  },
+  "/en/examples/adding-a-package": {
+    "date": "2026-12-21",
+    "sha256": "bfd33d6375d509d971a8a23f9a01ca62960d453a30373cebcc157d880f55271b"
+  },
+  "/en/examples/adding-a-settings-card": {
+    "date": "2026-12-21",
+    "sha256": "47efecb625adfb34ef6f45a5ff36c874d2db1df6acde7208eec712e6cb6a4728"
+  },
+  "/en/examples/adding-a-tool": {
+    "date": "2026-12-21",
+    "sha256": "6690a4463d869f4e7af2b5eab1b28b38f61dd6b580259819de3d69b1badb0080"
+  },
+  "/en/examples/adding-an-llm-adapter": {
+    "date": "2026-12-21",
+    "sha256": "415e493ec926921746d6e3c1fe886147886bc899ae30015ccb8ec3a734fd2fdd"
+  },
+  "/en/examples/contributing-system-messages": {
+    "date": "2026-12-21",
+    "sha256": "cf2c7b54e3808355b669a155db0120c1688a12061cf4fceae7fd83069e35bb9a"
+  },
+  "/en/examples/extension-cookbook": {
+    "date": "2026-12-21",
+    "sha256": "7fe0d504e48a87f42d1ff4c6ae83259c2b4976c3c382a9c1f130f0d215c89e12"
+  },
+  "/en/runtime": {
+    "date": "2026-12-21",
+    "sha256": "fbab790cc1bb1e06487aaaa3230da85ebfc8f1c93169ea565ed973e645e6cce6"
+  },
+  "/en/runtime/approval": {
+    "date": "2026-12-21",
+    "sha256": "771b27f9b0dc180a97e2f68f1d0ad8be832ffedda703d4bca3dd7138d4886bd6"
+  },
+  "/en/runtime/client-modules": {
+    "date": "2026-12-21",
+    "sha256": "085f13c06e7c3ebd612135c076617578c41a90411278cf3bc0485149662173fc"
+  },
+  "/en/runtime/client-resources": {
+    "date": "2026-12-21",
+    "sha256": "414e9f86618e981b3683a2b69fd7a65fc3c0d65c683b03766fc28e3e0b5ff4d7"
+  },
+  "/en/runtime/commands": {
+    "date": "2026-12-21",
+    "sha256": "5bb6f1026459a48c35646f7f49b6174aa5ba5e622f6f36f3ae7d5e9e33788a9c"
+  },
+  "/en/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "805a27485a2c422376eda464e744e72fd89fc279ffc5ea5026dd0ceb59512156"
+  },
+  "/en/runtime/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "004a2f0d519b1cd5b8585dcb119a11dec5f9e51bd4f0a007b7617f2f35691a50"
+  },
+  "/en/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "946ef2c6ad065e44b822380fce9a8ba183a9f9c49eb1dd7572dbe7d3dda8c7db"
+  },
+  "/en/runtime/core": {
+    "date": "2026-12-21",
+    "sha256": "8f84adce526f9ba9821344a2a190d49c90910f7a74274a3382f6ebbcc59094c7"
+  },
+  "/en/runtime/credentials": {
+    "date": "2026-12-21",
+    "sha256": "8095f7b31c131925582236e04405d2bab2f0dc576b20fd90358e412e6c8129e8"
+  },
+  "/en/runtime/filesystem": {
+    "date": "2026-12-21",
+    "sha256": "d399d7c37fc2b461810adb832dc5a3223f8fb0cd395d995dfc7673b8da044594"
+  },
+  "/en/runtime/goal": {
+    "date": "2026-12-21",
+    "sha256": "e55fe7babdf7277f9f9c51b56001d9d856fc4f142a20e4a3df83b6a73a313143"
+  },
+  "/en/runtime/jobs": {
+    "date": "2026-12-21",
+    "sha256": "56810b22609601e3532196e4e7fc41494f2daa00ee9ec386b1436163f0c7d877"
+  },
+  "/en/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "24256bda94dd1cc2a191aabaf87b86f94ca6c3e3a231a67f61e8c4257348b131"
+  },
+  "/en/runtime/lsp": {
+    "date": "2026-12-21",
+    "sha256": "bb0b257e410df9d944fa05237aeb60c78528b1827d20cbf63750378207adcd10"
+  },
+  "/en/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "03bd158781fc1fcabea24072445c72b7b20ae14b1e9ecb06270a37c475cda105"
+  },
+  "/en/runtime/persistence": {
+    "date": "2026-12-21",
+    "sha256": "0915d34e7f61af95adfde467cc7e13a16b311de0653e6cd73156c6c8f0ec4d7a"
+  },
+  "/en/runtime/plan": {
+    "date": "2026-12-21",
+    "sha256": "8d5715d763522973b6d55d1718d1c3b6b78d0f43a60ce144fff57a1778f8748c"
+  },
+  "/en/runtime/ptc-runtime": {
+    "date": "2026-12-21",
+    "sha256": "721381f2693b106b0b6f59b53483f8cc91db9594c761dcb909750284891d7d92"
+  },
+  "/en/runtime/sandbox": {
+    "date": "2026-12-21",
+    "sha256": "a92fa309eb4e37e90d3b864e2b833b6288a31ebf3ae2f86167350af96012c956"
+  },
+  "/en/runtime/schedule": {
+    "date": "2026-12-21",
+    "sha256": "4e4bad9d647f7cc3a7436bda6dffee7746fb3a18c8093b90af2abf8caffaafbf"
+  },
+  "/en/runtime/scope": {
+    "date": "2026-12-21",
+    "sha256": "ecf438f7eb2e0e2b3b5055772b68faec275ad6a4297e8dc277255da91c4cfa5d"
+  },
+  "/en/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "3e79a6e8b70527493f04ea0c84c590870779c333a748684791105ee9771d5732"
+  },
+  "/en/runtime/session-projection": {
+    "date": "2026-12-21",
+    "sha256": "cfe0b671247faac88b661ed17bb9ffcc65ddfaa7f2de452dbb935aaf0b37f8f9"
+  },
+  "/en/runtime/session-query": {
+    "date": "2026-12-21",
+    "sha256": "5bf8d005386d9aac6c41660d744adf0d579af28e55eac2f574f8fd9a2e148310"
+  },
+  "/en/runtime/session-reference": {
+    "date": "2026-12-21",
+    "sha256": "ca0052c1f6014e3268060e5d3dba998072473b5cbc7d920e7d0b28a2bba09e07"
+  },
+  "/en/runtime/session-telemetry": {
+    "date": "2026-12-21",
+    "sha256": "4dc4b51f02ad95967a88942325d18ffc36a3e20ade0ec138862a70414ccd7e1a"
+  },
+  "/en/runtime/session-title": {
+    "date": "2026-12-21",
+    "sha256": "d843088bc0dde6b7ff62e11cc0120386d23ab9a35a6453a5b6f1efc12b06543c"
+  },
+  "/en/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "70f7af4f03b000a68d38002dce865a01506446102e6d2f25e259367333f50ca9"
+  },
+  "/en/runtime/shell": {
+    "date": "2026-12-21",
+    "sha256": "abfa1386e053c98b136d5707a07e012313e189672a159fb81b8e2d15f951f360"
+  },
+  "/en/runtime/sidebar-right": {
+    "date": "2026-12-21",
+    "sha256": "398c70ffec4fe2246155cb3c28402a4693a57fb1a0a86ce6d655ff85dfb63a01"
+  },
+  "/en/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "2cdb7b3d8e2265a241cc4f89009c7ae13e1e0944e9ddd08b8d7b94590c445d45"
+  },
+  "/en/runtime/slots": {
+    "date": "2026-12-21",
+    "sha256": "42f1f2bd8f0c3195ded6886d1eafcced9c07a6cb5f66cba8cd4a229a85fd6c8c"
+  },
+  "/en/runtime/spill": {
+    "date": "2026-12-21",
+    "sha256": "d01834897a1ef5a81b525f7da7d5e39f75241bf529ed4d157a5505970a98030c"
+  },
+  "/en/runtime/storage": {
+    "date": "2026-12-21",
+    "sha256": "6f16461d97c625464a30762076dbe2ff61686311b4ccf096247cf05d3b12dc43"
+  },
+  "/en/runtime/subagent": {
+    "date": "2026-12-21",
+    "sha256": "c64c19ee48dadf90c601659f087f26d19b4b29241e6b561ed4fa1be2ab30c329"
+  },
+  "/en/runtime/subprocess": {
+    "date": "2026-12-21",
+    "sha256": "fe739531348408bc15a3af11412c68f179daef77aa44cb80cf020c6e48f4b2ef"
+  },
+  "/en/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "70127a30b0ab717cda9c5b2f045534132f248ccba0456d32dd4ba3111c3fe81d"
+  },
+  "/en/runtime/terminal": {
+    "date": "2026-12-21",
+    "sha256": "376b870959fa582ddefb568811872d4d919018233cc691eb3199e9b670a581e0"
+  },
+  "/en/runtime/token-meter": {
+    "date": "2026-12-21",
+    "sha256": "a6d11e9479935d7d3c566891a7662ddc2fe336ed9a1b30807834707467da5d12"
+  },
+  "/en/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "dcfe56eebba405b80b63f7e11d12427c1d8b2db5b1c0115f279813fcdbf00813"
+  },
+  "/en/runtime/typert": {
+    "date": "2026-12-21",
+    "sha256": "2884660d61fbb78986c96956ea7d30dd4348992862850323e86c675477d117cf"
+  },
+  "/en/runtime/user-questions": {
+    "date": "2026-12-21",
+    "sha256": "d16ba2e55fce35a489bd7af40a09028f52cea734d003b9d9960957e54a8b05ea"
+  },
+  "/en/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "ca9a91cf83efed8bd1996ddd282ffb0c5c44b2cf167daa8d9072da8c32c409af"
+  },
+  "/en/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "64ed046349d3f25ee5ef413ad5d1f4db49c9b004b465362310c9447e5e2120f0"
+  },
+  "/en/runtime/web-server": {
+    "date": "2026-12-21",
+    "sha256": "e81f8225bb1cdd031db40dc26f3c432d05c2a9d94cc085dd08f78992154cdc2d"
+  },
+  "/en/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "b3bfb77a87c7b3cec19f3b8806e41903de97c793cde12a8425b5a5bb5e718e7e"
+  },
+  "/en/start": {
+    "date": "2026-12-21",
+    "sha256": "99ff361f2e6417a7e940143cd6e642bb217c2d5e253ae7c838b2b068cb27d42a"
+  },
+  "/en/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "177eaf35027be7fa93b024fc7ccef9419b87d8ee347626f45c9e8b88f92cef4a"
+  },
+  "/en/start/computer-use-mcp": {
+    "date": "2026-12-21",
+    "sha256": "7b3d7282c115c803f1078f9b5a0991d5dc12d6dc3b0e45fbed1a5292649b6fb7"
+  },
+  "/en/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "0216b862144cb0fef7c80ada79213f316b335e199359c4c4c15162b3600bcc08"
+  },
+  "/en/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "5e90ebef56ef4655e5adc08ddfdd22584255536e417576e8b3f1ad1e51cac70d"
+  },
+  "/en/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-21",
+    "sha256": "cf7cbbb5e0176f9853004458c5bea151a1f5c6f5fb529795b4b48529aa93b21c"
+  },
+  "/en/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "d5bcde50a993bb3174db281f71c6f6a57b6edd0be577b10fb9b33b6d835a8ac8"
+  },
+  "/en/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "491578bc850a5869c36c001fc2040d58a9f3f9e853c18dd5a9ef4559ffe63cd5"
+  },
+  "/en/start/models": {
+    "date": "2026-12-21",
+    "sha256": "314ad972fbd6448247044273787bb108f4c339b55925a1938cef8951a643ba9a"
+  },
+  "/en/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "2cf540a85174b65d2c740aaf0419dd9944966f0bff4b0f43dbaf3a5db1abdfa5"
+  },
+  "/en/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "f065f08f1e8df36b0ec6d795070efea667b29e23fa39eb204d8292b47fa2c36f"
+  },
+  "/en/start/public-deployments": {
+    "date": "2026-12-21",
+    "sha256": "aa370f6ad0f5c82f9196ec3eda82eb68f6735bb99137923af32d75456f6787ae"
+  },
+  "/en/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "03d530f88088cc6ff7ae5e4be067ffc3461838eaeed969e58e6691b5599e86ce"
+  },
+  "/en/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "2dab315ac4e966b18f7655f1d1773c00583682895b7d8ef86fa743d632eae824"
+  },
+  "/en/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "699577d01ab5890d99f59f731ee7e19f18b4cb5dd687af309d450a9111b12b19"
+  },
+  "/es/api": {
+    "date": "2026-12-18",
+    "sha256": "54c52b1af97cf62f0265198e400114c3d9f54b716ab9b6f2d695cfec7f06b0ff"
+  },
+  "/es/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "e8eb9faa424b3440c282b30e22431fd8bd4a489518234357c6649d3ace5863cb"
+  },
+  "/es/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "a4655898f20fbf88785c540de68ccc06299506d34a1efc2f9f7c53b6f2a089dd"
+  },
+  "/es/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "f9e9b94ab82dad3220426ba563d6261a802d78d4af525e5e2e2837e44b8b94a4"
+  },
+  "/es/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "88edf137d0365643612398398381d6c7468de5fe6126483155e0822c68505649"
+  },
+  "/es/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "58c50c71360c2a5c723acbc81f1f1a7b9e4fdfb7521fb22ab9dff2b736951588"
+  },
+  "/es/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "f7dd8afb29d31c5767dc24a0b54592df925e7eb57f712a420b6d09ab70e5ae42"
+  },
+  "/es/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "4295cdf1e8fa5fc24c74acafc48cae0d6319cfd49f9c786bf4eb3c130ad2e7a2"
+  },
+  "/es/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "48c5ad38a6de4d73603f5d7c207ec961f86896b5592c7c7a702a024a85757591"
+  },
+  "/es/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "20c9c4dba96bf928f6be97dd8f1638cfca5fbf7c66b37516162b532161290461"
+  },
+  "/es/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "178de029afad1197f41da0205dcbc20d3e673cf823b7a911cfadb722a80b2edf"
+  },
+  "/es/build": {
+    "date": "2026-12-18",
+    "sha256": "3974944f19225b4c9cc393285e5d58a69527536896723f448c361aea502b115f"
+  },
+  "/es/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "db5c01d202f8f11fa11cd325fac7ae5d0657b10d8f9f50c9f884d680842c872d"
+  },
+  "/es/build/config": {
+    "date": "2026-12-18",
+    "sha256": "ccbb738134961a90e31c5b6487403df42756d773af37a94cf171cbb3e1b236d6"
+  },
+  "/es/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "b3af6950d6630b457ae57038ea063e394a87621fa362e3fa996f267eab416889"
+  },
+  "/es/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "6f88954ff82f27c32b6e673fb4fd40be03b145acf4406ca9b66b4f76174952da"
+  },
+  "/es/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "a1aa6a032493dadab4b268956093da5a359bd829ca4d3eac17887d3379a03918"
+  },
+  "/es/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "cef1b150293995f67fa2c967e515fbf83fb4e978f290f282263096d516a90ad4"
+  },
+  "/es/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "2f6d9f89140e95db6dde3593786d982660ab992875a189e00852337cfb54b7ef"
+  },
+  "/es/concepts": {
+    "date": "2026-12-18",
+    "sha256": "71f4cf37dcc848de8bed4239b47cbc71690e4358f4327a01f793f2570bbe1bc9"
+  },
+  "/es/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "f785f20cb961066c6d0ba4f2f04ee26cf58709df1da0824cfa3be883c740e4ce"
+  },
+  "/es/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "dd78be23f980ccb016d37f24fec8677bdad2fb6d847c8b208d06e10cac52ae2c"
+  },
+  "/es/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "32d416f44e0384f7c00d2501d9bbd692a3b432f95829e567d838f5d14c2ae2df"
+  },
+  "/es/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "adc3ff33e54ffc83b490d20b8439a590a5305067755a2e07196c9198aa691713"
+  },
+  "/es/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "565b9a4e6702ccc4e194967527df00bd3bbd86c925bd8f42f50b5336a4e44891"
+  },
+  "/es/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "84d8821817e9287e0f2a35af2316dc1ef63310d5be31676b4647eea3cccfe951"
+  },
+  "/es/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "66d1019c17d0945e4344f2dcafdc02d9c404e01c041039e0a001b52fc253da3c"
+  },
+  "/es/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "fbe681e93745475877f7f853aedd0badfb7a2cdf6016214740bf9aa9bb93623f"
+  },
+  "/es/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "45c42356372c2919c50d22770d6804aa5919fd314832c928877ba5ecb36d62a9"
+  },
+  "/es/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "53731055425424b72f6b0665e4574e5580214608695c44301f7a354e6c8cb82e"
+  },
+  "/es/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "556f6f10f605bbcb05b6a6f02acd0795eb113e987cf775e73ba1a7d718fd52b0"
+  },
+  "/es/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "73bc35c36e41d58c4675db03085dcd6b618af6241e24c995a479be8212e35909"
+  },
+  "/es/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "4884d196193703a0886363e7e5e6bfad0e745a5b7a6ad5a33af665ec51e2ea6f"
+  },
+  "/es/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "631bffe73dc41fb74283a0ace213c8203cf584b1ccebd8c339b8662ce69761de"
+  },
+  "/es/examples": {
+    "date": "2026-12-18",
+    "sha256": "b80db3c416d45a5d4a763d4d8440bdb51a72eb4590459b4c1f2eabf36138cea0"
+  },
+  "/es/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "779cfd0018372cdf0f3762a5924ea41eb7e90b6305bc4bc977e8eea33d11fbea"
+  },
+  "/es/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "e8a9a1f7d3c41d2dd2f23c60fd08f030ab21ae4062201e2b0351b09f1a468c11"
+  },
+  "/es/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "bfa94c452b6752986ab68f7d87c6c93c228539a23a7927d7a6a24da5dd5a1b3b"
+  },
+  "/es/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "de13241af594794a187cb811740926bf85fb0f6cbcd5c2168b5a4d402ac318fb"
+  },
+  "/es/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "9c2549f155160aef3b1d1a4810ddb9ee39998eac3fd0f976a998dfb352c7e133"
+  },
+  "/es/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "5c294ae02ab989935fdf68a83619d72d92028356a3b74808fdd1fda149100ed0"
+  },
+  "/es/runtime": {
+    "date": "2026-12-18",
+    "sha256": "8ede4298155f81bb0730d3df4ba33846450af36fac9995de922f90cdc2745385"
+  },
+  "/es/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "e43b341c7da677da0c292ca7db219279cd2170ba8aa4bf0aba8e31e2c562e1d5"
+  },
+  "/es/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "d8b1328c48871a53ae21a4d520ca0f7d08630fd7185b1efd6c27c5544c91ae94"
+  },
+  "/es/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "b14223caf8c904f403df8ea71574cc823ae398b2102077a53bb93f52fc934b7c"
+  },
+  "/es/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "750110d217c5da60044e1f34b8915a52e9d472d9cbd610c883cbbad2f7c485d9"
+  },
+  "/es/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "c5721d2e511dcd1ca5fff724067a7cf0482056db8c93a5937a453979add2ed12"
+  },
+  "/es/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "b23cc43fb5f64dc5acff9d5d9739eee0fd95c83ae71d7226e6a80ec180cb1ff7"
+  },
+  "/es/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "9ba721b8e895cc630316579eb9f163662887a447a99da4be50a141c095af92b8"
+  },
+  "/es/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "79e198f420900263001056326c618ad8a39ebdac5d2505e89208616ddd118388"
+  },
+  "/es/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "b5df3aad0feb04ca636fa37651b1cf8944d24d63bc91b65fe92c1ef4cb67ecb2"
+  },
+  "/es/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "bbe95a1728a151ac699b0d21eaa7ba039319bbfcf8ef99b5892487719ce0169d"
+  },
+  "/es/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "ebacb8d0008d412339b2c03dd0a45cb36c445331a2a10760944cb474075123a5"
+  },
+  "/es/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "0cbbdeeea6ecd23afd2194fc49b5defbe7a610519a7c9d1b9814ec198cef1b66"
+  },
+  "/es/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "c9bc327d7165ff8157b7344531f98e5424639ab17b40a4f870a247d80dec3031"
+  },
+  "/es/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "a8052afe9cf1c56cbcc0d6253f6cde059087fc79bdabacf358a5f1b9b498c384"
+  },
+  "/es/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "606aefb91fcbc66f78a5da98f990870964ec03378e84746e77a2c244807f825c"
+  },
+  "/es/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "3ae30b82f4d31d92accbf6082500fa55d333ae0ff0e2dce2f162ae58e7274103"
+  },
+  "/es/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "a762e8a3e899b590cfd1636207dd4620056a43f1c8362e758806eb8858c3fa72"
+  },
+  "/es/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "2f068a6fa0fd64db8922595ac731393bfb8e492adf2461d05010bfbeaa02b14f"
+  },
+  "/es/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "dc0f7731426e435072f47087b98837f01a779b515bb65d072f6223b4c86a7960"
+  },
+  "/es/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "5cdb01d31a9d9ac900ea907809a8f719d71f7880fbf3bf4f08854b67e12c1361"
+  },
+  "/es/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "3e38ed38ab4f0034c5fc1ba5ea48072bd3c899129c1e0d294bb7ba6e151c0ea2"
+  },
+  "/es/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "582bc89c5a8402acb238d1fa928076d30ee4620ef216f227637def8dbcf93313"
+  },
+  "/es/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "6674bf26e818177068722b8596fad23131cb666de84686b05c9211b94eda4adc"
+  },
+  "/es/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "ae1d838a6c0f6fdc45d5cc07ff1d270c074ae3215d9b50a42b1504a70977a882"
+  },
+  "/es/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "f262c589396d3f064b6f4b8bf46637deb6df6d22b6b55bf09b8c7e2bc6fb09af"
+  },
+  "/es/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "030fb5525e010eb15a08fd26d9a4b9820524afe0cc9dc93bd46911d73362c6e1"
+  },
+  "/es/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "14c30be0b939f099dd589a719a67c075a8d7531e972344625665f6a535fd015f"
+  },
+  "/es/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "78d43d9449a10aa8bab17d1b1266edc9ccaaf0735902aa0ecd7f45571b874445"
+  },
+  "/es/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "42457105278c32edd7b388cbc9262ebc424ffaf711a2b6747e5ecbbea3159859"
+  },
+  "/es/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "d15f2415804896505d929321b047c20ce6c1bd02820423514d4bdae9b1534dcb"
+  },
+  "/es/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "f56322f113d3e4dc2319a6352901b6d8e8059fb4497588ac9a7d288cbf843e8b"
+  },
+  "/es/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "eae8cae9f607d79101aff1556e94721f9fd50def3341351f4849108d2b7eac8e"
+  },
+  "/es/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "1ff4c17c99370957f0ccd33432df2a3cf62abae7d69486c6186042e09c468ea8"
+  },
+  "/es/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "ad73ccd6e1dbdc7b18317fec79216093c1ce838e333921824bfa9b0fb479f4fb"
+  },
+  "/es/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "54d5415191a593947eefe813145791aaeb365448e7eebd2a78f6241cda70845f"
+  },
+  "/es/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "4a7e7e5d9ce1ef13e90c2c0f9fa77f4e7be95b4c72d33caa351e7eff1fcd2315"
+  },
+  "/es/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "7f99b90cdeb3521175769756af9a5b6592dca89f879f1097329898105a0e266c"
+  },
+  "/es/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "e06fe412ac736d3259686c8da88bc5b7dd816c1a9493e8939f9f36bf1e0f5900"
+  },
+  "/es/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "238b91cc10733d06d52f526a86726a79db1b8fbd762db6cc2be643bf9104dc1e"
+  },
+  "/es/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "b6c1ff21afa3f367bef918d4007f9747d5e7fdf7cba5d9abbd007e9f157a7c85"
+  },
+  "/es/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "d3760d0532a1837deccd2401f520408fe6dadfc31f7921bd41818d64cd2bf525"
+  },
+  "/es/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "41ecd94d8fb2718a7d095fb75d5b8185c60e826e197ef43b7ec2c4eacf79a10a"
+  },
+  "/es/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "50553f7b2d31d8e35e9d757588c06e75be3d9bb3401ebd33af5ec5972553c815"
+  },
+  "/es/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "9d11915b052c2cb2acb7aa7e3a564ed5228ba6369964b52e5329ba8105993028"
+  },
+  "/es/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "47f8e5f9d69c077e0f90c5faa82c31ae448a52f0074df11f1ddcc0267e83cf73"
+  },
+  "/es/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "aa45454f4031b0f11254b3e08ecdfd23629d2899ef4a48da909e41f9c9ba7036"
+  },
+  "/es/start": {
+    "date": "2026-12-21",
+    "sha256": "f313fc929621b2c7e980865661b91b61fa505ea69b9e045323b51838e17b724d"
+  },
+  "/es/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "1fbadb36caddccc6658cc47d6f189d0c54585433572f22f78d54de36ec219ccd"
+  },
+  "/es/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "03de3fd1022c6dfb28ad6e49db7ae37081b7ac9c87699da84277e638c0f65a7a"
+  },
+  "/es/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "47d0204ef218757cd54c4fd9cd20729d543dfc142fc8d1b3950e8662e0eb0c7a"
+  },
+  "/es/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "61779cd93fe500c80df207bed8918fe5da822ccc361773085ae01eeb4e3807e0"
+  },
+  "/es/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "221259754cc6ee5b892e98ee58528196daebaa4e2111d241b33bb9f7aa897427"
+  },
+  "/es/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "8570023c396d9398758decae9f537e9940178145983709edd0ddfa3dc89bb209"
+  },
+  "/es/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "fd62c83b7aceccfa953cb53bec394f07150acf9919e3164940d862b81078b477"
+  },
+  "/es/start/models": {
+    "date": "2026-12-21",
+    "sha256": "dd4555390f2eb506b99168c32511056dbb3eaef0f8e46c85e0c8644026351066"
+  },
+  "/es/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "85577cca3a512e04c8a894e242c99feb91094e757a6ad8659b7aa1e92e8ea153"
+  },
+  "/es/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "f04269caff8900b6b1491c20e71107bf43758f6a3e07d84268bda76399e42dd4"
+  },
+  "/es/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "abce0f79cbf37abda5c60fb4aeed5e2d9cf3b31d016b3353016355bcfe06c56b"
+  },
+  "/es/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "10622d74f7fa8560adaa7e3c80dee0df5301647000a7b43bd6b8ec85cd276923"
+  },
+  "/es/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "f1932c1511d4252d04f873a93985b27dd4047b814c24c1bf9cae3b4ffd09dff8"
+  },
+  "/es/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "b8774515a052233041a1aa950b0063f9b111657a7a2236da6bd3e4f74d877664"
+  },
+  "/examples": {
+    "date": "2026-12-04",
+    "sha256": "b03ab6e04277a7b26424d1b7219ca24cb792fc7b2142a467aa6bd8150232be9b"
+  },
+  "/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "5156d6f1196c99aba616d94e7ee92c52348196d4eba65208357c1a961878ba47"
+  },
+  "/examples/adding-a-settings-card": {
+    "date": "2026-12-04",
+    "sha256": "91e033e537f9baaaa89f6699195760c548e56f2e2ec872743c5c99df96ed3875"
+  },
+  "/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "bb2f04969c84a5bf698c1bbbe3a8cc00228c55b2bbce41b45083205dee70aac8"
+  },
+  "/examples/adding-an-llm-adapter": {
+    "date": "2026-09-04",
+    "sha256": "46a15611f74e7291c8d25b4ef1fc29b20d309b63f3be6bd51992dd56d92df5fe"
+  },
+  "/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "5072c6aa7447fd9a7a325e1c0f5c4e32de1720ab3b53b943e9c17f9fa5059fc9"
+  },
+  "/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "14c6b7320f0ee5877cf946659ef6d567adf1435ba7755de8bcb8820f94a793ed"
+  },
+  "/fr/api": {
+    "date": "2026-12-18",
+    "sha256": "1381acebf3449a0e3f98a0089e31400cbb52138b2d8a0e836cf32f751b8e4edc"
+  },
+  "/fr/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "a972aca5bb047983149cfa9029b4b63c41281976a1db831f259eaf792faf0575"
+  },
+  "/fr/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "626669df4f150ebf92702082b125281e6bc64a408f592f55478efdc7159f0ead"
+  },
+  "/fr/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "432ae4d63db3c2ad5ebe0455d9fa31ba998301bc232b4c8e95ebdfaf29348bc7"
+  },
+  "/fr/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "adcdad7cc3d5f6ac98b9191e09c78fb5e7ccb4d8176182c0f7bc70972e689613"
+  },
+  "/fr/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "d826fc119e382d31f82adf9fcbf9d20e8302cd040faba28d564c57891964a114"
+  },
+  "/fr/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "75a83404660f899f0ffd4a5c3e7feab82e47f8fd0491d1ecacf4bb0aa8e109e6"
+  },
+  "/fr/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "6e8372bc42f144eb9c82292e26ed72d2e0363d3c09ab4d3fb2c15b6719624454"
+  },
+  "/fr/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "f12bf5abb636ae80c9651a1e37fee6b1c02748629a865776e0ca3ead01e61b60"
+  },
+  "/fr/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "a02e81aed35ea520ff33b3de3e1ba153e42accc7d2b005ae9274816a3c99d827"
+  },
+  "/fr/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "4df9104324eaa5007a79257bb41d3163e98cb8fad50dcc52291850fc6b27e956"
+  },
+  "/fr/build": {
+    "date": "2026-12-18",
+    "sha256": "d145385a0b413102a5e3f1e2b3a028fde2911e72503384aa166b094f590238ee"
+  },
+  "/fr/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "f66bc9d91457c5cdad5046e90290dcb38c5ced55c37620bda83d8177c233f23c"
+  },
+  "/fr/build/config": {
+    "date": "2026-12-18",
+    "sha256": "98c73be86a4932b118fe8922df7de5968134350e723b44a816ebfdc4b3ab9e6b"
+  },
+  "/fr/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "2761f714cb436a0395616e41bb59f1a4412164a769174e0cc52078729946fdc8"
+  },
+  "/fr/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "7f9b72695ff3110c170867abac0ce6a822e9c0c5744a0519e47e8400fbe2083d"
+  },
+  "/fr/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "7e503653e17fca8f3cb45eed0177ffb05149c98021874535bcfcc832695e208b"
+  },
+  "/fr/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "9b72060e55d490dba831cd44302892df652de2e562cceb26d3d48556d01261ee"
+  },
+  "/fr/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "985617ddcd7271b95dfb01af32d6776c27f10c1206be9fd824f4d1d839504854"
+  },
+  "/fr/concepts": {
+    "date": "2026-12-18",
+    "sha256": "59e66ac9bfbdb6734a0d619a6d5d30dc6211f6a5793d069b522e2baf617d3def"
+  },
+  "/fr/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "77290f0ae8dfe4a350250b4084d0a2a2948f5d379a680b4a880db1910830754a"
+  },
+  "/fr/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "da25a835c94238720e05c05f6766334d5327bb778e3aef7bc172cd570ab656f2"
+  },
+  "/fr/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "21c12f157b94bfe39c8ede42e54b351d64355f778d1af92267eb46a0321594c9"
+  },
+  "/fr/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "41116948044ba364625f889d1c0544b4fbbee03ab35544ebb9166501a6f2a55c"
+  },
+  "/fr/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "50faf5edcfefdf48258c7c21b72e832298b471fe5f2ca4e273fda9640215f89a"
+  },
+  "/fr/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "8e064d063c8426c3567b8b55e35f734ceae4ab08217a5cb80d2aaba8ea938b42"
+  },
+  "/fr/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "f5ba3cc339c5186d69680dc78d22fb6d6fb782cd35c6bf9b57c0014bacbd80f4"
+  },
+  "/fr/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "9460e0080f96d23e7ff665ac407a5ef7768595f17c9455b2ea5dd071d9aaa0dd"
+  },
+  "/fr/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "6e800d0d049bcffd7364fb6f73667cb6c0c7a95c5776cf64655574b2eee15a6a"
+  },
+  "/fr/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "7090124e8cba67ad7ed34c3d4f1c336c499ac38feba51c60d7d1cbfff42581ca"
+  },
+  "/fr/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "484e646ae550d3387423f2f36cd1bb5eb7872602b6d84a0e0d3e6ac803ef50fc"
+  },
+  "/fr/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "99525930d2bde00b107d70d31dfe8c9222723bbe6c79bea2941b715c794c9328"
+  },
+  "/fr/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "a030ad27b6cd22bca4fa3f453406eb79c3433112a97baba5fafebd9cf8b0d859"
+  },
+  "/fr/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "e7115c5102a05d0879cbc6d23976aec45cd99a9a4a262bccf672a05166341288"
+  },
+  "/fr/examples": {
+    "date": "2026-12-18",
+    "sha256": "c93d718b16b467bf5af14d9f72baf7e8fe5d329c23a4af30dc184da28632a030"
+  },
+  "/fr/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "5745d62634f3f883eaf9212ccaa12642197a1491460e00e8b231e8c0ef1ff758"
+  },
+  "/fr/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "d7d8fd1f9a8e0d031229bf6c0b1cd9973dec0d4f4c23c2a7404850ba42a2465c"
+  },
+  "/fr/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "56cf994596da4b96e2274a12e05f5ed04a5c79dda741c71966654dd660e4e43b"
+  },
+  "/fr/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "24286fe72e9ed31884b6a316f5872eb872e598e6c52be2565cc6b0ae3d2e8adb"
+  },
+  "/fr/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "5f99b5f07261822f0ff12f960f12305d1095802e32734b4264bccf9f69c3b40a"
+  },
+  "/fr/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "c754494d5253309c959371e0294d914f357572e56b35e80deff456e3e108a540"
+  },
+  "/fr/runtime": {
+    "date": "2026-12-18",
+    "sha256": "557b9579e3b94352484405ef3d2bb2b7f5af27ebb5a9acf268f1dccacdcc974d"
+  },
+  "/fr/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "b2c0758c1ae9ccfb8635de29653d71eabcbaace4a04a1e5211f6d0ba58fe89c0"
+  },
+  "/fr/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "ce1f2ab52ba215bd9972c0408f7adce408cac909bc333485277be27b1104f7d3"
+  },
+  "/fr/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "a08ecc99f294663f8963e9ce5d90a72f8d7b280d42935ee778a2cf5013604de3"
+  },
+  "/fr/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "2f7e8597e7f45152040dc928535cd1ad53270b46215e6360a10b9adb65c526ff"
+  },
+  "/fr/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "f4739c6c19b2e5a8a143524188b483776a403da7ece971ad97d2f803a43c9ab6"
+  },
+  "/fr/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "05b97018f76936cae081bbee339c38e58f0baef6d9c4101ee7f2941a9812e064"
+  },
+  "/fr/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "c8086edba4c4ed753ab5fab4f87c36e7cea7c4f06483f9efc440752ef916cb84"
+  },
+  "/fr/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "37ca4fbe245853f6c4a318379d4ff4fd73fbf3c881d98f369982031ca870d7b3"
+  },
+  "/fr/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "dcf4127eca6f6e7741323f8072a575099abcab8a370f707877d6a5b4af88b3a2"
+  },
+  "/fr/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "ee8f403e5e983d5c68f8b98c55f1f5c64acce7431658cf9ff58f7331585a53a2"
+  },
+  "/fr/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "6e5973d27c064695ff9f77a34d8969273be8803a650df4f7382d64eb28416023"
+  },
+  "/fr/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "2325cf2fd33999f8a77e0b6953cf62b1abfdb0eca6c20ff2e2cc54aee7577121"
+  },
+  "/fr/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "5af363d91ccb544c6530a787f1bedbcb55b7782f84f40cabc61ec58f13108391"
+  },
+  "/fr/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "d085eb5cc307533192eef6b004050e2f6c24eaeffad375532a0ff4a87c83101e"
+  },
+  "/fr/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "614718f4bd8f99597b30894c202b79b89e4b3234c75dcdb16c20fc7c1618ef4d"
+  },
+  "/fr/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "6f24bc189fbdf7ff4f25ec9714b879cc6cf22cc0a9fd86ab5525bbb1aeda26db"
+  },
+  "/fr/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "667b4cda8b36001371cedfbc4904cd2db83056f538fe104c8d6c8d541a2639f6"
+  },
+  "/fr/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "fb33139f90aaeba0f38a82ef87642592adcd9c506ae9273103013cf1c9f47caa"
+  },
+  "/fr/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "f3efa9f5d5de4087aae345a30546ade87ab03b5060b925970891f63f84e6cd43"
+  },
+  "/fr/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "1a0da4966a94d85991a73ef906da412e366e6d16ebb7410c42f9ffcbbc977a16"
+  },
+  "/fr/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "b0329913bb46735d2df119e7e51b210b8e01bdb3f27331a05433aebd1c712d4e"
+  },
+  "/fr/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "1da05d3d4f20e3f146cf05163cb816ffb0daf5c8276aa3899cc437ef185963fc"
+  },
+  "/fr/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "8347d22e433f670ff5a7ba7ec627c41a13f01815fbf32b620d98cba00b0174a9"
+  },
+  "/fr/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "4f22448bbbdd71e97f2196e3b28aa84e8b4aba2addbe86c85f9aa5652ad28c9a"
+  },
+  "/fr/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "5c0806e12d26c8e92e155bb2394ed8fe68d63a24e033f645fff88a06562c2b71"
+  },
+  "/fr/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "1266207edd3d59a055f2620412483a6cddfe997bb9402948d007b00f6758de13"
+  },
+  "/fr/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "50927d0c8eb56d8b5ff91d8e7ccced5486f85358140e1ed93ff0f15014c4d41e"
+  },
+  "/fr/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "393509aff567b93da973083107ad0aeb87adc4ed22fea4cb91fb8b750c44efe6"
+  },
+  "/fr/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "df49f8da4738b8886963d0e14a08bd46be50a6b1b90c2a4c38cb2c50cb2eeea9"
+  },
+  "/fr/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "0bd28f2341e8ccde303d1aa096471ed56db6977aee1f6e1013c2d5033950b257"
+  },
+  "/fr/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "579a5dd0b8808f500a92575ecc3fdef83eeca44297cab98397faa586d95be7f4"
+  },
+  "/fr/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "d847a1af8eae8670b8e11d62cc51d13780625dd892a82acb5acf4e2ca2e53ecc"
+  },
+  "/fr/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "c2477aafb10c7e27aad07cb78288547e2b85287f74b5c4da1557d9ce491a6c5e"
+  },
+  "/fr/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "16d7a63eb3a6be302e764bf43ec1c0da9bd5912342bed006199bad7cde2c77a1"
+  },
+  "/fr/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "18489366b8196731020f87b9b6c972ecc9ad03a2aa9b5620d4ddb22675f66cf2"
+  },
+  "/fr/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "80fe2f92cf7253577e48a3cc622080a74b8d04e5384d148102ada559669acac3"
+  },
+  "/fr/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "b9352e3ba6a36e1b0b90d20dfbc9099792f8a52463197dc30db6eeb4f2e9f36a"
+  },
+  "/fr/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "83b86e246786181c78e91b57ae549283321a2163afd6b92247ec85a7626a1c37"
+  },
+  "/fr/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "b1218eab9627f9c4432839dfd17cd882030e2dc89c40fe5a39f546f0853c7b78"
+  },
+  "/fr/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "c5c3d6260b81ecf670a111862c7c1686708c9910744267ed1ca8faf4c3e5f93c"
+  },
+  "/fr/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "00ebee855604fd9fc97019c5cf5615bec7b2e5afe140bdf14333b1c7188c9ffb"
+  },
+  "/fr/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "b6772deb4ccca71cfa5209955dc36067b7a1d4f0589a44641b50421b81918a01"
+  },
+  "/fr/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "7365525bcddfd4d8c54a409bdf9db537a61746ee0a7bb8c836337292efdefd60"
+  },
+  "/fr/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "38d8d120bdcfbeded47ae7903da7fb8732141205742ec32500912448f994afd1"
+  },
+  "/fr/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "fe69be4b8ac16760023cae947ce28cf9ca40c121d32064489561a9145999b1e9"
+  },
+  "/fr/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "f1ce8e74f02d2265b3d328053a15de103b0c5c69bffceef7b1a4926c4afddd78"
+  },
+  "/fr/start": {
+    "date": "2026-12-21",
+    "sha256": "0a2ff15097cfd4e195704c8de058d16a7b162a92d75dfc90557d331cf0c7aaf8"
+  },
+  "/fr/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "dacf26e30cde6064227ca58c613402c9676470abc5958d85ec74060474deb0ba"
+  },
+  "/fr/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "88721121ae17ef09c92050dd625d5575194c4c7ff048b6a7b5e2a779222816b3"
+  },
+  "/fr/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "34cea22ead53821f665ff58e6c8b832cb88d33b8b74d842e942517310ddd0f38"
+  },
+  "/fr/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "fe526cb722edac91fbe60536b99346950481f667cbc8aa1939b3d434677e6f7f"
+  },
+  "/fr/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "b27794b273507f65836c58e1382f0640fbfed31cb044079aa31bfe0626eb70cd"
+  },
+  "/fr/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "7259bb9331cafbecf82a38fc164d7b02363bdcbbb1001849f94f13bcee4c1f55"
+  },
+  "/fr/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "e03d2ad6613ec3f06bfbc0ea06f516ffb3cb421177f1e5b0c146b20119d11080"
+  },
+  "/fr/start/models": {
+    "date": "2026-12-21",
+    "sha256": "b560784ddfa2a813347d0e937ca7af1342002b3c25594e97b574707280e28b9d"
+  },
+  "/fr/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "559825625299a9e391ccc1847a9f089dc90fc679e3b109ba1c4f04ab8a6dd520"
+  },
+  "/fr/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "17a9574e757b7bb72bd575e4017be77283a7883b7c562c67b446ca4477ceca40"
+  },
+  "/fr/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "f243eaedbd66825c9965d46cc6216fdc2df221ae2883898854e3d38e3da772d6"
+  },
+  "/fr/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "ca126683a79e8bf7c2cec758ed50c80d3c82ffabff3d7e48e3e2f48bf23277ea"
+  },
+  "/fr/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "7c872027b082d144e7ed77217d43e82dc5ee44df47e2bb35e0d482691a5e38ce"
+  },
+  "/fr/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "64859d6bb1c9b704d4939a6b254775f40a7d4d12881f7c14cb7bee32979703c4"
+  },
+  "/id/api": {
+    "date": "2026-12-18",
+    "sha256": "0858db04ff48091678280f88d25bbdf120e8f6a1a2ed52458368a958f81b0c4d"
+  },
+  "/id/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "2c0edb51e96f7853489b178091f06ab2c00db38abc5f8fcd4ebbee19dfdf6a8d"
+  },
+  "/id/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "c9c4ab49e2ce7dd5ed1007abfa24e678092e79a200038027b8497693c8c9d5df"
+  },
+  "/id/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "c15bf66317c11861599f65f55734b24afd5e2619df8bbec73f258c91f3153d1b"
+  },
+  "/id/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "452a9e56440a413c46b17c012f7a548db43da3c41660694bbeeea983b672e4c2"
+  },
+  "/id/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "a5a67c1a5237fb132868c8f567b1397f59ed0e30961f35c6051889cc922f8a8f"
+  },
+  "/id/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "1807d4e9282f116c7e17900b4fb90149bfbd55eee50e3c07be04d6a7f45fc03e"
+  },
+  "/id/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "10fd23e3bdf5ecce6dd8da29e57f3e9c44a821bed7004bca858e7886fa807ca6"
+  },
+  "/id/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "fe9cc4c4b4e6d2b6b37d2a78e1f669d94f2d82da1f34a509a9b696c7f9fb5a86"
+  },
+  "/id/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "1f58ff95fbf7368e91e50b0a5bd363c7c3cf7acaa9c66b91665b61eafcc78fb9"
+  },
+  "/id/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "686cc553970926c976cc7c7b99e1968e6366abe1b14388aa482f0e15599c437c"
+  },
+  "/id/build": {
+    "date": "2026-12-18",
+    "sha256": "644541c14c1e823a52f3da0af32a254fb46bc26b207bb7b8cedcb69f40dd5348"
+  },
+  "/id/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "dab5346f844874e2eacbd4656acba57513800f973059bf92ab152c5f2bf910d2"
+  },
+  "/id/build/config": {
+    "date": "2026-12-18",
+    "sha256": "fc3bd3dcbb1ea423567cf0276d3f1c159140f44bd7013fb0a84bb6c98e482dcb"
+  },
+  "/id/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "f9898289e52ca5b8d45b98a769d1779ee39d6504ceff05b2857fae9409a11734"
+  },
+  "/id/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "8cc78c7053abdfaeecb6ae07cdd8fa409dbd26223acf81cc705e3817024f8d45"
+  },
+  "/id/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "aaf8fd1107d70afa2385bb9b60c1ebc96300226d2edbeede83ea9bc35730e0d4"
+  },
+  "/id/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "f3c9511e8c194122d62d2ebf9f891f49acbf9ec4f54fd4f571455bfc94e2a40e"
+  },
+  "/id/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "edbbf734495f8f842529bc1ea839bfb5b29305ea3ba22a96ae91d3aae5f7a16e"
+  },
+  "/id/concepts": {
+    "date": "2026-12-18",
+    "sha256": "c26e0ef2b09688abd3eb462e995a495d8570ee29e5c1efd896d1e04629e7f9e7"
+  },
+  "/id/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "2e9bb9c074188a9d31a69c49dc9547e25b4d722d9ef7b106cb89ac5200ab4fa3"
+  },
+  "/id/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "ad2d99cfbb1b132183fa16f008d3cd69b4e7e9d6cdbde01a6d8003f9fb0cb406"
+  },
+  "/id/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "0f19bb30b951a7eea79b1b68a010ba549bea8bac3a5f17bd579531ddf8d862d4"
+  },
+  "/id/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "d8f3b2e0cb6826c89729ae65484663b789c6ee0e07428b87abfb91c72fd2e81e"
+  },
+  "/id/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "f822944ac90002adb643168d06c439be0c091f703681c9480a71000a17c1ab25"
+  },
+  "/id/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "db377feb65a9e8277c290fcb4c62b579ab430d1b2ec57ae5a7d1dfdfa0435558"
+  },
+  "/id/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "5d85c27b0a4f0663d14b8bc039f2df9ed281142c43872d2d1fbd562d712dfda2"
+  },
+  "/id/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "ad035c391ca1d9ad15250ad5b156fc5b0a70ca3e6db03cd8ce8e4dbb0769f4f9"
+  },
+  "/id/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "87588787d826f32d4907d7eaaf7d05e99aca28a8e6294c71043fc4cd8a192d0d"
+  },
+  "/id/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "c98e2fb47bf778682fa291042300e4a55b7ed314cb9b0c39b77187cac1306f2c"
+  },
+  "/id/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "c74658465964c55a41d8a1abe3b53b6772cdc932192ff2391f122f3d0eb36607"
+  },
+  "/id/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "c363a0b89346e0d498f59dd684751f320dd6da13820a3c42610fdc6a65936622"
+  },
+  "/id/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "a6c4c1d75200a76f7e070c6713c778aca2698a8bc30a0b67753d5b87bd522eb7"
+  },
+  "/id/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "fa8a5b6cf4c3b8a50733e435f6859cb9b5c1d1686c9c505015d24da109d61854"
+  },
+  "/id/examples": {
+    "date": "2026-12-18",
+    "sha256": "4d6e9e12ecd4885b16a3b8e6c505d3e502fd33138c9ef4086a790168c5a1383f"
+  },
+  "/id/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "321ccda0888dd7944537d07cd67cca65b27fe1f7b2f490fa81d08ef7ae9c6406"
+  },
+  "/id/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "2cbdf7c1a67c602ea27bab821cff5227017772eb7a9d916303b49bacbc304157"
+  },
+  "/id/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "80b6e2093741f366de5bdd3fc6bd43acf2dafa22f17df4541f71618f2c846393"
+  },
+  "/id/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "e7f70d9aad7ed7bb0289d7776488c10a05cb742756a0a4b122b7d8ef05ee9e96"
+  },
+  "/id/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "650869e214aea8781776990ca50c3e6ddb8d3d6f5ab17867e95342694d67f82f"
+  },
+  "/id/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "cd7b270ee9c402aee0b4ebe4d0d6cb0f75a51d982b9fc842ef95552b2bec022f"
+  },
+  "/id/runtime": {
+    "date": "2026-12-18",
+    "sha256": "73ee121ade512bca6e0bd29a1b772f8601a6e766a06b2890b186db79ec08706f"
+  },
+  "/id/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "5b1c091e342590191a534afc632790d8e7242d4b6ca5b71751b1d4aacbbb950a"
+  },
+  "/id/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "bb2870784bba953366ce955fdb444c9ec18e7b72d20afa20d58fae31c50d0cdb"
+  },
+  "/id/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "84643f5258486ce656842340fdad7824135f1613ea03bdc2889110a6827f3ca9"
+  },
+  "/id/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "bb2081d0179512c846364b105c37ff6724821c5778bfbd01919ed4bd951e2714"
+  },
+  "/id/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "7fb40ccf44af5d47e53e9c2d083415cf23eb8192936fd1eb5f3ce8c22957acef"
+  },
+  "/id/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "5ddc74290473bbd1ed15ffaef6c6ef9e6b593e85681c4b175e3e2c94dd3295a0"
+  },
+  "/id/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "c19d5da8153bde6d3c8f096ae42053f988c8def8127093f37e74dd9cc33abc3c"
+  },
+  "/id/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "6589ddad213474fd0b468e99f89c1a6651698df0c7b40f121647ee6cd1b81282"
+  },
+  "/id/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "44c7a7e40e7f5418d1c44e134c3d90ebf8a46b7cd55d026a2ab65f8c1f98848a"
+  },
+  "/id/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "651a26bea89ab92ea412251deb395e77812237c92342295d9c5757f3cc085cf1"
+  },
+  "/id/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "fef9d39910588f94902176e96e62c1d07daef2c81b638810c127a8495cd6d6b4"
+  },
+  "/id/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "731ad2742ba34710089f5152483aed4ad4174191d246e355c963c58e9297230c"
+  },
+  "/id/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "89ba170a2d4b85278cbbe00f5c039d7c4205afc7a379300e68b6459a55c355fa"
+  },
+  "/id/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "9da64e3462fbef7d784b4854037af099bdc16b592a524d6ad0538b622a0c3455"
+  },
+  "/id/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "e63ba6bb51bb5b7996d5560befed420b691666841838c362d7148be8c53e3d3e"
+  },
+  "/id/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "c13028f07978018b237df5ffbddcf07dd40be8513ce74694a4d013fa4bf22765"
+  },
+  "/id/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "89135583c5bfcea9d262e06186c4129b4f70361f54bc95a51b8b288124da33ce"
+  },
+  "/id/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "053741bf4e16017fa508a7ce114cc2c80abce1510a788000962eddf9d9de4d1a"
+  },
+  "/id/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "5cf5d2de67df51677529ac63799ec61dd1a942a0d288c76821d7ba2edb9749fe"
+  },
+  "/id/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "79b4813c506c27ed64eb10a9e5040cef0053510ad9909c518033d98a231ea9e9"
+  },
+  "/id/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "a08e6048a10dcc792205c622ac0bd9b11bae8b83c4f36afa289795c826b40935"
+  },
+  "/id/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "99e7764a6585c03407aeef2ada1fc35dd53114a79eaeea5d2bb0a84f60436d12"
+  },
+  "/id/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "f06bad4b2043001a001130f7cb4c7d85e5f049ecf48f43bcbb7c3aec10cf85de"
+  },
+  "/id/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "793774f3cf0db6352f95e62b9d70d6eabc53b295a8989df81ea410eaede3ea17"
+  },
+  "/id/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "e9e14c6026dce242592923a6eaad8eabb4781246bd9b5ae975168c6ef2f13ed3"
+  },
+  "/id/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "715fc747bbfc98fb0a74b71c0065b87e88c274897cb23a9fef583eea57e89029"
+  },
+  "/id/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "5f78e3babb87b1e63f57e6fa3c79b73762d72bd7bf42c35d3bea5e81fd9758be"
+  },
+  "/id/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "1821822ac1d04d532fe330585890642202b20a6af7571a811d0d3726a55c6ca7"
+  },
+  "/id/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "27be081358aea35b2a35a468debbd9db1622d34f24c03c6c4edf2b548c68a3fa"
+  },
+  "/id/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "e88eaa45dac47d584325c48f743202c3f8a4eb9115a040be7c6d07261b383e93"
+  },
+  "/id/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "c7e0664ea204d3cb7afe5b03cc92a0b6471e52813369de6ecc7b2ed7be69079c"
+  },
+  "/id/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "d0123f3159b7b1a86f167b5ed389f0a756c97bcbd89ce4f5f93e85b6f6c3ac91"
+  },
+  "/id/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "243855cd93cbaf9abad77f382ce495dd6423190269e93a4b6bf9e2d3b171c14c"
+  },
+  "/id/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "f348111994ccf3deec3fddf14b059daa449f460a8d36db03e1156a21ab373670"
+  },
+  "/id/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "0fb3b40b6f73be6e0ed2f3b7197cfdd5254412d446bc216cbfc85cb2890e0021"
+  },
+  "/id/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "b9f2c0e12387b2fb4dcd327e3e727b384aa3f937710ffd5f2d25175a46490efd"
+  },
+  "/id/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "8095cf0a35dfc53c33bff961f7878febb8601095b3b94b1c6736683c7f615ca5"
+  },
+  "/id/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "488a0cbb532943251e214dfc31211b39f4cef78c3fa0463a70305a429e569f43"
+  },
+  "/id/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "52de93755dd648fe362d13207df4e83ae812f09688087d87628b2b57ce5e75bc"
+  },
+  "/id/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "c1ee0d05c43173578d650737371a4edf1dbef371de4e28527290b348e32f88db"
+  },
+  "/id/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "05ffbd14ff75bd600ee5f3ef6152375e9fd94d01cf4cfbd7518514b343838881"
+  },
+  "/id/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "4a62f8ab9e43f0d3ff06522bd35fa597a319e2749af31dbae2b990321f7a0e73"
+  },
+  "/id/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "ff0fc6f11ac51309daab6cf38a543260280c272dfc45d72efcc879cff3a0ce5b"
+  },
+  "/id/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "6daf1f6b996d3b6333ebc437c9af79bcd1f07671b6c6e3c2d9f83762b7018235"
+  },
+  "/id/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "dd4d4976f9019064d13d38692b8901685cea60e09080d4f03d22f27e7f5bd7b7"
+  },
+  "/id/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "e70632cb7c1c24f58d4752815593601097cd92300658092d2ce095999aecf104"
+  },
+  "/id/start": {
+    "date": "2026-12-21",
+    "sha256": "8cbcc307f859e5c75f25e0f7becfd99905cb06f9adc4ce0694a7821b8cb3f596"
+  },
+  "/id/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "cb7331c8845ae42c57e3a31a3e757040134287c91f7fac9935de084e89ed560a"
+  },
+  "/id/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "e452c2242845dc745962b90a2f00b93bf179445c04fd79481e09e96d0f2395a6"
+  },
+  "/id/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "d44bd4db58d31efc515c613a5334053e3b1fdcde3cdddd6c0b340a2d7702a120"
+  },
+  "/id/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "974d82796acbcfc64e5d37282a9a75024b7265d6bc27dadb5fd51b2f26715bae"
+  },
+  "/id/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "49e411e7e1c403b65e499dfaf4ed461beacaecdb7a31810a71bca3574eb8bd47"
+  },
+  "/id/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "233fffd89c192adab4fe8423fde4eb4cf959a652ad999c0e980e4bf775e54377"
+  },
+  "/id/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "a3b746e1928202a55ebc290b1c7ae637568e0f65d1325a508bc77ae0b2efa73b"
+  },
+  "/id/start/models": {
+    "date": "2026-12-21",
+    "sha256": "6130c0f6376d523593e209fa315da3230dd8c49d870ee4997512147ba36fc4ce"
+  },
+  "/id/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "d4312027c60c85b179146d5b8c38fbe3b02edf5f3d8e898727fa3f7a9c59378c"
+  },
+  "/id/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "a3ec4dc0bbc9885be9afa82ef7b40889583f8e8ac2923fed7ccb98496a3c4d20"
+  },
+  "/id/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "18730239fe66cd33b2b771f3b2eac4ed501cf254295ff8b26fa287ec235cb66e"
+  },
+  "/id/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "cb15471c06becb61dcaad8d5a9ce1b4fac7c17cef3cccc4884ff5411aed2bd1e"
+  },
+  "/id/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "67f305694030c7a2bf2ff828cc0279509b53b1ade7dbf51ad2f1f16845d74b66"
+  },
+  "/id/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "bda26920a3e9976e7196c691fdf7bfc5ad001c515b17ea9f6966c61fdc4b0b18"
+  },
+  "/ja/api": {
+    "date": "2026-12-18",
+    "sha256": "42b1eb54a672208972dea1ad23aa549f23f356c5509cf59699ee850d646a8c8c"
+  },
+  "/ja/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "1047fe5bc800ada4ad559ee371757da228a1df6f1d0333c52d2ea61901bdda23"
+  },
+  "/ja/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "8f151b14849de3f3fe49e384aaa579d7628798ccc7e67eb0f7b9b0c13a4473bd"
+  },
+  "/ja/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "23085194f5651a25de365914a2444974d70dded71c0629c3eb786ee83c6db329"
+  },
+  "/ja/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "d50aa316fc66cd03dd9f1ea248c33ef44e91c3bc4645b84fada1b61ba3f5b935"
+  },
+  "/ja/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "8040563a77f90677cf21d06c437ce45d4c2a08d7995f941c29aae63ab5464897"
+  },
+  "/ja/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "4605493ff46d9645c53ffd3ea2720b139be313ec2e973f34927233d1f161d9ef"
+  },
+  "/ja/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "8db2252e8b9c78010e51a3ba50c2fd213e8fa1cbb667a7ccb987a82f7f039341"
+  },
+  "/ja/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "3f61228f1ddabe55af0d24bc53c7a8ea2b459f26f8ee790d957fc88d9ead1adb"
+  },
+  "/ja/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "0da297bf5178898efcfd1ca9e8d1128628f5f822e25713023f9f436720dd93ef"
+  },
+  "/ja/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "c2a5d9c9b43afc65ac650aa5b636d883ebdc2f73fc2f20047687c7bd8e1478d6"
+  },
+  "/ja/build": {
+    "date": "2026-12-18",
+    "sha256": "8724afd4f290cac34e9812689eaaeec0d9dd701f9ef79a6376443c78cc23eb24"
+  },
+  "/ja/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "605e63e9a026712a963e3b32a68a6fdc826152a98a5b800b2ccb6ffcefa94ff9"
+  },
+  "/ja/build/config": {
+    "date": "2026-12-18",
+    "sha256": "524b5df624cb8e961be1165538fd02e33fca59a3f124fdb003bbbbc7354311a0"
+  },
+  "/ja/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "edc088c5e0bc48465fa1c05c785c783b66f880530adaebafe36ae18932f9edbc"
+  },
+  "/ja/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "da3995e78fd9abfe1bc79a95ddfa565dcd848d00b2427cbd1c258f9c46303a18"
+  },
+  "/ja/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "e35879b8471b6b3129d018e0374a257a6d1f8c843369da7e366876f6837fe208"
+  },
+  "/ja/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "4c51d66637ce388497441c9612047a9254af6b0d037868145b546b1cdd72e1fd"
+  },
+  "/ja/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "4de6318559c0741ce2112e87350aede2a240d066cd80fa9cf0353b126108bf2d"
+  },
+  "/ja/concepts": {
+    "date": "2026-12-18",
+    "sha256": "a40807039ea593c89daa86fadf35aaf9d05e54c226bf0716f6ce411f3adbdd8d"
+  },
+  "/ja/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "f6e38e1cb3cdb2ef8344bfcc666badd5d87dd9c2e8b785e78ed37b261ec4635b"
+  },
+  "/ja/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "091e64f027cb814981c7f3c6e196e4decf7e1063f4839035f4fa2fb3d6c28756"
+  },
+  "/ja/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "b91ef491ac05f1d8d7929a250de454928ae31a4e1465a3ae30dadb1a45d07011"
+  },
+  "/ja/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "2bb42997ccca9a71e340c7495f7a65adf053df7f8c4b22c59abc186fdb7df999"
+  },
+  "/ja/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "4f28633795eed3c6ad129f76458d853fbd5f7c679d7ef1eb488e2aaf0ef0b1c7"
+  },
+  "/ja/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "eb31c687974ce71145fac612361dbe4f09f83e33d4cb7c748dd03c6a965861b7"
+  },
+  "/ja/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "9b6fb7020a482968fa538998ab94bbda2cc2f88a7da34a1bbe95c26e97255982"
+  },
+  "/ja/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "ab3c9f9807c90ea66a9b2ce3e5c0a1a733bf7da9f711e33aa24a4c5c27906168"
+  },
+  "/ja/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "b8f685c3367c97a809c2cdab511a951a4e38c3dabb73ec01cf44073f7b420fe9"
+  },
+  "/ja/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "9a06c0c5505c5d5270ebb23b2dbb7532ad9e698ecac2565389f50430702be243"
+  },
+  "/ja/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "931ac2bc29e986a3519acf0df2012e9079a743bce78cec7718b829ac77839563"
+  },
+  "/ja/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "d5e45eee1f61b035a203e725c28272d6621bdabd6cffaf5a0fb1f2c60d1e0f0d"
+  },
+  "/ja/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "3b767ea631c222e17f28d077d07895987f6fa2e20763a14c8f211ab81c4cb874"
+  },
+  "/ja/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "673544e7f92ff21ae11c1223333713a067d101e0d13313e3353ac74e96253477"
+  },
+  "/ja/examples": {
+    "date": "2026-12-18",
+    "sha256": "33369c6d267352680f2750c55122d351ad580c1e3a8720e9438f009fee7854c1"
+  },
+  "/ja/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "1164a6435f77251ea1cbbc4a79a9146ee69539e01c058006f1458ec87d6ae4ab"
+  },
+  "/ja/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "f6a8ab74bbad9a0a9699a0d762a41a0aae07a83013827bf0549f88ce14159cc5"
+  },
+  "/ja/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "c6c1e8a0c0723654472b05824aa8532e89010c330fd0032c806aff01dfa2ac6a"
+  },
+  "/ja/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "161985c616d1195f0f703203f0d769e24a708a3a276c7335af0b692001310493"
+  },
+  "/ja/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "1face8f9937eb7db8ce37a4d9ab038a1bcdf8a2121e02545eacded81262ac9ed"
+  },
+  "/ja/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "b67c19d1cd6bca2144c60ed1ce4e8d7d10c4d8f303264d0b7db7c91988af5156"
+  },
+  "/ja/runtime": {
+    "date": "2026-12-18",
+    "sha256": "e78258e1b5035c46f773e5255867566611d283260080348033e0efa099d35274"
+  },
+  "/ja/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "0faaefde0e42e703e641d3da88c42ab64befa80974e1f690f5c2374db190150f"
+  },
+  "/ja/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "283f34413903f319637aaaa2d6dd1141196502223c3a16c7e8772ebb7136e1ff"
+  },
+  "/ja/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "8d2057ee7fc2d18b0d9e1cb19f53f8cdd66337ac59b255a97de473d2aadc16c6"
+  },
+  "/ja/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "2692b21ff77fa7094ff102dbdbe96e6e3ce0363cc92f566faacd6f199a26d988"
+  },
+  "/ja/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "e69590de396b510b3081bef3487a007c91d1d013064ad83cc9d9fabc14c92158"
+  },
+  "/ja/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "3d248cfee29f76f01aba5f98df9fa72ef57a9c07d22a7a16f97da3a43eed1ad6"
+  },
+  "/ja/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "60c71b74a5369645074e8fe59c99f422324d822db87fd51af2b1190dc8ff8f01"
+  },
+  "/ja/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "cfbafb12fefd25fbc7f865707454b8ec275346a9a4db8cadbf360de2a8518a49"
+  },
+  "/ja/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "c0bd89bd0afe36f4cc6995ea1139620aecb4a3d0fb60680ce5faa89c3eda900c"
+  },
+  "/ja/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "c865402957f00a03da20e231d9faee032963e2869cd2d55f09906b641233f72a"
+  },
+  "/ja/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "3e45597abdc04e4304989062fa612d6ba53596c6c8ebfaa8277b396948d6f009"
+  },
+  "/ja/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "4fbc69ae1996ecbdab1bff60c58f9fd8abc4f8a4e8fb37b7a796fd972a20e97b"
+  },
+  "/ja/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "c0cea70f7da5ac50ddb58ea22aaeb68d2859de7f32e568ce3480182a359d3f9f"
+  },
+  "/ja/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "27398e0a89b474e4a7eb5ac118f6d0494067b624ce9efd8574da8c794a369c8c"
+  },
+  "/ja/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "90931d9817d2e8c02205f362e8d231ce3c9d8350b2c3d5e2d82b458e1b1dcba1"
+  },
+  "/ja/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "a34519dd39dccbf66c9f16135eadf0239c9f9954141445bc4f033391e19c0bfc"
+  },
+  "/ja/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "b272a7e8a06c2eda85e1a546d0c9ddf926f312a7fd0c03f9bb895a670b9a6c80"
+  },
+  "/ja/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "8c16d99ea52753883cea45ce20c0a51e887506ef9fd6f467b937f1c3f298faef"
+  },
+  "/ja/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "61ed697e5eb47746bb1f6744ba137ab76722abc459ffa504dfe5bf27e2817e2d"
+  },
+  "/ja/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "1631dfc6f164269fbc9fe4c99ee4daa09f72d48f4d9e937f921d8080bc4c1258"
+  },
+  "/ja/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "37e2e90914e1846edfa3541aaff0ede1fb2fd69d7a8d9c72230ce5e1e32efd71"
+  },
+  "/ja/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "557fcf79ca2fb72b88f6b60f23f8561c7a6dcf1f88786c3c62454386c2779593"
+  },
+  "/ja/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "34a3f7bd37f6abf638ca97edd6a0c22e72e104f02c57db42b90bae7fce5be683"
+  },
+  "/ja/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "9bdfad3c79240ca3d07ef9fea4c81907c056e5c5bfe7f00cc599422787b1d833"
+  },
+  "/ja/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "601a6113ea5bb85aab835b72f773ba802c0d9da90a84f15f5ab82ed85a5a7b63"
+  },
+  "/ja/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "97059fb1e14a0c397f6ccf00fb10c621df15876bc2163c0dadfc13e719beda66"
+  },
+  "/ja/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "7569afc7d2e628b8ea7d8c721d6a4e94a33398301e2f57ddeb1b3eacb33d482e"
+  },
+  "/ja/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "cd60c36957fc7e9de2e131c1840a633fb0ae55a5c499686dffb7e98292cb70de"
+  },
+  "/ja/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "7edb192d76467040e69d97b6c46f2b2354a849042bb98646b42401d7f5044092"
+  },
+  "/ja/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "13b65ea65d9466644e3200c935fd764a04920a40522e4f67177f7cb228133d77"
+  },
+  "/ja/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "4768b54ae4652d95f643fa7ea36848fb76f75701fd650fc9df98a9aaa30a6cfe"
+  },
+  "/ja/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "2ced365c0d8ebedf97145ffcee7445ad05c828cd5ccb23f8c3f8a7f22118a613"
+  },
+  "/ja/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "8450b4870c1f4f334f2b7d68d3341b441140a0cdf1496cdd13da59862464705e"
+  },
+  "/ja/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "726b16fc3ff8fea0d3ea8fe232b1eefbe3a3959cb51caa49d6ef5da6001b6f72"
+  },
+  "/ja/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "33ea3bcf6845af75332951ed16442376b4c6fa5f6b7b286ef7d5a1f67ce3489a"
+  },
+  "/ja/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "0c26533f07c8eae35e0a4e34be9d22c471d809f3ffc79252a3874e0bc0d244af"
+  },
+  "/ja/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "afd5f6f6e2d2365d3e70223f15a4ecdd80ff398dd8d91dbc00cb53ce857f0c12"
+  },
+  "/ja/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "e2dce38d139e420478513a8d3a110306836fd3ee5ccbd310c3468ce0062aa1b1"
+  },
+  "/ja/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "95ed534e4b54a8a03989fb0b29db75bb41f621963fea1315de5c878bdc8a86cc"
+  },
+  "/ja/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "b0837bc616c44cb6d1074117e01dc363ba0f2619f44daca3c88ad8c8b9fb70fd"
+  },
+  "/ja/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "4395dd273bc045e59450debe8cfa3a5ce55ac5f313bbc1deef959f23c6ec7076"
+  },
+  "/ja/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "4068124ac8b972e081ab7a00548123dcc69708eaf181e2ae617bf538fca74d9f"
+  },
+  "/ja/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "34fc142d87319f30f06235d728ccd292e6065e6fc7078cda79d80b2a01f9986e"
+  },
+  "/ja/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "dfedc1c483aa741189fb00d854ab574a7809b8f0d72f9f317ef43deb92f5fec7"
+  },
+  "/ja/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "58b8cf0df00dc383f4775978c9e1accd0e0e8a205bae4ded4c989b5f13d10bed"
+  },
+  "/ja/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "dbb03e69a60dfe61b4aa8cdb773f58ce7534a133f21b854d70e773a8f6abe726"
+  },
+  "/ja/start": {
+    "date": "2026-12-21",
+    "sha256": "cbb130a584c6194ab9b3f6fc661b70ac0c6655d5791b206068a2ac6b46ea0eb0"
+  },
+  "/ja/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "fb4751bcbab31072377d66909f49635cc840641223a9218d27ff35e7cb669567"
+  },
+  "/ja/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "db2ed9a102e64301ae1c6a179024e59fcb5c06decfa4cf5017fe42845ab07e12"
+  },
+  "/ja/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "fb8e573a6daf153cb5e3da05ca167098b7ca0200e29ab4b6dfd837499ff0e1be"
+  },
+  "/ja/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "2bec1bb498b433fe80fbc749e5db1fc3f026062d48e486a935f8b9c43339f564"
+  },
+  "/ja/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "9499505dfb99c9c4b7763ed9823aba7209873f9dc785399a0bd7aef485aad60d"
+  },
+  "/ja/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "f0a21094867ad71edec451aad643b3d513a72f418d370b90af3663d467c9ece3"
+  },
+  "/ja/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "940083d29bb65df8b5e33677aa24250f99386ac43e6b82fd3d95721bc80b152e"
+  },
+  "/ja/start/models": {
+    "date": "2026-12-21",
+    "sha256": "d347958508fc2765e5cd4f2f8e44bd7e221fcba5ab89081152afe5f23064f2d8"
+  },
+  "/ja/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "f27b91d77296e95c5f2ccb053a19517f810475a5bcf6a9080da12ef5d67fcd7a"
+  },
+  "/ja/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "0a79087e5b90a1fda2f6c853a52418708240818d45b28a17c38f746dc14f9deb"
+  },
+  "/ja/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "0c6b93b71911f91b445453b290321a466177c849dec6ae6430039ec23b0fbc6e"
+  },
+  "/ja/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "9ef2a572f55b30527874b23c4d7369a545726f1fea251302b24a882e2ea658bb"
+  },
+  "/ja/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "ffddba34cd2b33ee197a79e99246d43f2f9cca4ec99cbb23666199dbd7c8e0ce"
+  },
+  "/ja/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "ace8b8d739bb7925c14f9c2e96e216ba9c0e402d41c5d322ace3ea660db5a323"
+  },
+  "/ko/api": {
+    "date": "2026-12-18",
+    "sha256": "c94df4cf75a90015b36f6e469a1129c9703f78f3cfadbbedd3cb817a8f50bbd5"
+  },
+  "/ko/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "b4f46a44b77214c4e78f78a59831cfa8a679aa122a9e7029c3e5448772066146"
+  },
+  "/ko/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "5aba4935a29f9d9d40aef8c9b955e5b39904e3b87989d2bc7ac2e5c37c5e7917"
+  },
+  "/ko/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "42158b5b15cc2d729c69447c2011c104771149384dcd345356e1b2d80d128cd1"
+  },
+  "/ko/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "a7dbe32dcc9675ee00d03d20ddd73c5886b8134d3808aeb69b919483fed66b55"
+  },
+  "/ko/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "b3a4f15ab41ac1b1d0380424944cee99b2e495595f325d9418dee5034ee03514"
+  },
+  "/ko/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "61c8bd21832ee1c5f77bf2eb56cfd7db3fd32b75c0cd6ab90a1c0826cc552328"
+  },
+  "/ko/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "819f9d438e99aeb1f82a1de79265bbe05c87c2735d30d663421c7d8b1f3d7e14"
+  },
+  "/ko/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "e2930edb13d19735498fe56174716218e9ee4bd5774ca1069edbe6b5f8e57ecb"
+  },
+  "/ko/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "99c522eac54dbaec7f147f4af00350cbd072071b30a4a6fb5da940d30cb64fd0"
+  },
+  "/ko/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "460de641d97572e35e9c4c128e415cdd716c4787309de6146c3b44cce0e3fcd6"
+  },
+  "/ko/build": {
+    "date": "2026-12-18",
+    "sha256": "7156636d91d7bbb63ff270c395c02e58cf5dca3fe56768b97b5e09bfb37e1dfe"
+  },
+  "/ko/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "5cd67bd0eff16ee3c59a66cc054fb31a66033a3a080905fbf9f567af1cca8e55"
+  },
+  "/ko/build/config": {
+    "date": "2026-12-18",
+    "sha256": "fd29cf0068dc7b1c88624b503dcfd7cd9c550e718b90339b52b9919c1eaa09af"
+  },
+  "/ko/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "030ecc93bbe44c04bfe008d5e02a81f4f41ad4b529780b76f929582c77acbe5b"
+  },
+  "/ko/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "afceb3d2ec53d7f8e40097da18f20aceed35a36c3a5548bc7208a2626abd4167"
+  },
+  "/ko/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "e63e1639c4d8be326090cab3d207c3e10823e8f7ca9161269e3ff6064ce9a719"
+  },
+  "/ko/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "aff186df4fbe237d5e378851f43f4d4975f726aaf84614831a1a2010bbec69a8"
+  },
+  "/ko/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "94db483140dc7ed5573d0e8fc4884728d4c9f302ee4bd0894a98ef9496d927c6"
+  },
+  "/ko/concepts": {
+    "date": "2026-12-18",
+    "sha256": "3b98324cc390b70fb0c9fc2d05afeb95285744ed3eaabc0457e844f00b8771e8"
+  },
+  "/ko/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "2956c56a71ef38036241a912dab4a6e3766a8270f5ba406df6895a556eb4154d"
+  },
+  "/ko/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "66455f4a8406595572fd7183447dc7d75501d4733cba0669ac14adb34b556193"
+  },
+  "/ko/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "70a91a77a8729160095a38b9e2d39552f1be45e8994d74d772c76687fa8f7259"
+  },
+  "/ko/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "be83ce792347ce06ee5a6ddf67696ea062498ff0cda70e539fec5397d2d8a778"
+  },
+  "/ko/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "ae04e9fc112772c6f337b4b11894e09337e14048d729cd9037e584715494dda7"
+  },
+  "/ko/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "24c8e351e3610f352433e021d0d4de067ab725c07a30d27550327e3a7c2ddb9b"
+  },
+  "/ko/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "0c9d84f81b531d9bd08715d910b0ab1f0f178a96909bcea3a3a51a7133f86201"
+  },
+  "/ko/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "89d11c47cb57d6a80de4c583e35220482ff2c7849aedae2cb1c2afab30ee1160"
+  },
+  "/ko/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "74205c9382943e9ff3577b1edb8c7a5e8a88c668e1e0851bd996ab6166b44298"
+  },
+  "/ko/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "32c4507a14a36a24154139776014846c312104f2ca25ae192686584006a1c7d1"
+  },
+  "/ko/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "485de0b3f71496e1b81dc61bc65e06f5bfe5e77a2b9c5f3b52db7b3882b4cb5f"
+  },
+  "/ko/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "45793b7f8e0340ac67a82e3b68e483918d3573f5a202b4e0bc6b315ca2b7d2f3"
+  },
+  "/ko/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "234ab2e1b1550087d404562726557113035fc1d12a7fc26d2579f937905f484d"
+  },
+  "/ko/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "ff8a30ea4e74f25c3f417251f8d971d3ffb33a6b373bdf07c603b138111c9f36"
+  },
+  "/ko/examples": {
+    "date": "2026-12-18",
+    "sha256": "f7d184f1f8b539ace65d908a48a8725ed341e76a657765ae8e943a1bb4e54cea"
+  },
+  "/ko/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "cdefc20eeafae3bdc368b6f3dff2aeebcc4f35c5a1f884531a2c4151e89f164f"
+  },
+  "/ko/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "053f060dbb48b4b244c6199808d49a9f5efa90dc493d1582cd253fe3f897af66"
+  },
+  "/ko/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "4a3829874ff09e1f66a93e03fc52c2d4b96f4c2fd41045d3b366f26c99f023e5"
+  },
+  "/ko/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "f44f7c841b2f4f21c5980d2eac6fc4b63c78f7757b0338dd0d394f2918f1bcf5"
+  },
+  "/ko/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "309fe8638bf63a2f8ab2d6517dd0f2119459e660aa0591a2e1859222c5dfa1cb"
+  },
+  "/ko/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "43c886b704b19679c8ad089c8e8759437a8dcd27469971acf61520385b7dc942"
+  },
+  "/ko/runtime": {
+    "date": "2026-12-18",
+    "sha256": "8ebf39ee5356b8963f463bd80c9154a46babe232a8b78cd83ac0d41549f3f35a"
+  },
+  "/ko/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "3e3aaf2d69ee0dc5f2cc6c997219abb2668929a005d7813e2a4fa82cef62723f"
+  },
+  "/ko/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "81c86131435157d041b81c1e4db0d09833ae715a74e7bc0f961782b8ea937a37"
+  },
+  "/ko/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "f8420394ac695dd24281fe944ec1e7f4a3b9e7a09a783e8e7714565360ba2ae3"
+  },
+  "/ko/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "2157e133ed9bbe80dbb5a96c56041885a981aced00aa06fc52df777bfbe0e1aa"
+  },
+  "/ko/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "104488e62ba1ddf3ea33bf95defae285d4cf9878837d2220b303d8b2fce01039"
+  },
+  "/ko/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "19ccc0f0b2377b4952abbce2a383aea7a398c526a1ba3cc12202892490215c4b"
+  },
+  "/ko/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "f1e1809ab285592ce8f616363bcaf534e159e30535c14c7bf56949af24a993ed"
+  },
+  "/ko/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "859af9202021aff3927ec20046e2433e58c6b0cca0bca84053572f477ef49d28"
+  },
+  "/ko/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "01b9cee095cb60c4afa3fbe469b78d4c12253afb78db38670305647f1f89d034"
+  },
+  "/ko/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "82b26df1bee26bea6bb44d131547aaf4818efb100f92d880cf6e3f33b88bfb0f"
+  },
+  "/ko/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "c4bc83037571a34285582c51ba3d79c1e900869aa13ce19181ce8b47a4791886"
+  },
+  "/ko/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "1c2746635b43dc0a482ffccd37d63e2e2b2d99630d4737eb1e6898a89d0dbfa1"
+  },
+  "/ko/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "f7214578559b16f4521f5447790d79f1b05a909eeef08ffff2310c875ec9d671"
+  },
+  "/ko/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "63cf5073f583ffd930a340201b86b5c48d3d965c437603d0e2e78942e70bf464"
+  },
+  "/ko/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "e48dc37463ceeb7af56b39310c8d0889a41a63eeaa4bca28459d990292e27428"
+  },
+  "/ko/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "6f7c799078c328093a35cd007c21d5168f2b4586020f25af46935f806ea8b8ef"
+  },
+  "/ko/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "60c344a3a6588fec8fa7c09466009a4a83acef27da59b70c5a613bbde33f2bf2"
+  },
+  "/ko/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "061d00a3b7896e3e43fc1b986eee7f453bb6929f5cb9c1130f4e94c7c660f7ee"
+  },
+  "/ko/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "ec3cedb6da40ab9fc5fe90de5ea3943187c500db2bf1c98a118e83a6eaeadd34"
+  },
+  "/ko/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "a9e2211912499a54be9dd8f09eb0b6127c29239738c66dcfb30a20c53a07d98a"
+  },
+  "/ko/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "0347c64fb081564d830047fec547caaae6f4fef160f0fb507f6adbef8bce5964"
+  },
+  "/ko/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "3ba4cba099e2299ea5fc660f018d23c1c1c0a1264d667320e14ffe7478413890"
+  },
+  "/ko/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "530af76f0e5e85a7581e9a488d002026f6075cdd8a19eb3e2826ef6bee332b73"
+  },
+  "/ko/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "1ae3490e93a28728f2f12799d46df8e98a1027d6e4c022da3cbce7642b6b0907"
+  },
+  "/ko/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "07b8197674cdbaf0717507d787cadd25fef19a8bf3a4d1bc0a82e7eff98a1d1c"
+  },
+  "/ko/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "a391fd86383938667e3bf67cc91e117dece96d83e08093efbf68563949644484"
+  },
+  "/ko/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "12a976a920aa76471d6cdff567d70d862d2be9a3e5be843db4c7729ed8735738"
+  },
+  "/ko/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "4bec8a1359244ac9dea140caff2bd47e11bcb6739efe185acaaec1e4cca99599"
+  },
+  "/ko/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "a5eb8d9b0925a1fe2163d1790f4f8d74f778774092b0f5eae5864f6de5340580"
+  },
+  "/ko/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "971d4a0c0e77e20653064a2f8f2679d6e4ffddc74b36cb0d4849854593307811"
+  },
+  "/ko/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "e92137aea1b7b099b267138babb4cb0a0ffc66e92d89a774e459950c05b8ad32"
+  },
+  "/ko/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "8dd5147cd1f14979cdc64696bce22b3040300907b97319ae5f0fef7ca7caafd1"
+  },
+  "/ko/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "201078da7a9142717eea1570348aa2080fd6db8aa3ba5bb02c4168e05feaceb9"
+  },
+  "/ko/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "831d50ad00cebdde1512f215349babbc5881a0740092ccc7a2cb6bfbe47918df"
+  },
+  "/ko/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "ba7ad365046c1499d87b49fbb856b925e86fc916544d261dd65d55eff60aa5ec"
+  },
+  "/ko/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "c8d6ec87bb4c66bbae3acf0cdcc26b2645ed20dac269df9c1ddedbb7c3c9fa61"
+  },
+  "/ko/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "783b814a3acf7d0c9fd338639c795c6923113f05426f9f7d459cf251f2e42053"
+  },
+  "/ko/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "9540530fda8d49087664d7c58eeee70229a60a80173db74c916e537c01273a23"
+  },
+  "/ko/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "510c68b19c9636a70f4b3c14b09ac9b563da19d25caec3258ebe01aa29ea212d"
+  },
+  "/ko/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "0717c8002f5aaa1dc08bd16b09c869623ea7d664ab216a9f4665de03bbe4ab8a"
+  },
+  "/ko/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "a71ee71323c8a23e4b29bb1dee00bb9a4ff761f86678740f4ca9bd70061efe72"
+  },
+  "/ko/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "4b574bd1405c38dcd7ae8c64e28f0a22e6964f4d32840d5255f90fc1cd5369da"
+  },
+  "/ko/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "caaf706f9b6169abf1cc22a13fe2409b053fadc3e6edecdeff532472170db8cb"
+  },
+  "/ko/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "0c49f631155e0577a9eea4f8ad21bcb68eedd18b411e7c2983c36596c692fdb6"
+  },
+  "/ko/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "dabbf759ecfc8b121028208913d720850f5db034306bd8a087044e84d6d4caab"
+  },
+  "/ko/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "a975f6cac46908b03707c0f79e1e11a216331ce4839cd3916e9d73feacf02046"
+  },
+  "/ko/start": {
+    "date": "2026-12-21",
+    "sha256": "e3f57cb6fb84814694d07bcfd3e815455f0bba9d8513416c7b1e55b375a771b7"
+  },
+  "/ko/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "3e4c9235f8a10d1404083b3c1e78b08c2419bb4b44b307b69af8854f3c8d1df4"
+  },
+  "/ko/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "0fcf38b4174ae23f656a30660a9756f49d48f1039620ee3627659e755590d950"
+  },
+  "/ko/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "5e652798b719031f3ae585b0bf8ef8ad6ee78568c27d226958508513b17fe410"
+  },
+  "/ko/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "22ddb4144d991b3e44761b06aaf6c52ec91bfd51dc6701647e709db2d99783de"
+  },
+  "/ko/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "7ea3a1cb0963d4234bef6f23f5740528ebd4243183740ed96b2f7846ce4c74fa"
+  },
+  "/ko/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "484090e48d71bc974d8168fa66af2b33dbddf8d434e1e9db0ef838e6c4e307e4"
+  },
+  "/ko/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "f3b54c2cd4c09dd911228dc1a4d4ea729c3a7720d88e81302c485d9ae813d925"
+  },
+  "/ko/start/models": {
+    "date": "2026-12-21",
+    "sha256": "71680d70d068a7baeb909e7e9dd7469aabb7e5993d6c351b422f9dc6a34e0c87"
+  },
+  "/ko/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "ffc3f3dffcd9e2576ba26473e9e10b1724241b65cd34a0e6dfa6c2d34eda72a6"
+  },
+  "/ko/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "91ffd9488860ec516fc721cb1e93f486f8fb26166d0f22119ce59c8c1e0f163a"
+  },
+  "/ko/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "7d4e311d0a493c7f70e2e4059bd0c8abfd2b56da27bcc6ab845f8de5de15751d"
+  },
+  "/ko/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "b198946ba3d9a79c9cf1d9154b44cee7d888c08acef0030349642c6148c3310d"
+  },
+  "/ko/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "edf387aaa12cdf667a2cbaba98b588a11311795aa3fab14e4e5ddb0048f358ea"
+  },
+  "/ko/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "b6bbf735af37a8307afb9a2da5283ac95375f6f37885d9b300476364020b975b"
+  },
+  "/pt/api": {
+    "date": "2026-12-18",
+    "sha256": "da433c0bedd67d1b82c22412517b6afbca49a07f85209fd0ac2b4c77a9bc7004"
+  },
+  "/pt/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "2a3e76b03561eeb910253f5fe915ececf0edb44dac912baea70f8e2927d8059e"
+  },
+  "/pt/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "2d6ab591529403776b154dda85d4a6da3f51c123518c81e293111948dea3a810"
+  },
+  "/pt/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "4d71c740895c3e2a98ea029e4d93f65547472fc78a02102c440d7c3197a1b576"
+  },
+  "/pt/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "265a184e2009b6973c5492619b57a7df368b73bb625843421d7611402e9d155c"
+  },
+  "/pt/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "6d2cb72672b0e8d25372bdac97b930820ac209fa3538100bccf87cfe53981b40"
+  },
+  "/pt/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "bb64e7b0cbba91c8acf7cf1d4313fe46664f98f304a0ee78c9940f57a8071fa5"
+  },
+  "/pt/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "2c499ac16740dd39fe76e85da004bfc0167f4cc83eec4e85f5fd770c7bad5f30"
+  },
+  "/pt/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "5faa9fa6379ac058aeb96a8a4b112c1b524d65481170db1bd0b493f6e153e21b"
+  },
+  "/pt/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "a1d03919970533ed0cee8060dcecc842bb0d1df2fca717ef04103a1872e77def"
+  },
+  "/pt/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "277150898dc0163548f8358c77c3b2f1e02eab59dc51e74a937edfde023ab922"
+  },
+  "/pt/build": {
+    "date": "2026-12-18",
+    "sha256": "fd39968e0f744c98c17401f5964b41476e177ee2ee5814a13e0096561c654a3d"
+  },
+  "/pt/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "c24804056cb5e00ccfb1543dbbf8dec1bed78341ebf4c40592a7d2b244d34517"
+  },
+  "/pt/build/config": {
+    "date": "2026-12-18",
+    "sha256": "b45893f1a27bba9cf4a2db48c95e3b9ae276e8d6989b5f2ccbb7791501e3f8f6"
+  },
+  "/pt/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "3a17c1c023101c203a9703fe454d8f5b52114a288dfebba0a1fb19552650a181"
+  },
+  "/pt/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "c1625499fa8639130766b36ba0a2148a2000c51ec106cc5dd85158a496db1a76"
+  },
+  "/pt/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "757e883aa5e5e8cc57bca79d8a165592a58b8282149d3d5365172f7609de945c"
+  },
+  "/pt/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "c15f483021570a5496beb8e34994bb33a149db2e8a34da119b685fbf2ec55b07"
+  },
+  "/pt/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "64c769c35d83f5bfa74dac90bbab8bf79f8ee2ebbf4f6dff32432e41c8ed1e86"
+  },
+  "/pt/concepts": {
+    "date": "2026-12-18",
+    "sha256": "020e1cab180c4182301d7525d21bb8531bafdb4b63a847dcd96d934116df5e98"
+  },
+  "/pt/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "66279bdfb9de494ccb2d117e5a4ced75a74c1f8a8ee6bd5e78ace6d239bef0f2"
+  },
+  "/pt/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "8ac4ef5ed902faea705fb2331f92ecaa30f68ac9819b90868a0236ef779449c6"
+  },
+  "/pt/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "326c3a05de00e414b19e978121c80f8c0ee893905b32c2045cef424c3175fc45"
+  },
+  "/pt/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "f66140edd96e8e0af7f2d80f706f18d0b3675fd084cad83a8cca4bc4bcf6f803"
+  },
+  "/pt/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "5815b53e725a25f12fde559a13b904544df0bbf0f6c19da4ed526b59ea65c299"
+  },
+  "/pt/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "60a2bcd0924ecad3d4f062342c358cc2cff0a26b7f57b64b6b17b2e8c149ff41"
+  },
+  "/pt/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "728936c7059fce2a1cb701bf05807449b15f4b366f817d831512749faab872a1"
+  },
+  "/pt/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "f2bb407ab9a4d870b35dc4a9e3d394be33bc50b7cfc0d688f8e7723d1ad1c846"
+  },
+  "/pt/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "fb5bc21063dd0ecb2e41cc0f78cd62992f5275187cd91570d17b5f85f590f428"
+  },
+  "/pt/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "4e5d0adf1cb6d643e6e7a44cb30ffa494b44cbc37a46d79d50bfe718ac534dc8"
+  },
+  "/pt/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "265ceb81ebe2b4b123d0f1762212aeb6e31afb9c7a8515f82ad22a200131f53a"
+  },
+  "/pt/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "0368ac58418aaa979996baacc08b7e2f21167b16f16677421f5acc782bf14136"
+  },
+  "/pt/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "0d33b937aff356f43b38f3258b9584ef12bf3f1718149231d1379482ec485894"
+  },
+  "/pt/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "8d68211110dd1b1c2b8166f8376ad532cfed260d5dfe3a0a0fdbd6288a20ab43"
+  },
+  "/pt/examples": {
+    "date": "2026-12-18",
+    "sha256": "d87615c8775cd37c0705a2d50b5429ce3d641d77cb3e93a75d8840d6bfc00e6f"
+  },
+  "/pt/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "2063f0cb81922f9855973fe32a0660280bf21e03d0d5134888f5370066a78c83"
+  },
+  "/pt/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "a9fdca0f80a2eade1aef10e8f2dada599d374829b74772bfc740765aa56e1562"
+  },
+  "/pt/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "fe427af50e7b24901c35407e7c1afb682fbd71edd52904b44450c163e5f6f3e7"
+  },
+  "/pt/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "97f0263445462bac57cab6d55bc3dfcf5faabcf3614a0d15201741db809ff71e"
+  },
+  "/pt/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "2d21a8b2a4888764e2494295fbc71e09944faa3cccf2f9ff4997dc0f40ec1164"
+  },
+  "/pt/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "9bf131f3f0cabd8ce13216fb2fe93ad0b8170c44c25c4e1d4f58b7f212c8b36b"
+  },
+  "/pt/runtime": {
+    "date": "2026-12-18",
+    "sha256": "e24fdbaea4df491915779762aaaf3bca83809763fe1974f9f6452e8b66ffce5e"
+  },
+  "/pt/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "bf947ea1ef3948e4f35b7068f64b85a3cef5ed37e28bf0a26fdaa97cb2e5ff2c"
+  },
+  "/pt/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "9f666fe28aa5698d999bd686438f04c26f2f198da83ad1a02a253beb4f6a5a51"
+  },
+  "/pt/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "494f7ff0ae114a74394ff969e06bc634d02d15c8c468dbda7f874d2082feeea8"
+  },
+  "/pt/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "dbaf2ea429ea5adde74c0f686e2c89c5b0a39b6b5164c2f906ae76cc740e29d5"
+  },
+  "/pt/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "ff8211e26bd8dad4e0ae329b3708690dc7d9d97155e2853850262899d352f01d"
+  },
+  "/pt/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "089429541f7e6b0328f801f4c91d710ca5460b3c13e1d14a50641e6d1a279356"
+  },
+  "/pt/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "86a68cb049e798f5026ad787def3e2c9a09f125b9debac9b9ce4859e7ab29e43"
+  },
+  "/pt/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "d49c80ecc9a3c9eb4e9f6fb73da6d037c7674ad94a0712782e386c7cb1a77b02"
+  },
+  "/pt/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "e732499b8abbb0b5fc95b955e477401771d16fb9d02d6a85a59f158deb5daf5a"
+  },
+  "/pt/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "b44b3de26c04fc02b7b71b1b10222496c5a60727a56c886ad8490e3b2d42d583"
+  },
+  "/pt/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "3790d6f57eaea6bb42f5c3c71af88e15beedc18ddbb08091a48d1ef0e4f406d6"
+  },
+  "/pt/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "1e1d454f98acc5ae7b523e3723fb91daaae93454935b459f9d930617bb965f11"
+  },
+  "/pt/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "0717bea176b51dca8302d4414f560d99d6b971450f268f6efe57ff42bd2c8f4a"
+  },
+  "/pt/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "6433f278909388c95f2795e710154bd87b710d85cfc8b2ba2167ad68afc072f0"
+  },
+  "/pt/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "1bf3a725aeb2c31e4ad9e46be02206687535d7c27fd4c1129e9be50925c5f647"
+  },
+  "/pt/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "e4183ec31e11c133d1678f3b3ab292126f66717d6a4a3d40255d5df375eed12c"
+  },
+  "/pt/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "4e64323788228504da1182099f5ba763d9b2811304afb5c93768bc39c6159e85"
+  },
+  "/pt/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "4db8f337cbc86a622623228631e33a9bf74fb8734d76f8d96f05a2a4480c24dc"
+  },
+  "/pt/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "b34b7778c9b78200b645da52b480fa05f5e0d89657e72284cd1609c641158b99"
+  },
+  "/pt/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "3b117ba2c0785b1a1769caec6a72ceadecdde5f5a6643d8f0170ded5bce312c0"
+  },
+  "/pt/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "6db6afc07ed6dee8b9edc24681b75cf0ceeebf76e7047e1ac2cb71c34eda6886"
+  },
+  "/pt/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "b19d94c14a24c7d50ce76dfca84838ff585c3102e2d864f57cfa0f822a410e5d"
+  },
+  "/pt/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "6bc29873d034cb4f28251fd482da46fdd554fb224ec91ffda35c8b8e78997e13"
+  },
+  "/pt/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "ab4139f45965e89b7d5d3795e5632571893f85f8c5588676ef22ebe384414130"
+  },
+  "/pt/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "7e343b8b4d92d816f60b902d5836e250f6e811843d069d8298a7087d61d9c5c1"
+  },
+  "/pt/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "43270eacc9e58afe2b592fda959dfe7090b32bc74e242d47da1386b8c02e46c3"
+  },
+  "/pt/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "9b2a5800c196ec3d19cbfdf7e33199cbe2b26df34d4374723b11ee87f870f2c6"
+  },
+  "/pt/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "69bd1692e83ccad91992fe0f990c60db4d8dbb8f4cbc8c7d24c774444fa789fd"
+  },
+  "/pt/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "131dc840ee9f8a28112883d8ab56122fdc24bfb5298e91a79d85e62a1f3e2c28"
+  },
+  "/pt/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "448e55d30cfd713dcc59bc73b07efc5d4f8f7b952851f96ae9617dc013d656b4"
+  },
+  "/pt/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "0654f36dbb383e7592297a2ca1f85c5a2746ae586b72b3322735af51a56ab6c3"
+  },
+  "/pt/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "f656e3e64cfc576b7e234d21e44cf56501773db0250750a64c0ac1a48c6c5966"
+  },
+  "/pt/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "b4c0ef0f775d39e0312baab9dfd116ea011efc0fdb8086a0baeb780ddeace91c"
+  },
+  "/pt/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "422d0135edc963eba939b8920fefb0d772f8755707c339b3d708b93c66f3e8dd"
+  },
+  "/pt/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "4c2c6813485e3516fccc9105b87a967fa9a3fd3029260bb4abe0cb1b7849a433"
+  },
+  "/pt/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "45f1dfdf0b1cac05d7de977539d30489a4b73bf000693742d1b306c011cb9f1a"
+  },
+  "/pt/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "8f42a93cdeb98472b4294f2427a594d7abda8ee5093bdddaf3b153916c6bd8c6"
+  },
+  "/pt/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "b0fdc5a935d79bc360c14c4835d1e920dae5352198d0003d77da081c5e8d1faa"
+  },
+  "/pt/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "2a11b40a90d8ab8e8eb6e67da8191fa8a41490324f6bf1bfcfbd2a116f6c801c"
+  },
+  "/pt/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "26ea5819650578f7feef50e148bd025e31cfdcd0e5451a9d7d9bf6d0a74bb1f4"
+  },
+  "/pt/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "163429867c369ce3bb3648d603c3e194698c1f30d27b736c20a5f230d27d3db3"
+  },
+  "/pt/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "ae4a14e52badc60b5982eac9d9ffb2b5d76841bb3ab4bc407e58b0601c63e2e8"
+  },
+  "/pt/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "7ae6f4e53111120ee3a5888af8955fa76431be496f129d59e0dbba42bb9979fe"
+  },
+  "/pt/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "dd7d32eb257ed830703fd1fcbc763a9047bcf94151392465b03c829dc6dfc43a"
+  },
+  "/pt/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "94e257e2983336a595b030416e9284dc5c727b8f14301008ff0763e418f8072e"
+  },
+  "/pt/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "b869348d1bf0fd14c59a4de5d957e55ae3d121cf6edbeddca3d67351f1e5a406"
+  },
+  "/pt/start": {
+    "date": "2026-12-21",
+    "sha256": "5307f838f523c160f13f665cb1934ce64923eb904669c185ea0d7eed994d7c41"
+  },
+  "/pt/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "5ec5126519931a1cee0002b5737e786de53269c3f85ca2b9997093dea8429d51"
+  },
+  "/pt/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "21ce7508e19236d30d2f25ae033324045146539dbafe7ba451da901b9c421ed2"
+  },
+  "/pt/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "8520c87a1b8efdac26371b7ed98cb4f902f7ed970f40684ad9e853172c3dceed"
+  },
+  "/pt/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "872b992e48d23f730ecfab0a9a601e8dd41e84b656c135ed08d2b8c38cc1bceb"
+  },
+  "/pt/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "509179afe97c23124b515d9c849e55841ed0376e9c0ddd8a3952357c10d10def"
+  },
+  "/pt/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "3d25429aea1174f078d4cefb4a032a5b4f69519f3f8ed4665f3ae21283fdb725"
+  },
+  "/pt/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "60caebcff69b45ee286c3ec5ed02bfa2b09b680077553ab262acf97b4bdc2689"
+  },
+  "/pt/start/models": {
+    "date": "2026-12-21",
+    "sha256": "ab3184f6a4cfcc50f67117781e784b5dea3d372b1015e170b210674bda215fdd"
+  },
+  "/pt/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "875669eab584cbffcc83b61ac51f98ab4035384441d229f66c9dd553d0cf2bda"
+  },
+  "/pt/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "2e8b385c264c206380c36bc5268120c80fad3854e9571cbff028997d267cee6f"
+  },
+  "/pt/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "4638fe3e61acdde2b7d6d05438bcab5fc606b9cb47d5a38283641b82e6661f2f"
+  },
+  "/pt/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "c99aad9a1080b104cd13ca19e6f1420c7ff5148847cfa91e7d00797a74ae5624"
+  },
+  "/pt/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "188294eacd4a9967c325b706d923ce930bc9713ca80d245db71f26a66819459d"
+  },
+  "/pt/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "86fd7db4e418ff45f4d63a0db4918ce21a2e63db2f472a7ed63332aa7eea30f7"
+  },
+  "/ru/api": {
+    "date": "2026-12-18",
+    "sha256": "5295d97e078d65ee1d67a67b5dc1ab81c893924a2142000b277e8271312e771c"
+  },
+  "/ru/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "86e142d062b5c5fbff97964d46ffa247e6d17575502489e794801d5a686dc7ef"
+  },
+  "/ru/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "efc024163c0dffd5be06ffb74f30095fbcaf9635f44ecd19ed95b6f5acea116e"
+  },
+  "/ru/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "ce12f684991c93d254945b842316ff76642d970bdbfb09f2d73891b16063da36"
+  },
+  "/ru/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "008f1a53b284fbb7979b754a232ae812b41254893b909689abbc24c286f942f1"
+  },
+  "/ru/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "8a2cae71d4ca309de2821a2e9d7ed580a311a23dac4a03f502a7ee35538728ce"
+  },
+  "/ru/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "1b478d718feca122b543757177ec8b938b3eb19b43a00c4d696ea8756115b482"
+  },
+  "/ru/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "6107c17454d51ff9de86d7153351a2e342eba4823d5b1b5e305a077a96a88bf5"
+  },
+  "/ru/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "d27960dcd84858b1f5c443eb6e1ba493786e20a89553004803ccc880cbf00d0c"
+  },
+  "/ru/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "fc690a4e439882f3dd028b933c55122a2e7a232d416a6cba63aa51d046d05b49"
+  },
+  "/ru/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "49a4cac15915c7ace8cfd501ae338f34a919fbfac7d503e19cd6eadafb1d69b9"
+  },
+  "/ru/build": {
+    "date": "2026-12-18",
+    "sha256": "5981e51c0af6d16e50edc7f3b40759f7c94767a4f3796dd43744f96366c44f0e"
+  },
+  "/ru/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "f05f82a6e2562cc2e2d6ffc7ff830f51dc42b853186c935fc4c26d2d6b699752"
+  },
+  "/ru/build/config": {
+    "date": "2026-12-18",
+    "sha256": "340567d57e7b0705a3f65703e6f5c3a9cf2d2bfbf77b4bf0a04ce5a0eacd296d"
+  },
+  "/ru/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "3f50a376d9b823dabe0e0b08c2fae86b37fc739d89bbfdb74c804d4a6b953113"
+  },
+  "/ru/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "019e7df5c8d572c96b2d67ad89bcf9f1f7f44c5af75d828f0034d0da67ce155e"
+  },
+  "/ru/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "cc8bca91aaf6d0dbf57fbc217be37ef514cbdc42f2e7c244e23a9946de5d864d"
+  },
+  "/ru/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "e398bcb6e065b73b1005b6f26885cf32e37f50a7c48c7e662fddae481cbff4ed"
+  },
+  "/ru/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "d950578e166a2a2c6a29fce2de42aa143ccac91deb6c8de852dbf1f9ac6e592c"
+  },
+  "/ru/concepts": {
+    "date": "2026-12-18",
+    "sha256": "9cfecf989991fbfcf52383ecaf4d5a6c6f698ccb634a0abb391b42dfa7eac7c8"
+  },
+  "/ru/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "b8092a8c9af70adbdb0748655a1f4e60d3a98f86c6a4d67fa6d6ed2229a86543"
+  },
+  "/ru/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "7b8df32c00cf8e35f4c02bdc06b741302d1da99a04f87bda818640333f2395d7"
+  },
+  "/ru/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "a9ee7c589a61d1d29f156eaf683a89b0ca81f3463a274c5fe54121bf95ce0c9f"
+  },
+  "/ru/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "c317df60de2c28267fb3f8c47fcb89e5d8980d0dc939244cc7c8edab92bb6ec3"
+  },
+  "/ru/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "e95af689a6b690123ddab2e91591073ef99f2983fcadbea7cb815a7c2f23b757"
+  },
+  "/ru/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "3bc63b11dc8019ac6c901e58f411ab50ce425c16fc0226ffe8f103e94f19abae"
+  },
+  "/ru/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "64b9d142e1f165a7d3f75f25e38b9c6406740f399bc1756ca2036d86afaa9145"
+  },
+  "/ru/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "4845fa743d60493eb2c5b1dadb845b25d1e2c4ccc26d4ad1160975629814e836"
+  },
+  "/ru/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "bafb04292a510cb1a491576083dcfa194bfdb81fcef275c03ea26c644be91b95"
+  },
+  "/ru/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "08004c32b53931414e5ae7606f47c95c82dc954d4cdbe68191479bae876aee24"
+  },
+  "/ru/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "5218f57c5146d8e5631f5d688e6bab8d9dae856d2b3c6653de08333c1c027ec9"
+  },
+  "/ru/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "32be325e33600af20b8d00a8464b4422bc791df7756dd2d2431ad8e184493bb7"
+  },
+  "/ru/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "56cdac46eb262beaa34c3cda9e1f200838e08aa21372957ce0b0560a578df95e"
+  },
+  "/ru/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "de29f74e9b284f2f6bdbe8eec49c9a4a78fa0ce97cccbd7acac07ef1684fb24c"
+  },
+  "/ru/examples": {
+    "date": "2026-12-18",
+    "sha256": "193d62701267440855c4133ab3d844acee691648ffa0824bda7f7eaf1ada7e20"
+  },
+  "/ru/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "c5b020f6d872223dd7fddf52b9c8adcc7f2423a8c51e8651f5002aee1a71446f"
+  },
+  "/ru/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "74bc50cfa108e7ddb860dbdb507b90a21597ba4b0cb048788dda02f35cdeab79"
+  },
+  "/ru/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "023cc73b668fd236226a2f0c8593e2715d77f009ed45ef4682636d09add74321"
+  },
+  "/ru/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "4377614d144596041d0e29e06239ee5dbb95c1ca35aacf0f5339a11f2820be35"
+  },
+  "/ru/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "24692702dae79b4399b5ecae8018db24d51dcbaaefe213a1ba832bbe43e718d1"
+  },
+  "/ru/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "2fe1de7df99579d666855fcbc8dea0322a29da505fff7aa51fb8565c3e968a11"
+  },
+  "/ru/runtime": {
+    "date": "2026-12-18",
+    "sha256": "4c68ba9782197fbc2e9fcfffccff56ece80945bbc35f8188e27accb2ab2d0697"
+  },
+  "/ru/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "efa5e55d27d1b87c8d519ae492613ea1d463200615e94e70116fdc9704597c5f"
+  },
+  "/ru/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "16c10d7a22bc0224d3745e40cab542c43a77f44ea443f9c21ef8ff1181cdd633"
+  },
+  "/ru/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "3dc1224a61fb060f69dcd3927c16816596a5df354e3e58a600d997125fe32fac"
+  },
+  "/ru/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "9dbb2c03456e6c80f37d2389e358c54b632c793c95ff3499d8a45d0d8c52a6d8"
+  },
+  "/ru/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "2bfa99103192b2f8a3082ed039c8f8009200673b553808e3a596efed43344ea4"
+  },
+  "/ru/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "2013195e2f1f00a5893370fa991215a4ec5fe1602b518681b23197a21092d18a"
+  },
+  "/ru/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "843e48fc374697796ac198303b8bde0a03cc68df08591e1e87112b03d8a6a38d"
+  },
+  "/ru/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "03eeb5227f41cae05887ce84839a22dc1a78ce71a2aa681ef7a061844e9a0a26"
+  },
+  "/ru/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "36e9ca61ad752f64529e59c9b5c4db08581ad5a6a8fb3bf8c3dedccde8cee0bf"
+  },
+  "/ru/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "e0b15d4a15c57f0ce0d7c85c19cc30410d3311d73a6d545099b2382f207b34f8"
+  },
+  "/ru/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "aa250c58b51bb26837c3b66be864582f7d011d605ef82b83309006b59167a730"
+  },
+  "/ru/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "de57cc6d1a9a1bab13aec9661f7db03fc09b870913cdd236c9dd8a673baee325"
+  },
+  "/ru/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "95f1a4b75476587c2c21182e2b0cbf73a61d1df1bed4e075b0dca0f5ce55795c"
+  },
+  "/ru/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "9cd91a3a1d29f7f93ecfe590dbfe08564d3528eac940bfa8d6dcc981611fcba3"
+  },
+  "/ru/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "d98263aa20cb82ae5956d4e0228ae04930760591b006062722e1aa5697fc9ea1"
+  },
+  "/ru/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "6b166cb22fc599a5cdad035e93e1e1b0d29b0b5762c208b4ff90a21909d9577f"
+  },
+  "/ru/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "63fb65527380a84efe5b5c73e51cdcf1b01b84ea83d22abfbb46f351ce4b9036"
+  },
+  "/ru/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "c35f652ba78c750e5f46ba0b67737fd17ada7ae7a2673ddd4944c2857dfb4bdc"
+  },
+  "/ru/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "d9462a8c5f57fd8d268920171b281d83596f8fb03765fa5e8a03474cf5f6ef81"
+  },
+  "/ru/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "d360694cd6449476ad9790f7dfcb54428332ca1c2fffd8de7e0b8954916382c3"
+  },
+  "/ru/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "273565c2e793751ffe483ea15c646b00dd35d2004374317b0825f24b93596111"
+  },
+  "/ru/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "19a13bc11896016d76bc27df3311d19662ea1795f845a41ca13399a196951cf1"
+  },
+  "/ru/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "c23d73856be1418236cf97dd47b6b286a6eb0dc23ac296668458967722119a06"
+  },
+  "/ru/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "2b64c6bc7f2b1235db2f144c745ee3dfaeef099fe41a14bed407e01433ed8e76"
+  },
+  "/ru/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "202d57d26e1032a409ef6a690614ba9cbffb2b76f1409c3d881493eb7aeab869"
+  },
+  "/ru/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "17577854781f1f1838372ea99dddadd8fb6cd4af9d4035d53fd60f01e0665c83"
+  },
+  "/ru/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "2908b021e34624c1ca86c058d0f749c816739686f71e03d76f7b60830bfbe3a9"
+  },
+  "/ru/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "9cb36718e0247b628ebef4a8c1192726764b09b0932ef7b8d5e226e4813e03a1"
+  },
+  "/ru/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "c8fdcfc230de40959591e47e40fec36a7e2df40285f9063c2e46db31d2141335"
+  },
+  "/ru/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "93bae0107a4eee711f42bafdace49eeeb732fd907e48093a06b5e068baad8350"
+  },
+  "/ru/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "3616af74b67f6e45880ade3db1373d7168028663bb6998c8be1ea4a0395f386c"
+  },
+  "/ru/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "1ee631b5fccd4b853b76fe93e7aaee2e5627a268a92879b14af4a78feb924718"
+  },
+  "/ru/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "f5a4bc712a7df871d3ac08169bb710968dc2b27a9c3207c51c61e0f195b8df22"
+  },
+  "/ru/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "cbcd7a8e11dc28eb6b17ae51c97b48283b190153b9dd86b0c34a03bbece020a8"
+  },
+  "/ru/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "b201136ddf53eacbc74306ad85594491b178226fe3dfe4725fc1542d09eda3c7"
+  },
+  "/ru/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "dd341cc662e1561b546867b2634487618c7fe671ea98a5a92711ae9db0cfa82a"
+  },
+  "/ru/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "2af7f4de1ec36ffc03dc78e1793923a8ad4c6d1f720da9f266a341ccb06ad4c7"
+  },
+  "/ru/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "68d8c6f15c1bd5b5c767b789b6e613791bad64d68d072977f2d4a08df88e3cfe"
+  },
+  "/ru/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "39c2f283a7b1239abb06e3dd309840091aa50b9bc40f38d53356fe6afc540af4"
+  },
+  "/ru/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "718b3f842340370b0682de3db86d3c794a7c389f65b48d1abe36b0cc94e17f8e"
+  },
+  "/ru/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "456e043929b49c798959da0d6a1b7b3de14f67a121535cd593267c98b6e00d0f"
+  },
+  "/ru/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "1cbd50a8f36423f30eef41e8719dae6670cac82cd05b8b85448312c1fb4fb20e"
+  },
+  "/ru/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "a5d312a419ad800a7cda51ed5958247109b0d1aaaccac41494a2bf4614e74c68"
+  },
+  "/ru/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "64bb95f95b1c30c251968efdd102814fa7a0e0c14fcb3ab7322177d3ff51b0c3"
+  },
+  "/ru/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "8be74d6a7bc3dda54ff1d29845df0683f27c6ae3fdac1428b0e4d58fe1de31c8"
+  },
+  "/ru/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "6b3af57201aac5ae70829775f5baebe9a74c1c0c2af92137717a768ce7ec0b2a"
+  },
+  "/ru/start": {
+    "date": "2026-12-21",
+    "sha256": "8dd479dfd639a0d12bbaa2dc1d07a46035374f8816e4e5e7936c12e9018dff21"
+  },
+  "/ru/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "625958679fb30e41e8a101647de2164653a313511730f869c342592489f9c96f"
+  },
+  "/ru/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "db61c1766d8c3ce93ebc69e6e93c2ae8f4fb389bc07f2496398d0fdceef34b2c"
+  },
+  "/ru/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "f417bf0a54c167163aedcd406afeaf6c07f59b7544535a14b8731e515ee3fc2b"
+  },
+  "/ru/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "34fe9dee0dbdf7363031c3deeda699098e20e341c74dfc435526f199898a3fde"
+  },
+  "/ru/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "ef949ab4d66514430e3874b42513744a6868fc4d63b922750389524323b37980"
+  },
+  "/ru/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "74e757cdb40060e9435ba8c6efdc0bcdb75665c71e60361c337619f96225a686"
+  },
+  "/ru/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "2fe322f4d76c2a384cb7343f6beb626a4b6ad28870d508be2f7730c2894302d0"
+  },
+  "/ru/start/models": {
+    "date": "2026-12-21",
+    "sha256": "c70fae5603d0d27057c45947391696c298281a4ad87d25f80935ac4a03a317e3"
+  },
+  "/ru/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "db801f9e4c6e56fb0a347107c042fb183540dd3f1599df54d51a4f9c333471d3"
+  },
+  "/ru/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "b0481d20e17e0e7ba233a05df9d9a6533a01ac8f91c7ffc44496ebe2321aa16c"
+  },
+  "/ru/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "90b86e1f1ea5b158c77454be1b4c323c6f8fc950979a11a460445c39362ccc28"
+  },
+  "/ru/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "4f5703c21683a288fcb5054b0fb8c889cbc2c0752b79659ab6db2601ab537313"
+  },
+  "/ru/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "a4ea072eaa60940d639854d21de3d15fd2232b530201de61136cb6ff7fdb97e6"
+  },
+  "/ru/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "3a1a25ff3481da9ae94cdbba1acf9bf97e4d35ead0f226dbd5d361d0bbf6eb07"
+  },
+  "/runtime": {
+    "date": "2026-12-18",
+    "sha256": "817c0a40570281e62bf72fd121d83c37e09f0ff6b07d8d23751579d2501c2c04"
+  },
+  "/runtime/approval": {
+    "date": "2026-12-04",
+    "sha256": "66dfc8a0b224f428e45e34d2232a6b774d09c25b325c4ab76a4706f3ca660868"
+  },
+  "/runtime/client-modules": {
+    "date": "2026-12-04",
+    "sha256": "b718f8d54a40dfd45f3478066465a93e1d7798ec9aa89e380758d33563cea8b1"
+  },
+  "/runtime/client-resources": {
+    "date": "2026-12-04",
+    "sha256": "c4d8af67bbc17d851c60c9c608e3b1d0ec9b75a2248f855a7dcc438fe782edde"
+  },
+  "/runtime/commands": {
+    "date": "2026-12-04",
+    "sha256": "7a8b3749e305fa2c5f041389e202f4aca5936589bd333a34d9e38660d9f1f830"
+  },
+  "/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "65c8d9b6c8b40c7439b13dfb18b9c207f0ce9bce08499d22f5a1093dec7949c4"
+  },
+  "/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "110b823cbe45c20cad135aa6bf50eab315ce3d0637b6a9cf2564ac3f46cdd8d8"
+  },
+  "/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "1a010d20df9b667f1f954ad8a09e097fbc07651e6f68dc2c4a6b2fb16afce157"
+  },
+  "/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "06ed3927df85d406b78dd37e994907fae7f1ec45c849ad64780f3081e0034a5a"
+  },
+  "/runtime/credentials": {
+    "date": "2026-12-04",
+    "sha256": "7882e857c4a272fb4757f95c14963e31d82c2a3c82e074d6bd5de05d63491ba1"
+  },
+  "/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "e46a9b5c4397830b8f0a003d8eb0775d7fa91f143fe357094c4b7404877fab5e"
+  },
+  "/runtime/goal": {
+    "date": "2026-12-04",
+    "sha256": "2b25be5cf9c6eb9644880b20a7a33a548b94d5f8f9846d8c3d53869a2302638f"
+  },
+  "/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "b017d00366d54ec158858e74f2711bde4aacd0b5fc8a3ba5f2ca9645a3696c20"
+  },
+  "/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "f7e02227274fba916127adb9cd01722beeaac63382dae1ff3bbc3cbc9db21802"
+  },
+  "/runtime/lsp": {
+    "date": "2026-12-04",
+    "sha256": "0abd2919013a67289c0087a044e350257eaee81a64ee4c73cf87c212895868d0"
+  },
+  "/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "1a7d57aa50d8e2f149823bcd35f40bfb11b6c0680da9706571e843df40f42e87"
+  },
+  "/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "d20812f85f571adf5033944703e10b2f2160fc08773ed7e7bbe37fbcf85472d3"
+  },
+  "/runtime/plan": {
+    "date": "2026-12-04",
+    "sha256": "4160351340285f8b962359972e72fa98111446154c77938c7a3ed7b6ffdbce49"
+  },
+  "/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "377c5e26619ee6908146152f3d8bc3e8cbf6ab478d566f88b5b6380f8f49c8cd"
+  },
+  "/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "4900b8b2b9331be5e162589726ed3208d8af702de672f1eea0511eade1ea4a46"
+  },
+  "/runtime/schedule": {
+    "date": "2026-12-04",
+    "sha256": "6b0d52cb3f1b1d513b43f18475c504a98d8aa105c73ba0e9218ec1ed1465fd69"
+  },
+  "/runtime/scope": {
+    "date": "2026-12-04",
+    "sha256": "060ba26f936f58fa66990658d1bc2966608b628bdaa626aba576278c492265fe"
+  },
+  "/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "29f1f24fe1ff116b767e471783607e5bfd857d042ab5a31960606690d6328e0a"
+  },
+  "/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "fe9d46e4dc1e339d15d768e5c4965cc3b3b20e0978ef2d6a75cc983d05c86add"
+  },
+  "/runtime/session-query": {
+    "date": "2026-12-04",
+    "sha256": "222d41da28b7932eed710c079a16b87107d25c77e9d1aade245b7320ab5e0ff9"
+  },
+  "/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "4a21cf9c22d0b1f71d92cd39a022fcddec00ceba828ffa8ca89abbe43dc54446"
+  },
+  "/runtime/session-telemetry": {
+    "date": "2026-12-04",
+    "sha256": "83d89e4f08afd6f9cdedbc71721bad26bd36229446bb86e61f69a8903b30c957"
+  },
+  "/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "04aa48af2810a75b93a10b834f2370968370ae02abe84f0f0c56f859e9885da4"
+  },
+  "/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "f982387e67cf9a73f6bbc39d0fe0c68ba5c0da09c545d36617c30640cdcdf95d"
+  },
+  "/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "4e16f754ddb2a58f38784e7a9decfbc6963f738d740f2e8f280faf0a603cea9c"
+  },
+  "/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "52be1a4de87ae60ff0aa97ea7a7812bda2a143a0e1bc44ab2f9e4524bae2eb97"
+  },
+  "/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "f8496ee8bc4be3fde5a97ab9a59c9e2ed24819df307d619be743ded7b18baed8"
+  },
+  "/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "0e2d6200c184f818c17c66a84330cfa6c701d29bfa4b8a24791b515d1cf0f758"
+  },
+  "/runtime/spill": {
+    "date": "2026-12-04",
+    "sha256": "a4fb2579f9a9e901111a39a1e25c789e373ee60713d68abb37bfcf59b4491a60"
+  },
+  "/runtime/storage": {
+    "date": "2026-12-04",
+    "sha256": "b7c1be6e4bb1ab0578516aaca9625faef387b25c495d31a5cbb9f5d3b4c2590a"
+  },
+  "/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "fa2a946cfb7b045e1732e46b6359c907a9f791e7613c7f11269d26d61057cbbc"
+  },
+  "/runtime/subprocess": {
+    "date": "2026-12-04",
+    "sha256": "64674a52f4a968442f05c9d789b5d8d466b91c4870e140ab141d3c49f6129163"
+  },
+  "/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "c8fdbaf8ec36f94fb020df29223d8fd1f3ca2d49f7601344923a7b70518aa529"
+  },
+  "/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "e79787575c7402e09b6295181eefa66deb399102d8526247af80bc8e3c4b2b19"
+  },
+  "/runtime/token-meter": {
+    "date": "2026-12-04",
+    "sha256": "678f3701059ea07890b5a82caf4bdd33a67e077ff009a1c8c9ff5c092623ab8b"
+  },
+  "/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "3d1ab86db52863e96a787b0bab5a576ff7362e2155f8ff3040ac31434c945163"
+  },
+  "/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "dd0cc5fd50f1fda25601360c0df1f00cb5ab33bd907b3194439530e0e8d292f4"
+  },
+  "/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "4648f39488e40a1f497cbe816ee1e8f75cf09be2b34071f6c921858c8865fe9f"
+  },
+  "/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "cd6139bd3e40e499b986ce9c0d66a0b52a5689257408fce4d50c7bed688265a4"
+  },
+  "/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "b9fcd72677df938898cdb6d22505b26fcae5eaa40cf632c86a18a65e67c1f3b7"
+  },
+  "/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "bf09bcbafee42ee6bb6827b12c83a898af33c2f25f9fe253d4a7f2b051df9da0"
+  },
+  "/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "45977c7a2c91fac6d9d8c2e2ae9ba1b02c42f24d50fa66de96317e61bdf6e5bf"
+  },
+  "/start": {
+    "date": "2026-12-21",
+    "sha256": "a47545af8cc785b32a6086bc98fdcd160160970783e2ec63ae6f2e93884a699c"
+  },
+  "/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "25d83fef044e6ccee5d0547fee32b04ae5c979359563e079991811a8fdf84c2b"
+  },
+  "/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "bd29bfc930d54b9e5a44bc9dbb426b4358fa7a20804543cd87b61923949ee846"
+  },
+  "/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "1c6be015784e6741c1e7c799c3f7ced8e0b38d1768a2e6420be037a778499198"
+  },
+  "/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "33ad9ea715aa3c6cb94edbb479ced5e1474703fa1c652676e0271b6b21296d24"
+  },
+  "/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-04",
+    "sha256": "6921cdcbb05a99d6841f8edcccc003e82d2ec4212b9073d49227e027965a1170"
+  },
+  "/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "155ea354b5665a768c9314d53718f41ebd55e339700a6e2a0bfc31452d3e462a"
+  },
+  "/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "540cd09725b512515d12a2f459c507d599070b9ae5fb0b78c0ba8d59e922bab9"
+  },
+  "/start/models": {
+    "date": "2026-12-21",
+    "sha256": "47ecbdd58369179947565d8a06c27986fcf0209268cc33fda60466d113fbae2b"
+  },
+  "/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "4ac109c8741953966c92e48a7366a7fd6b375bede3afb58c1a5ce6e8fa91b615"
+  },
+  "/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "5f5bf00c788513258117078a995e45f7d55903a69b3d329dd0f7a5a35b184636"
+  },
+  "/start/public-deployments": {
+    "date": "2026-12-04",
+    "sha256": "c8a240edd889886e1c356f1c225a9f293dc5dd6dbe07fb8e806f6ca13775d008"
+  },
+  "/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "09ef16c95990404d19359766cffce66b9c0c4e78c37becd37176e65ced8f6af0"
+  },
+  "/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "f7c99a3d574177181f60ecbc0c5922d0c93b3c7a75e50a55c5d1bb34161ed2a9"
+  },
+  "/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "64516fcbdf122d2d68640f4295f56615b90e844fa1865dc5b699529632c1fe78"
+  },
+  "/tr/api": {
+    "date": "2026-12-18",
+    "sha256": "9206d61a9b3e7419429ac64cea81424877b3f2be2ace3c92b8ed1fd70abb09a0"
+  },
+  "/tr/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "98c01d81ad12cdfcd78200d5109ad9ce60becbc3dec4fe25d8c7e3bafbddc7a2"
+  },
+  "/tr/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "6b96a81ce1dc941f8ee23cbd60f32d2a011ac94b62c7ecbcc99b0ce31f3da268"
+  },
+  "/tr/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "9c58a89397e08b0e0d69a26ceffc8da082c30349dbcd362ac91f52e1918d29c1"
+  },
+  "/tr/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "41b639a7e46f42486b24779242e4915fc0821940f140cfb58b5617ab0cbbb0de"
+  },
+  "/tr/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "fb3c711fcb6fb5012fb761575ac223c6d14f133269e875d5df7f855dd3d62396"
+  },
+  "/tr/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "f29d6d01cb795b0b4c8db62841bff0982ba087490c17cb943c0fbbac99b8ac46"
+  },
+  "/tr/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "bc994f20c74887a31205273794759834bd1cc157c64390c49a5c66f8198c0ae7"
+  },
+  "/tr/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "8df7ee4e188fb2533dab28126abd4e82acf7a8f198b090b2e8109ed07cfa5905"
+  },
+  "/tr/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "f0ccb8343013b511eff87e7108e29f42e34bf9ee97adc1047c08a925d93e5d61"
+  },
+  "/tr/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "42c531cbf628c4dbe85cbf9fcd174c2954907f67e610d32f2f90ddf76c0406ad"
+  },
+  "/tr/build": {
+    "date": "2026-12-18",
+    "sha256": "bb22214760abc95b19cf4c9bf2399fe6c82cecc6f98603c856f196996d5b4239"
+  },
+  "/tr/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "db514a54cbe4da90993bced3da70c6cc9cbeafd9f3a72683b25ee8171fba62ff"
+  },
+  "/tr/build/config": {
+    "date": "2026-12-18",
+    "sha256": "02ff834c1f4acc687b5af6711a1e4a0bb44480d7a70f4e030f6485856e78fa8c"
+  },
+  "/tr/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "7b67d8b1a0a830a592ec249a0b27808a47274c250eca67f22558e16b34a9c103"
+  },
+  "/tr/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "b5540364edf70e171eae8c55383ca4529d8ec855a9e77f0c5268144327e2c16f"
+  },
+  "/tr/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "107439f824a2148ad38da8bc32f74b68944666459dfb82f10fcbfd914a5890f3"
+  },
+  "/tr/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "fc5fccf8a76e66a326b0d3205e5b29bee165ee63395ff646f8e6e3e861029fd4"
+  },
+  "/tr/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "5e682a392329f1b43c2a84e60a911afd3c768e1bb49d2a3c8454e93c09e0834a"
+  },
+  "/tr/concepts": {
+    "date": "2026-12-18",
+    "sha256": "172d8c343bcc5ed278410368361f25af747c19eb275936093608c4efdb90f472"
+  },
+  "/tr/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "290df92b3aa070ceacfbc843ae036b58a0fc6577584db27f13adc49dc89a3402"
+  },
+  "/tr/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "e1622ab6673ef9c108258fe1df52fdd0cdf82003aee2563e5c7d362a0f397657"
+  },
+  "/tr/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "dc1ba3a0ee8c291a2340b62116679262a4ee7807b355cbf24428525f573e47a8"
+  },
+  "/tr/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "8923cfbdeaf93252e377dae620ba5e43083d6e76eb77bd527021216a0e8836af"
+  },
+  "/tr/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "88ff514eae27cf6757a35abf609139ad127fb4bf57341919297e54df4ed4799f"
+  },
+  "/tr/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "ca8c773227d59845800a57dcccbb25d917373526710af84e43962649c15db409"
+  },
+  "/tr/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "c662742a521bda2382c81d346dc9d958426ab6eff180dfdd6429590da9fe22ff"
+  },
+  "/tr/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "ce6df3d9dd40799f55d48180098949f03cfae227aa2952e2c04b707f02996113"
+  },
+  "/tr/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "35854401fc241f91aaa4e6af6665c71a59d1b7b38a802dafce593062ded38a07"
+  },
+  "/tr/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "a318a1d3cbc3dd14ec930fc38bad57c4d249b5416e0971c599ec537b50a6e2e9"
+  },
+  "/tr/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "311a7546dc41c3e1942a31009debe58e830a846d03b90829aac574e977640eab"
+  },
+  "/tr/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "c87bcd592f5ed3cd3df873f2958c2c6fe4d350b223317407fded575b777743a2"
+  },
+  "/tr/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "16f2cc5c0a420acb3a855a16e731b06fe4e39850f17c4e4c3aa5181314d75100"
+  },
+  "/tr/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "271e046c717ea5da938b496c3ca198b88752e90dce59f64704827c5345ff6022"
+  },
+  "/tr/examples": {
+    "date": "2026-12-18",
+    "sha256": "b4fe422f1f0299569c80e23d6efe990a42ad491629145398b7c51acfda903016"
+  },
+  "/tr/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "2461c0b7098eaee4647e0c3c5a019c2ed1018c9074b2ad896969221aac65413b"
+  },
+  "/tr/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "fde99993d8a2e50b818fe130fa64e6190405e8c3e76c5a3caaeb715e284e8e3c"
+  },
+  "/tr/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "324dc06b6ac3a10162dce20bd9c45522f2dd170471b9b6bba56003a99a58d9aa"
+  },
+  "/tr/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "6ff5069c8b78df459908df119191c090d2132f79ba916bd5872c801a21bc222f"
+  },
+  "/tr/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "64e52065e89c0005c20a4e001a95a813d945c23f5cea4ca4d45b9901497b4143"
+  },
+  "/tr/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "f579e116ca17081d36a7dfa977fd39547f5208ff502efe804fd5fe615b5d24e1"
+  },
+  "/tr/runtime": {
+    "date": "2026-12-18",
+    "sha256": "0454ca5ebfbd8abee129b7c9ca3bd9e97cfcdc2477b88499af8f9825ac493d4d"
+  },
+  "/tr/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "ba1b40e727c4054de9340f7d89643e5a2978f34a37cba69bde07911c97faefe7"
+  },
+  "/tr/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "b9a0480a19855e7483d48346053c2c6b9363251f09a4fefbfe8b2a36a1130a32"
+  },
+  "/tr/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "be8094d19c55f390fafe41efe2e368123307422e6a08679fbfab62d6eda7158c"
+  },
+  "/tr/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "e53e68de295f2e7d3bc976ae879ebe0d03065556a86cc972cf7037820a2bd49e"
+  },
+  "/tr/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "502716174c61a050f84a37cf8a9c96a8229b205740c370c2003068d95a01d065"
+  },
+  "/tr/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "dbeaefda3b0c0fd35cfec8a280ec99a1639a8e243932e82d5fbc0b52248451e5"
+  },
+  "/tr/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "1dc76e3034049c48c57e2c2bb25049a6e5539994d4121a36811d15b63324ddf9"
+  },
+  "/tr/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "417a81c07dee73bf3aaab97a9eb213e8fd4e5ea86bfde165d20fdbcc77e6688a"
+  },
+  "/tr/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "2da7b7458655f3ea271717f9fd80f86f34954f7ccba219a063d7ec88463f4da3"
+  },
+  "/tr/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "05aa0e07ec7c1bde761d91018b8a37e224fe0b4c16d128142b131cb65df5172e"
+  },
+  "/tr/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "693112bf2c571cd6ced9adc6d32465af4ac59347106581bf7d2bae5141f2335a"
+  },
+  "/tr/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "0b5a8857c2f072328ff4cc7f4fe5f27d20739b5017869d2d8c0f9cc8a04d3a5b"
+  },
+  "/tr/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "5298f241c29475687420b60a1df265837b7ecf72cb27adde3168a37184a5bc26"
+  },
+  "/tr/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "6eef2e410ab39d356c6e9350b1778a85b1a831c32defd9a037ddb6a9840c33bb"
+  },
+  "/tr/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "cf280a9fcde2e01f1c744b2ade3cc2690815dd1e65785150e890dba421bd9d01"
+  },
+  "/tr/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "df3bd210a482418fc3761ac0c320e327eae5bdd49db6cdbab73b989958359a66"
+  },
+  "/tr/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "29657784f9d6c1d31eb8ce74a5922385d848b6713f105c597bfcb8c616b733c8"
+  },
+  "/tr/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "9590afe091c7277f13d4024445509882a63567df2021da2e7f670475d280a259"
+  },
+  "/tr/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "2193bed6fb59d202abf29ed3464e7ebe0e1595ae4ae359f6adaf1d1dceeaac43"
+  },
+  "/tr/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "6cb1409d20e2ac27adb4ab1e88d95dd6206f4ce58c774106805680c1c0c27113"
+  },
+  "/tr/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "3b624d5dc3edf4bf6e9ad6b22767565e83af7b99e92f9fab9bb4669146b607b0"
+  },
+  "/tr/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "07755d50c966c61bab447edb7f5fdb1b5cae297797b8438be72a4a309289f786"
+  },
+  "/tr/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "477ae922c7b017277e265fe6d3e1f5db0bdb6dddcf456aaef3c69f103df9b51a"
+  },
+  "/tr/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "bb04fefdf4fa9dad4f29313fa01fd816197813cfbd900f0fbc925c0a0145cf61"
+  },
+  "/tr/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "1f9b27a38ab575af492af357baca173a860d84f16e59e70c11b9e2dbb8cecd96"
+  },
+  "/tr/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "b091a24a98458cdb07edcd8a04a723bdaae82b68e6df0a534fe82c3080ecd5d9"
+  },
+  "/tr/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "224bb36edc0157547febec08b6df74be973d326a253e4276e9ff1ba9cc9d27ce"
+  },
+  "/tr/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "122fca42745d9ceb613ad1442eb4931b9fefa34f629c98b3cf2f120d51cfe247"
+  },
+  "/tr/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "4595636336da42d36ee8b4fbb41cce1e6b26aa8e479eb9b1277b297d4575f205"
+  },
+  "/tr/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "9dca89d2aa2540043c6cd63edd416de206627f6fe7bd3ecf83a6bb49eb9e0558"
+  },
+  "/tr/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "830b5c68532d28fdc59437a1abd510e429d46810725e7e3a44091ec5575d2fd6"
+  },
+  "/tr/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "e89155ad040e889be4a840c4c4ae290ca353841362d1fd693197b9a0c41fc54e"
+  },
+  "/tr/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "3c274094e44931688b9ec59166b0cdbc86db4bce0cb963677dc71276493d873a"
+  },
+  "/tr/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "65973efb157368a27b31e8ac05cdf1bca40a060c4ed1f1d6dd3466ae5755e160"
+  },
+  "/tr/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "d358d1ee9501c5d25e1e38bf561835ee46616ef3552d04550883ef9a94b4a85f"
+  },
+  "/tr/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "22535f3a8a8a179fa9c58c4fd2f3c85cb5010d64fcdd34d6ef95fa5ffdde77f1"
+  },
+  "/tr/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "cc0f8bc36936d5f9fa3f0ec413742eb8edd2e1c70aacd3b6b40e35186bcd47b5"
+  },
+  "/tr/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "0f5070b4925a98711f74a99723efe9ee691da226c83dd7b4d774135d7189ba82"
+  },
+  "/tr/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "f3afe8739543c0272f76bbc46317d8b1be810581d31a83542d01685f11ae352e"
+  },
+  "/tr/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "1aa4d68b9a5c98a9b049a2114a8b9d52e3e0275e792bc2e64f8be5d2e6924bbc"
+  },
+  "/tr/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "408e59d0aba20f44432348b1d252272c84bb88d543772f3ac9708bcfb77375c2"
+  },
+  "/tr/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "857fd7756ebb80626356688cf37bb0bc04428abfdf18a422aa1798fdea60c323"
+  },
+  "/tr/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "f792b71657c8462962e7b7b0373f95881414bbdf7c53de0617d29cd023c5f458"
+  },
+  "/tr/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "a0e08893d25c202dcac7e4b3bdf1ef452cc241b809a1bf61b58f1b51bb8ef693"
+  },
+  "/tr/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "a4c701d7ff7693c96ec0495c8eb5a99e33fd61f1dbbb742fc2a3efff4badff91"
+  },
+  "/tr/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "9e82fd2546cf7daa7adbfdc1b1010879b888b5c5e8700018391bb2bc2bf21355"
+  },
+  "/tr/start": {
+    "date": "2026-12-21",
+    "sha256": "82f878476febc2052f54091205d2bff6b7021d05b2ae9f870d0a7e77e36b1691"
+  },
+  "/tr/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "9c3134ffef5a08a5fe71152841032d735bc39eecd412d09047ccf9bbd6a64c4a"
+  },
+  "/tr/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "b8ed4f6777f5db811fda7b72df79a6bb9eee22a1c723ed3326016d486101d8fe"
+  },
+  "/tr/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "51915354539055c93a35e14a40d7b59c129c86fde5e0d09d1e5f0cb8e8f86845"
+  },
+  "/tr/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "c531d6be47dbc8c4c5ee196de76a1f0f352924e430fcdc98369262ba78504576"
+  },
+  "/tr/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "5a56f8ecc477ac2b27ac2b1966af02a74c56ad3d28209f08281c92a4bccee068"
+  },
+  "/tr/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "781f09b367b563dd419c99f2038845458e98a2795c4d640f404f255c316d9996"
+  },
+  "/tr/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "99eaaed422e7591efc411b851964785989597e961198c644a0ab49aedc513a1e"
+  },
+  "/tr/start/models": {
+    "date": "2026-12-21",
+    "sha256": "502742e25c2eb32c9634057c5409e0c75df5d4f5a2d6148c1aca670501943411"
+  },
+  "/tr/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "e6022277a1f9c16e3a0e498adfd67e5825d5db97aeef66a83644ad385c77ffff"
+  },
+  "/tr/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "8c0405a4fb0dd9f02e96eea5ca43ba2ed45ee51b3c97ab50551a9b5542756ee0"
+  },
+  "/tr/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "d566fc1ea121721a7bf1ff1a14c8684fb6a166d47c445252b1d7ff1e9c202b4d"
+  },
+  "/tr/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "72a8a2027602ca7ae96940825e5c8bc479137512aad80feecb620ef582e84f1b"
+  },
+  "/tr/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "deb44c8024887ad226a5ee61c99a3eec86671239ceb37bb029eb1c3cb2d6465c"
+  },
+  "/tr/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "6c6add4383c32286560bc2555af63ad793cdc6bebc84fcc766d5416d918e9327"
+  },
+  "/vi/api": {
+    "date": "2026-12-18",
+    "sha256": "b3e6d996be95aa02a8cebf6d29f5066455c734986b608b1707a5d512e8be71bf"
+  },
+  "/vi/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "275fd74b9f8846f4b7e088dbd643885fdd5a0651d4876782853ce43e0a658020"
+  },
+  "/vi/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "e331c9390ff0221d6d93d87b3728405f28d68d72b3808c07c0975fa173ce0d5b"
+  },
+  "/vi/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "0b98a9e7d8e27de81fea744481818768d09e3aa15036cd1f7cf0b352aa2c15e3"
+  },
+  "/vi/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "758567194090f672869a6afb284841b8a16864f7f9555e61a7906b69119fe5d4"
+  },
+  "/vi/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "fe4175d65dc6fe797144eeee47a7c8df26258880b28023eaca1a9d2eaa96bb16"
+  },
+  "/vi/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "751e3790f93d02f447976716d8d1fe79ebffd21a826ef826173f1f16a0a3eab0"
+  },
+  "/vi/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "4c1ccfd94c4d13dfabdbf75f5cd16ae8e30bda5ef166b2742c43132acb53391d"
+  },
+  "/vi/api/cordis/inherited": {
+    "date": "2026-12-18",
+    "sha256": "6e91d44ffc59c244282db85dc2d2181b46f56ee8f30c443d72e5df893498c40a"
+  },
+  "/vi/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "da0f26f0c67439bd7f46a8b090e7d2bd968e96b140d56d176b4eb79cc9fe157d"
+  },
+  "/vi/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "8cf8620d6b94b7580b67f27707b9eefad0aadc1031764e8ef6b23eeab624be8f"
+  },
+  "/vi/build": {
+    "date": "2026-12-18",
+    "sha256": "202eb835db7bd74ea268954bf8fe834254f8033cb563aeda0e063535055d9430"
+  },
+  "/vi/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "b8efe8e8044a520aea172a4565e7bfcbb9d5117c44a39ab87ba8af0128650d68"
+  },
+  "/vi/build/config": {
+    "date": "2026-12-18",
+    "sha256": "df01ddc8d29d3e7b38d9e065b45353c66590ffef97b66c98542e664dda82cfaf"
+  },
+  "/vi/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "3cd9e4147cbbb2f625e80f6686a01e8ea65c60e50b415f139ec6adaf588c0bfa"
+  },
+  "/vi/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "572286fa3c127e73452007363ed714778bcd8b75d24fabe3d4ae365ced95633a"
+  },
+  "/vi/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "1ee464f992c62677fbdb1b261834764eaf89f064e8284be75011eb253dd983ca"
+  },
+  "/vi/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "874e231def1232b0c70b58c143ac0fe6784a942b00f783e97173892edc688dd7"
+  },
+  "/vi/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "ff0336cc2c60a38c5182ffcb7653e27844164517a6ae55f81183d180bc2f7ed2"
+  },
+  "/vi/concepts": {
+    "date": "2026-12-18",
+    "sha256": "9aba70b1389cc49d80ee87497089e3d7ef47b593e19ad8616a6380462db874d2"
+  },
+  "/vi/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "78fd80190c474afa496c8b34da601291c69fd72f2443c843d6cff2e67241d6f8"
+  },
+  "/vi/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "64c144c570f8e5a8bf54da291702239223a2b504271c9b94225c69d4664be28c"
+  },
+  "/vi/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "f9a5e5663daa111504646e7bb6cbb6c3a7ce47c1701726f0a48350f0c687fc51"
+  },
+  "/vi/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "1d1a0ca196cbfc7d4511087b6282402ab87cb4ba400ef943abee40b3b5a25d97"
+  },
+  "/vi/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "51c7bdbd7badb464b8bf6ecb141e5d23fcfeaacaf048586727388eff8bff580f"
+  },
+  "/vi/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "eedf36b04ded23764c2ac67fd0ec6a19af9425a0cc9c86e97af153c4dbc1169a"
+  },
+  "/vi/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "b839f62aa319c4ee35ffdd5c8a05a16af61febe293b22326e7ec10654ab9beea"
+  },
+  "/vi/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "b0e372ad4773aafff501089e3a47373c8e7ceb3fba4ad2c5c935297e6d743edc"
+  },
+  "/vi/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "7edd225443f7647ca7585ea32a49c83ed94aaf055634c97e16bc2461eb369470"
+  },
+  "/vi/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "ed1936797a1eee934d54aafaf560952799c2af00fe76f53c8fd68dcb550bc461"
+  },
+  "/vi/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "12cdb361cde8ec9cb5ee163aae3958c4a83955b388b533b25436cbdf8a97f2d2"
+  },
+  "/vi/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "00c2bf778428727cecef0cebcd9df6f8f6478902bf8ef359fd8f093a5c0e7f76"
+  },
+  "/vi/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "dfbc5104603e1beea757f5be4945884f207c6d211098638baea51b10760b87ef"
+  },
+  "/vi/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "c751baf2cb35e9447c6fb4dc2e4dca020d369692a4b9eb8bf43081a178424fd4"
+  },
+  "/vi/examples": {
+    "date": "2026-12-18",
+    "sha256": "e24bc944c762a7ec903f54ed99815d7b9b53c44e9747dc5fa7f2a43788c0a42b"
+  },
+  "/vi/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "a017a77dcd0db479dd2cf70fe2db7d29e7ec38de52b0b7ce4d5b02e29ba834b5"
+  },
+  "/vi/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "ee4f7c66fec158dca674dcc76ae7f28352bdca9d5bf0ea277c3e425cab392070"
+  },
+  "/vi/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "1b838cce954c3bcc6ec058003d37e6d55f647766231102a65e47e370e83b89d4"
+  },
+  "/vi/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "8d354a5012bb7db336eb372ae608fcbdbf59761b82a2b03836549663e2c90f8e"
+  },
+  "/vi/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "bed36e5d4e3b1ef68d9978d599c72edec42040f27f1d3ac952421f210ff799ce"
+  },
+  "/vi/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "fdee22c5e3d475910a9bc22445e80cc4ae913bb689e29162a70e9bfbec6484a1"
+  },
+  "/vi/runtime": {
+    "date": "2026-12-18",
+    "sha256": "2d8bc98697b3bfbeec0d6e637701fbb3cde7e84a6d712b361dc3b923d3f572f6"
+  },
+  "/vi/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "27ac31f222438f746305231668e4ce3c51bda47828817707a02c18df5201bd65"
+  },
+  "/vi/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "24541def0e492b8b6e30a8c4ab7d4f165fd3951c0148b835c26a3d098d9e9a61"
+  },
+  "/vi/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "22ab3d9fccc19a0b495a16da756758697bd4bc7732934039be548247cd361cd0"
+  },
+  "/vi/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "8c53b0fc7cdd653fe8bc422146e90f5e6b5ca275f402b63e94c7b69d17354760"
+  },
+  "/vi/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "671d368056d2dea725043e8c9c205deb8b0165ec031826bb1abea88c60e548ff"
+  },
+  "/vi/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "51f5f41e8ad33bc3891ab5831f214112e95012fe957c0d2608e49fd674e33b25"
+  },
+  "/vi/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "1fa91475bcd91e9cc9436dab10a1a0758aa918884a95ded708cffe86c8434a44"
+  },
+  "/vi/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "fb7d34ba408ba1559a670f7c47f3333727f02079b9a512244e20db5ebd8cf2ed"
+  },
+  "/vi/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "b8fd165be87d98518dd68a5fbb027ffffaab6f943940c864e410de2df13bb3c2"
+  },
+  "/vi/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "e98f4cfe3a27258ef463b08342b46302c6fd89a6d66f1f5cf09024e49e2fe8b9"
+  },
+  "/vi/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "5b2000f27ffb3bb720e6de4b35785dd5be178e1e29ecaf31fa33fef4ffe595d7"
+  },
+  "/vi/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "2c2d33e420d598b619ea2e7ff6d88eaa44e97260fa869eaad08d1837913a0173"
+  },
+  "/vi/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "4088282a5120fef733c51ca4e761017e37db4dca203d4a42bdca274ee6018b01"
+  },
+  "/vi/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "d7c413b9ae3a4d3285e5e056ea4532b6e3ad421d927921f56e29fda221a42f5b"
+  },
+  "/vi/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "13f32d81d5344f71f42fbff496b97c67991a36cdc8ee90a14775fd19d50845a2"
+  },
+  "/vi/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "4bd9e1d154d24115995fbae429878d79de81122277aa365a257c60c1a1f4adc0"
+  },
+  "/vi/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "24b7ac8b470a27cbbda01056e74640c52da2220cae4e1935ce985b3f38cf3c36"
+  },
+  "/vi/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "7a3c292bad2e1aec92bc6735ed41565da0ef36bba8ac9b3ced2b28aac185a374"
+  },
+  "/vi/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "9444b5b712df22442dce7b15e74c9dd6b785c48f6087a579962c0e012028300e"
+  },
+  "/vi/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "af822a36f4f8c6a6633f9095608085ffb6ebbc83356afc2200c727a3c580603d"
+  },
+  "/vi/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "da1839da180ee9938adabb8192bde1ddbab5ed8b69065fa813b45aedbd2f53ae"
+  },
+  "/vi/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "1e7c1c35b062a1159a4a07db05579117a808f8ca33d3a243e0662940d461ba50"
+  },
+  "/vi/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "6ff12b1f9e52f5d9233c1a169859ea9cfe858e93f068c0a2ebaf2e421c1bf6dc"
+  },
+  "/vi/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "fceb75a47f3a2fd6d7062d8bb31fd51a67e49040f767b1cac9993abf6ecdb44c"
+  },
+  "/vi/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "7b8aee273c560e79136f9b7b8bab3e0dc5b61dcaef8bef7bf2099b1fc439c9a3"
+  },
+  "/vi/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "84975dfd82b8fa5e6940ee25e47ee7cf16a521547415f7c2e81bb389292ce246"
+  },
+  "/vi/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "ec00df90a6329c179256038106d3957fec5d89ac7653ba51b4d4864e812989a2"
+  },
+  "/vi/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "ebdf67f35bd5ec0f35bcf1ae9e7b4764e68207ace7cba739faad25ef79f10164"
+  },
+  "/vi/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "0121911ae5c4fffca34593771053125525813c6ac233f1b21e9be5eb691578ba"
+  },
+  "/vi/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "10bb09e6c3cc45bcf0d186453b0de94aa66a89016ae743e3d0eeb88aa8f0bacb"
+  },
+  "/vi/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "d58a6f3b70d8241e919c2738a288d4d36fe44895eadaf261bb36a08afd0a5aae"
+  },
+  "/vi/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "5f09ad11f30611e04b70beb64b0605faa9a0ccba109d8fe2df22d0e11d6fd94b"
+  },
+  "/vi/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "5858048b42715b18c729cd824c57abd7e84894b397bd394794e350f1562e62ab"
+  },
+  "/vi/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "5bed5aa4ca0e1354c83779d9258709935cf476d5e0df8f8744701d40a49897bc"
+  },
+  "/vi/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "8e01ab8846a3fa8c9b79b714946385b6f5b72bde018bd4622556ae9227f7542a"
+  },
+  "/vi/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "db1c3d3f65afc4662182b0b8f28a07453240d6e96268c401a678ffc2153b1674"
+  },
+  "/vi/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "2a3e45c6c750bbeab4d283e6dd95b1a4b9fbf4dac019d081c8c1174d0f908c71"
+  },
+  "/vi/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "0b8dcc9e826479eca5eb5483773302128ccb7a37f97a3360a28cf0c44eec13c5"
+  },
+  "/vi/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "7ebc24a896ef52bfb920ef14417035e025c5a29e6cbd2e9c9633a27d9d1d7f9c"
+  },
+  "/vi/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "4a858a2f910b5eaaa088ff7d9ec518be63a6deaf76e038e146d1e6f7dcd72ed6"
+  },
+  "/vi/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "243cc75e4ae95f34115ea8fba3d674dd344461cfe14af5cb2770bf58ab85e2f8"
+  },
+  "/vi/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "f3debfbb3323fbdf0e8cd0eee0df7d51bfd4768c2de7dea0022400ae4152f848"
+  },
+  "/vi/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "18fe0415a98e966b8cb87865f5bc74f6dc060c3f15a562eefe06c97485a5aa09"
+  },
+  "/vi/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "11b99107c799bbb808ca40d9cf7b17acf46a9992c81dea845593a968088dadea"
+  },
+  "/vi/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "c2664a03cc9e62990ee3792f4c32b0159712298f0c04f99ba70c9339c92df9e6"
+  },
+  "/vi/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "44151d87b2eca30a20153541d2d770ca0786fcbcf25f12c1b677178cd8e5599b"
+  },
+  "/vi/start": {
+    "date": "2026-12-21",
+    "sha256": "4bcd4334dfc7317f29eba43ac708e12e2a3589ed3b22bb4c4984a458985f5c5d"
+  },
+  "/vi/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "3cc7d059dc953adfaea43da5f763191f32bcad8afc61710d940ca6668b5b6dce"
+  },
+  "/vi/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "62d7c2114a72aba04464827998eebbb4b30284de0a39b7afe5c57600e55e7f94"
+  },
+  "/vi/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "fb792408b2ad2b2889629334574476256943cd673d2eb3bc8151c9ede88a9ce2"
+  },
+  "/vi/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "d182bb9bca1dfc917e3ab84cf14a737e582658efd5503665fd6857ebd7f288e0"
+  },
+  "/vi/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "ed3e3ee676c84a71da4612ccb8dcefb7b1a7ca6bd6990abb7cdde0c18e619d3d"
+  },
+  "/vi/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "fb29ae6302cbd3a68a4b7a250978799c5cb6f0c9c304dd52034286e6a3c7ec8e"
+  },
+  "/vi/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "6ea8fc0c1f00786661bf19198ad24c9fa6e5e8d8e1119021e2e6e3d068c735fe"
+  },
+  "/vi/start/models": {
+    "date": "2026-12-21",
+    "sha256": "6d9f31916252c34f722d222a01ee15c1a1a9e17986f6b5bdbe15f42c312156c7"
+  },
+  "/vi/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "d56baaf56b2c58b209fa40e95d9586644010e49ee681189bca23e140c1197bbc"
+  },
+  "/vi/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "114abcaef51d09f186f82e81b95691d4a21995d0a66c36eb9b73ce41807f8cad"
+  },
+  "/vi/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "3d3bf5c805e1663724ef37a1d7a69da12c18e80aca77e8ee98f5f5d3115d38a8"
+  },
+  "/vi/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "d314a60ede6bc228fa0ef7e7b31af349c9c209c6f45209e2bc123e67383b02e3"
+  },
+  "/vi/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "099c17cf129096a5d19cd9d6aaac4c6ffb6c12ad4e444acb24429106990feb70"
+  },
+  "/vi/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "9b55c3b64ddb4740c6f926c85460a63a8eac5540ba63228b500ad8ad45f020d2"
+  },
+  "/zh-TW/api": {
+    "date": "2026-12-18",
+    "sha256": "98428ff5fc6b8bbf7cf0d54f436752109daf99f8288de7426cfbc87d50e0ef3c"
+  },
+  "/zh-TW/api/catalogs/config-catalog": {
+    "date": "2026-12-18",
+    "sha256": "218fce8ab834bc31da531fb0fabe7a445f3bca09583650a5c922d55d6307cb16"
+  },
+  "/zh-TW/api/catalogs/experimental-persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "5af643cd62945caae2101a57b7bd948864c2ae7c1c2481a033969c69939f4479"
+  },
+  "/zh-TW/api/catalogs/persistence-catalog": {
+    "date": "2026-12-18",
+    "sha256": "bfa9d345632073bc89cdc2eb2e87f54dd81cc7070870e8dfb076296943354d78"
+  },
+  "/zh-TW/api/catalogs/tool-catalog": {
+    "date": "2026-12-21",
+    "sha256": "ff996c0c469d5a9d2e501fa92a1348fa06c2a437fb25a31d5cfec21c41e49f99"
+  },
+  "/zh-TW/api/cordis/context": {
+    "date": "2026-12-21",
+    "sha256": "3898b3dbb9248ddd2e9753832338af36579cf7636338cb37cd1764ae74b46c8d"
+  },
+  "/zh-TW/api/cordis/events": {
+    "date": "2026-12-18",
+    "sha256": "c5f56c5f7f3f30f56faf8928b486422a94ad375f9fce2ae2b7504d8670335933"
+  },
+  "/zh-TW/api/cordis/fiber": {
+    "date": "2026-12-18",
+    "sha256": "958fd7c4be433343489cebe5ca2d2873269d16ba93cc0425bbe9a4848bf45e3d"
+  },
+  "/zh-TW/api/cordis/registry": {
+    "date": "2026-12-18",
+    "sha256": "061175251c9ac86b78df16f347fb107df1a552d52a7a96cc530e77bfe8d40cff"
+  },
+  "/zh-TW/api/cordis/service": {
+    "date": "2026-12-18",
+    "sha256": "8fe72af46f367738e480dba68d72bf79f71674e2428896b61821fed40e21f64c"
+  },
+  "/zh-TW/build": {
+    "date": "2026-12-18",
+    "sha256": "2b559f4c82d12d403f510a292bf6df4d8389a6413f021fb4c8fcc769ba0c3361"
+  },
+  "/zh-TW/build/capability-layering": {
+    "date": "2026-12-18",
+    "sha256": "0e4153e53887e8ce3690d8a4517c59380c13663a8d2aa37610f848735ff08087"
+  },
+  "/zh-TW/build/config": {
+    "date": "2026-12-18",
+    "sha256": "5149fa2232b8980b46a4478b4f97f2c746505c6a61c71e365d574cbca3ac145c"
+  },
+  "/zh-TW/build/dynamic-cordis": {
+    "date": "2026-12-18",
+    "sha256": "a6f9df53ac20820064859f95185d2b6a19301c5ecb741fcb5d0ec7c75404d674"
+  },
+  "/zh-TW/build/first-plugin": {
+    "date": "2026-12-21",
+    "sha256": "774c60832529e6df04f528013eb13a2ce61c68dadb175934f543fce08f3b33cd"
+  },
+  "/zh-TW/build/llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "8fe2bf8c74936207ce17ae776ab8eb0e0839f390c8713441cb85341a8727a225"
+  },
+  "/zh-TW/build/publish": {
+    "date": "2026-12-21",
+    "sha256": "92aefdbd2f900e21b58762950d92af89e80bf3f055ee9062b05c4f8905733478"
+  },
+  "/zh-TW/build/tool": {
+    "date": "2026-12-21",
+    "sha256": "d1de0e4f13185e161c51cb0a3597eb4c56de97eed76dc84c9efad5f74bcd7ccc"
+  },
+  "/zh-TW/concepts": {
+    "date": "2026-12-18",
+    "sha256": "7685e24a6ef52641bd886f1117d69627e1c642d7c2f2bec69f8a908edf097936"
+  },
+  "/zh-TW/concepts/api-gateway": {
+    "date": "2026-12-18",
+    "sha256": "0c3c8df771f60efbed5b90faa5def805f462fbf2466005483276aefb043e3ac8"
+  },
+  "/zh-TW/concepts/cordis/primer": {
+    "date": "2026-12-18",
+    "sha256": "a079465645c6a607f17bf8cc082e912165dc9817b25a288bf85c63b786f45bd4"
+  },
+  "/zh-TW/concepts/cordis/tutorial": {
+    "date": "2026-12-18",
+    "sha256": "39fc13309212cf00aecd24f5d414e9342da85d9d940069b63a7e4aed2a4799d3"
+  },
+  "/zh-TW/concepts/cordis/tutorial/composition-and-hmr": {
+    "date": "2026-12-18",
+    "sha256": "a6d9dad3dcc152416a2edf4ca438bd7d745ce55f1fcfdf67e8f2fbd2b2b54149"
+  },
+  "/zh-TW/concepts/cordis/tutorial/config": {
+    "date": "2026-12-18",
+    "sha256": "e96e1e42a55b80fa8517c66bfd3f93125b36ad2efa2c673a4603e623b8ab0225"
+  },
+  "/zh-TW/concepts/cordis/tutorial/events": {
+    "date": "2026-12-18",
+    "sha256": "cd1a07a94a596a2457188358b967520ac6e38edc1cc57e992c4e8663d2ad45b2"
+  },
+  "/zh-TW/concepts/cordis/tutorial/first-plugin": {
+    "date": "2026-12-18",
+    "sha256": "91c8c95d8976c65ab5b4c767d9799b13a95097428bb0599967728b05cc9be961"
+  },
+  "/zh-TW/concepts/cordis/tutorial/into-the-harness": {
+    "date": "2026-12-18",
+    "sha256": "9fa3892fb969896a4b9b5e1cb669ac3ed0a79d69765e2c2b71b848f039fac254"
+  },
+  "/zh-TW/concepts/cordis/tutorial/lifecycle-and-effects": {
+    "date": "2026-12-18",
+    "sha256": "82ede94764a5a0e8f93419b389fb3a7bf64a21978c3d6e918ecae54e6e90dca2"
+  },
+  "/zh-TW/concepts/cordis/tutorial/services": {
+    "date": "2026-12-18",
+    "sha256": "66d847c26bb32a1eef147decceb3aadaca6164570e8e5fdcff37bce420dc0814"
+  },
+  "/zh-TW/concepts/events": {
+    "date": "2026-12-18",
+    "sha256": "32c8554aea202461a79dbdfdd42e49882e4c5fdd24bbf3f924b1034a09fb7d06"
+  },
+  "/zh-TW/concepts/plugin-lifecycle": {
+    "date": "2026-12-21",
+    "sha256": "84267c397da1d76a6bd8768f8e2f4748004df86833e1b703a5d4778b92802c5a"
+  },
+  "/zh-TW/concepts/reference": {
+    "date": "2026-12-21",
+    "sha256": "43f7d54f8cd8dee4d05a41e28c37566506f8a0e956625c04d8e5bb48b9ac0332"
+  },
+  "/zh-TW/concepts/service": {
+    "date": "2026-12-18",
+    "sha256": "de0eb37ca3c5c9c40c5a3ad8f520fa98d08de4d98f50a26485a8d96f14f2017d"
+  },
+  "/zh-TW/examples": {
+    "date": "2026-12-18",
+    "sha256": "6237990c14c86050a9a8dee8313ea9baf58d7195b8124c424b4fb792d18430f1"
+  },
+  "/zh-TW/examples/adding-a-package": {
+    "date": "2026-12-18",
+    "sha256": "3d6b5506174a3bf649b61cc101f1275ce6d400302b55432aa8694f9a29dd1e00"
+  },
+  "/zh-TW/examples/adding-a-settings-card": {
+    "date": "2026-12-18",
+    "sha256": "313b9b15c45e4208a001b8dc0944e4b3adeddf8d96d61b57401cee6ca8836649"
+  },
+  "/zh-TW/examples/adding-a-tool": {
+    "date": "2026-12-18",
+    "sha256": "473fc5d62368b55ac63d0771d6ecabba84673a00da251b771a09e4cc392f336d"
+  },
+  "/zh-TW/examples/adding-an-llm-adapter": {
+    "date": "2026-12-18",
+    "sha256": "e9b0dfeebf838c4466295980dc5fad681a3122f5ce0703c1e924307540ef618f"
+  },
+  "/zh-TW/examples/contributing-system-messages": {
+    "date": "2026-12-18",
+    "sha256": "6f89a5bb861d3871629f6276487728745ca63e4ba48ebe928a38b54c20742cd7"
+  },
+  "/zh-TW/examples/extension-cookbook": {
+    "date": "2026-12-18",
+    "sha256": "6a96445ecb4e4649d218d8e1619389cbd2bb29288ac730567f849440607f6b52"
+  },
+  "/zh-TW/runtime": {
+    "date": "2026-12-18",
+    "sha256": "85283847d4a2d1b734da00fac6b7638f12ecbd444d46aeba9bafbbcd48b6d87b"
+  },
+  "/zh-TW/runtime/approval": {
+    "date": "2026-12-18",
+    "sha256": "b96ee2ae491e3ac16d41fa3fcf43c324ebd286782ddc0041752a9f10b942496b"
+  },
+  "/zh-TW/runtime/client-modules": {
+    "date": "2026-12-18",
+    "sha256": "4153c19c1c04496269b2a5af3184c2f96073fe4131c8276d919156dc11eb6856"
+  },
+  "/zh-TW/runtime/client-resources": {
+    "date": "2026-12-18",
+    "sha256": "6c8739a343b0c1c0eee9d5d7647723cddfe3b6a88cf8a190587e2126aaf0e796"
+  },
+  "/zh-TW/runtime/commands": {
+    "date": "2026-12-18",
+    "sha256": "52e87998e32af754504ccaaab1b825af3b94ba1de5e59e9b629abad238a55cec"
+  },
+  "/zh-TW/runtime/compaction": {
+    "date": "2026-12-21",
+    "sha256": "b621fce7dbba21b49911506f8fd6c274c47f12adcd9b84dde12c77873add6a73"
+  },
+  "/zh-TW/runtime/computer-use": {
+    "date": "2026-12-18",
+    "sha256": "6d2b500988b08d619558b15fdc255bd778925eaa5e8a6a12f0c9bb3cb652aba0"
+  },
+  "/zh-TW/runtime/conversation": {
+    "date": "2026-12-21",
+    "sha256": "6ea7a61a98c077349944558ef22159927b2a39f494d4772c36a6e8b79e03dc21"
+  },
+  "/zh-TW/runtime/core": {
+    "date": "2026-12-18",
+    "sha256": "0ef703d975224b620d1d628e3450409e25d8b34eb527704b2f7fab4d4438e979"
+  },
+  "/zh-TW/runtime/credentials": {
+    "date": "2026-12-18",
+    "sha256": "8850f3bd53d733912153836041896343139de12dc68d125a1e3343b216699514"
+  },
+  "/zh-TW/runtime/filesystem": {
+    "date": "2026-12-18",
+    "sha256": "68b7c61d4c6b7cd5ceb588711e6485acfc10672d06119fb35e79b031ac4abcc5"
+  },
+  "/zh-TW/runtime/goal": {
+    "date": "2026-12-18",
+    "sha256": "efa3558892fd028d7b96ea98ec1067ad83c1d986a1aac7b920695655ad133854"
+  },
+  "/zh-TW/runtime/jobs": {
+    "date": "2026-12-18",
+    "sha256": "ebc2c056a3ba4d418c2b7fc1d10b8953b425c5fc140a481a447d8fa8e285e2b2"
+  },
+  "/zh-TW/runtime/llm-streaming": {
+    "date": "2026-12-21",
+    "sha256": "441e35e745761fda40fef6a91a9e17ebe90fb088f60562e96cad5789c1edfca9"
+  },
+  "/zh-TW/runtime/lsp": {
+    "date": "2026-12-18",
+    "sha256": "40312a5feacfc228e2bd25e5e6332146925b3b612b9ea0ba39d1cf43feed4380"
+  },
+  "/zh-TW/runtime/permission-presets": {
+    "date": "2026-12-21",
+    "sha256": "1fa404a6663125c93677e89a97642d4973bc2d50e29145a6655e174b751d8686"
+  },
+  "/zh-TW/runtime/persistence": {
+    "date": "2026-12-18",
+    "sha256": "28c5eb15ca0c68539f664bf885eb15880971ca60c9790fc4371c64f0ce634999"
+  },
+  "/zh-TW/runtime/plan": {
+    "date": "2026-12-18",
+    "sha256": "6af359cce04c9ace9081507baa60b143406e91f6869d21c155a475306c72c6dd"
+  },
+  "/zh-TW/runtime/ptc-runtime": {
+    "date": "2026-12-18",
+    "sha256": "95df6b6244a615ab39bffe5505af2de8558c35537459894f7cb984f4cf060bfb"
+  },
+  "/zh-TW/runtime/sandbox": {
+    "date": "2026-12-18",
+    "sha256": "fd758d036f2fc73731d1fe90ac9af4d71598f6dc3af7c645642b82c9dfd25f8e"
+  },
+  "/zh-TW/runtime/schedule": {
+    "date": "2026-12-18",
+    "sha256": "cb3c3ac10ab9e89c77596a6bef3f4bd01491285cab54f554417c51d3771bf4cd"
+  },
+  "/zh-TW/runtime/scope": {
+    "date": "2026-12-18",
+    "sha256": "15a2197862b811ac3cfcad2bac0fccac8d1d0e1252032856ccd6d2df304d01ab"
+  },
+  "/zh-TW/runtime/session": {
+    "date": "2026-12-21",
+    "sha256": "5a517d895c776499bcda7ecfd7d6f134fdad83990b5f1456ca8a4a123dd4cd2b"
+  },
+  "/zh-TW/runtime/session-projection": {
+    "date": "2026-12-18",
+    "sha256": "6376d91b44d4a7d77e52ad2088d89d17d43a89f6a03ac0cb32605d9ab6225360"
+  },
+  "/zh-TW/runtime/session-query": {
+    "date": "2026-12-18",
+    "sha256": "12aded6bdc7fa9f8dda4a3aa6b503ef13d055de99e2f6af70cb83f508a34b1ca"
+  },
+  "/zh-TW/runtime/session-reference": {
+    "date": "2026-12-18",
+    "sha256": "85e46ef466daca36f5f32531cbdf7b470a0cc43e39b1c451ef7085c3e9dd5bd9"
+  },
+  "/zh-TW/runtime/session-telemetry": {
+    "date": "2026-12-18",
+    "sha256": "c674cccfbd21aef6a2db80ee9932d794a3f7707f53fa88d18d706519ee0e6fc6"
+  },
+  "/zh-TW/runtime/session-title": {
+    "date": "2026-12-18",
+    "sha256": "c249f9aa0d31793bc99364f85d9215dc52d5532ba0ebbf78f552141774c50ecf"
+  },
+  "/zh-TW/runtime/settings": {
+    "date": "2026-12-21",
+    "sha256": "c928b76c0a1742907e5128fa9c89859094ba4c1547a854b7911a95d3a2adb421"
+  },
+  "/zh-TW/runtime/shell": {
+    "date": "2026-12-18",
+    "sha256": "d2b8dad6fd919b554ba78c30ababf92f0e72d9e9ced9282e8c6b47435e7d8a68"
+  },
+  "/zh-TW/runtime/sidebar-right": {
+    "date": "2026-12-18",
+    "sha256": "c18f06ec40b2a404b39af2e3ef252e48072854173646bc9e587a3d1f85750418"
+  },
+  "/zh-TW/runtime/skills": {
+    "date": "2026-12-21",
+    "sha256": "28778b39a13b699eef4c9e7bd4cbf9bb6082842cdba445788c3f55d2cd7342ef"
+  },
+  "/zh-TW/runtime/slots": {
+    "date": "2026-12-18",
+    "sha256": "641bf330663cfb2fab73237fefbeefe556e50d24d1b365162a281bf3c11ca59a"
+  },
+  "/zh-TW/runtime/spill": {
+    "date": "2026-12-18",
+    "sha256": "02aca2fcef8b4cd3a1d5c685a2a312b8258f164d215fc573cf00f000bc899662"
+  },
+  "/zh-TW/runtime/storage": {
+    "date": "2026-12-18",
+    "sha256": "988bed0e4f91cfed6089a0f2ec6cdba9ec4fb68001e561c95eaf11f70e04da95"
+  },
+  "/zh-TW/runtime/subagent": {
+    "date": "2026-12-18",
+    "sha256": "9c72c9834af00f43d4cb50be50dfc5e3bf8fdaeecea9b1b4f97cec502ba90425"
+  },
+  "/zh-TW/runtime/subprocess": {
+    "date": "2026-12-18",
+    "sha256": "8ca5b954b821eea9a954ce3d9219a8b7da58381d53d4d4e21b57766de81f723e"
+  },
+  "/zh-TW/runtime/system-prompt": {
+    "date": "2026-12-21",
+    "sha256": "692ed735c932613906d0112aeaf76ca00dd9a2eabb0146516f8fe8b7665bbd20"
+  },
+  "/zh-TW/runtime/terminal": {
+    "date": "2026-12-18",
+    "sha256": "361b7c23ceb19ca495b0e95ed088892a9c7f8e3faaff205bbfbf4a143fc9e608"
+  },
+  "/zh-TW/runtime/token-meter": {
+    "date": "2026-12-18",
+    "sha256": "d0bd084f5267af5ff069b56d7c248a363c67448a782fde63d894ef66a0a124fa"
+  },
+  "/zh-TW/runtime/tools": {
+    "date": "2026-12-21",
+    "sha256": "23987d69789a60098027f781dfcee36e709e6962a136c74becbea3209346c69e"
+  },
+  "/zh-TW/runtime/typert": {
+    "date": "2026-12-18",
+    "sha256": "47b4d82442ced0a4111098b5a9515b5e0064b36f2b04d607590f2dcae0a0d85d"
+  },
+  "/zh-TW/runtime/user-questions": {
+    "date": "2026-12-18",
+    "sha256": "8458668b62d588a83b1fba4ce926c391554c5a3bd797e99621a077fa3c0735dc"
+  },
+  "/zh-TW/runtime/web": {
+    "date": "2026-12-21",
+    "sha256": "eee76624fd3d4019a6d80dcbba8f0bfe7ac11221dd5f6323f6787b612d5488cf"
+  },
+  "/zh-TW/runtime/web-client": {
+    "date": "2026-12-21",
+    "sha256": "7f5dfde11673cec7b112d817f0f63598b8e4d207023159c27ddac0eacb18b056"
+  },
+  "/zh-TW/runtime/web-server": {
+    "date": "2026-12-18",
+    "sha256": "256d725c3aa500896f5eac5068ea9668958894b7966e8febdb3ca89ca9f39911"
+  },
+  "/zh-TW/runtime/workspace": {
+    "date": "2026-12-21",
+    "sha256": "418f05fc8eb55395a7bba839179c1ee75ccddb861b7f2326b40588ad6a8ac106"
+  },
+  "/zh-TW/start": {
+    "date": "2026-12-21",
+    "sha256": "91812d70a748fe577d9847227aab69a5a5bb7fdb8acb8b0cdf513931457afe8c"
+  },
+  "/zh-TW/start/computer-use": {
+    "date": "2026-12-21",
+    "sha256": "7e7f17d374dd15af63a8cfa4c851c09dda2875678e4833b60b3e13ff3fd1744e"
+  },
+  "/zh-TW/start/computer-use-mcp": {
+    "date": "2026-12-18",
+    "sha256": "a2dabc5a32b3056cb759f6b7d6ef19950c1d8f51872387a6185854b007eed18e"
+  },
+  "/zh-TW/start/deepseek-chat-import": {
+    "date": "2026-12-21",
+    "sha256": "8765cc926d41ccc5c2e03ad33b4d8e6a20127eb6e22cf18d9a7b740187d05a04"
+  },
+  "/zh-TW/start/desktop": {
+    "date": "2026-12-21",
+    "sha256": "e7cac3d6c17319c3acb697d25a5d8cb6f5c3289aa668fd99c3e3b8fd5dcf092d"
+  },
+  "/zh-TW/start/desktop-uninstall-cleanup": {
+    "date": "2026-12-18",
+    "sha256": "a81d1d1b0a919641959fa25081981f13e7f912b0b2f1ab4daf8f4a77576db989"
+  },
+  "/zh-TW/start/github-review": {
+    "date": "2026-12-21",
+    "sha256": "dac242166f3a1fb50451e7d3e567aaf4757b316e03ec88429eaf624ce33fd05d"
+  },
+  "/zh-TW/start/mcp-memory": {
+    "date": "2026-12-21",
+    "sha256": "c4c803f7e7b3cb1436d27409c980151b9e295e26a708b32eb766963998a158fb"
+  },
+  "/zh-TW/start/models": {
+    "date": "2026-12-21",
+    "sha256": "36753f4ecb14a1aa1c685aa8a8c1d03c16b0b858520aa3c7b6299d763be4eb6e"
+  },
+  "/zh-TW/start/network-proxy": {
+    "date": "2026-12-21",
+    "sha256": "2d0cdfb3a95c39fe5a33afe975867b11bfdbb0543d333e2d78a8a5ccc4ae1364"
+  },
+  "/zh-TW/start/plugin-market": {
+    "date": "2026-12-21",
+    "sha256": "96fcd11f80210c7ca1711dc483edfa52a9723eafb87f535be3800ff8716994f6"
+  },
+  "/zh-TW/start/public-deployments": {
+    "date": "2026-12-18",
+    "sha256": "8ab13c22ab0b3944fb0803bc4b8d35d4bd1f5ad189683b3e83cd941849dd2a7d"
+  },
+  "/zh-TW/start/python-sdk": {
+    "date": "2026-12-21",
+    "sha256": "4039900ee4bb39851c8a6acaae45c91ab6da0492db47d24027bf07e05d91b88e"
+  },
+  "/zh-TW/start/session-control": {
+    "date": "2026-12-21",
+    "sha256": "64cdea088c44ada04c791a74a2e4c219a9d26a7249c9ce9dc8ee1b055f29a984"
+  },
+  "/zh-TW/start/web-ui": {
+    "date": "2026-12-21",
+    "sha256": "fa014aa8c2cddd81a110bec7e817b6f4ece0758df2097bed736d0dfc9f669cf9"
+  }
+}

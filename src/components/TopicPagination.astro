@@ -1,6 +1,8 @@
 ---
 import Pagination from '@astrojs/starlight/components/Pagination.astro'
 import { languages } from '../integrations/site-info'
+import contentMap from '../../config/content-map.json'
+import { buildRelatedRoutes, relatedLinks } from '../../scripts/related-pages'
 
 const { sidebar, pagination } = Astro.locals.starlightRoute
 const excluded = new Set([
@@ -30,8 +32,26 @@ function currentTopic() {
 
 const topic = currentTopic()
 const info = languages.find(item => item.locale === Astro.locals.starlightRoute.lang)!
+const route = Astro.url.pathname.slice(info.prefix.length).replace(/\/$/, '')
+const routes = buildRelatedRoutes(contentMap.target_pages).get(route) ?? []
+const related = relatedLinks(sidebar, routes.map(target => info.prefix + target))
 ---
 
+{related.length > 0 && (
+  <nav class="related-links print:hidden" data-pagefind-ignore="all"
+    aria-label={[...new Set(related.map(link => link.group))].join(' · ')}>
+    <ul>
+      {related.map(link => (
+        <li>
+          <a href={link.href}>
+            <small>{link.group}</small>
+            {link.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}
 {topic && (
   <nav class="topic-links print:hidden" aria-label={topic.group ?? topic.label} data-pagefind-ignore="all">
     <div>
@@ -63,11 +83,21 @@ const info = languages.find(item => item.locale === Astro.locals.starlightRoute.
     padding-top: 1rem;
   }
   .site-links a { color: var(--sl-color-gray-2); }
-  .topic-links {
+  .topic-links, .related-links {
     border-block-start: 1px solid var(--sl-color-hairline-light);
     padding-block-start: 1rem;
     font-size: var(--sl-text-sm);
     overflow-wrap: anywhere;
+  }
+  .related-links ul {
+    grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+    margin-block-start: 0;
+  }
+  .related-links a { display: block; padding-block: 0.5rem; }
+  .related-links small {
+    display: block;
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-xs);
   }
   div {
     font-weight: 600;

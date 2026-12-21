@@ -11,7 +11,11 @@
       "en-US": {
         "title": "Start",
         "description": "Start the Web UI through the root README ; the command prints its URL. This guide begins after that server is running. The dsh process uses its invoking…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Get started with the Web UI and SDK",
+          "description": "Set up a model and workspace, import chats or schedule reminders. Find the Web UI, memory provider, Python SDK and GitHub review guides."
+        }
       }
     },
     "menu.concepts": {
@@ -23,7 +27,11 @@
       "en-US": {
         "title": "Core concepts",
         "description": "This page describes the Cordis plugin model and lifecycle state machine.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis plugins and the agent lifecycle",
+          "description": "Follow an agent turn from model calls to tool execution. See how Cordis plugins, services and events connect the parts of the runtime."
+        }
       }
     },
     "menu.build": {
@@ -35,7 +43,11 @@
       "en-US": {
         "title": "Build & extend",
         "description": "This tutorial creates a minimal Harness plugin and loads it into the Web UI. Start from a repository checkout that has completed the run-from-source path .",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Build plugins, tools and LLM adapters",
+          "description": "Start with a local plugin, give it a tool and validate its configuration. Learn how to package the plugin and connect an LLM provider."
+        }
       }
     },
     "menu.runtime": {
@@ -47,7 +59,11 @@
       "en-US": {
         "title": "Runtime & orchestration",
         "description": "The core subsystem is packages/core — the packages every composition boots: the event-sourced session log, system-prompt assembly, the tool registry, the…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "How the agent runtime works",
+          "description": "Trace a session through the event log, model requests and tool calls. Find the APIs for workspaces, skills, permissions and the Web Client."
+        }
       }
     },
     "menu.api": {
@@ -59,7 +75,11 @@
       "en-US": {
         "title": "API & types",
         "description": "Every config: block a cordis.yml entry can set: for each loadable harness package, the verbatim config declaration (JSDoc included) its apply function or…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis API and Harness type catalogs",
+          "description": "Look up Cordis interfaces, configuration fields for each plugin, model-facing tool schemas and the event types stored in session logs."
+        }
       }
     },
     "menu.examples": {
@@ -71,7 +91,11 @@
       "en-US": {
         "title": "Examples",
         "description": "The file-by-file checklist for a new @deepseek-ai/dsh-<name> package. This checklist is validated against the bash and adapter packages as templates; if…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Plugin examples and extension patterns",
+          "description": "Find examples for adding a tool, an LLM adapter, a settings card or a system message, plus the steps to register a new workspace package."
+        }
       }
     },
     "menu.versions": {
@@ -95,7 +119,11 @@
       "en-US": {
         "title": "Use the Web UI",
         "description": "Open Settings → Models , enter a DeepSeek API key , and save it. The model route becomes usable immediately without restarting the server. The model…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Run your first task in the Web UI",
+          "description": "Enter a DeepSeek API key, choose a project directory as your workspace and start a task in a new session. See when the agent asks for approval."
+        }
       }
     },
     "providers": {
@@ -107,7 +135,11 @@
       "en-US": {
         "title": "Configure models",
         "description": "Open Settings → Models . The DeepSeek API card exposes one API-key field; enter the key and save it. The Models page: the DeepSeek card, with Add model…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Configure model providers and API keys",
+          "description": "Set up DeepSeek or a third-party provider, add a custom API endpoint, select a model and troubleshoot connection or configuration problems."
+        }
       }
     },
     "network-proxy": {
@@ -119,7 +151,11 @@
       "en-US": {
         "title": "Run DSH behind a network proxy",
         "description": "export HTTPS_PROXY=http://127.0.0.1:7890 export HTTP_PROXY=http://127.0.0.1:7890 Put both lines in your shell profile so every dsh invocation inherits…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Configure a proxy for the dsh command",
+          "description": "Set HTTP_PROXY and HTTPS_PROXY for a shell or Harness home. Use NO_PROXY to keep selected hosts direct and check which requests use the proxy."
+        }
       }
     },
     "python-sdk": {
@@ -131,7 +167,11 @@
       "en-US": {
         "title": "Get started with the Python SDK",
         "description": "Python 3.10 or newer Git Linux x64, Linux arm64, macOS 14 or newer on arm64, or Windows x64 A DeepSeek-compatible API endpoint and credential An isolated…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Install the Python SDK and run an agent",
+          "description": "Install deepseek-harness-sdk in an isolated Python environment, run the example and choose which plugins to load in a minimal profile."
+        }
       }
     },
     "github-review": {
@@ -143,7 +183,11 @@
       "en-US": {
         "title": "Create review Sessions from GitHub webhooks",
         "description": "A local checkout that DSH may register as a Web Workspace. A high-entropy GitHub webhook secret available through the DSH_GITHUB_WEBHOOK_SECRET…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Start review sessions from GitHub webhooks",
+          "description": "Connect GitHub pull request events to a local workspace with the experimental webhook plugins. Configure the review rule and its dedicated endpoint."
+        }
       }
     },
     "mcp-memory": {
@@ -155,7 +199,11 @@
       "en-US": {
         "title": "Connect a third-party memory MCP server",
         "description": "DSH parses the selected Cordis overlay, starts a configured stdio command or connects to a configured Streamable HTTP URL, discovers MCP tools, and…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Connect an MCP server for agent memory",
+          "description": "Set up a memory provider over stdio or Streamable HTTP. Verify that an agent can write a memory and recall it in a new session."
+        }
       }
     },
     "basic": {
@@ -167,7 +215,11 @@
       "en-US": {
         "title": "Your first plugin",
         "description": "From the repository root, create a scratch project for the tutorial: mkdir -p scratch-plugin/src",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Create and load a Harness plugin",
+          "description": "Write a local plugin, register it in cordis.yml and declare service dependencies. Compare the three plugin forms and how Cordis cleans them up."
+        }
       }
     },
     "basic.tool": {
@@ -179,7 +231,11 @@
       "en-US": {
         "title": "Build a tool",
         "description": "Replace scratch-plugin/src/my-plugin.ts with: import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Build and call a tool with defineTool",
+          "description": "Create a greeting tool in a TypeScript plugin, declare its required input and register it with ctx.tools. Run the plugin and call the tool."
+        }
       }
     },
     "basic.config": {
@@ -191,7 +247,11 @@
       "en-US": {
         "title": "Plugin configuration",
         "description": "Export a Config type and a same-named Schemastery schema. Put defaults directly on the schema fields: import type { Context } from '@deepseek-ai/cordis'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Validate plugin configuration with Schemastery",
+          "description": "Define a Config type and schema, set field defaults and check invalid input. See how configuration changes interact with hot module replacement."
+        }
       }
     },
     "basic.publish": {
@@ -203,7 +263,11 @@
       "en-US": {
         "title": "Package and install a plugin",
         "description": "Installation is built on two concepts. Both are described by a package.json , but they carry different kinds of manifest under the dsh key, and they…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Package a plugin and install it in a profile",
+          "description": "Compare bundle and profile manifests, follow plugin loading order and check how build scripts affect installation from GitHub."
+        }
       }
     },
     "framework": {
@@ -215,7 +279,11 @@
       "en-US": {
         "title": "Plugins and lifecycle",
         "description": "Every loaded plugin owns a Fiber scope with the following states: PENDING → LOADING → ACTIVE ↘ FAILED ACTIVE → UNLOADING → DISPOSED State Meaning PENDING…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis plugin states and cleanup",
+          "description": "Follow a plugin from pending dependencies to activation and disposal. See how Cordis manages nested contexts, effects and hot replacement."
+        }
       }
     },
     "framework.service": {
@@ -227,7 +295,11 @@
       "en-US": {
         "title": "Services and dependencies",
         "description": "In Harness, tools , llm , and agents are services. Each is a named capability mounted on ctx : ctx.tools // ToolRuntime service ctx.llm // LLM service…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Provide and consume Cordis services",
+          "description": "Register a named service on the context, declare which plugins depend on it and isolate service instances for different consumers."
+        }
       }
     },
     "framework.events": {
@@ -239,7 +311,11 @@
       "en-US": {
         "title": "Event system",
         "description": "Listen for an event ctx.on('event-name', (payload) => { // Handle the event. }) Emit an event ctx.emit('event-name', payload)",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Listen for and dispatch Cordis events",
+          "description": "Choose an event dispatch mode, declare typed listeners and build a logging plugin. See how Cordis events differ from session records."
+        }
       }
     },
     "practice": {
@@ -251,7 +327,11 @@
       "en-US": {
         "title": "Three-role capability design",
         "description": "When a capability is general enough to need replaceable providers, such as Bash execution, Harness separates three roles: a Service Definition , a…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Design a capability with replaceable providers",
+          "description": "Use the Bash example to separate a service definition, provider and consumer. Decide which roles need their own packages and which can share one."
+        }
       }
     },
     "practice.llm-adapter": {
@@ -263,7 +343,11 @@
       "en-US": {
         "title": "LLM adapters",
         "description": "An LLM adapter extends LlmAdapter and implements stream() , translating Harness's provider-neutral request into a provider API call and translating the…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Implement an LLM streaming adapter",
+          "description": "Extend LlmAdapter, map GenerateOptions to a provider request and return StreamChunk events. Register the adapter and configure it in cordis.yml."
+        }
       }
     },
     "practice.dynamic-cordis": {
@@ -275,7 +359,11 @@
       "en-US": {
         "title": "Extend a running agent with Cordis tools",
         "description": "Start the Web profile and select Creator mode. With a reachable Streamable HTTP MCP server that exposes ping , send this prompt using its actual…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Add MCP tools to a running agent",
+          "description": "Use Creator mode to install an MCP client bundle. Check whether the tools are active in the current session and verify the connection with a ping."
+        }
       }
     },
     "cordis-tutorial": {
@@ -287,7 +375,11 @@
       "en-US": {
         "title": "Cordis tutorial",
         "description": "You need a clone of this repository with dependencies installed; the development guide lists the prerequisites. No API key is needed for this tutorial…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis tutorial for TypeScript plugins",
+          "description": "Prepare a local Cordis project and follow seven chapters from a first plugin to a working Harness tool. The tutorial runs without a model API key."
+        }
       }
     },
     "cordis-tutorial.01-first-plugin": {
@@ -299,7 +391,11 @@
       "en-US": {
         "title": "1. Your first plugin",
         "description": "In your tmp/cordis-tutorial directory (see setup ), create hello.ts : import type { Context } from '@deepseek-ai/cordis' export const name = 'hello'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Write and run a first Cordis plugin",
+          "description": "Create a TypeScript plugin that prints a greeting and load it in a Cordis app. Compare the three ways to export a plugin."
+        }
       }
     },
     "cordis-tutorial.02-lifecycle-and-effects": {
@@ -311,7 +407,11 @@
       "en-US": {
         "title": "2. Lifecycle and effects",
         "description": "For a resource Cordis does not already manage — a timer, a connection, a watcher — wrap it in ctx.effect() and return a disposer: Create lifecycle.ts in…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Manage Cordis effects and resource cleanup",
+          "description": "Register a timer with ctx.effect(), return a disposer and trace the plugin through its fiber states. Check which effects Cordis already manages."
+        }
       }
     },
     "cordis-tutorial.03-services": {
@@ -323,7 +423,11 @@
       "en-US": {
         "title": "3. Services",
         "description": "Create greeter.ts in tmp/cordis-tutorial : import { Service, type Context } from '@deepseek-ai/cordis' declare module '@deepseek-ai/cordis' { interface…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Inject a typed service into a Cordis plugin",
+          "description": "Create a greeter service, add its type to Context and consume it with inject. See how required and optional dependencies affect loading."
+        }
       }
     },
     "cordis-tutorial.04-events": {
@@ -335,7 +439,11 @@
       "en-US": {
         "title": "4. Events",
         "description": "Create stats.ts in tmp/cordis-tutorial — a service that counts things and announces each change: import { Service, type Context } from…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Build a Cordis event listener with TypeScript",
+          "description": "Write a service that counts changes and reports them to listeners. Compare dispatch modes and use a waterfall to transform or stop a call."
+        }
       }
     },
     "cordis-tutorial.05-config": {
@@ -347,7 +455,11 @@
       "en-US": {
         "title": "5. Configuration",
         "description": "Create config-demo.ts in tmp/cordis-tutorial : import type { Context } from '@deepseek-ai/cordis' import Schema from '@deepseek-ai/schemastery' export…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Add a schema to a configurable Cordis plugin",
+          "description": "Configure a greeting and a list of targets with Schemastery. Test invalid values and see how volatile fields and computed settings work."
+        }
       }
     },
     "cordis-tutorial.06-composition-and-hmr": {
@@ -359,7 +471,11 @@
       "en-US": {
         "title": "6. Composition and HMR",
         "description": "A config entry accepts metadata beyond name and config : - id: greeter # stable identity for this entry name: './greeter.ts' - id: consumer name…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Compose Cordis plugins and enable hot reload",
+          "description": "Give entries stable IDs, group plugins and isolate services in cordis.yml. Try hot module replacement and diagnose a plugin that never loads."
+        }
       }
     },
     "cordis-tutorial.07-into-the-harness": {
@@ -371,7 +487,11 @@
       "en-US": {
         "title": "7. Into the harness",
         "description": "Create greet-tool.ts in tmp/cordis-tutorial : import type { Context } from '@deepseek-ai/cordis' import { brandString } from '@deepseek-ai/dsh-brand'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Run a Harness tool and observer in Cordis",
+          "description": "Register a greeting tool and an observer plugin, then run them together in a Cordis app. See what a full agent adds to this setup."
+        }
       }
     },
     "cordis-primer": {
@@ -383,7 +503,11 @@
       "en-US": {
         "title": "Cordis Primer",
         "description": "A plugin is a object that implements Service. It can be a function with optional inject and apply(ctx) fields, or a Service subclass whose lifecycle…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis concepts for Harness developers",
+          "description": "Review how plugins use contexts, services and effects. Choose a dispatch mode, follow a waterfall call and read loader configuration."
+        }
       }
     },
     "subsystems.core": {
@@ -395,7 +519,11 @@
       "en-US": {
         "title": "Core",
         "description": "Explore core packages, agent creation and ownership, agent handles, interception decisions, sessions, ToolDefinition, and the Cordis API.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Core packages and agent ownership",
+          "description": "Identify which packages create agents, own sessions and register tools. Trace an agent handle through interception decisions and turn boundaries."
+        }
       }
     },
     "subsystems.scope": {
@@ -407,7 +535,11 @@
       "en-US": {
         "title": "Scoped Registration",
         "description": "ScopeKey is an opaque object identity. The shipped loop uses the live Agent object as its own key, but the primitive never inspects the object. /** An…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Scoped registration and event routing",
+          "description": "Use ScopeKey and scopeTarget to route events by object identity. See how each scope owns registrations and how the registry combines layers."
+        }
       }
     },
     "subsystems.session": {
@@ -419,7 +551,11 @@
       "en-US": {
         "title": "Sessions",
         "description": "The append-only event types. Merge-extensible: a plugin declares extra event types via declaration merging — e.g. the compaction seam adds…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session events, message history and forks",
+          "description": "Follow the append-only session log, derive model messages from recorded events and inspect how a session forks or records why a turn ended."
+        }
       }
     },
     "subsystems.session-query": {
@@ -431,7 +567,11 @@
       "en-US": {
         "title": "Session Query",
         "description": "SessionRecord is returned by the cross-corpus list. It exposes source availability independently from the cloned live-preferred header.…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Search sessions and read event history",
+          "description": "Filter session records, page through full-text results and trace session lineage. Read a range of events or inspect the current model context."
+        }
       }
     },
     "subsystems.session-reference": {
@@ -443,7 +583,11 @@
       "en-US": {
         "title": "Session References",
         "description": "FileReferenceCandidate is the path-only discovery result. The addressed agent supplies the working-directory scope; providers decide ranking and…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "File and session references in prompts",
+          "description": "Find file candidates within a working directory and resolve references to other sessions. Check how the resolver prepares messages and reports errors."
+        }
       }
     },
     "subsystems.session-title": {
@@ -455,7 +599,11 @@
       "en-US": {
         "title": "Session Titles",
         "description": "SessionTitleProviderId is recorded for provider-produced revisions. SessionTitleEventData lists the exact human-message seqs used for the title, while…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "How session titles are generated and stored",
+          "description": "Trace a title revision back to its human messages, provider and model request. Read the latest title from the session log or its projection."
+        }
       }
     },
     "subsystems.session-projection": {
@@ -467,7 +615,11 @@
       "en-US": {
         "title": "Session Projections",
         "description": "ProjectionDefinition<K, S> carries each unit's host state type locally; registration infers S from stateSchema and returns ProjectionHandle<S> . Only…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session projections and change feeds",
+          "description": "Register a projection, rebuild its state from session events and read snapshots or summaries. Follow updates through the change feed."
+        }
       }
     },
     "subsystems.persistence": {
@@ -479,7 +631,11 @@
       "en-US": {
         "title": "Session Persistence",
         "description": "Every log read and write flows through a handle, never through id-addressed service methods: the handle is the single door the cross-process write lease…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session storage, write leases and recovery",
+          "description": "Use a SessionHandle to read and write a stored session. Check flush checkpoints, recovery of interrupted turns and log format compatibility."
+        }
       }
     },
     "subsystems.spill": {
@@ -491,7 +647,11 @@
       "en-US": {
         "title": "Spill Storage",
         "description": "saveText is the sole service operation: persist content verbatim, return an opaque locator, a backend-supplied retrieval hint, and the exact byte count.…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Spill storage for tool output and session text",
+          "description": "Save text with saveText and interpret the returned locator, retrieval hint and byte count. See how ownership and producer details differ."
+        }
       }
     },
     "subsystems.session-telemetry": {
@@ -503,7 +663,11 @@
       "en-US": {
         "title": "SessionTelemetryBackend",
         "description": "/** * Severity of a telemetry record, pre-mapped at capture so a receiver can * alert with zero configuration: `error` for events whose own outcome flag…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session telemetry, sharing and redaction",
+          "description": "Compare live and on-demand capture, check the sharing mode a backend reports and follow records through the session-telemetry/record waterfall."
+        }
       }
     },
     "subsystems.llm-streaming": {
@@ -515,7 +679,11 @@
       "en-US": {
         "title": "LLM Streaming",
         "description": "<a id=\"content-blocks-and-messages\"> </a> A conversation is Message s; a message is an array of typed content blocks . The block union derives from…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "LLM streaming, message blocks and retries",
+          "description": "Follow typed StreamChunk events into an assistant message. Look up adapter behavior, retry policies, failure types and token usage."
+        }
       }
     },
     "subsystems.token-meter": {
@@ -527,7 +695,11 @@
       "en-US": {
         "title": "Token Meter",
         "description": "/** Detached immutable request-pressure and surface snapshot at one consumed log revision. */ interface TokenMeasurement { /** Number of durable events…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Token measurements and context pressure",
+          "description": "Read a TokenMeasurement at a specific log revision. Inspect the measurement baseline, token counts by surface and the context pressure projection."
+        }
       }
     },
     "subsystems.system-prompt": {
@@ -539,7 +711,11 @@
       "en-US": {
         "title": "System Prompt Assembly",
         "description": "AssembleContext identifies the scope and optional Session receiving one assembly. With a Session, the assembly’s systemUpdates() compares the captured…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "How the runtime assembles system prompts",
+          "description": "Trace the prompt sections and tool schemas available to an agent in a given scope. See how a session detects changes to system instructions."
+        }
       }
     },
     "subsystems.compaction": {
@@ -551,7 +727,11 @@
       "en-US": {
         "title": "Compaction",
         "description": "Compaction extends SessionEventMap with three event types via declaration merging. All three are log-only — they record the lock, summary, selected…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session compaction and tool result pruning",
+          "description": "Follow a compaction through the session log and see how its summary reaches the model. Check image offload and the outcomes of tool result pruning."
+        }
       }
     },
     "subsystems.tools": {
@@ -563,7 +743,11 @@
       "en-US": {
         "title": "Tools",
         "description": "A ToolSchema (the model-facing fields) plus a mandatory canonical output declaration, the execute function, host-only scheduler metadata, an optional…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Tool registration, schemas and execution",
+          "description": "Define tool inputs and outputs, register a ToolDefinition and restrict inherited tools by scope. Follow a call through execution policy and presentation."
+        }
       }
     },
     "subsystems.shell": {
@@ -575,7 +759,11 @@
       "en-US": {
         "title": "Bash Executor",
         "description": "DSH_* variables are Harness-owned child-process facts. The model-facing bash tool collects them through ctx.shellEnv and passes them through…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Bash execution and shell environments",
+          "description": "Follow a Bash request from environment setup to a resolved execution spec. Inspect foreground results, background processes and sandbox details."
+        }
       }
     },
     "subsystems.subprocess": {
@@ -587,7 +775,11 @@
       "en-US": {
         "title": "Subprocess",
         "description": "One provider's spawn working directories, executable paths, ordinary processes, and terminal sessions inhabit the same path and process namespace as the…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Subprocess launch, streams and termination",
+          "description": "Resolve executables, configure standard streams and capture output. Check how process handles report exit facts and which processes they can stop."
+        }
       }
     },
     "subsystems.terminal": {
@@ -599,7 +791,11 @@
       "en-US": {
         "title": "Persistent PTY Sessions",
         "description": "TerminalSessionId is a service-minted branded id. Optional names are owner-local display metadata; authorization compares the exact owning Agent , not a…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Persistent terminal sessions and PTY output",
+          "description": "Send input to a persistent terminal, read retained output and tell a wait timeout from a process exit. Check which agent owns the session."
+        }
       }
     },
     "subsystems.jobs": {
@@ -611,7 +807,11 @@
       "en-US": {
         "title": "Background Task Runtime",
         "description": "JobId is a branded id generated as <kind>-<short-uuid> with 16 lowercase UUID hex characters after the kind. Access control relies on owner…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Background job status, output and events",
+          "description": "Track a job from registration to completion through session events. Inspect progress, read buffered output and check which agent can access the job."
+        }
       }
     },
     "subsystems.filesystem": {
@@ -623,7 +823,11 @@
       "en-US": {
         "title": "Filesystem",
         "description": "Every operation resolves a user-supplied path to an opaque backend target first. Consumers may display displayPath , but must not parse targetKey (a…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Filesystem operations, patches and write guards",
+          "description": "See how providers resolve paths to file targets, guard edits against stale versions and apply patches. Trace file access through policy events."
+        }
       }
     },
     "subsystems.lsp": {
@@ -635,7 +839,11 @@
       "en-US": {
         "title": "LSP navigation",
         "description": "The seam and model expose exactly four semantic queries; the union is closed, so adding one is a compile-enforced change across the seam, providers, and…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Code navigation with the Language Server Protocol",
+          "description": "Look up definitions, references, implementations and hover results. Compare the tool’s cursor positions with the zero-based UTF-16 coordinates LSP uses."
+        }
       }
     },
     "subsystems.web": {
@@ -647,7 +855,11 @@
       "en-US": {
         "title": "Web Access",
         "description": "Search and fetch share no request schema and no business logic, but they are deliberately one ctx.web middle layer: one provider-selection policy owner…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web search, page fetching and provider selection",
+          "description": "Compare search and fetch requests, see how ctx.web selects an available provider and check which network policies apply when fetching a URL."
+        }
       }
     },
     "subsystems.skills": {
@@ -659,7 +871,11 @@
       "en-US": {
         "title": "Skills",
         "description": "ctx.skills combines local, embedded, remote, or other providers. Registration is synchronous; remote initialization and discovery belong in awaited…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Skill discovery, provider priority and loading",
+          "description": "See how ctx.skills resolves duplicate names across providers. Check local discovery order and how a session lists available skills and loads their definitions."
+        }
       }
     },
     "subsystems.subagent": {
@@ -671,7 +887,11 @@
       "en-US": {
         "title": "Subagent",
         "description": "Review subagent activation requests, messages, interruption, model selection, results, backend handles, and the SubagentProvider contract.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Subagent activation, messaging and results",
+          "description": "Start a child agent, choose a model and exchange messages. Look up interruption behavior, descendant records and the SubagentProvider contract."
+        }
       }
     },
     "subsystems.approval": {
@@ -683,7 +903,11 @@
       "en-US": {
         "title": "User Approval",
         "description": "Every request receives a fresh ApprovalRequestId . The brand pairs the approval/asked and approval/decided audit events without making approval ids…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "User approval requests and audit events",
+          "description": "Follow an approval request from session policy to a decision. Match audit events by request ID and check how callers handle each outcome."
+        }
       }
     },
     "subsystems.permission-presets": {
@@ -695,7 +919,11 @@
       "en-US": {
         "title": "Permission Presets",
         "description": "A preset maps one stable key to a sandbox/approval bundle plus optional client presentation. The default configured table ships workspace-write (…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Permission presets for sandboxing and approval",
+          "description": "Compare workspace-write and danger-full-access, check when the current preset becomes custom and see how a session records a preset change."
+        }
       }
     },
     "subsystems.sandbox": {
@@ -707,7 +935,11 @@
       "en-US": {
         "title": "Process Sandbox",
         "description": "SandboxMode governs filesystem effects only. read-only asks the backend to deny writes — the POSIX runners additionally grant the /dev/null sink their…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Process sandbox modes and enforcement",
+          "description": "Compare filesystem restrictions, inspect the policy for a single call and see how the selected backend wraps commands or reports enforcement failures."
+        }
       }
     },
     "subsystems.plan": {
@@ -719,7 +951,11 @@
       "en-US": {
         "title": "Plan Mode",
         "description": "plan/mode ( { active: boolean } ) is a log-only, whole-value-replace session event : durable and replayable, never in the model transcript. The plan unit…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Plan mode, pending selections and recovery",
+          "description": "Follow a /plan selection to the next accepted agent step. See how the session log preserves plan mode and how the agent exits it."
+        }
       }
     },
     "subsystems.user-questions": {
@@ -731,7 +967,11 @@
       "en-US": {
         "title": "User Interaction",
         "description": "AskUserQuestionOption contains one selectable choice. label is the user-facing option text and also the model-facing selected value; description is…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Agent questions, answer choices and timeouts",
+          "description": "Build a question with selectable options, inspect the answer format and check how the service handles timeouts, late replies and errors."
+        }
       }
     },
     "subsystems.commands": {
@@ -743,7 +983,11 @@
       "en-US": {
         "title": "Human Commands",
         "description": "The service exposes one optional unstructured-input descriptor: a hint plus an attachment-acceptance flag. Command availability follows plugin…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "User command registration and parsing",
+          "description": "Register a command with its input hints and attachment policy. Follow discovery and parsing through to the invocation and its result."
+        }
       }
     },
     "subsystems.goal": {
@@ -755,7 +999,11 @@
       "en-US": {
         "title": "Same-session goals",
         "description": "GoalId is a branded id . A caller mutates one exact revision through GoalRef ; every accepted durable mutation increments the revision. /**…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session goals, revisions and continuation",
+          "description": "Track a goal by ID and revision. See how the runtime records changes, reports the goal’s phase and decides when work can resume."
+        }
       }
     },
     "subsystems.schedule": {
@@ -767,7 +1015,11 @@
       "en-US": {
         "title": "Session-local Schedule",
         "description": "<a id=\"source-instances\"> </a> A Source is an ordinary class that owns observation and condition state and receives a submission callback. Multiple…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session reminders, recurrence and delivery",
+          "description": "Check how the scheduler stores tasks, handles missed runs and delivers reminders. Compare fixed intervals, calendar rules, cron and RRULE inputs."
+        }
       }
     },
     "subsystems.web-server": {
@@ -779,7 +1031,11 @@
       "en-US": {
         "title": "HTTP Server",
         "description": "/** Route match kind: 'exact' matches the pathname verbatim; 'prefix' p matches p and p/<anything>. */ type WebRouteKind = 'exact' | 'prefix' /** One…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "HTTP server routes and request handlers",
+          "description": "Register exact or prefix routes on the HTTP server, configure the listener and check how a handler owns the response through completion."
+        }
       }
     },
     "subsystems.web-client": {
@@ -791,7 +1047,11 @@
       "en-US": {
         "title": "Web Client architecture",
         "description": "Layer Main owners Responsibility Host application business services and packages/api/*-controller Host entries Own authoritative state, persistence…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web Client startup, data flow and reconnection",
+          "description": "Trace browser startup from the host’s boot graph to React. Follow remote calls, client model updates and reconnection through the Web Client."
+        }
       }
     },
     "subsystems.client-modules": {
@@ -803,7 +1063,11 @@
       "en-US": {
         "title": "Client Modules",
         "description": "The graph is the wire single source between the Node and browser halves. The host composes WebBootEntry rows and WebBootBatch descriptors from scanned…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Client module discovery and browser loading",
+          "description": "See how the host scans client modules, builds the WebBootGraph and serves bundles. Follow boot entries from the Node process to the browser."
+        }
       }
     },
     "subsystems.slots": {
@@ -815,7 +1079,11 @@
       "en-US": {
         "title": "Web Client Slots",
         "description": "SlotMap is the compile-time registry. A package declaration-merges the key, cardinality, scope, owner props, keyed props, and optional slot-level inject…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web Client slots and UI extensions",
+          "description": "Declare a slot with its scope, input props and cardinality. See how parent entries render child slots and how Cordis removes disposed contributions."
+        }
       }
     },
     "subsystems.conversation": {
@@ -827,7 +1095,11 @@
       "en-US": {
         "title": "Conversation assembly",
         "description": "The Session Controller owns the contiguous loaded logical-event window. Each SessionEventLikeEntry is either { type: 'event', event: SessionEvent } for…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Conversation assembly and event replay",
+          "description": "Follow a window of session events into conversation groups and chat payloads. Check how replay and earlier events affect what the Web Client shows."
+        }
       }
     },
     "subsystems.typert": {
@@ -839,7 +1111,11 @@
       "en-US": {
         "title": "Typert remote calls",
         "description": "Business-object packages extend two empty maps through declaration merging. A lookup associates one Host object type with its wire identity; a Context…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Typert remote calls and the host gateway",
+          "description": "Map a host object to its wire identity, declare a remote method and follow its invocation from a consumer through the Typert gateway."
+        }
       }
     },
     "subsystems.storage": {
@@ -851,7 +1127,11 @@
       "en-US": {
         "title": "Storage",
         "description": "Storage ( signatures ) is a meeting point, not a store. ctx.storage.backend is a name → backend table: multiple backends stay mounted side by side, and…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Storage backends and versioned domains",
+          "description": "Register a storage backend, declare and open a versioned domain and listen for domain changes. See how ctx.storage and ctx.storageDomain work together."
+        }
       }
     },
     "subsystems.workspace": {
@@ -863,7 +1143,11 @@
       "en-US": {
         "title": "Workspaces",
         "description": "/** * Identifies one workspace record. A generated uuid, never the path: path * normalization rewrites paths, and a reference anchor must stay stable. */…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Workspace IDs, directories and session pinning",
+          "description": "See how the registry resolves a directory to a workspace. Check how the controller initializes the default workspace and handles pinned sessions."
+        }
       }
     },
     "subsystems.settings": {
@@ -875,7 +1159,11 @@
       "en-US": {
         "title": "User Settings",
         "description": "A form namespace is the local id of a uniquely addressed entry in the active profile. Multiple plugin instances have separate forms when their entry ids…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Settings forms, live edits and the model catalog",
+          "description": "Identify the settings form for a plugin instance, compare update, replace and mutate operations, and read the available models by provider."
+        }
       }
     },
     "subsystems.credentials": {
@@ -887,7 +1175,11 @@
       "en-US": {
         "title": "User Credentials",
         "description": "A reference names one credential as a POSIX-style environment-variable name. The brand prevents callers from mixing credential references with other…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Credential references, resolution and updates",
+          "description": "Resolve a credential by name, inspect its source without exposing its value and listen for changes after a provider commits an update."
+        }
       }
     },
     "reference": {
@@ -899,7 +1191,11 @@
       "en-US": {
         "title": "DeepSeek Harness Architecture",
         "description": "Cordis is the framework under dsh: plugins contribute services, typed events, and reversible effects to a shared context. Every part of the product is a…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Agent architecture and application startup",
+          "description": "Trace application startup from Cordis profiles and bundles to a model turn. See where tools, session events and new capabilities fit in the architecture."
+        }
       }
     },
     "api-gateway": {
@@ -911,7 +1207,11 @@
       "en-US": {
         "title": "API Gateway",
         "description": "Business services use @Remote or @RemoteScope to select the methods exposed to the Client. Unmarked methods do not enter the generated Client types or…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "How the API gateway exposes remote methods",
+          "description": "See how Remote and RemoteScope select host methods for the client. Follow type generation, runtime invocation and the development fallback."
+        }
       }
     },
     "config-catalog": {
@@ -923,7 +1223,11 @@
       "en-US": {
         "title": "Plugin Config Catalog",
         "description": "Look up plugin configuration and service dependencies by package for computer use, the device hub, execution hosts, the tool registry, and workspaces.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Plugin configuration fields by package",
+          "description": "Find the configuration type a package accepts in cordis.yml, the services it injects and the definitions of types its configuration references."
+        }
       }
     },
     "tool-catalog": {
@@ -935,7 +1239,11 @@
       "en-US": {
         "title": "Tool Schema Catalog",
         "description": "Match model-visible tool names to plugin packages and review dependencies, write effects, aliases, and the JSON Schemas for each package.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Tool names, packages and JSON schemas",
+          "description": "Match a tool name to the plugin that exposes it. Look up its input schema, dependencies, aliases and declared write effects."
+        }
       }
     },
     "persistence-catalog": {
@@ -947,7 +1255,11 @@
       "en-US": {
         "title": "Session Persistence Event Catalog",
         "description": "The machine inventory contains every reachable normalized type and its SHA-256 digest. Root digests include referenced types. Comments, source locations…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Session event types and persistence schemas",
+          "description": "Inspect the event envelope, payload types and schema fingerprints used for session persistence. Look up resolved types by event family."
+        }
       }
     },
     "cordis-api.context": {
@@ -959,7 +1271,11 @@
       "en-US": {
         "title": "Context",
         "description": "Context.root /** Symbol key of the root context: `ctx[Context.root]` is the application's root context, shared by every child context. */ static readonly…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Context symbols and service access",
+          "description": "Look up the symbols for root context, effect diagnostics, listener filtering and isolation. Check the service store and mixin APIs."
+        }
       }
     },
     "cordis-api.events": {
@@ -971,7 +1287,11 @@
       "en-US": {
         "title": "Events",
         "description": "Options accepted by ctx.on() and ctx.once() . /** Options accepted by `ctx.on()` and `ctx.once()`. */ interface EventOptions { /** Add the listener…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis EventOptions and DispatchMode",
+          "description": "Check the listener options for ctx.on() and ctx.once(). Compare when emit, parallel, serial, bail and waterfall dispatch wait for listeners or stop."
+        }
       }
     },
     "cordis-api.fiber": {
@@ -983,7 +1303,11 @@
       "en-US": {
         "title": "Fiber",
         "description": "Runtime instance of one plugin application. A fiber tracks dependency state, raw and effective config, lifecycle effects, and cleanup for the plugin…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Fiber API and lifecycle effects",
+          "description": "Inspect the Fiber instance for a running plugin, its context, configuration and dependencies. Look up effect metadata, disposers and validation errors."
+        }
       }
     },
     "cordis-api.registry": {
@@ -995,7 +1319,11 @@
       "en-US": {
         "title": "Registry",
         "description": "Supported plugin entrypoint shapes. /** Supported plugin entrypoint shapes. */ type Plugin<T = any> = | Plugin.Function<T> | Plugin.Constructor<T> |…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Plugin and Inject types",
+          "description": "Compare the supported plugin entry points and the array and object forms of Inject. Look up how a dependency can specify intercept configuration."
+        }
       }
     },
     "cordis-api.service": {
@@ -1007,7 +1335,11 @@
       "en-US": {
         "title": "Service",
         "description": "Service.init /** Symbol key of an instance method run after construction (class plugins). */ static readonly init: unique symbol Symbol key of an…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Cordis Service API and static symbols",
+          "description": "Look up the Service keys for initialization, availability checks, callable instances and metadata. See when Cordis uses each key."
+        }
       }
     },
     "cordis-api.inherited": {
@@ -1015,7 +1347,11 @@
       "en-US": {
         "title": "Inherited Cordis API",
         "description": "Look up the context members and events inherited from Cordis core, the loader, hot module replacement, and the timer.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Inherited Cordis context members and events",
+          "description": "Look up what the Cordis context inherits from core, the loader, hot module replacement and the timer. Check when each event fires."
+        }
       }
     },
     "cookbook.adding-a-package": {
@@ -1027,7 +1363,11 @@
       "en-US": {
         "title": "Cookbook: adding a workspace package",
         "description": "packages/<group>/<pkg>/ package.json # copy from packages/core/tools, adjust name/description/deps tsconfig.json # extends ../../../tsconfig.base.json…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Add a workspace package to the repository",
+          "description": "Create the package files, register them in root configuration and choose a package layout. Check README requirements, plugin metadata and verification steps."
+        }
       }
     },
     "cookbook.adding-a-tool": {
@@ -1039,7 +1379,11 @@
       "en-US": {
         "title": "Tool authoring reference",
         "description": "import { readFile } from 'node:fs/promises' import type { Context } from '@deepseek-ai/cordis' import { defineTool } from '@deepseek-ai/dsh-tools' export…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Author a tool and verify its execution contract",
+          "description": "Implement execute(), handle long-running work and define how clients display results. Check execution policy and test the finished tool."
+        }
       }
     },
     "cookbook.adding-an-llm-adapter": {
@@ -1051,7 +1395,11 @@
       "en-US": {
         "title": "Cookbook: adding an LLM adapter",
         "description": "class MyAdapter extends LlmAdapter { async * stream(options: GenerateOptions): AsyncIterable<StreamChunk> { … } } export const name = 'llm-myprovider'…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Register and verify an LLM provider adapter",
+          "description": "Follow a TypeScript example for registering an adapter. Check streaming protocol requirements, model metadata and the boundary between parsing and transport."
+        }
       }
     },
     "cookbook.adding-a-settings-card": {
@@ -1063,7 +1411,11 @@
       "en-US": {
         "title": "Cookbook: adding a settings card",
         "description": "import type { Context, Volatile } from '@deepseek-ai/cordis' import z from '@deepseek-ai/schemastery' export interface Config { endpoint: Volatile<string…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Add editable settings to a plugin page",
+          "description": "Declare live fields, compose a plugin and verify that saved settings survive a restart. Add a control to another plugin’s page."
+        }
       }
     },
     "cookbook.extension-cookbook": {
@@ -1075,7 +1427,11 @@
       "en-US": {
         "title": "Cookbook: extension plugin shapes",
         "description": "A tool registers on ctx.tools . The annotated defineTool example (typed execute arguments, result construction, the run_in_background pattern) lives in…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Choose a plugin pattern for an extension",
+          "description": "Compare examples for tools, permission hooks, UI contributions, external protocol drivers and review extensions. Match a feature to a plugin mechanism."
+        }
       }
     },
     "public-deployments": {
@@ -1087,7 +1443,11 @@
       "en-US": {
         "title": "Public deployments",
         "description": "--public-url accepts an http:// or https:// root with an optional mount prefix and normalizes it to end in / . It supplies the printed and opened startup…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Publish the Web UI behind a reverse proxy",
+          "description": "Configure the public URL and trusted hosts. Check how the proxy handles mount paths, WebSocket upgrades, cookies and TLS for browser access."
+        }
       }
     },
     "desktop-uninstall-cleanup": {
@@ -1099,7 +1459,11 @@
       "en-US": {
         "title": "Uninstall DSH Desktop",
         "description": "Finish any commands using Desktop's bundled CLI. If you installed the dsh command through Desktop, first select Manage dsh Command… → Remove in the…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Uninstall Desktop on macOS or Windows",
+          "description": "Remove the desktop app and its dsh command registration. Check which local data the optional cleanup scripts permanently delete before running them."
+        }
       }
     },
     "session-control": {
@@ -1111,7 +1475,11 @@
       "en-US": {
         "title": "Cross-Session messages",
         "description": "Enable session_send_message in a Web profile when an Agent needs to send instructions or findings to another ordinary Session. The recipient can belong…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Send messages between agent sessions",
+          "description": "Enable session_send_message in a Web profile, address another session by ID and check the delivery receipt. Review the limits on cross-session messages."
+        }
       }
     },
     "plugin-market": {
@@ -1123,7 +1491,11 @@
       "en-US": {
         "title": "Plugin indexes",
         "description": "A plugin index is one JSON file that lists installable DSH bundles with their titles, icons, authors, and versions. Turn on the experimental Custom…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Discover and install plugins from an index",
+          "description": "Enable Discover, browse plugin bundles and install one from an index. Create a JSON index with the reference generator and publish it."
+        }
       }
     },
     "subsystems.ptc-runtime": {
@@ -1135,7 +1507,11 @@
       "en-US": {
         "title": "PTC runtime",
         "description": "PtcRunRequest contains the program, bindings, cancellation and optional execution choices. The provider's resolve validates supported choices and applies…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "PTC program execution and host bindings",
+          "description": "Follow a PTC request through provider resolution and execution. Check how host functions become program globals and how the runtime reports output and errors."
+        }
       }
     },
     "subsystems.client-resources": {
@@ -1147,7 +1523,11 @@
       "en-US": {
         "title": "Client resources",
         "description": "A resource address is a dsh-resource://<type>/… URL. The host names the protocol and must be a key of ResourceProtocolMap ; the path is the protocol's…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Web Client resource addresses and providers",
+          "description": "Register a provider for a resource protocol and read its values in a slot component with useResource. See how clients hold and release resources."
+        }
       }
     },
     "subsystems.sidebar-right": {
@@ -1159,7 +1539,11 @@
       "en-US": {
         "title": "Right Sidebar",
         "description": "One docking surface exists per Session, held in a session-scoped slot store and drawn by rightbar.session . The root-scoped rightbar controller retains…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Right sidebar tabs and resource navigation",
+          "description": "Register a tab type, open a page or resource by address and render documents in a session’s right sidebar. See how Workspace Files uses the same surface."
+        }
       }
     },
     "experimental-persistence-catalog": {
@@ -1171,7 +1555,11 @@
       "en-US": {
         "title": "Experimental persistence",
         "description": "These current-source PluginRecordMap declarations describe ignorable, log-only records owned by experimental packages. Payload annotations link to their…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Experimental plugin records in session logs",
+          "description": "Look up PluginRecordMap declarations for experimental packages. See how these records relate to format migrations and persistence schema fingerprints."
+        }
       }
     },
     "cookbook.contributing-system-messages": {
@@ -1183,7 +1571,11 @@
       "en-US": {
         "title": "Contributing system messages",
         "description": "Register named instructions with ctx.systemPrompt.section() so accepted agent steps introduce them, send changed text, and retire them after their owner…",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Add system instructions from a plugin",
+          "description": "Register named instructions with ctx.systemPrompt.section(), choose their scope and update the text. Check when agent steps include or retire each section."
+        }
       }
     },
     "deepseek-chat-import": {
@@ -1195,7 +1587,11 @@
       "en-US": {
         "title": "Import DeepSeek chats",
         "description": "Import DeepSeek chats from your account or a ZIP file, check what gets imported, and continue a conversation in chat mode.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Import chats from a DeepSeek account or ZIP file",
+          "description": "Choose an import method in General settings, check which messages transfer and continue an imported conversation in chat mode."
+        }
       }
     },
     "computer-use": {
@@ -1207,7 +1603,11 @@
       "en-US": {
         "title": "Computer use",
         "description": "Turn computer use on or off, give the agent a task, and review preferences, permissions for source builds, and usage limits.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Enable computer use for desktop tasks",
+          "description": "Turn computer use on or off, give the agent a task and adjust preferences. Check permissions for source builds and review current limitations."
+        }
       }
     },
     "computer-use-mcp": {
@@ -1219,7 +1619,11 @@
       "en-US": {
         "title": "Computer use MCP",
         "description": "Install the dsh command, grant system permissions, and connect an MCP client. Check the available computer use tools and environment variables.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Connect an MCP client to computer use",
+          "description": "Install the dsh command, grant system permissions and configure an MCP client to use desktop tools. Check the available tools and environment variables."
+        }
       }
     },
     "subsystems.computer-use": {
@@ -1231,7 +1635,11 @@
       "en-US": {
         "title": "Computer use subsystem",
         "description": "Serve computer use to another harness and choose a provider. Review desktop sharing, provider lifetime, results, platform requirements, and the Cordis API.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Computer use providers and desktop sharing",
+          "description": "Compare computer use providers, their lifetimes and platform requirements. See how a harness can serve desktop tools to another MCP client."
+        }
       }
     },
     "desktop-download": {
@@ -1243,7 +1651,11 @@
       "en-US": {
         "title": "Download DeepSeek Harness Desktop",
         "description": "Get the desktop preview for macOS or Windows to work with files, write code and extend your workspace with plugins.",
-        "indexability": "index"
+        "indexability": "index",
+        "search": {
+          "title": "Download DeepSeek Harness Desktop for macOS or Windows",
+          "description": "Get the desktop preview for Apple silicon Macs or 64-bit Windows. See the plugin manager and inspect a timeline of tool calls in the run trace."
+        }
       }
     }
   }

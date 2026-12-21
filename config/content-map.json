@@ -52,6 +52,11 @@
         "guide.computer-use",
         "guide.plugin-market"
       ],
+      "related_page_ids": [
+        "plugin-market",
+        "session-control",
+        "menu.build"
+      ],
       "legacy_routes": [],
       "indexing": "index"
     },
@@ -316,6 +321,11 @@
       "order": 0,
       "segments": [],
       "source_page_ids": [],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "computer-use",
+        "plugin-market"
+      ],
       "legacy_routes": [],
       "indexing": "index"
     },
@@ -334,6 +344,11 @@
       ],
       "source_page_ids": [
         "guide.quickstart"
+      ],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "subsystems.permission-presets",
+        "plugin-market"
       ],
       "legacy_routes": [
         "/guide/quickstart"
@@ -357,6 +372,11 @@
       ],
       "source_page_ids": [
         "guide.providers"
+      ],
+      "related_page_ids": [
+        "subsystems.settings",
+        "subsystems.credentials",
+        "practice.llm-adapter"
       ],
       "legacy_routes": [
         "/guide/providers"
@@ -382,6 +402,11 @@
       "source_page_ids": [
         "guide.deepseek-chat-import"
       ],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "subsystems.session",
+        "subsystems.conversation"
+      ],
       "legacy_routes": [
         "/guide/deepseek-chat-import"
       ],
@@ -404,6 +429,11 @@
       ],
       "source_page_ids": [
         "guide.network-proxy"
+      ],
+      "related_page_ids": [
+        "subsystems.web",
+        "subsystems.shell",
+        "subsystems.ptc-runtime"
       ],
       "legacy_routes": [
         "/guide/network-proxy"
@@ -428,6 +458,11 @@
       "source_page_ids": [
         "guide.python-sdk"
       ],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "subsystems.session",
+        "basic.publish"
+      ],
       "legacy_routes": [
         "/guide/python-sdk"
       ],
@@ -450,6 +485,11 @@
       ],
       "source_page_ids": [
         "guide.github-review"
+      ],
+      "related_page_ids": [
+        "public-deployments",
+        "subsystems.workspace",
+        "subsystems.session"
       ],
       "legacy_routes": [
         "/guide/github-review"
@@ -474,6 +514,11 @@
       ],
       "source_page_ids": [
         "guide.mcp-memory"
+      ],
+      "related_page_ids": [
+        "subsystems.tools",
+        "subsystems.system-prompt",
+        "network-proxy"
       ],
       "legacy_routes": [
         "/guide/mcp-memory"
@@ -524,6 +569,11 @@
       "source_page_ids": [
         "develop.basic"
       ],
+      "related_page_ids": [
+        "framework",
+        "cordis-api.context",
+        "cookbook.extension-cookbook"
+      ],
       "legacy_routes": [
         "/develop/basic/"
       ],
@@ -543,6 +593,10 @@
       ],
       "source_page_ids": [
         "develop.basic.tool"
+      ],
+      "related_page_ids": [
+        "subsystems.tools",
+        "tool-catalog"
       ],
       "legacy_routes": [
         "/develop/basic/tool"
@@ -589,6 +643,10 @@
       "source_page_ids": [
         "develop.basic.publish"
       ],
+      "related_page_ids": [
+        "plugin-market",
+        "cookbook.adding-a-package"
+      ],
       "legacy_routes": [
         "/develop/basic/publish"
       ],
@@ -613,6 +671,11 @@
       ],
       "source_page_ids": [
         "develop.framework"
+      ],
+      "related_page_ids": [
+        "basic",
+        "cordis-api.context",
+        "cordis-api.fiber"
       ],
       "legacy_routes": [
         "/develop/framework/"
@@ -995,6 +1058,11 @@
       "source_page_ids": [
         "reference.subsystems.session"
       ],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "session-control",
+        "subsystems.system-prompt"
+      ],
       "legacy_routes": [
         "/reference/subsystems/session"
       ],
@@ -1190,6 +1258,11 @@
       "source_page_ids": [
         "reference.subsystems.llm-streaming"
       ],
+      "related_page_ids": [
+        "providers",
+        "practice.llm-adapter",
+        "cookbook.adding-an-llm-adapter"
+      ],
       "legacy_routes": [
         "/reference/subsystems/llm-streaming"
       ],
@@ -1233,6 +1306,11 @@
       "source_page_ids": [
         "reference.subsystems.system-prompt"
       ],
+      "related_page_ids": [
+        "subsystems.tools",
+        "subsystems.session",
+        "cookbook.contributing-system-messages"
+      ],
       "legacy_routes": [
         "/reference/subsystems/system-prompt"
       ],
@@ -1255,6 +1333,10 @@
       ],
       "source_page_ids": [
         "reference.subsystems.compaction"
+      ],
+      "related_page_ids": [
+        "persistence-catalog",
+        "subsystems.persistence"
       ],
       "legacy_routes": [
         "/reference/subsystems/compaction"
@@ -1280,6 +1362,11 @@
       ],
       "source_page_ids": [
         "reference.subsystems.tools"
+      ],
+      "related_page_ids": [
+        "basic.tool",
+        "tool-catalog",
+        "subsystems.approval"
       ],
       "legacy_routes": [
         "/reference/subsystems/tools"
@@ -1456,6 +1543,11 @@
       "source_page_ids": [
         "reference.subsystems.web"
       ],
+      "related_page_ids": [
+        "network-proxy",
+        "tool-catalog",
+        "subsystems.sandbox"
+      ],
       "legacy_routes": [
         "/reference/subsystems/web"
       ],
@@ -1502,6 +1594,11 @@
       ],
       "source_page_ids": [
         "reference.subsystems.skills"
+      ],
+      "related_page_ids": [
+        "subsystems.workspace",
+        "subsystems.scope",
+        "subsystems.session"
       ],
       "legacy_routes": [
         "/reference/subsystems/skills"
@@ -1572,6 +1669,11 @@
       ],
       "source_page_ids": [
         "reference.subsystems.permission-presets"
+      ],
+      "related_page_ids": [
+        "subsystems.shell",
+        "subsystems.session-projection",
+        "api-gateway"
       ],
       "legacy_routes": [
         "/reference/subsystems/permission-presets"
@@ -1769,6 +1871,11 @@
       "source_page_ids": [
         "reference.subsystems.web-client"
       ],
+      "related_page_ids": [
+        "quickstart",
+        "subsystems.session",
+        "subsystems.workspace"
+      ],
       "legacy_routes": [
         "/reference/subsystems/web-client"
       ],
@@ -1839,6 +1946,11 @@
       ],
       "source_page_ids": [
         "reference.subsystems.conversation"
+      ],
+      "related_page_ids": [
+        "subsystems.session",
+        "persistence-catalog",
+        "subsystems.llm-streaming"
       ],
       "legacy_routes": [
         "/reference/subsystems/conversation"
@@ -1915,6 +2027,11 @@
       "source_page_ids": [
         "reference.subsystems.workspace"
       ],
+      "related_page_ids": [
+        "quickstart",
+        "subsystems.session",
+        "api-gateway"
+      ],
       "legacy_routes": [
         "/reference/subsystems/workspace"
       ],
@@ -1935,6 +2052,11 @@
       ],
       "source_page_ids": [
         "reference.subsystems.settings"
+      ],
+      "related_page_ids": [
+        "providers",
+        "cookbook.adding-a-settings-card",
+        "config-catalog"
       ],
       "legacy_routes": [
         "/reference/subsystems/settings"
@@ -1984,6 +2106,11 @@
       ],
       "source_page_ids": [
         "reference"
+      ],
+      "related_page_ids": [
+        "menu.runtime",
+        "menu.api",
+        "menu.build"
       ],
       "legacy_routes": [
         "/reference/"
@@ -2288,6 +2415,11 @@
       "source_page_ids": [
         "reference.tool-catalog"
       ],
+      "related_page_ids": [
+        "subsystems.tools",
+        "basic.tool",
+        "cookbook.adding-a-tool"
+      ],
       "legacy_routes": [
         "/reference/tool-catalog"
       ],
@@ -2327,6 +2459,11 @@
       ],
       "source_page_ids": [
         "reference.cordis-api.context"
+      ],
+      "related_page_ids": [
+        "cordis-primer",
+        "framework.service",
+        "framework.events"
       ],
       "legacy_routes": [
         "/reference/cordis-api/context"
@@ -2605,6 +2742,11 @@
       "source_page_ids": [
         "guide.session-control"
       ],
+      "related_page_ids": [
+        "subsystems.session",
+        "subsystems.subagent",
+        "tool-catalog"
+      ],
       "legacy_routes": [
         "/guide/session-control"
       ],
@@ -2628,6 +2770,11 @@
       ],
       "source_page_ids": [
         "guide.computer-use"
+      ],
+      "related_page_ids": [
+        "desktop-download",
+        "providers",
+        "subsystems.ptc-runtime"
       ],
       "legacy_routes": [
         "/guide/computer-use"
@@ -2653,6 +2800,11 @@
       ],
       "source_page_ids": [
         "guide.plugin-market"
+      ],
+      "related_page_ids": [
+        "basic.publish",
+        "basic",
+        "desktop-download"
       ],
       "legacy_routes": [
         "/guide/plugin-market"

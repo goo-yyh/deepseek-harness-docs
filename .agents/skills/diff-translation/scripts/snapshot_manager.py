@@ -12,6 +12,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,6 +21,8 @@ from typing import Any
 
 UPSTREAM_URL = "https://github.com/deepseek-ai/deepseek-harness.git"
 UPSTREAM_BRANCH = "master"
+SITE_HOST = "www.deepseek-harness-docs.com"
+SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 RUN_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{2,119}$")
 ADAPTED_CONTROLS = {"scripts/project-doc-site.ts"}
 EXCLUDED_FINGERPRINT_PARTS = {
@@ -91,6 +94,53 @@ def locale_inventory(path: Path) -> dict[str, dict[str, Any]]:
             raise SyncError(f"invalid or duplicate derived locale in {path}: {code}")
         locales[code] = row
     return locales
+
+
+def sitemap_hashes(root: Path) -> tuple[str, dict[str, str]]:
+    """Bind the root and every configured locale file to the verified build."""
+    dist = root / "dist"
+
+    def read(name: str) -> tuple[ET.Element, str]:
+        path = dist / name
+        if path.is_symlink() or not path.is_file():
+            raise SyncError(f"missing or invalid sitemap file: {name}")
+        data = path.read_bytes()
+        try:
+            return ET.fromstring(data), sha256_bytes(data)
+        except ET.ParseError as error:
+            raise SyncError(f"invalid sitemap XML in {name}: {error}") from error
+
+    index, digest = read("sitemap.xml")
+    files = {path.name for path in dist.glob("sitemap[-_.]*.xml")}
+    if index.tag in ("urlset", SITEMAP_NS + "urlset"):
+        # A pre-split build has neither a per-page ledger nor locale files.
+        if files or (root / "config/page-modifications.json").exists():
+            raise SyncError("expected a sitemap index for a split build")
+        return digest, {}
+    if index.tag not in ("sitemapindex", SITEMAP_NS + "sitemapindex"):
+        raise SyncError("expected a sitemap index in sitemap.xml")
+
+    locales = ["zh-CN", "en-US", *locale_inventory(root / "config/docs-locales.json")]
+    if any(not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", code) for code in locales):
+        raise SyncError("invalid sitemap locale")
+    expected = {f"sitemap-{code}.xml" for code in locales}
+    # Only local, configured names determine paths and production requests.
+    ns = SITEMAP_NS if index.tag.startswith(SITEMAP_NS) else ""
+    locations = []
+    for entry in index:
+        locs = entry.findall(ns + "loc")
+        if entry.tag != ns + "sitemap" or len(locs) != 1 or not locs[0].text:
+            raise SyncError("invalid sitemap index entry")
+        locations.append(locs[0].text)
+    if (files != expected or len(locations) != len(expected)
+            or set(locations) != {f"https://{SITE_HOST}/{name}" for name in expected}):
+        raise SyncError("sitemap index or files differ from configured languages")
+    children = {}
+    for name in sorted(expected):
+        child, children[name] = read(name)
+        if child.tag not in ("urlset", SITEMAP_NS + "urlset"):
+            raise SyncError(f"expected a URL set in {name}")
+    return digest, children
 
 
 def write_json_atomic(path: Path, value: Any) -> None:
@@ -929,6 +979,7 @@ def command_verify(args: argparse.Namespace) -> int:
         current_fingerprint, _ = input_fingerprint(root)
         if current_fingerprint != fingerprint:
             raise SyncError("repository input changed during formal verification")
+        sitemap, children = sitemap_hashes(root)
         result = {
             "schema_version": 1,
             "run_id": run_id,
@@ -938,7 +989,8 @@ def command_verify(args: argparse.Namespace) -> int:
             "input_fingerprint": fingerprint,
             "receipts": receipts,
             "translations": translations,
-            "sitemap_sha256": sha256_file(root / "dist/sitemap.xml"),
+            "sitemap_sha256": sitemap,
+            "sitemap_children_sha256": children,
             "browser_evidence": "evidence/browser.json" if discovery.get("status") == "ready" else None,
         }
         write_json_atomic(verification, result)

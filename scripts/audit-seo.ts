@@ -1,3 +1,5 @@
+import { searchMetadata } from './search-metadata.ts'
+import { expectedSitemaps, readSitemaps } from './sitemaps.ts'
 import { publicLocales, publicPages } from './public-pages.ts'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -8,7 +10,7 @@ const root = resolve(import.meta.dirname, '..')
 const dist = resolve(root, 'dist')
 const contentMap = readJson<ContentMap>(resolve(root, 'config/content-map.json'))
 const seo = readJson<SeoMetadata>(resolve(root, 'config/seo-metadata.json'))
-const sitemap = readFileSync(resolve(dist, 'sitemap.xml'), 'utf8')
+const { entries: sitemap } = readSitemaps(dist, expectedSitemaps(contentMap, seo))
 const alternateIndex = alternateLinksByRoute(contentMap, seo)
 const sitemapUrls = new Map<string, string>()
 const errors: string[] = []
@@ -49,7 +51,8 @@ function hasAlternates(tags: string[], expected: AlternateLink[]): boolean {
 
 const titles = new Set<string>()
 const descriptions = new Set<string>()
-for (const { locale, route, metadata, ogLocale, kind } of publicPages(contentMap, seo)) {
+for (const { locale, route, metadata: source, ogLocale, kind } of publicPages(contentMap, seo)) {
+  const metadata = searchMetadata(source)
   if (metadata.indexability === 'index') {
     const titleKey = locale + ':' + metadata.title.trim().toLocaleLowerCase(locale)
     if (titles.has(titleKey)) errors.push(`${route} has a duplicate title`)
@@ -78,11 +81,13 @@ for (const { locale, route, metadata, ogLocale, kind } of publicPages(contentMap
   if (!hasMeta(html, 'name', 'robots', shouldIndex ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' : 'noindex, follow')) errors.push(`${route} has wrong robots`)
   if (!hasMeta(html, 'property', 'og:locale', ogLocale)) errors.push(`${route} has wrong og:locale`)
   if (!hasMeta(html, 'property', 'og:url', canonical)) errors.push(`${route} has wrong og:url`)
+  if (!hasMeta(html, 'property', 'og:title', metadata.title + ' | DeepSeek Harness Docs')
+      || !hasMeta(html, 'name', 'twitter:title', metadata.title + ' | DeepSeek Harness Docs')
+      || !hasMeta(html, 'property', 'og:description', metadata.description)) errors.push(route + ' has inconsistent social metadata')
   if (!hasMeta(html, 'name', 'twitter:description', metadata.description)) errors.push(`${route} has wrong Twitter description`)
   if (kind === 'desktop-download') {
     if (!shouldIndex || !hasMeta(html, 'property', 'og:type', 'website') ||
         !html.includes('"@type":"WebPage"')) errors.push(`${route} must be an indexable download page`)
-    if (sitemapUrls.get(canonical)?.includes('<lastmod>')) errors.push(`${route} must not inherit the upstream commit date`)
     const image = (html.match(/<img\b[^>]+>/gi) ?? []).find(tag => attr(tag, 'src')?.startsWith('/images/desktop/feat-plugins-'))
     const alt = image && attr(image, 'alt')
     const url = SITE_ORIGIN + (image && attr(image, 'src'))
@@ -91,6 +96,10 @@ for (const { locale, route, metadata, ogLocale, kind } of publicPages(contentMap
       || !html.includes(`"image":"${url}"`)) errors.push(`${route} missing or mismatched download preview`)
   }
   if (!html.includes('application/ld+json') || !html.includes(`"inLanguage":"${locale}"`) || !html.includes(`"url":"${canonical}"`)) errors.push(`${route} has incomplete JSON-LD`)
+  const structured = (html.match(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/s) ?? [])[1]
+  if (!structured || JSON.parse(structured).name !== metadata.title || JSON.parse(structured).description !== metadata.description) {
+    errors.push(route + ' has inconsistent structured metadata')
+  }
   if (shouldIndex) {
     indexable += 1
     const entry = sitemapUrls.get(canonical)

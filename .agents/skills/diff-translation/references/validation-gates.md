@@ -26,6 +26,11 @@ input fingerprint.
 - Finish incremental translation before browser evidence. Formal verification
   reruns local validation without calling Codex or writing dictionaries. It
   stores per-language source and page counts in `verification.json`.
+- For material changes, run `pnpm run sitemap:record YYYY-MM-DD` after the full
+  projection and before capturing evidence. Supply the actual UTC modification
+  date and review the changed fingerprints in `config/page-modifications.json`.
+  Include this ledger in the verified Git tree. Read-only checks and formal
+  verification must preserve it. Changed inputs invalidate earlier evidence.
 - New/deleted/ambiguous/orphan segments, empty indexable pages, route collisions,
   and unsupported body text fail closed.
 
@@ -50,7 +55,7 @@ input fingerprint.
   reciprocal hreflang across indexable variants, x-default, robots, Open Graph, Twitter, JSON-LD,
   sitemap, robots.txt, redirect, and fragment checks.
 - Vercel Analytics is injected once. IndexNow dry-run reads the fresh sitemap
-  and key without sending a notification.
+  index, all locale files and the key without sending a notification.
 
 ## Browser and immutable verification
 
@@ -72,9 +77,13 @@ the screenshot hash checks establish artifact integrity, not visual correctness.
 
 ## Main, Production and IndexNow
 
-- The formal run binds its sitemap hash and input fingerprint. Keep the
-  verified `dist/` and locale projection available for publication. A stale
-  verification requires fresh evidence through recovery.
+- The formal run binds the input fingerprint, `dist/sitemap.xml` in
+  `sitemap_sha256` and each `sitemap-<locale>.xml` in
+  `sitemap_children_sha256`. Match all configured locales with exact casing,
+  including `zh-CN` and `en-US`. Compare the live index and every child to
+  these digests before sending IndexNow. Keep the verified `dist/` and locale
+  projection available for publication. A stale verification requires fresh
+  evidence through recovery.
 - Use the project's existing Git remote and Vercel linkage. The publisher
   checks the reviewed tree and base, pushes without force and confirms
   `origin/main`. It polls for up to 30 minutes for the exact commit, project,

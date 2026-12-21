@@ -18,6 +18,7 @@
     "content:audit": "tsx scripts/audit-content-projection.ts",
     "content:bootstrap": "tsx scripts/bootstrap-content-map.ts",
     "check": "astro check",
+    "sitemap:record": "tsx scripts/record-modifications.ts",
     "sitemap:build": "tsx scripts/build-sitemap.ts",
     "docs:routes": "tsx scripts/verify-built-routes.ts && tsx scripts/verify-built-fragments.ts",
     "seo:audit": "tsx scripts/audit-seo.ts",

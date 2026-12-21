@@ -213,6 +213,26 @@ pnpm run docs:sync translate
   missing text with English. Finish dictionary writes before fingerprinting.
   If inputs change after evidence import, follow the recovery procedure.
 
+### 6a. Record page modification dates
+
+For a material sync, finish translation review and the full projection for
+every language first. Before building, capturing browser evidence or computing
+the verification fingerprint, replace `YYYY-MM-DD` with the actual UTC date
+of the page changes and run
+
+```bash
+pnpm run sitemap:record YYYY-MM-DD
+git diff -- config/page-modifications.json
+```
+
+Review new and changed route fingerprints against the projected changes.
+Unchanged pages keep their previous dates. Confirm removals against the route
+inventory. If editing or translating across UTC dates, record each completed
+day's changes after its full projection. Preserve the original modification
+date on recovery. A rebuild, deployment or upstream commit alone does not
+justify refreshing dates. Never write this ledger during checks, audits,
+evidence import or formal verification.
+
 ### 7. Build and browser evidence
 
 ```bash
@@ -250,7 +270,8 @@ failure stays immutable and continues only through a recovery run.
 After the verified result, carry out the remaining steps without asking for
 another confirmation. Skip publication when there is no material sync diff.
 Stage only reviewed changes from this run using explicit paths. Include the
-updated dictionaries, manifests, locks and required deterministic reports.
+updated dictionaries, manifests, locks, `config/page-modifications.json`
+when changed, and required deterministic reports.
 Inspect `git diff --cached --stat`, the complete staged diff and any new files.
 Check credentials and generated output per root `AGENTS.md`. Fix drift before
 re-verifying. Never use blanket staging to include unrelated files.
@@ -262,7 +283,7 @@ python3 .agents/skills/diff-translation/scripts/publish.py --repo-root . --run-i
 
 The publisher commits the reviewed tree on `main`, pushes the exact SHA and
 waits for Vercel Git integration. Only after the production alias, key,
-sitemap and every language's canonical start page pass does it invoke
+sitemap index, every locale sitemap and every language's canonical start page pass does it invoke
 `pnpm run indexnow:submit`. Keep `result` and `verify` independently callable
 without publishing. See [validation-gates.md](references/validation-gates.md)
 for safe release recovery. Complete pending publication before reporting

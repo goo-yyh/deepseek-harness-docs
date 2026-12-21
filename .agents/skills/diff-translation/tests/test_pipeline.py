@@ -30,6 +30,23 @@ def write(path: Path, value: str) -> None:
     path.write_text(value)
 
 
+def split_sitemaps(root: Path) -> dict[str, str]:
+    ns = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+    routes = {"zh-CN": "", "en-US": "/en"}
+    for row in json.loads((root / "config/docs-locales.json").read_text()):
+        routes[row["locale"]] = row["route_prefix"]
+    children = {}
+    entries = []
+    for locale, prefix in routes.items():
+        name = f"sitemap-{locale}.xml"
+        entries.append(f"<sitemap><loc>https://{publish.HOST}/{name}</loc></sitemap>")
+        path = root / "dist" / name
+        write(path, f'<urlset {ns}><url><loc>https://{publish.HOST}{prefix}/start</loc></url></urlset>')
+        children[name] = module.sha256_file(path)
+    write(root / "dist/sitemap.xml", f'<sitemapindex {ns}>{"".join(entries)}</sitemapindex>')
+    return children
+
+
 def record(path: Path, root: Path) -> dict[str, object]:
     return {
         "path": path.relative_to(root).as_posix(),
@@ -238,12 +255,50 @@ class TranslationSyncTests(unittest.TestCase):
             module.command_verify(args)
             actions = [call.args[0] for call in command.call_args_list]
             self.assertNotIn(["pnpm", "run", "translate"], actions)
+            self.assertFalse(any("sitemap:record" in action for action in actions))
             self.assertEqual(actions.count(["pnpm", "run", "translate", "--check-only"]), 2)
             self.assertEqual(actions.count(["pnpm", "run", "translate:audit"]), 2)
             module.command_result(args)
         result = (run / "reports/result.md").read_text()
         self.assertIn("| zh-TW | zh-CN | 1 |", result)
         self.assertIn("| ja | en-US | 2 |", result)
+
+    def test_verification_binds_all_locale_files_and_page_dates(self) -> None:
+        args = argparse.Namespace(repo_root=str(self.root), run_id="sitemap-test")
+        run = self.root / ".docs-source/runs" / args.run_id
+        write(run / "run.json", "{}")
+        write(run / "reports/discovery.json", '{"status":"no_update"}')
+        ledger = self.root / "config/page-modifications.json"
+        write(ledger, "{}")
+        children = split_sitemaps(self.root)
+        with mock.patch.object(module, "run_command", return_value=subprocess.CompletedProcess([], 0)), contextlib.redirect_stdout(io.StringIO()):
+            module.command_verify(args)
+        receipt = module.read_json(run / "verification.json")
+        self.assertEqual(receipt["sitemap_sha256"], module.sha256_file(self.root / "dist/sitemap.xml"))
+        self.assertEqual(receipt["sitemap_children_sha256"], children)
+        write(ledger, '{"changed": true}')
+        self.assertNotEqual(receipt["input_fingerprint"], module.input_fingerprint(self.root)[0])
+
+    def test_sitemap_inventory_must_match_the_configured_locales(self) -> None:
+        split_sitemaps(self.root)
+        index = self.root / "dist/sitemap.xml"
+        original = index.read_text()
+        for invalid in [original.replace(publish.HOST, "example.com"),
+                        original.replace("zh-TW", "zh-tw"),
+                        original.replace("en-US", "zh-CN"),
+                        original.replace("sitemap-ja.xml", "../sitemap-ja.xml"),
+                        "<urlset/>"]:
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(module.SyncError, "sitemap"):
+                write(index, invalid)
+                module.sitemap_hashes(self.root)
+        write(index, original)
+        child = self.root / "dist/sitemap-ja.xml"
+        child.unlink()
+        with self.assertRaisesRegex(module.SyncError, "sitemap"):
+            module.sitemap_hashes(self.root)
+        write(child, "<sitemapindex/>")
+        with self.assertRaisesRegex(module.SyncError, "URL set"):
+            module.sitemap_hashes(self.root)
 
     def test_missing_locale_blocks_even_when_build_would_skip_it(self) -> None:
         write(self.projected, json.dumps(self.active[:1]))
@@ -338,6 +393,41 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(publish.SyncError, "stale verification"):
             publish.publish(self.root, self.run_id)
         self.assertEqual(publish.remote_head(self.root), first)
+
+    def test_local_or_production_child_drift_blocks_publication(self):
+        children = split_sitemaps(self.root)
+        verification = self.run / "verification.json"
+        root_sha = module.sha256_file(self.root / "dist/sitemap.xml")
+        data = {**module.read_json(verification), "sitemap_sha256": root_sha}
+        write(verification, json.dumps(data))
+        with mock.patch.object(publish, "publish_git") as push:
+            with self.assertRaisesRegex(publish.SyncError, "stale verification"):
+                publish.publish(self.root, self.run_id)
+            write(verification, json.dumps({**data, "sitemap_children_sha256": children}))
+            child = self.root / "dist/sitemap-ja.xml"
+            original = child.read_bytes()
+            write(child, "<urlset/>")
+            with self.assertRaisesRegex(publish.SyncError, "stale verification"):
+                publish.publish(self.root, self.run_id)
+            push.assert_not_called()
+            child.write_bytes(original)
+
+        actual_fetch = publish.fetch.side_effect
+
+        def stale_child(path):
+            return b"stale" if path == "sitemap-ja.xml" else actual_fetch(path)
+
+        result = subprocess.CompletedProcess([], 0, stdout="IndexNow response (1/1): 200\nSubmitted 3 URL(s)")
+        with mock.patch.object(publish, "run_command", return_value=result) as command, contextlib.redirect_stdout(io.StringIO()):
+            with mock.patch.object(publish, "fetch", side_effect=stale_child):
+                with self.assertRaisesRegex(publish.SyncError, "production sitemap-ja.xml differs"):
+                    publish.publish(self.root, self.run_id)
+            self.assertEqual([c.args[0][-1] for c in command.call_args_list], ["indexnow:check"])
+            receipt = publish.publish(self.root, self.run_id)
+            self.assertEqual(receipt["sitemap_children_sha256"], children)
+            self.assertEqual(receipt["sitemap_sha256"], root_sha)
+            for path in children:
+                publish.fetch.assert_any_call(path)
 
     def test_no_update_never_publishes_staged_work(self):
         write(self.run / "reports/discovery.json", '{"status":"no_update"}')

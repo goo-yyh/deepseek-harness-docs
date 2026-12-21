@@ -1,6 +1,7 @@
 import desktop from '../config/desktop-download.json'
 import { derived } from './locales.ts'
 import { publicPages } from './public-pages.ts'
+import { buildRelatedRoutes } from './related-pages.ts'
 import { languages, contactEmail } from '../src/integrations/site-info.ts'
 import { adConfig, client } from '../src/integrations/adsense.ts'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
@@ -37,6 +38,7 @@ for (const { route_prefix: source, locale } of derived) {
 const pages = publicPages(contentMap, seo)
 const pageRoutes = new Set(pages.map(page => page.route))
 const indexable = new Set(pages.filter(page => page.metadata.indexability === 'index').map(page => page.route))
+const related = buildRelatedRoutes(contentMap.target_pages)
 const allowed = new Set([resolve(dist, '404.html'), ...astroRedirects.map(item => item.file)])
 const { verify, slot } = adConfig(true, process.env)
 if (readFileSync(resolve(dist, 'ads.txt'), 'utf8').trim() !== 'google.com, ' + client.slice(3) + ', DIRECT, f08c47fec0942fa0') {
@@ -63,6 +65,22 @@ for (const { route, locale, kind } of pages) {
   else {
     const html = readFileSync(path, 'utf8')
     const info = languages.find(item => item.locale === locale)!
+    const targets = related.get(route.slice(info.prefix.length)) ?? []
+    if (targets.length || html.includes('class="related-links')) {
+      const expected = targets.map(target => info.prefix + target)
+      // The sidebar intentionally includes all pages. Check the reading area
+      // for repeats in body links (including fragments), siblings or pagination.
+      const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? ''
+      const nav = main.match(/<nav class="related-links\b[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? ''
+      const hrefs = (markup: string) => [...markup.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1])
+      if (JSON.stringify(hrefs(nav)) !== JSON.stringify(expected)) errors.push(route + ' incorrect related links')
+      const paths = hrefs(main).map(href => href.split(/[?#]/, 1)[0])
+      for (const href of expected) {
+        if (!indexable.has(href) || paths.filter(path => path === href).length !== 1) {
+          errors.push(`${route} missing, repeated or non-indexable related link: ${href}`)
+        }
+      }
+    }
     for (const suffix of ['', '#privacy', '#license']) {
       if (!html.includes('href="' + info.href + suffix + '"')) errors.push(route + ' missing site information link ' + suffix)
     }

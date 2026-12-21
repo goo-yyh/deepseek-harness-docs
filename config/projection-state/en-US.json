@@ -32,7 +32,7 @@
         "guide.computer-use#intro",
         "guide.plugin-market#title"
       ],
-      "projection_sha256": "886122f68ffdef50620d24b55f33db47a8ed382c5051c7df6e305c80e500c784"
+      "projection_sha256": "383e25515c24fc4984cea74aa7ec73d072d950ec554fdb0767c9921b516cba86"
     },
     {
       "page_id": "menu.concepts",
@@ -60,7 +60,7 @@
         "reference.tool-execution-pipeline#intro",
         "reference.api-gateway#intro"
       ],
-      "projection_sha256": "5c2e02a7707afa2ac3ed215b901a02e0da00780d169e0b0b49ee08a5529abe35"
+      "projection_sha256": "3d815bdfcbd3e480132e521d2f4ed7119fe8efdad5434633898a73d131ccc92b"
     },
     {
       "page_id": "menu.build",
@@ -74,7 +74,7 @@
         "develop.practice.llm-adapter#intro",
         "develop.practice.dynamic-cordis#intro"
       ],
-      "projection_sha256": "6f6dd59463f9b22673e01fa1675cf731e02d01fcc82cdcfdf34a7a6eea845397"
+      "projection_sha256": "e862af8dcb445f8a6b59e716f9770bbe943731629e1758e8878f493dd459a057"
     },
     {
       "page_id": "menu.runtime",
@@ -127,7 +127,7 @@
         "reference.subsystems.client-resources#intro",
         "reference.subsystems.sidebar-right#intro"
       ],
-      "projection_sha256": "9b31cacd0363b0c54de431c45212c7b899c5b8b80ece73c6404fe6cc22cd4eee"
+      "projection_sha256": "08530b661eac793b489bf4d76a3a0a987e6de6349f604f0749ec2e534eac34b0"
     },
     {
       "page_id": "menu.api",
@@ -144,7 +144,7 @@
         "reference.cordis-api.inherited#intro",
         "reference.experimental-persistence-catalog#title"
       ],
-      "projection_sha256": "c212a57eff36c22ee2e7a8906af3bd29d9d7a6c82b2d6cdc14d857bc5d2f9b85"
+      "projection_sha256": "3dfcbc8b3b802ada1400ab46027a2570e7a5f27ef2758692f8785c4ac68032e0"
     },
     {
       "page_id": "menu.examples",
@@ -157,7 +157,7 @@
         "reference.cookbook.extension-cookbook#intro",
         "reference.cookbook.contributing-system-messages#title"
       ],
-      "projection_sha256": "28cb9867de2825bbd459a06a9e2b86a49acbe15b944ea6b5a5302cda778f20ac"
+      "projection_sha256": "0d58ff0dd70af457c8024f9cf7ae12209a17f75818314b62145664c11f695bc3"
     },
     {
       "page_id": "menu.versions",
@@ -169,7 +169,7 @@
       "page_id": "desktop-download",
       "route": "/en/start/desktop",
       "segment_ids": [],
-      "projection_sha256": "25b38962033419505a36c89712ee757cf1b7ee94667bfa1fdd539bd7a7f99eab"
+      "projection_sha256": "edd394ba6e2822afa2f66c121a60cefa7d4e6a874f40c58689563733a255ace4"
     },
     {
       "page_id": "quickstart",
@@ -181,7 +181,7 @@
         "guide.quickstart#section-003",
         "guide.quickstart#section-004"
       ],
-      "projection_sha256": "aa14218b9da914e35086ba22d5f4d9395631162af4244b921152e54eb81c712c"
+      "projection_sha256": "b6ef27183cdc042fd4e291c79c54439340ba2d562932027953814ca758fdc447"
     },
     {
       "page_id": "providers",
@@ -195,7 +195,7 @@
         "guide.providers#section-005",
         "guide.providers#section-006"
       ],
-      "projection_sha256": "02f496bf4e3d4b05cb387c95cdfcbeb71b88833b4a7dd749cae25268b49f0e08"
+      "projection_sha256": "dcd7c9f1ea2e35951c7d9b602f875c2dcda23e761c25778b661a745e1159dc86"
     },
     {
       "page_id": "deepseek-chat-import",
@@ -210,7 +210,7 @@
         "guide.deepseek-chat-import#section-006",
         "guide.deepseek-chat-import#section-007"
       ],
-      "projection_sha256": "df46646e845fe019937be2718318d21eb7bceb1f5fd9e9bb3dc479f77a45021c"
+      "projection_sha256": "6cae115dc7eeab1a8d9b732485e4859b9c22944c9e208cfe00c04194ac5b1f03"
     },
     {
       "page_id": "network-proxy",
@@ -224,7 +224,7 @@
         "guide.network-proxy#section-005",
         "guide.network-proxy#section-006"
       ],
-      "projection_sha256": "efc7c9e9f0c96fe1056e43c2142cdfaee0a07792077eb7a7a99bc5bb0e024451"
+      "projection_sha256": "fa6bf6c67260985bc5815b6610bd3b965c16a78f803ac8ecfab108ae2ab70279"
     },
     {
       "page_id": "python-sdk",
@@ -238,7 +238,7 @@
         "guide.python-sdk#section-005",
         "guide.python-sdk#section-006"
       ],
-      "projection_sha256": "2da3bf14269c7d0b1c4fd2f9cba715d06b13291cf4893b588e046407cf58e119"
+      "projection_sha256": "11ba9064463d1e886905c2da429c784c67ce2f5d16b7bb7bc5951273177cc200"
     },
     {
       "page_id": "github-review",
@@ -252,7 +252,7 @@
         "guide.github-review#section-005",
         "guide.github-review#section-006"
       ],
-      "projection_sha256": "2ea8d8d9b324a812774e5c7065ec4ac08fa455f41c9baa9cb45a26a6d3348b18"
+      "projection_sha256": "5c540a080f0a4326b033c65db34c0d83dab3f7ced7c591dc87f17bc16a4e7c47"
     },
     {
       "page_id": "mcp-memory",
@@ -267,7 +267,7 @@
         "guide.mcp-memory#section-006",
         "guide.mcp-memory#section-007"
       ],
-      "projection_sha256": "0b5445372c6c26a367e4432eb4d6fd7300deb3f3cc93e404090beacf16857ef6"
+      "projection_sha256": "8492621991176a45403e16728562097715953b22e0148d90bba54d5a74cf706f"
     },
     {
       "page_id": "computer-use-mcp",
@@ -282,7 +282,7 @@
         "guide.computer-use-mcp#section-006",
         "guide.computer-use-mcp#section-007"
       ],
-      "projection_sha256": "651ca287ce843a77225ae41e90fb1bb24cb677dbe2cd532c68f1a4b4a77668a7"
+      "projection_sha256": "274f82b28d59578041469cec782ceb779c501bae322dab9c964f744b0abeef67"
     },
     {
       "page_id": "basic",
@@ -298,7 +298,7 @@
         "develop.basic#section-007",
         "develop.basic#section-008"
       ],
-      "projection_sha256": "9de0bd7859af37f01c6d44e1679dbd0b086e039adfed0f0732b0e3ddba84db5d"
+      "projection_sha256": "febf106a689a9f4dfb60e682e7f56eb97d1fc74b8b41aca2d66af7807d26dfdf"
     },
     {
       "page_id": "basic.tool",
@@ -309,7 +309,7 @@
         "develop.basic.tool#section-002",
         "develop.basic.tool#section-003"
       ],
-      "projection_sha256": "c97d5212d06db45a2cc21effec6f0d3afa205596f57b9093243631b7bc91100a"
+      "projection_sha256": "aea6e54f8b005b3bfd5bd0ca2f99ff5093dce307485dc871cf9815ad2b3c5c51"
     },
     {
       "page_id": "basic.config",
@@ -322,7 +322,7 @@
         "develop.basic.config#section-004",
         "develop.basic.config#section-005"
       ],
-      "projection_sha256": "4be40c4168599a787b071e3a281173ee3256ef57001fb9f4ca67e1c8f4da166d"
+      "projection_sha256": "6d69b0229008fc59f54a2611addb28f9e80393a5a04b4fdee271223b05240e35"
     },
     {
       "page_id": "basic.publish",
@@ -336,7 +336,7 @@
         "develop.basic.publish#section-005",
         "develop.basic.publish#section-006"
       ],
-      "projection_sha256": "43e67ac5bdd82f8e269cde8f8c2868d3e2a74ad3245524228e06a6fe3ffd652a"
+      "projection_sha256": "20cf6a825e901a33fb0656d4a70faf3ebac4f18b35c0e16f2489ae93725c7952"
     },
     {
       "page_id": "framework",
@@ -352,7 +352,7 @@
         "develop.framework#section-007",
         "develop.framework#section-008"
       ],
-      "projection_sha256": "74987bc5f8fe02e2d6967c2682f67e733d6115b4926b830f3d2235bf22fcbaa3"
+      "projection_sha256": "ddee71d2f65f2bb7245e80c275c6762394c9a2dcbfa1d31f895207904dc5ca0e"
     },
     {
       "page_id": "framework.service",
@@ -367,7 +367,7 @@
         "develop.framework.service#section-006",
         "develop.framework.service#section-007"
       ],
-      "projection_sha256": "27929149c83bf1c7980d908637bf953e5d59ba37b47e2c5d7fdecefefe3a5216"
+      "projection_sha256": "ed6fc4f68ac1d604e7a594ec56695dbf1f8cd0676949a644060b5a0f6768ecb5"
     },
     {
       "page_id": "framework.events",
@@ -382,7 +382,7 @@
         "develop.framework.events#section-006",
         "develop.framework.events#section-007"
       ],
-      "projection_sha256": "0b0ff1fb4898ca44615d70ebc6b7e8417b064af6c6b16b3a7e2660c13c81fc3c"
+      "projection_sha256": "8a39f68ac9aaff580838f60454162b0c58c77bd6249d3820d52bdc6916bbb4a4"
     },
     {
       "page_id": "practice",
@@ -396,7 +396,7 @@
         "develop.practice#section-005",
         "develop.practice#section-006"
       ],
-      "projection_sha256": "5718b1ee260217b7a48e5ab2720b77f564a47b072ed7d77ab484f1e10a25da5d"
+      "projection_sha256": "cdbc698d4d118815a301828b2c28874ed6828cd5ff41c57ab930b2b3bc533ac1"
     },
     {
       "page_id": "practice.llm-adapter",
@@ -412,7 +412,7 @@
         "develop.practice.llm-adapter#section-007",
         "develop.practice.llm-adapter#section-008"
       ],
-      "projection_sha256": "b22bdbab3e2c67a56b40b7760abff44f2d62765093904d91ee526ff2781dec79"
+      "projection_sha256": "848bcb2bd2bf8d8df712709756146450d86400c66b29a7f8df5f62dbff9af416"
     },
     {
       "page_id": "practice.dynamic-cordis",
@@ -421,7 +421,7 @@
         "develop.practice.dynamic-cordis#title",
         "develop.practice.dynamic-cordis#section-001"
       ],
-      "projection_sha256": "5cc61b1a86b86738ea00cac258a4aeea7411e823c1d7e2ffd5e627c26eb30989"
+      "projection_sha256": "c69232cb3917e54427ff8d94cb0d856eadac535293f84ac6dade60f7260fcf4e"
     },
     {
       "page_id": "cordis-tutorial",
@@ -432,7 +432,7 @@
         "develop.cordis-tutorial#section-002",
         "develop.cordis-tutorial#section-003"
       ],
-      "projection_sha256": "0caafc2b4fcf5c9eecb026ba57cecdfbaad403e294a47881ee7c09aa13bec0b7"
+      "projection_sha256": "2ee9eb9576283a0c69684b08f2122dc4fb0eed6ddc2c8ec63cde5c30830eab53"
     },
     {
       "page_id": "cordis-tutorial.01-first-plugin",
@@ -445,7 +445,7 @@
         "develop.cordis-tutorial.01-first-plugin#section-004",
         "develop.cordis-tutorial.01-first-plugin#section-005"
       ],
-      "projection_sha256": "09a4ab773ecbd15e5e999b068fd7737a63dee079031b48609e72053034b2b207"
+      "projection_sha256": "a9f30acc973f42a3280ed8844f6a10ca5090522bce1009351a069f9e3bcbefd0"
     },
     {
       "page_id": "cordis-tutorial.02-lifecycle-and-effects",
@@ -456,7 +456,7 @@
         "develop.cordis-tutorial.02-lifecycle-and-effects#section-002",
         "develop.cordis-tutorial.02-lifecycle-and-effects#section-003"
       ],
-      "projection_sha256": "9ff465da29ea5df7fedc834e3cf7ac7ad42da63c3a6805937f936bfa8a725ec1"
+      "projection_sha256": "aed0e018029b013de6532bb6bea122f4b2c4a16104de1481a14e5a218253c523"
     },
     {
       "page_id": "cordis-tutorial.03-services",
@@ -469,7 +469,7 @@
         "develop.cordis-tutorial.03-services#section-004",
         "develop.cordis-tutorial.03-services#section-005"
       ],
-      "projection_sha256": "301e90d0f16ee098de84803be5c06be0dfb5eb79c35ea5fe277ef6f949944058"
+      "projection_sha256": "681b8fd4a833708c2a87e94d430a1de4d3f925fa260f667fbdcd738403f12bb6"
     },
     {
       "page_id": "cordis-tutorial.04-events",
@@ -480,7 +480,7 @@
         "develop.cordis-tutorial.04-events#section-002",
         "develop.cordis-tutorial.04-events#section-003"
       ],
-      "projection_sha256": "974b5f97488d7d46d32e9842fc4c1ab8d180d84ea3c99373aad82adaf46ef074"
+      "projection_sha256": "26e7d330dc364ade55115a35d5b4516965e250aa7157cbb73eb63ee1fb114f38"
     },
     {
       "page_id": "cordis-tutorial.05-config",
@@ -492,7 +492,7 @@
         "develop.cordis-tutorial.05-config#section-003",
         "develop.cordis-tutorial.05-config#section-004"
       ],
-      "projection_sha256": "a03aa7f42570b6eb46075d382414dcfc8a968b474ec40a424d16dc87a98fc15a"
+      "projection_sha256": "9f03924aaf45cb9bf1d798210799d3a55e4d0753950b40ac2fdc43e1ab07df29"
     },
     {
       "page_id": "cordis-tutorial.06-composition-and-hmr",
@@ -503,7 +503,7 @@
         "develop.cordis-tutorial.06-composition-and-hmr#section-002",
         "develop.cordis-tutorial.06-composition-and-hmr#section-003"
       ],
-      "projection_sha256": "dc5855d1345fe685484fa040acec9f033785c54bc927cbf41e826f3edf0dac94"
+      "projection_sha256": "9b0e6906ada5e27e9a60ea101c9f72c015cfb07bc17cd9898cbe7618c5985b3f"
     },
     {
       "page_id": "cordis-tutorial.07-into-the-harness",
@@ -515,7 +515,7 @@
         "develop.cordis-tutorial.07-into-the-harness#section-003",
         "develop.cordis-tutorial.07-into-the-harness#section-004"
       ],
-      "projection_sha256": "ddbc951c5ce7d33159ad5748bdc89258be6e5d25535ab0d5cea05dbc7e87ea61"
+      "projection_sha256": "e116116876031031461509911da4be8518c28a2814c0706d2e9247109e24c5dd"
     },
     {
       "page_id": "cordis-primer",
@@ -528,7 +528,7 @@
         "reference.cordis-primer#section-004",
         "reference.cordis-primer#section-005"
       ],
-      "projection_sha256": "ad0a1dc0dd5e94eb43aafa48f3001f165eed5c8d91fedaeb984c9d90331674b3"
+      "projection_sha256": "c6be30c3a238f80db4b88a59369e355819e719bf9e0c5307bc78640beac56650"
     },
     {
       "page_id": "subsystems.core",
@@ -546,7 +546,7 @@
         "reference.subsystems.core#section-009",
         "reference.subsystems.core#section-010"
       ],
-      "projection_sha256": "41ea369090055e6e1c1bd69caff8f4322fb82bbebc34fccff9b082d7bf48e7df"
+      "projection_sha256": "c2681309da89674cd714f074c81d0abfcca57ede8f24c1cc0d7132a85db35d58"
     },
     {
       "page_id": "subsystems.scope",
@@ -557,7 +557,7 @@
         "reference.subsystems.scope#section-002",
         "reference.subsystems.scope#section-003"
       ],
-      "projection_sha256": "d4e1dc9d8d066d526dae309231969cb38d8fc38dc0f3d788ceb4a8ce0ae6b92d"
+      "projection_sha256": "c70ced062f3dee6edf91e34bec877d13e28c011589ba61dc863e16205ff090c3"
     },
     {
       "page_id": "subsystems.session",
@@ -580,7 +580,7 @@
         "reference.subsystems.session#section-014",
         "reference.subsystems.session#section-015"
       ],
-      "projection_sha256": "11af92ca92a3a38d21cd1de23cd868e6d979d904d5c00524b0f96e9ddd533e0c"
+      "projection_sha256": "2f4bd56f79e10ac07e55d332c4413912b6fbee256c88008d55aef1fd344e5e9f"
     },
     {
       "page_id": "subsystems.session-query",
@@ -596,7 +596,7 @@
         "reference.subsystems.session-query#section-007",
         "reference.subsystems.session-query#section-008"
       ],
-      "projection_sha256": "7d71461355bbf9f99aa886fbff21c57f7d7e9d74ca6e05792d88e66ed4731950"
+      "projection_sha256": "5df679379bc9b5d054bae0d6815af75cf89d9a26f6130291f520adc6c1ace6a4"
     },
     {
       "page_id": "subsystems.session-reference",
@@ -609,7 +609,7 @@
         "reference.subsystems.session-reference#section-004",
         "reference.subsystems.session-reference#section-005"
       ],
-      "projection_sha256": "5611f717e5736195452fe0a43c5af325f6487a75bfe229347185551a96fd5e1b"
+      "projection_sha256": "e23900e64c085542d3d105ece1a0835978dc80f39063febc07a0e782dd213248"
     },
     {
       "page_id": "subsystems.session-title",
@@ -621,7 +621,7 @@
         "reference.subsystems.session-title#section-003",
         "reference.subsystems.session-title#section-004"
       ],
-      "projection_sha256": "174fd2eb23427953bbb7521028645c2abb85bf9312435daabeacb524476ee8df"
+      "projection_sha256": "af7e132c2da0126fb4fdcd626f96cba461937262d0f2705cbd3502eb09cdcf09"
     },
     {
       "page_id": "subsystems.session-projection",
@@ -634,7 +634,7 @@
         "reference.subsystems.session-projection#section-004",
         "reference.subsystems.session-projection#section-005"
       ],
-      "projection_sha256": "ab1c8ba1fee13f9459b7ef706e7195a6f57c15bf562ba62d7341391e9a43d903"
+      "projection_sha256": "859a977c4bc7d5538355cddf64918b772a17ecb8c29d603af4981196da4331a7"
     },
     {
       "page_id": "subsystems.persistence",
@@ -653,7 +653,7 @@
         "reference.subsystems.persistence#section-010",
         "reference.subsystems.persistence#section-011"
       ],
-      "projection_sha256": "b69c13061272554cafe8fa3b27da55ff88ac5f7457bf61514e88709172f3c1ea"
+      "projection_sha256": "62e49f92e245e40227ee3b7918d03c63ceda99b0c46594259953c90cae3d7a26"
     },
     {
       "page_id": "subsystems.spill",
@@ -665,7 +665,7 @@
         "reference.subsystems.spill#section-003",
         "reference.subsystems.spill#section-004"
       ],
-      "projection_sha256": "c4f81afca06e424f9f4dfdb9235c9ba5b43db52ded5d24da16ecec693fb43832"
+      "projection_sha256": "f8792db829dd3cb42d31018936d12fce69694675a7a2c30469390cae86bf60e9"
     },
     {
       "page_id": "subsystems.session-telemetry",
@@ -679,7 +679,7 @@
         "reference.subsystems.session-telemetry#section-005",
         "reference.subsystems.session-telemetry#section-006"
       ],
-      "projection_sha256": "e4c213393a6eef3a9805b9f3f037fd7a9f5a438a1b4b58f966be185b4ca55ed7"
+      "projection_sha256": "d896e09a321b373b7b444e7d2c1300770fe6a86602e4267023417890d1590fee"
     },
     {
       "page_id": "subsystems.llm-streaming",
@@ -703,7 +703,7 @@
         "reference.subsystems.llm-streaming#section-015",
         "reference.subsystems.llm-streaming#section-016"
       ],
-      "projection_sha256": "3a5383879974fb792b284fe2355a9a908391d3cf4a4958fa5dcb8900c87e7b8a"
+      "projection_sha256": "54ff8606b269297339a518403b36368abc3306c366052df3bc3e2082ae437520"
     },
     {
       "page_id": "subsystems.token-meter",
@@ -715,7 +715,7 @@
         "reference.subsystems.token-meter#section-003",
         "reference.subsystems.token-meter#section-004"
       ],
-      "projection_sha256": "1ab2e3a3853d362ecc864fb3cdc419726b76f57998270f8ac4056dad52388af2"
+      "projection_sha256": "cfce442ad7797adf6723b875d7f50a7e7f33d69015e86c02caaf9d7a0233d8c3"
     },
     {
       "page_id": "subsystems.system-prompt",
@@ -728,7 +728,7 @@
         "reference.subsystems.system-prompt#section-004",
         "reference.subsystems.system-prompt#section-005"
       ],
-      "projection_sha256": "591c7f7e48bda41d0c3529189cf9bb295e7301ebca64c76538859cec603f679d"
+      "projection_sha256": "20d1c430a128d5095b5bd264812c3fb4631253474a8b16ee16ce0596bef3881b"
     },
     {
       "page_id": "subsystems.compaction",
@@ -742,7 +742,7 @@
         "reference.subsystems.compaction#section-005",
         "reference.subsystems.compaction#section-006"
       ],
-      "projection_sha256": "2a70f65b925aba40a6588212f2af01eae72578d84afa634a367536629ff98e50"
+      "projection_sha256": "695e7956757b8f6caa2a400b67f8e07c19c86abd207f0acbd6e4613270a96f49"
     },
     {
       "page_id": "subsystems.tools",
@@ -758,7 +758,7 @@
         "reference.subsystems.tools#section-007",
         "reference.subsystems.tools#section-008"
       ],
-      "projection_sha256": "7f3482c15402d570f374ab2e5cd160fb60b75e9cd14b2bae049777a23f8a2227"
+      "projection_sha256": "dee936f1d2e0522689d50476b239bd9ff11907558c558e26520dc758a1ddf762"
     },
     {
       "page_id": "subsystems.shell",
@@ -774,7 +774,7 @@
         "reference.subsystems.shell#section-007",
         "reference.subsystems.shell#section-008"
       ],
-      "projection_sha256": "18ad2f11b16088dbac1f6f43c7f35e458a220342c33a5962b4762b6d72bdaa38"
+      "projection_sha256": "cc8f2a3d62d8f672525fff69075ef914ca50b1c757c9487e226b66153c191283"
     },
     {
       "page_id": "subsystems.subprocess",
@@ -791,7 +791,7 @@
         "reference.subsystems.subprocess#section-008",
         "reference.subsystems.subprocess#section-009"
       ],
-      "projection_sha256": "714967bf6168efebb2793011220fbf585fcfc56c953b3e496da7731b667f8c48"
+      "projection_sha256": "b48eefb1e2a5b2f957fbfacd6d1c7760c5bc15fe9ddbbb8bb94b6ee0a8c97824"
     },
     {
       "page_id": "subsystems.terminal",
@@ -804,7 +804,7 @@
         "reference.subsystems.terminal#section-004",
         "reference.subsystems.terminal#section-005"
       ],
-      "projection_sha256": "eb4e725eb288f98af8208676099c61be8c2a862b920174f7ecae3bbdd04266c2"
+      "projection_sha256": "36d5e220218f69e252b69fb47641da66c1823f085a42efb0924d6a3e7ec7cf99"
     },
     {
       "page_id": "subsystems.jobs",
@@ -820,7 +820,7 @@
         "reference.subsystems.jobs#section-007",
         "reference.subsystems.jobs#section-008"
       ],
-      "projection_sha256": "9bab28fd0a4fb7f53145a6e154b402b98a852f47f9704551900c8d17d6d3c1a1"
+      "projection_sha256": "f229d72a02d4131f078451ee96f46991a62760dbd341a75021e7f23874ad0d15"
     },
     {
       "page_id": "subsystems.filesystem",
@@ -840,7 +840,7 @@
         "reference.subsystems.filesystem#section-011",
         "reference.subsystems.filesystem#section-012"
       ],
-      "projection_sha256": "3e359aedb8fe3d1901d0783c138cfa5abe0dc3b1efecca9fa7e6ae8326ccd1b2"
+      "projection_sha256": "25db4c571782608b974bbe21eacdf711ea885ba7ff2166bca6890b5106dfbfd9"
     },
     {
       "page_id": "subsystems.lsp",
@@ -854,7 +854,7 @@
         "reference.subsystems.lsp#section-005",
         "reference.subsystems.lsp#section-006"
       ],
-      "projection_sha256": "54d34ebfb06da717ac60bf8966112762f307e47acd37554741c592230692e4a7"
+      "projection_sha256": "edfa1be1bc3d58000c8b3abf12b23115b0def848975b226497a79e4a73162d3d"
     },
     {
       "page_id": "subsystems.web",
@@ -870,7 +870,7 @@
         "reference.subsystems.web#section-007",
         "reference.subsystems.web#section-008"
       ],
-      "projection_sha256": "a422092d2db0134c7310a08c29a8faa5974346860afaf0b01ebe83e1d4ca046d"
+      "projection_sha256": "4edb254c836dbf28fe12316b5e46312091d7d623552f60c5edb3dc75dec682d9"
     },
     {
       "page_id": "subsystems.computer-use",
@@ -883,7 +883,7 @@
         "reference.subsystems.computer-use#section-004",
         "reference.subsystems.computer-use#section-005"
       ],
-      "projection_sha256": "49c8a447968d46a42835e5d057f2021fd2e738fa5ffeadda1723602a93000697"
+      "projection_sha256": "f454730dd88c8cdbbcd2fb9053abd77dc9d78f8b4cd44305fc347565aa774ac7"
     },
     {
       "page_id": "subsystems.skills",
@@ -899,7 +899,7 @@
         "reference.subsystems.skills#section-007",
         "reference.subsystems.skills#section-008"
       ],
-      "projection_sha256": "9a461b5c98033d0361559c2a046de07ac684f2fadbc2a36df5d5a201baab7a13"
+      "projection_sha256": "e5d24124ea5e53cb5a4cd8b47825f75165fb97b1315338a321a1ee3b9936bdd4"
     },
     {
       "page_id": "subsystems.subagent",
@@ -916,7 +916,7 @@
         "reference.subsystems.subagent#section-008",
         "reference.subsystems.subagent#section-009"
       ],
-      "projection_sha256": "c2490486c18a7908b387652d58c3c3cf9eff4ad47c2dd85a1a5f4302be3526f7"
+      "projection_sha256": "b29d4d7887d884baca64f72ff5588e15405609ddce80add32a2b52308997704d"
     },
     {
       "page_id": "subsystems.approval",
@@ -929,7 +929,7 @@
         "reference.subsystems.approval#section-004",
         "reference.subsystems.approval#section-005"
       ],
-      "projection_sha256": "6838e71a95a532420f3e4589bd0feee3175fe4a77d5f169085ceba748e378446"
+      "projection_sha256": "e93745030315e3a721297d7ac64ac9e5b5cee9c8c62cacf455f44b9fd27fbcf8"
     },
     {
       "page_id": "subsystems.permission-presets",
@@ -942,7 +942,7 @@
         "reference.subsystems.permission-presets#section-004",
         "reference.subsystems.permission-presets#section-005"
       ],
-      "projection_sha256": "3b49fec18dd2104c7bacaa0474b6edd2e454c52cff32ee745bd7e01cf4c2a7c3"
+      "projection_sha256": "ab23bdad782bd1041fb54f1c54342c7d20b0453e84748f5ca720531b19c600a0"
     },
     {
       "page_id": "subsystems.sandbox",
@@ -956,7 +956,7 @@
         "reference.subsystems.sandbox#section-005",
         "reference.subsystems.sandbox#section-006"
       ],
-      "projection_sha256": "73913ef3552e09378b7d227d7ca8cf1b26a1341e0e1f65e1a455c375cdb65f7b"
+      "projection_sha256": "e7c1a030ca2448f31d79e375f5e97fd5b72e44b3004c1583fdfc1c60cac91b40"
     },
     {
       "page_id": "subsystems.plan",
@@ -970,7 +970,7 @@
         "reference.subsystems.plan#section-005",
         "reference.subsystems.plan#section-006"
       ],
-      "projection_sha256": "f9769100002d89ffebb4e47d37ffc3639d331bc0b6ab42aa334958eba26552f4"
+      "projection_sha256": "ca1d82ed5299b6184db05d5a3119ac8e388cf6a249f7ed21e4dffefbfa1e8cfd"
     },
     {
       "page_id": "subsystems.user-questions",
@@ -986,7 +986,7 @@
         "reference.subsystems.user-questions#section-007",
         "reference.subsystems.user-questions#section-008"
       ],
-      "projection_sha256": "1d07cacea271ce59bf85e2ecfe87a8b4e2ec80e3c71a18af95677b990515acb9"
+      "projection_sha256": "723b80ce50625cd10b3f4aa92104f977fcda47c600afcae9cf326ba49d37eb2c"
     },
     {
       "page_id": "subsystems.commands",
@@ -999,7 +999,7 @@
         "reference.subsystems.commands#section-004",
         "reference.subsystems.commands#section-005"
       ],
-      "projection_sha256": "a22fe39eb28027b9a4b8a72efba007830117af748234cd6bf5436f66d6b3a0f4"
+      "projection_sha256": "f9493562278a08c0d004ddc1f17a259cf886ecd2f52aa80d658b62791f0cfa82"
     },
     {
       "page_id": "subsystems.goal",
@@ -1012,7 +1012,7 @@
         "reference.subsystems.goal#section-004",
         "reference.subsystems.goal#section-005"
       ],
-      "projection_sha256": "8a7f42813d41e267358dd48824b5269f949e53a4535770532afbfcc799c00e4d"
+      "projection_sha256": "2645cd3e2473bfb5d75d959fafb7856f67458ffc7a53a8c46691f42c680149a3"
     },
     {
       "page_id": "subsystems.schedule",
@@ -1036,7 +1036,7 @@
         "reference.subsystems.schedule#section-015",
         "reference.subsystems.schedule#section-016"
       ],
-      "projection_sha256": "0bc809d5154de8616053c8b9ed9d85863de434f6423a1ae7a58fbc8d0a42dee8"
+      "projection_sha256": "74b3159de9a095735050d618243ab822d0cea7c2a09950f90a26530beac9522b"
     },
     {
       "page_id": "subsystems.web-server",
@@ -1048,7 +1048,7 @@
         "reference.subsystems.web-server#section-003",
         "reference.subsystems.web-server#section-004"
       ],
-      "projection_sha256": "ec747e7fd5e0f09d0944d60aef00f5077eadac00d3da2fe39f78c33cdfd5be6c"
+      "projection_sha256": "3f5cabe49deda351491e07f55116cdeeabc515448759b61eb2c7c1e169f52c1a"
     },
     {
       "page_id": "subsystems.web-client",
@@ -1066,7 +1066,7 @@
         "reference.subsystems.web-client#section-009",
         "reference.subsystems.web-client#section-010"
       ],
-      "projection_sha256": "21cad74d91d63dc3848ca7c55b0f8c2ade0a71b247a355b8bd430ae12dfaa185"
+      "projection_sha256": "6f44c9667155fd70bb6c3346f09b141da219503ad1ed70713b23d10dc6efc97a"
     },
     {
       "page_id": "subsystems.client-modules",
@@ -1079,7 +1079,7 @@
         "reference.subsystems.client-modules#section-004",
         "reference.subsystems.client-modules#section-005"
       ],
-      "projection_sha256": "b2f37c4036e82f1fdf6023b634e7b8e0c16f0a7e77869294675b322b9751cead"
+      "projection_sha256": "b90bdd69cc6c5f08389024d9c8ed43dbc4e590f93adb290da1f54b644059990e"
     },
     {
       "page_id": "subsystems.slots",
@@ -1094,7 +1094,7 @@
         "reference.subsystems.slots#section-006",
         "reference.subsystems.slots#section-007"
       ],
-      "projection_sha256": "fa5b25ace599e0ae9b3e3ef31033f1b1dfcc4cab7817c07f0c925605b20b2fa7"
+      "projection_sha256": "9a578a078213736ffa7e7558816b7fa47db1d4f53c23c3917d887426250a0660"
     },
     {
       "page_id": "subsystems.conversation",
@@ -1110,7 +1110,7 @@
         "reference.subsystems.conversation#section-007",
         "reference.subsystems.conversation#section-008"
       ],
-      "projection_sha256": "f0cadfc6b9d0807ceba9dfc9bad4732ec200941078745ca404337cfa7dcb5789"
+      "projection_sha256": "65cedb2a14d7725e1630a04f04172d75df128e3c392a641e0a490a56798e17ba"
     },
     {
       "page_id": "subsystems.typert",
@@ -1125,7 +1125,7 @@
         "reference.subsystems.typert#section-006",
         "reference.subsystems.typert#section-007"
       ],
-      "projection_sha256": "cc411c979939f0e512c85cc98a4787414a4183e95e39823b7e050e79d13e682c"
+      "projection_sha256": "7e2535e9866f68659088656b9f4854ecd9b55a1b0ff5bc7f03b3b5b9cc6f71bf"
     },
     {
       "page_id": "subsystems.storage",
@@ -1141,7 +1141,7 @@
         "reference.subsystems.storage#section-007",
         "reference.subsystems.storage#section-008"
       ],
-      "projection_sha256": "59dcd75d571947e741c59ea7b49a1e6e63b57ddefa49ddeb3a4af2b4b91a84d6"
+      "projection_sha256": "bdf2563537a7e2333816b2e2d59cac0ff8045837983f56b6e351f010f4f19379"
     },
     {
       "page_id": "subsystems.workspace",
@@ -1158,7 +1158,7 @@
         "reference.subsystems.workspace#section-008",
         "reference.subsystems.workspace#section-009"
       ],
-      "projection_sha256": "39586210626dad38ff92696ed4c1b56730fb4bb4e4547bf4af2e52dfcf2e6d59"
+      "projection_sha256": "7f626aff5c5269164961268945e00538ef577f4bf9b49b941911d904daf0e038"
     },
     {
       "page_id": "subsystems.settings",
@@ -1170,7 +1170,7 @@
         "reference.subsystems.settings#section-003",
         "reference.subsystems.settings#section-004"
       ],
-      "projection_sha256": "c390803153f08978f3e1fd506efdac4b11cee2ab48d2a38cf04235d25b3d27a3"
+      "projection_sha256": "62f230208558b04046ceb942c979b7a4956d64e53f63a8f8b46f782df0027fec"
     },
     {
       "page_id": "subsystems.credentials",
@@ -1183,7 +1183,7 @@
         "reference.subsystems.credentials#section-004",
         "reference.subsystems.credentials#section-005"
       ],
-      "projection_sha256": "987137f1f44697211918ab0d7ce3d4c06bf1274a6a8fdee27ff0fb316d8bc7ec"
+      "projection_sha256": "0c87245a28925be2397cd5a69b89a29815636cff0586a045953f0e1316799f53"
     },
     {
       "page_id": "reference",
@@ -1201,7 +1201,7 @@
         "reference#section-009",
         "reference#section-010"
       ],
-      "projection_sha256": "4cfe100d672fc8a5db45c9228c917dbb9a0c42ab89ad2426cae88fc6599529c4"
+      "projection_sha256": "e864c1e72726564099d50e17e8c581bc2f61377608b03094fdca4e50355b3c64"
     },
     {
       "page_id": "api-gateway",
@@ -1216,7 +1216,7 @@
         "reference.api-gateway#section-006",
         "reference.api-gateway#section-007"
       ],
-      "projection_sha256": "112a3045e73f49f15e86ad4e02e9f4a18a4be26174dbeb92fabdbc4dd63fe1c5"
+      "projection_sha256": "437d3706d2a8f788e3399937f82c4d4c3a4930c5c185195a5c2cc9c616f74344"
     },
     {
       "page_id": "config-catalog",
@@ -1431,7 +1431,7 @@
         "reference.config-catalog#section-206",
         "reference.config-catalog#section-207"
       ],
-      "projection_sha256": "f39fd8f1d135437e66f81e47cf89ce2c8e40d26504d61ef2e4277c0f5c557c1a"
+      "projection_sha256": "bc4837bcb456ed6f6f1da90e66ea24af39552c759104263b8f17b142819e4edb"
     },
     {
       "page_id": "tool-catalog",
@@ -1477,7 +1477,7 @@
         "reference.tool-catalog#section-037",
         "reference.tool-catalog#section-038"
       ],
-      "projection_sha256": "cd25a6ddbb4ed311d5c135bc2d8f566f720e0f103e7166f2071bb8241ebfd19b"
+      "projection_sha256": "f5178860fda206b2e51eb54eea6199b9b470b25bbee537713473864bdc6981be"
     },
     {
       "page_id": "persistence-catalog",
@@ -1489,7 +1489,7 @@
         "reference.persistence-catalog#section-003",
         "reference.persistence-catalog#section-004"
       ],
-      "projection_sha256": "26fd817917492e010224850b317bcf7e942a93f3423049425bcd1f6e40497321"
+      "projection_sha256": "b30341477117cde39dd298451eabbf4dde7fea4553c6810c59f7c45c740a330f"
     },
     {
       "page_id": "cordis-api.context",
@@ -1499,7 +1499,7 @@
         "reference.cordis-api.context#section-001",
         "reference.cordis-api.context#section-002"
       ],
-      "projection_sha256": "4ade6a6312122b3c4b2e7e8db1a9ac485ab36053d5b95cd493febf65bc95b23e"
+      "projection_sha256": "a70d6e9642ec38c44c7acbee6d7742162c1021984a587ffc3d36d204406f2937"
     },
     {
       "page_id": "cordis-api.events",
@@ -1509,7 +1509,7 @@
         "reference.cordis-api.events#section-001",
         "reference.cordis-api.events#section-002"
       ],
-      "projection_sha256": "e6711436040fdcc51ca26effd8d96b28238fc3153a8a56bfd2e5227bf09274ac"
+      "projection_sha256": "cbc65437200ae1293db7daa60a0b6ccae081509529e8f6825aff02f36b49fb14"
     },
     {
       "page_id": "cordis-api.fiber",
@@ -1523,7 +1523,7 @@
         "reference.cordis-api.fiber#section-005",
         "reference.cordis-api.fiber#section-006"
       ],
-      "projection_sha256": "df56e3f3361b998b8bce5e28347964f2d983d9b38a768ea68bbc1b7d9dc92d17"
+      "projection_sha256": "73699aa680f86bf9495b359fff24fb23f68c4703bdde73c7704d6fecea885597"
     },
     {
       "page_id": "cordis-api.registry",
@@ -1533,7 +1533,7 @@
         "reference.cordis-api.registry#section-001",
         "reference.cordis-api.registry#section-002"
       ],
-      "projection_sha256": "8d1cc1a063b39cf6df2447bd9d1e4328ca2992300be4ca111213d54aa1517183"
+      "projection_sha256": "4c8694e47cabb4bcc2f5b9ea6da4bee4d25be385bfa39599d319ee896e355bc1"
     },
     {
       "page_id": "cordis-api.service",
@@ -1542,7 +1542,7 @@
         "reference.cordis-api.service#title",
         "reference.cordis-api.service#section-001"
       ],
-      "projection_sha256": "5c4b9aa6c28ea6248c3f361fa24cd83228d015eb5bbc0f9e4821208f88f4a529"
+      "projection_sha256": "d58a180c863e9d38d2aa4a5df5448aeeacf71dfbceac3d3c8275e1c182139912"
     },
     {
       "page_id": "cordis-api.inherited",
@@ -1552,7 +1552,7 @@
         "reference.cordis-api.inherited#section-001",
         "reference.cordis-api.inherited#section-002"
       ],
-      "projection_sha256": "dda29504a6c093163b534efbf206ffe26d1533688b93d31ae861cb3d7c5c0a82"
+      "projection_sha256": "977620c780e9fb0aaedb81874834c4c2b0ac256d7ab9d1ae985da9788515a3bb"
     },
     {
       "page_id": "cookbook.adding-a-package",
@@ -1566,7 +1566,7 @@
         "reference.cookbook.adding-a-package#section-005",
         "reference.cookbook.adding-a-package#section-006"
       ],
-      "projection_sha256": "16dc0e8119732c06292366efcfe6a94dd7cf60767b27b123c640f42ccf10fcc8"
+      "projection_sha256": "d75a77b1f7c279fcbd11bbc21b843fe7c24cd964e5fda130ca2e5cd6abc63ef5"
     },
     {
       "page_id": "cookbook.adding-a-tool",
@@ -1582,7 +1582,7 @@
         "reference.cookbook.adding-a-tool#section-007",
         "reference.cookbook.adding-a-tool#section-008"
       ],
-      "projection_sha256": "9f91339013464e363e8d7dfe205b474ef4fc2e7b597d041df013e58f8196441a"
+      "projection_sha256": "5ea5b75506e1ede4d6302f40493c77eb759c6857bfa43d6555b51217631b5f4f"
     },
     {
       "page_id": "cookbook.adding-an-llm-adapter",
@@ -1594,7 +1594,7 @@
         "reference.cookbook.adding-an-llm-adapter#section-003",
         "reference.cookbook.adding-an-llm-adapter#section-004"
       ],
-      "projection_sha256": "5f69725aa35d3a16446643787144cc932f8870fa35c2998a9b848528b1f46e42"
+      "projection_sha256": "df99290015429d3c737fb889b4d5d77776f86619cf0bd31391196ab2378f934a"
     },
     {
       "page_id": "cookbook.adding-a-settings-card",
@@ -1607,7 +1607,7 @@
         "reference.cookbook.adding-a-settings-card#section-004",
         "reference.cookbook.adding-a-settings-card#section-005"
       ],
-      "projection_sha256": "77116718c9e7564652c354d24191aa402dbe70ff7a702f0ad84f09276a68dcf0"
+      "projection_sha256": "4016805a5066cbd787a8ebb4e3b6e0c0c283dd0f96ad291900dd2d0d182faaaf"
     },
     {
       "page_id": "cookbook.extension-cookbook",
@@ -1622,7 +1622,7 @@
         "reference.cookbook.extension-cookbook#section-006",
         "reference.cookbook.extension-cookbook#section-007"
       ],
-      "projection_sha256": "2bceb364f65d906703f3271383e66f95ab5eb20b93aaf2eb827d6616dac2bca7"
+      "projection_sha256": "2607ce2b9a9cf131c1e0ccacb008bbff0ee3709e7c68aea1b13a31957f333fbe"
     },
     {
       "page_id": "public-deployments",
@@ -1634,7 +1634,7 @@
         "guide.public-deployments#section-003",
         "guide.public-deployments#section-004"
       ],
-      "projection_sha256": "cd3c419c183b8b191f87e1b45ce7525ebc833e0221f6ae54c28e82132b639389"
+      "projection_sha256": "4bd9b336858d1f3dade222bf20cf8960ca34c4a201e788876fec137a35babe40"
     },
     {
       "page_id": "desktop-uninstall-cleanup",
@@ -1645,7 +1645,7 @@
         "guide.desktop-uninstall-cleanup#section-002",
         "guide.desktop-uninstall-cleanup#section-003"
       ],
-      "projection_sha256": "6cc28c5cbceca902f6317f40042ec311a068c6439ae4a65a41f6b9bd2057220e"
+      "projection_sha256": "d409f745245d7a84a121bcfb57dd0bb4bc3b71f1ab03ac6cfda9510bf5a70652"
     },
     {
       "page_id": "session-control",
@@ -1659,7 +1659,7 @@
         "guide.session-control#section-006",
         "guide.session-control#section-007"
       ],
-      "projection_sha256": "1843608f086ad3c0ff1cb79114e8ac750433dfc87701e2c0796a8c51c31eab9a"
+      "projection_sha256": "d36d208195b96e7e26a3aac666f8fc514c2ffe155054e27f6877671b3178a3bd"
     },
     {
       "page_id": "computer-use",
@@ -1674,7 +1674,7 @@
         "guide.computer-use#section-006",
         "guide.computer-use#section-007"
       ],
-      "projection_sha256": "36889363f1f6fd7136a272b59f8e03c86dcd69247df4ec356548b3860306efd5"
+      "projection_sha256": "516275080dd484788d96050ff5b6e39a4e91dfb4fa4c820458db0966f69b2f88"
     },
     {
       "page_id": "plugin-market",
@@ -1690,7 +1690,7 @@
         "guide.plugin-market#section-008",
         "guide.plugin-market#section-009"
       ],
-      "projection_sha256": "231fbb09114cf974f7c205e5761fb51e5cb45efd721d52dd8c9ecddca0464e64"
+      "projection_sha256": "f1004168fd1c327008be3ec955d877cea256be0cd9aaf1d35f36ea7d463fcc53"
     },
     {
       "page_id": "subsystems.ptc-runtime",
@@ -1703,7 +1703,7 @@
         "reference.subsystems.ptc-runtime#section-004",
         "reference.subsystems.ptc-runtime#section-005"
       ],
-      "projection_sha256": "92c32e5e179f0f317f641ec9aafc0e2d3c06fed1033c0e5aadd07a93ee28ca13"
+      "projection_sha256": "54f6d603b9f3d726c6677467984819e34888c446760ff8e90c15ff4e4bfec328"
     },
     {
       "page_id": "subsystems.client-resources",
@@ -1716,7 +1716,7 @@
         "reference.subsystems.client-resources#section-004",
         "reference.subsystems.client-resources#section-005"
       ],
-      "projection_sha256": "87fdeb2d9536285673706e4f556f960d7f940c81d13f4464a09399109cff138f"
+      "projection_sha256": "c0605af95d10440d4fdd27b49065660f61d24046fb3593076d660389801671fc"
     },
     {
       "page_id": "subsystems.sidebar-right",
@@ -1734,7 +1734,7 @@
         "reference.subsystems.sidebar-right#section-009",
         "reference.subsystems.sidebar-right#section-010"
       ],
-      "projection_sha256": "ea896e171a980744b86c624b910d2d7dac29bf65d3c3ffaa59e187e31cfca4e2"
+      "projection_sha256": "b46fb185afea342845b62abffb250913312ebe9df390a5ef725558a0c706c81e"
     },
     {
       "page_id": "experimental-persistence-catalog",
@@ -1742,7 +1742,7 @@
       "segment_ids": [
         "reference.experimental-persistence-catalog#intro"
       ],
-      "projection_sha256": "6ee9cbf79073a54d2b0b267b5d2d747cec5a9aecb7689262299acea8cb567045"
+      "projection_sha256": "04fa9a16ef94fc765a4f1e24a9cdddc333ade28142f35f692b23511394dc064b"
     },
     {
       "page_id": "cookbook.contributing-system-messages",
@@ -1758,7 +1758,7 @@
         "reference.cookbook.contributing-system-messages#section-008",
         "reference.cookbook.contributing-system-messages#section-009"
       ],
-      "projection_sha256": "a460c6775ea26d428b577621eb1f0f59d660306cdcffb775c33f3ba638e31d77"
+      "projection_sha256": "2237b5fabfd5d3a657a628f48087af2843257d4b27add75dff01ff4b822280a6"
     }
   ]
 }

@@ -7,6 +7,7 @@ import type { DerivedLocale } from './locales.ts'
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { rewriteMarkdown } from './markdown-projector.ts'
+import { searchMetadata } from './search-metadata.ts'
 import {
   LOCALES,
   SITE_ORIGIN,
@@ -19,6 +20,7 @@ import {
   type ContentMap,
   type DocsManifest,
   type LocaleId,
+  type LocaleMetadata,
   type SegmentInventory,
   type SeoMetadata,
   type SourceSegment,
@@ -91,7 +93,10 @@ function yamlString(value: string): string {
   return JSON.stringify(value)
 }
 
-function pageHead(url: string, locale: string, ogLocale: string, title: string, description: string, indexable: boolean, kind: TargetPage['kind'], labels?: Record<string, string>): string {
+function pageHead(url: string, locale: string, ogLocale: string, metadata: LocaleMetadata, kind: TargetPage['kind'], labels?: Record<string, string>): string {
+  const { title, description } = searchMetadata(metadata)
+  const indexable = metadata.indexability === 'index'
+  const documentTitle = `${title} | DeepSeek Harness Docs`
   const article = indexable && kind !== 'desktop-download'
   const preview = kind === 'desktop-download'
     ? `${SITE_ORIGIN}/images/desktop/feat-plugins-${locale.startsWith('zh-') ? 'zh' : 'en'}.webp`
@@ -100,12 +105,12 @@ function pageHead(url: string, locale: string, ogLocale: string, title: string, 
     { tag: 'meta', attrs: { name: 'robots', content: indexable ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' : 'noindex, follow' } },
     { tag: 'meta', attrs: { property: 'og:type', content: article ? 'article' : 'website' } },
     { tag: 'meta', attrs: { property: 'og:site_name', content: 'DeepSeek Harness Docs' } },
-    { tag: 'meta', attrs: { property: 'og:title', content: `${title} | DeepSeek Harness Docs` } },
+    { tag: 'meta', attrs: { property: 'og:title', content: documentTitle } },
     { tag: 'meta', attrs: { property: 'og:description', content: description } },
     { tag: 'meta', attrs: { property: 'og:url', content: url } },
     { tag: 'meta', attrs: { property: 'og:locale', content: ogLocale } },
     { tag: 'meta', attrs: { name: 'twitter:card', content: preview ? 'summary_large_image' : 'summary' } },
-    { tag: 'meta', attrs: { name: 'twitter:title', content: `${title} | DeepSeek Harness Docs` } },
+    { tag: 'meta', attrs: { name: 'twitter:title', content: documentTitle } },
     { tag: 'meta', attrs: { name: 'twitter:description', content: description } },
     {
       tag: 'script',
@@ -123,6 +128,13 @@ function pageHead(url: string, locale: string, ogLocale: string, title: string, 
       }),
     },
   ]
+  if (metadata.search) {
+    // Starlight replaces matching head entries while preserving the H1 and sidebar.
+    entries.push(
+      { tag: 'title', content: documentTitle.replaceAll('&', '&amp;').replaceAll('<', '&lt;') },
+      { tag: 'meta', attrs: { name: 'description', content: description } },
+    )
+  }
   if (preview) {
     const alt = locale === 'zh-CN' || locale === 'en-US'
       ? desktop.labels.pluginsAlt[locale] : labels?.[desktop.labels.pluginsAlt['en-US']]
@@ -185,7 +197,7 @@ for (const target of contentMap.target_pages) {
       `pagefind: ${indexable ? 'true' : 'false'}`,
       'lastUpdated: false',
       'head:',
-      pageHead(SITE_ORIGIN + localizedRoute(target.neutral_route, locale), locale, locale.replace("-", "_"), metadata.title, metadata.description, indexable, target.kind),
+      pageHead(SITE_ORIGIN + localizedRoute(target.neutral_route, locale), locale, locale.replace("-", "_"), metadata, target.kind),
       '---',
       '',
     ].join('\n')
@@ -287,7 +299,7 @@ for (const config of locales) {
       '---', 'title: '+yamlString(title), 'description: '+yamlString(description),
       ...(target.kind === 'desktop-download' ? ['tableOfContents: false'] : []),
       'editUrl: false','pagefind: '+(indexability==='index'),'lastUpdated: false','head:',
-      pageHead(SITE_ORIGIN+route,locale,og_locale,title,description,indexability==='index',target.kind,item.labels),'---',body,
+      pageHead(SITE_ORIGIN+route,locale,og_locale,{title,description,indexability},target.kind,item.labels),'---',body,
     ].join('\n')
     const output=resolve(generatedRoot,route.slice(1)+'.md')
     mkdirSync(dirname(output),{recursive:true})

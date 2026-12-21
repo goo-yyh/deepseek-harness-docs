@@ -1,3 +1,4 @@
+import { expectedSitemaps, readSitemaps } from './sitemaps.ts'
 import { publicPages } from './public-pages.ts'
 import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -21,28 +22,30 @@ function key(path: string): string {
   if (`${value}.txt` !== KEY_FILE) fail('key filename and content differ')
   return value
 }
-async function verifyLive(localKey: string, localUrls: string[]): Promise<void> {
+async function verifyLive(localKey: string, files: Map<string, string>): Promise<void> {
   const keyResponse = await fetch(`${SITE_ORIGIN}/${KEY_FILE}`)
   if (!keyResponse.ok || (await keyResponse.text()).trim() !== localKey) fail('live key does not match')
-  const sitemapResponse = await fetch(`${SITE_ORIGIN}/sitemap.xml`)
-  if (!sitemapResponse.ok || JSON.stringify(urls(await sitemapResponse.text())) !== JSON.stringify(localUrls)) fail('live sitemap does not match this build')
+  for (const [name, xml] of files) {
+    const response = await fetch(SITE_ORIGIN + '/' + name, { redirect: 'error' })
+    if (!response.ok || await response.text() !== xml) fail('live ' + name + ' does not match this build')
+  }
 }
 const dryRun = process.argv.slice(2).length === 1 && process.argv[2] === '--dry-run'
 if (process.argv.length > (dryRun ? 3 : 2)) fail('unsupported arguments')
 if (!existsSync(sitemapPath)) fail('missing dist/sitemap.xml; run pnpm run build first')
 const localKey = key(publicKeyPath)
 if (key(distKeyPath) !== localKey) fail('built key differs from public key')
-const sitemapUrls = urls(readFileSync(sitemapPath, 'utf8'))
-const allowedUrls = new Set(publicPages(
-  readJson<ContentMap>(resolve(root, 'config/content-map.json')),
-  readJson<SeoMetadata>(resolve(root, 'config/seo-metadata.json')),
-).filter(page => page.metadata.indexability === 'index').map(page => SITE_ORIGIN + page.route))
+const content = readJson<ContentMap>(resolve(root, 'config/content-map.json'))
+const seo = readJson<SeoMetadata>(resolve(root, 'config/seo-metadata.json'))
+const { files, entries } = readSitemaps(resolve(root, 'dist'), expectedSitemaps(content, seo))
+const sitemapUrls = urls(entries)
+const allowedUrls = new Set(publicPages(content, seo).filter(page => page.metadata.indexability === 'index').map(page => SITE_ORIGIN + page.route))
 for (const value of sitemapUrls) if (!allowedUrls.has(value)) fail(`invalid URL ${value}`)
 if (sitemapUrls.length !== allowedUrls.size) fail('sitemap differs from active locale routes')
 if (dryRun) {
   console.log(`indexnow: ${sitemapUrls.length} production URLs and the root key passed dry-run validation.`)
 } else {
-  await verifyLive(localKey, sitemapUrls)
+  await verifyLive(localKey, files)
   const response = await fetch(INDEXNOW_ENDPOINT, {
     method: 'POST',
     headers: { 'content-type': 'application/json; charset=utf-8' },

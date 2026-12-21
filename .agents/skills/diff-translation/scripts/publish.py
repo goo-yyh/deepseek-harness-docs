@@ -11,12 +11,11 @@ from html.parser import HTMLParser
 from urllib.request import urlopen
 
 from snapshot_manager import (
-    SyncError, git, input_fingerprint, locale_inventory, normalize_remote,
-    read_json, repository_root, resolve_run, run_command, sha256_file, utc_now,
+    SITE_HOST as HOST, SyncError, git, input_fingerprint, locale_inventory, normalize_remote,
+    read_json, repository_root, resolve_run, run_command, sha256_bytes, sha256_file, sitemap_hashes, utc_now,
 )
 
 REPOSITORY = "https://github.com/goo-yyh/deepseek-harness-docs"
-HOST = "www.deepseek-harness-docs.com"
 KEY = "3ad568e2babd4212b27130365f0c7a16.txt"
 FORBIDDEN = re.compile(
     r"(^|/)(?:\.env[^/]*|node_modules|\.astro|\.cache|dist|\.docs-source|diff|\.vercel|\.chat|"
@@ -139,9 +138,13 @@ def fetch(path):
         return response.read()
 
 
-def verify_live(root):
-    for name in (KEY, "sitemap.xml"):
-        if fetch(name) != (root / "dist" / name).read_bytes():
+def verify_live(root, verified_sitemaps=None):
+    sitemap, children = sitemap_hashes(root)
+    if verified_sitemaps is not None and (sitemap, children) != verified_sitemaps:
+        raise SyncError("verified sitemaps changed while waiting for production")
+    files = {KEY: sha256_file(root / "dist" / KEY), "sitemap.xml": sitemap, **children}
+    for name, digest in files.items():
+        if sha256_bytes(fetch(name)) != digest:
             raise SyncError(f"production {name} differs from verified build")
     prefixes = {"zh-CN": "", "en-US": "/en"}
     prefixes.update({code: row["route_prefix"] for code, row in locale_inventory(root / "config/docs-locales.json").items()})
@@ -167,10 +170,11 @@ def publish(root, run_id):
     if discovery.get("status") != "ready" or not (run / "apply.json").is_file():
         raise SyncError("only an applied material sync can publish")
     verification = read_json(run / "verification.json")
+    verified_sitemaps = (verification.get("sitemap_sha256"), verification.get("sitemap_children_sha256", {}))
     if (verification.get("status") != "passed" or verification.get("run_id") != run_id
             or not verification.get("translations") or not (run / "reports/result.md").is_file()
             or verification.get("input_fingerprint") != input_fingerprint(root)[0]
-            or verification.get("sitemap_sha256") != sha256_file(root / "dist/sitemap.xml")):
+            or sitemap_hashes(root) != verified_sitemaps):
         raise SyncError("missing or stale verification, result, translations or sitemap")
     run_command(["pnpm", "run", "indexnow:check"], root)
     project = read_json(root / ".vercel/project.json")
@@ -180,14 +184,15 @@ def publish(root, run_id):
     sha = publish_git(root, directory, run_id)
     print(f"origin/main: {sha}", flush=True)
     deployment = production(root, project, sha)
-    languages = verify_live(root)
-    if (sha256_file(root / "dist/sitemap.xml") != verification["sitemap_sha256"]
+    languages = verify_live(root, verified_sitemaps)
+    if (sitemap_hashes(root) != verified_sitemaps
             or input_fingerprint(root)[0] != verification["input_fingerprint"]):
         raise SyncError("verified build or inputs changed while waiting for production")
     if remote_head(root) != sha or production(root, project, sha, timeout=0) != deployment:
         raise SyncError("main or the production alias moved during validation")
     details = dict(run_id=run_id, commit=sha, deployment=deployment, host=HOST,
-                   languages=languages, sitemap_sha256=verification["sitemap_sha256"])
+                   languages=languages, sitemap_sha256=verified_sitemaps[0],
+                   sitemap_children_sha256=verified_sitemaps[1])
     record(attempt, **details)
     result = run_command(["pnpm", "run", "indexnow:submit"], root)
     status = re.search(r"IndexNow response \(1/1\): (200|202)\b", result.stdout)

@@ -4,8 +4,13 @@
 Astro + Starlight，将锁定的官方 Markdown 按完整语义段落投影到新的任务型菜单和
 路由；不改写官方正文，也不复制官方 Guide / Development / Reference 页面边界。
 
-生产 canonical origin：
-[`https://www.deepseek-harness-docs.com`](https://www.deepseek-harness-docs.com)
+## 阅读文档
+
+| 任务 | 简体中文 | English |
+| --- | --- | --- |
+| 打开文档并选择语言 | [开始使用](https://www.deepseek-harness-docs.com/start) | [Getting started](https://www.deepseek-harness-docs.com/en/start) |
+| 安装桌面端 | [macOS 与 Windows](https://www.deepseek-harness-docs.com/start/desktop) | [Desktop downloads](https://www.deepseek-harness-docs.com/en/start/desktop) |
+| 配置模型 | [模型与提供商](https://www.deepseek-harness-docs.com/start/models) | [Models and providers](https://www.deepseek-harness-docs.com/en/start/models) |
 
 ## 产品范围
 
@@ -52,7 +57,9 @@ byte length；`config/docs-manifest.json` 维护上游 page identity 与中英�
 - `config/source-segments.json`：从锁定 Markdown AST 确定性提取的 segment。
 - `config/content-map.json`：target page、neutral route、segment owner 和 page kind。
 - `config/navigation.json`：七组菜单和顺序。
-- `config/seo-metadata.json`：中英文 title、description 和 indexability。
+- `config/seo-metadata.json` 保存基础标题与描述、收录设置和英文搜索专用的 `search` 字段。调整搜索文案时保留导航和翻译使用的基础字段。
+- `config/content-map.json` 的 `related_page_ids` 通过页面标识关联读者可继续访问的主题，显示时使用当前语言的导航标签。
+- `config/page-modifications.json` 按语言和路径记录内容指纹与实际修改日期。
 - `config/redirects.json`：旧 URL 迁移。
 - `config/projection-lock.json`：projector/framework 版本和输入 hash。
 - `config/projection-state/`：各 locale 的目标 route/segment receipt。
@@ -93,10 +100,22 @@ IndexNow dry-run、route 和 fragment 门禁。当前关键输出：
 - `reports/content-projection-audit.json`
 - `reports/projection-output.json`
 - `reports/seo-audit.json`
-- `dist/sitemap.xml`
+- `dist/sitemap.xml` 及其列出的 `dist/sitemap-<locale>.xml`
 
 构建还会生成 Pagefind 搜索，并验证 404、Mermaid、图片、内部锚点、canonical、
-hreflang、robots、Open Graph、Twitter、JSON-LD、旧 redirect 和日/韩输出为零。
+hreflang、robots、Open Graph、Twitter、JSON-LD、旧链接跳转和各语言的相关主题链接。
+
+### 按页登记修改时间
+
+在完成所有语言的投影后，若正文、译文、搜索元数据、相关链接、图片或下载内容有实质变化，
+运行 `pnpm run sitemap:record YYYY-MM-DD`，日期填写本次实际修改的 UTC 日期。
+如果有多批不同日期的变更，按时间顺序在每批投影完成后分别登记。复查并随改动提交
+`config/page-modifications.json`。内容未变的页面保留原日期，正常构建只读校验，不会刷新日期。
+初始日期依据本仓库的历史投影清单、分段内容和元数据变更记录，新增译文和下载页面按首次发布版本登记。
+
+在 Search Console 提交根索引 `/sitemap.xml`，按其列出的子地图查看各语言的处理状态。
+根索引和语言文件都位于站点根目录。每个可索引网址只出现在本语言的子地图，且保留完整的跨语言关系。
+IndexNow 仅从校验通过的本地产物读取页面网址，并在发送前逐一核对线上索引及全部子地图。
 
 ## Vercel 与 Analytics
 

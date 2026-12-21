@@ -41,7 +41,7 @@
     },
     {
       "path": "scripts/projection-model.ts",
-      "sha256": "3df3c461fab429737f5aba2f3e8686788c268f6452bcccb3762cf36c43b27f65",
+      "sha256": "5a012252b9972e6dd570c3f96058d27e256c6f21da0fd592ee30166999cfb303",
       "reason": "Defines locked AST segments, neutral routes, locale boundaries, and source provenance."
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "path": "scripts/project-astro-docs.ts",
-      "sha256": "68049718a9f90a3e63a446fd95922387059744bd60c9c86489b26ac2930d01b2",
+      "sha256": "790f2a5aebdbdbe66b87fd4ce8e2dbfe7a478c42e7589699345991bf0b2faf74",
       "reason": "Projects one-owner source segments into generated Astro content while keeping upstream provenance out of public page output."
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "path": "scripts/verify-built-routes.ts",
-      "sha256": "1d930bef465765aa9b650a8e072e1e31124df3af44291ed97e1883f162d3e71d",
+      "sha256": "315b4d9e9d39b1cc7e0766fc4ae028958bdf11794aa441e4478524a6d8ec2cb7",
       "reason": "Verify document and site information routes, redirects, desktop downloads and production ad boundaries."
     },
     {
@@ -91,12 +91,12 @@
     },
     {
       "path": "scripts/build-sitemap.ts",
-      "sha256": "90f26072088ab02512ae906fe1ddde13a949e57fc2a2cc81d143da1d23ab969d",
+      "sha256": "9695f048c6288c85a0becf93a1c88fb9cae84f630ad06a6bb628ec0f31f4ffca",
       "reason": "Generates a single sitemap from the reviewed alternate language groups."
     },
     {
       "path": "scripts/audit-seo.ts",
-      "sha256": "e46980c4b9c6a8af391694ef859ad0d9b4f7cd60e7f73a349cc15dd5c65185a4",
+      "sha256": "7eee5155e5d655f1adb8cc5edbf9927927d3927d8e3268acf84130333c818435",
       "reason": "Checks canonical URLs and native language alternates in HTML and the sitemap."
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "path": "scripts/submit-indexnow.ts",
-      "sha256": "8eecaa980950d4995bbe0a678ed38426aa9d05c77ab4dca2c4829e69d5450f9c",
+      "sha256": "90ab589cbb7abd2b7fabbeb6e03ca15ac2609782e3aa5c355ea76b30219ec731",
       "reason": "Multilingual projection, routing and validation."
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "path": "src/components/TopicPagination.astro",
-      "sha256": "cc22528ca6c9eeb0b30692d6e26d23613ff221277b5b1ee5a6eaa46413a39af9",
+      "sha256": "e6fa4bc25a6975fef00a1e4d8c9780deec53a9f91d34ba32800393d8217a9e70",
       "reason": "Show related topics, pagination and localized site information links."
     },
     {
@@ -298,6 +298,31 @@
       "path": "src/pages/[...prefix]/site-info.astro",
       "sha256": "e7806b3e76c277c639fc7c941cc8822d46ae394c010e9a3ce45bc042e8918446",
       "reason": "Render an ad-free site notice with privacy controls and the MIT license."
+    },
+    {
+      "path": "scripts/sitemaps.ts",
+      "sha256": "7382911d713ee39262510c281b8a0cb7ad8c0b7a3ddac407cfa0f6c8fd44ab3f",
+      "reason": "Build an indexed sitemap for each active locale and verify the complete local file set."
+    },
+    {
+      "path": "scripts/page-modifications.ts",
+      "sha256": "e41f49809b79a3873d13f55c0b25bf18fe50706ab76e12ba86675f0365e81cc5",
+      "reason": "Bind each locale route to its own projected content and last substantial change."
+    },
+    {
+      "path": "scripts/record-modifications.ts",
+      "sha256": "96d054adfaa22ed28c866ff4837298356de83f613b46735ca72b74c6a528c275",
+      "reason": "Record reviewed page dates independently of the build environment."
+    },
+    {
+      "path": "scripts/search-metadata.ts",
+      "sha256": "bbe41e47e53ec2c268b9dc58ba455db67b3c8b46a6b89f7959d9f2fd23675a2c",
+      "reason": "Use reviewed titles and descriptions without changing navigation or translation keys."
+    },
+    {
+      "path": "scripts/related-pages.ts",
+      "sha256": "0193fa1bfc0ac51f1f782ced5a20160446483d5b7d3dcefe8edae603c03a0db6",
+      "reason": "Resolve reviewed related topics to active localized navigation links."
     }
   ]
 }

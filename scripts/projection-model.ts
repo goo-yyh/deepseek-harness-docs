@@ -89,6 +89,7 @@ export interface TargetPage {
   order: number
   segments: string[]
   source_page_ids: string[]
+  related_page_ids?: string[]
   legacy_routes: string[]
   indexing: 'index' | 'noindex'
 }
@@ -114,6 +115,8 @@ export interface LocaleMetadata {
   title: string
   description: string
   indexability: 'index' | 'noindex'
+  /** Reviewed search and social copy. The base fields also supply the H1 and translation keys. */
+  search?: { title: string; description: string }
 }
 
 export interface SeoMetadata {
